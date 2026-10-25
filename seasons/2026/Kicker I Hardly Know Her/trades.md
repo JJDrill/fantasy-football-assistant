@@ -600,3 +600,30 @@ is settled. Sources: [Draft Sharks](https://www.draftsharks.com/fantasy-football
 Wk7 cost if accepted is now smaller: Rodgers QB13 vs. Mahomes QB12 (ECR 10/22).
 
 **Update (2026-10-22), #11: REJECTED again.** User reported Dusty declined the re-pitch (trade id 12). `get-alerts 7 2` shows nothing pending. Dusty made no QB move after the offer: they're still Lamar-only, having dropped Cousins on Oct 21 at 8:00 am. So they're riding Lamar's ankle, or will stream a QB, rather than pay Tuten. That's twice they've passed on Mahomes ↔ Tuten, so **don't pitch it a third time** unless their roster changes (e.g., Lamar is ruled out and no free-agent QB is worth starting). **Lineup impact:** none. Mahomes stays and covers Allen's Wk7 bye as already set, so there's no need to add Rodgers or drop Miller.
+
+## Sat-night re-check (2026-10-24, Wk7; `get-all-rosters` → `trade-analyzer`)
+
+**Context.** Rodgers was added and starts at QB in Wk7 (Mahomes fell to QB15, ECR 10/25), so **Mahomes is on our bench** and has no
+role after this week: Allen is back from his bye in Wk8. We're 2-4, 8th of 10. Trades used: 2 of 15. Deadline Nov 21 (safe date).
+3 veto votes cancel a trade. Any deal sent now goes through Yahoo's 2-day veto window and processes after the Wk7 games lock, so it
+costs neither side anything this week.
+
+**QB needs league-wide (rosters 10/24):** Dusty: Lamar only, **tagged O and still in their QB slot**. Knights: Dak only. Brian: Maye only
+(NE bye Wk11). Every other team carries two or three QBs.
+
+- **#19 Mahomes ↔ Jaylen Warren (Knights, 4-2): favors us. TOP PICK; send now.** Warren is **RB11 this week** (range 7-14), on their
+  **bench** behind McCaffrey, Walker and Hubbard (RB10, their flex). They also roster Harvey (RB26) and Allgeier (RB30). For us he'd start
+  at RB2 over Gordon (RB19), Corum (RB29) and Miller (RB28): the RB2 hole `season-lessons.md` says to fix with a better RB. Playoff odds
+  value: +10 to +16 points (`season-lessons.md`). PIT's backfield: Warren handles early downs, and Rico Dowdle (knee, limited Wed) is the
+  other back. Gainwell's move to TB in 2026 is **Unverified**.
+  **Risk to us:** Allen becomes our only QB. Free agents Shough (QB13) and Cousins are fine one-week fill-ins if he's hurt. BUF's bye is already done.
+  **Odds:** moderate at best. The Knights don't need a QB unless Dak gets hurt, so this is insurance for a contender with an RB to spare.
+  **Pitch:** "Warren's your 4th RB and sits every week. Dak's your only QB, so one injury and your season's on the waiver wire.
+  Mahomes is a top-12 QB for any week you need him."
+- **Fallback A: #11, a third pitch to Dusty (2-4) for Mahomes ↔ Tuten.** The 10/22 condition for re-pitching is partly met: Lamar is O again, and
+  Dusty has made no QB move. But free agents Shough and Cousins are still there, and they've said no twice. Send it only if the Knights decline.
+- **Fallback B: Mahomes ↔ RJ Harvey (Knights).** Harvey is RB26, below Gordon, so he'd be depth, not an upgrade. Only worth it if
+  Mahomes would otherwise be dropped.
+- **Brian (Maye only): pass.** Inactive manager, nothing we need at RB.
+
+**Update (2026-10-24):** recommended sending #19 now (user to send in the Yahoo app).
