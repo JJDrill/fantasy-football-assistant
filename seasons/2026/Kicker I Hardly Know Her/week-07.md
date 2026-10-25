@@ -277,7 +277,7 @@ DEF streaming. Her Puka (Q) is starting; Barkley (Q) is on her bench. League: Kn
 |---|---|
 | QB: Rodgers over Mahomes | **Done 10/24** (verified `get-matchup 7`): Montgomery IR (IR 1 of 2), Rodgers added and at QB, Mahomes BN. Drop Rodgers when Allen returns Wk8; move Montgomery IR → BN if his tag drops to Q |
 | Pickens trade watch (NFL deadline Nov 10) | **Carried over → recheck before MNF lock** (no news since check #4) |
-| #19 Mahomes ↔ Warren (Knights) | **Moved up: send now** (10/24; Mahomes is benched, so a deal costs nothing this week). See `trades.md`, Sat-night re-check |
+| #19 Mahomes ↔ Warren (Knights) | **Sent 10/24, pending (trade id 13)** ( Mahomes is benched, so a deal costs nothing this week). See `trades.md`, Sat-night re-check |
 
 ## Other-team analysis
 

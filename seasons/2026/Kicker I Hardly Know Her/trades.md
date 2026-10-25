@@ -637,3 +637,7 @@ costs neither side anything this week.
   get a screen that sells the deal for us. It also makes a veto (3 votes) unlikely. **Verdict: still favors us; send it.**
 - **Pitch, updated:** lead with Wk14: "Dak's bye is Wk14, your first playoff week, and you have no other QB. Yahoo has this at +16.8
   for you. Warren sits on your bench every week."
+
+**Update (2026-10-24), #19: PROPOSED.** Mahomes ↔ Warren, straight up, with the Wk14 Dak-bye note. Verified pending via `get-alerts 7 1`
+(Yahoo trade id 13). **If accepted:** the 2-day veto window means it processes after Wk7 locks. Warren starts at RB2 from Wk8 (over Gordon),
+and Allen is the only QB. **If declined:** go to Fallback A (#11 third pitch to Dusty) or B (Harvey).
