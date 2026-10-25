@@ -252,6 +252,33 @@ source says CeeDee Lamb is out with an ankle injury, with no official designatio
 | Pickens trade watch (NFL deadline Nov 10) | **Carried over → recheck before each lineup lock** |
 | #19 Mahomes ↔ Warren (Knights) | **Carried over → Tue 10/27** (playoff odds: worth +10 to +16 points, `season-lessons.md`) |
 
+## Pre-game check #5 (2026-10-24, Sat night; later check)
+
+Scripts (one at a time): `get-matchup 7`, `get-alerts 7 1`, `fantasypros-ecr.js` (updated 10/25, 21-23 experts), `get-free-agents QB`.
+All worked. No pending claims or trades. Waiver priority 8, IR 0 of 2. Burden scored **21.7** on TNF.
+
+**New: Montgomery's Yahoo tag is now O**, so he's IR-eligible again. Moving him to IR opens a real bench spot.
+
+**New: Mahomes slid to QB15** (range 11-25, std 2.94). He was QB11-12 earlier in the week. Free agents now ahead of him: **Aaron Rodgers QB12**
+(PIT at NO, range 12-18) and Shough QB13. PIT at NO is in Paris, **Sun 9:30 am ET / 6:30 am PT**, PIT −2.5 / 44.5 → **PIT 23.5** vs. **KC 20.0**.
+ECR and the implied total both point to Rodgers. There's no QB coin-flip window in `rules.md`; the rule is ECR first, with Vegas.
+**Recommendation (user's call): Montgomery → IR, add Rodgers (FA, no drop needed), start Rodgers, Mahomes to BN.** It's a small edge
+(~3 spots), but it costs nothing: Allen returns Wk8 and Rodgers can be dropped then. Downsides: Mahomes has the higher ceiling, and the move
+gives up flexibility because Rodgers locks at 6:30 am PT. **It must be done before then.** Skip it and keep Mahomes if that's inconvenient.
+Reminder: when Montgomery's tag drops back to Q, move him IR → BN before any add (Error #845).
+
+**Rest of the lineup: confirmed** (ECR 10/25): Gordon RB19 (Corum RB29, Miller RB28), Brown RB15, St. Brown WR3, Pickens WR19 (Tucker WR30),
+Likely TE5 (Pitts TE11), Fitzgerald K7, Vikings DST2. No Yahoo tags on any starter.
+
+**Alert flags:** ours (Miller, Tucker) are "adding", which is normal churn. Maria added the Panthers DEF (vs. TB, where Fitzgerald kicks for CAR): normal
+DEF streaming. Her Puka (Q) is starting; Barkley (Q) is on her bench. League: Knights added Malik Washington.
+
+| Item | Status |
+|---|---|
+| QB: Rodgers over Mahomes | **New → before Sun 6:30 am PT** (user's call) |
+| Pickens trade watch (NFL deadline Nov 10) | **Carried over → recheck before MNF lock** (no news since check #4) |
+| #19 Mahomes ↔ Warren (Knights) | **Carried over → Tue 10/27** |
+
 ## Other-team analysis
 
 Moved 2026-10-23 to `scouting/week-07.md` (all 9 other teams, graded in `reference/scouting-accuracy.md`).
@@ -269,4 +296,7 @@ Moved 2026-10-23 to `scouting/week-07.md` (all 9 other teams, graded in `referen
 | George Pickens | Healthy; no tag | Called out for lack of effort after the Wk6 GB loss; Schottenheimer said it's on the staff to involve him more. Trade-candidate talk (ESPN's Solak; Jerry Jones open to it), NFL deadline Nov 10. Media noise, not a role change: 11 targets in Wk6, ECR WR14. Keep starting him; recheck for a trade before each lineup lock | 2026-10-21 | [Yahoo](https://sports.yahoo.com/articles/cowboys-wr-george-pickens-called-003839630.html), [Athlon](https://athlonsports.com/nfl/trending/cowboys-brian-schottenheimer-breaks-silence-on-george-pickens-problem) |
 | George Pickens (Thu) | **Q, shoulder; limited Thu** (DAL's first practice for a MNF game) | Not expected to keep him out (ESPN's Archer); has iced it after the last two games. Two more practices before the Sat final report | 2026-10-22 | [NBC Sports/PFT](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-limited-in-thursdays-practice-with-shoulder-injury), [RotoWire](https://www.rotowire.com/football/headlines/george-pickens-injury-dealing-with-shoulder-injury-643793) |
 | George Pickens (Sat final) | **No designation**; full practice Fri and Sat | Says the shoulder won't be an issue Mon. CeeDee Lamb reportedly out (ankle), Unverified (low-tier source only) | 2026-10-24 | [PFT](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-george-pickens-cb-joey-porter-jr-have-no-injury-designation), [Yahoo](https://sports.yahoo.com/articles/cowboys-injuries-tyler-guyton-george-220017533.html), [Blogging the Boys](https://www.bloggingtheboys.com/dallas-cowboys-injuries/223758/injuries-demarvion-overshow-cobie-durant-play-eagles-game), [Hot Takes](https://hottakes.com/articles/george-pickens-clears-injury-report-leaving-cowboys-fans-to-worry-about-632c3f5a-d79b-4173-b3df-67e592bd3ccb) |
+| Patrick Mahomes (game context) | Full practice all week (knee, maintenance) | ECR fell to QB15 by 10/25. KC Wed: Rice (hamstring) DNP, Kelce (ankle) limited; Friday designations not found | 2026-10-24 | [Chiefs.com](https://www.chiefs.com/news/week-7-injury-report-chiefs-vs-seahawks-2026) |
+| Aaron Rodgers (FA candidate) | No injury listing found | PIT at NO (Paris, 9:30 am ET), PIT −2.5 / 44.5 | 2026-10-24 | [SI](https://www.si.com/betting/steelers-vs-saints-prediction-odds-spread-injuries-trends-for-nfl-week-7-2026), [Saints.com](https://www.neworleanssaints.com/news/injury-report-pittsburgh-steelers-vs-new-orleans-saints-2026-nfl-week-7-wednesday) |
+| David Montgomery | Yahoo tag **O** (was D) | IR-eligible again | 2026-10-24 | `get-matchup 7` |
 | David Montgomery | Groin, week-to-week; HOU bye Wk8 (Yahoo tag Q → **D** on 10/22) | Likely out Wk7, back Wk9 at the earliest | 2026-10-20 | [RotoBaller](https://www.rotoballer.com/?p=1963820) |
