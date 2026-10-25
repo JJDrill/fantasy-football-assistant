@@ -279,6 +279,9 @@ DEF streaming. Her Puka (Q) is starting; Barkley (Q) is on her bench. League: Kn
 | Pickens trade watch (NFL deadline Nov 10) | **Carried over → recheck before MNF lock** (no news since check #4) |
 | #19 Mahomes ↔ Warren (Knights) | **Sent 10/24, pending (trade id 13)** ( Mahomes is benched, so a deal costs nothing this week). See `trades.md`, Sat-night re-check |
 
+**Final pre-lock note (2026-10-24, late):** the user is away Sunday (sailing), so no late swaps. No Sunday starter has a tag, so no hedge is
+needed. Pickens (MNF) can still be checked Monday if the user is free.
+
 ## Other-team analysis
 
 Moved 2026-10-23 to `scouting/week-07.md` (all 9 other teams, graded in `reference/scouting-accuracy.md`).
