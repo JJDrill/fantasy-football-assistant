@@ -641,3 +641,11 @@ costs neither side anything this week.
 **Update (2026-10-24), #19: PROPOSED.** Mahomes ↔ Warren, straight up, with the Wk14 Dak-bye note. Verified pending via `get-alerts 7 1`
 (Yahoo trade id 13). **If accepted:** the 2-day veto window means it processes after Wk7 locks. Warren starts at RB2 from Wk8 (over Gordon),
 and Allen is the only QB. **If declined:** go to Fallback A (#11 third pitch to Dusty) or B (Harvey).
+
+**Other open ideas, re-checked 2026-10-24 (rosters from tonight's `get-all-rosters`): send nothing else until #19 is answered.**
+- **#17 Burden ↔ Aaron Jones (Maria): dropped.** If Warren arrives we have RBs to spare, and Burden (21.7 on TNF) is our WR3. Maria is also this week's opponent.
+- **#21 Corum ↔ McConkey (Brian): hold until #19 is answered.** It only works once Warren makes Corum spare. McConkey is tagged Q again, and Brian
+  hasn't answered anything all season.
+- **#22 Pitts ↔ Addison (Brian): hold until after Wk8.** Pitts is Likely's Wk8 bye cover.
+- **If #19 lands:** RB becomes the surplus (Brown, Warren, Gordon, Corum, Miller, plus Montgomery on IR) and WR the thin spot (Tucker is WR4).
+  Then run `trade-finder` for a Gordon/Corum → WR deal. Brian (RB-needy, six WRs) is the obvious partner.
