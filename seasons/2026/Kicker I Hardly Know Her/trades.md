@@ -627,3 +627,13 @@ costs neither side anything this week.
 - **Brian (Maye only): pass.** Inactive manager, nothing we need at RB.
 
 **Update (2026-10-24):** recommended sending #19 now (user to send in the Yahoo app).
+
+**Update (2026-10-24), #19: Yahoo's "Evaluate Trade" screen** (user's PDF; projected optimal lineups, Wks 7-17):
+- **Us: +25.04.** Wk7 and Wk9 even. Every other week is positive: Wk8 +3.49, **Wk10 +5.70**, Wks 11-13 +1.5 to +2.0, and the **playoffs
+  (Wks 14-17) +3.07 / +2.11 / +3.73 / +1.94**. Season ranks: Warren O-Rank 28 (92.3 pts, 117.1 projected), Mahomes O-Rank 75 (97.1, 187.7).
+- **Knights: +16.80.** Almost all of it is **+19.30 in Wk14**, Dak's DAL bye and the Knights' first playoff week, when they have no other QB. They lose 3.04
+  in Wk8 and less than 1 point in Wks 16-17.
+- **Why this matters:** for #11, Yahoo told Dusty the deal cost them 46.5, and they said no twice. **Here both sides see a gain**, so the Knights
+  get a screen that sells the deal for us. It also makes a veto (3 votes) unlikely. **Verdict: still favors us; send it.**
+- **Pitch, updated:** lead with Wk14: "Dak's bye is Wk14, your first playoff week, and you have no other QB. Yahoo has this at +16.8
+  for you. Warren sits on your bench every week."
