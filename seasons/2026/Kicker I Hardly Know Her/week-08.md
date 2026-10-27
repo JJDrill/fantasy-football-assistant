@@ -150,3 +150,8 @@ market), Gospel benching Cook (#24), and Brigid with 3 bye starters against the 
 | Amon-Ra St. Brown | **Q, ankle** | Hurt 10/25, finished the game. Rest Wed, practice Thu; Campbell "should be good" | 2026-10-27 | [RotoWire](https://www.rotowire.com/football/headlines/amon-ra-st-brown-injury-nursing-ankle-issue-should-play-week-8-644494) |
 | Whole roster | No Yahoo tags except St. Brown (Q) and Montgomery (Q, IR) | — | 2026-10-27 | `get-matchup 8` |
 | James Cook (trade target) | No tag; no 2026 injury report found | BUF bye was Wk7 | 2026-10-27 | `scout-league 8` |
+
+**DEF note (2026-10-27, re-pull):** the user asked why Yahoo shows the Vikings ranked above the Jaguars (79 vs. 190). Yahoo's "Rank" on the
+player card is **season-to-date fantasy points** across all players (backward-looking), not this week's rank. This week's ECR (8 experts, 10/27):
+Jaguars **DST1** (vs. IND, range 1-4), Vikings now **DST7** (at DET, range 6-9). Claim 1 stands. It's a modest edge: league-wide the better-ranked
+DEF has won 57% of the time, and top-5 DEFs average 7.6 vs. 4.7 for ranks 6-12.
