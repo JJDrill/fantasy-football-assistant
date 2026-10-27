@@ -684,6 +684,11 @@ Mahomes as Allen insurance through BUF's remaining schedule.
 - **Pitch:** "You're benching Cook every week behind Stevenson and Judkins. Burden starts for you over Downs and Bernard right away: 21.7 last week,
   8 catches for 95 the week before."
 - **Before sending:** check Yahoo's "Evaluate Trade" screen. If it tells Gospel the deal costs them, lead the note with the bench fact.
+- **Update (2026-10-27): DROPPED, not sent (the user's call).** Yahoo's evaluator: **+36.71 for us, −42.03 for Gospel** over Wks 8-17 (Wk8 +4.80 / −4.80).
+  Yahoo values Cook at 150.45 projected points remaining vs. Burden 105.27, and it assumes Gospel would start Cook, so the "she benches him" argument
+  doesn't show on the screen she'd see. A ~40-point gap against an 0-7 manager is exactly what draws veto votes, and the user wasn't comfortable sending it.
+  Agreed: our +4 to +5 a week matches Yahoo's own +3.7 average, which is the same as Gospel's loss. It's a transfer, not a mutual win. A version that's
+  fair to her would have to add a starter of ours, which cancels our gain, so there's no fair Cook deal to send. #25 has the same problem. Don't re-pitch Cook.
 
 ### 25. Tre Tucker + Blake Corum ↔ James Cook III (vs. True & Living 12th Gospel) — analyzed 2026-10-27, fallback to #24
 
@@ -692,6 +697,7 @@ Mahomes as Allen insurance through BUF's remaining schedule.
   role is growing). WR4 would be empty for CHI's Wk10 bye.
 - **Gospel:** Tucker fills their WR need less well than Burden (WR25 vs. WR15). Corum is a 5th RB they don't need, and a 2-for-1 means they have to drop someone.
 - **Use it** only if Gospel says no to #24 but wants more volume, or would rather not take Burden.
+- **Update (2026-10-27): DROPPED** along with #24. It's just as one-sided for Gospel (Tucker and Corum are worth less to her than Burden).
 
 ### Re-checks of open entries (2026-10-27)
 

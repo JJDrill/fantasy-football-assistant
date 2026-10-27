@@ -155,3 +155,14 @@ market), Gospel benching Cook (#24), and Brigid with 3 bye starters against the 
 player card is **season-to-date fantasy points** across all players (backward-looking), not this week's rank. This week's ECR (8 experts, 10/27):
 Jaguars **DST1** (vs. IND, range 1-4), Vikings now **DST7** (at DET, range 6-9). Claim 1 stands. It's a modest edge: league-wide the better-ranked
 DEF has won 57% of the time, and top-5 DEFs average 7.6 vs. 4.7 for ranks 6-12.
+
+**Verified 2026-10-27 (after user moves), `get-alerts 8 1` + `get-matchup 8`:**
+- Rodgers dropped (3:01 pm). Montgomery IR → BN (IR 0 of 2). Allen QB, Pitts TE, Likely BN. Lineup matches the plan.
+- Claims pending, process Oct 28, in the right order: 1 Jaguars/Vikings, 2 Shrader/Fitzgerald, 3 Rams/Vikings.
+- **#24 and #25 dropped** (the user's call): Yahoo's evaluator shows +36.71 for us and −42.03 for Gospel, which makes it lopsided and a veto risk. See `trades.md`.
+
+| Item | Status |
+|---|---|
+| Drop Rodgers; Montgomery IR → BN; Allen/Pitts | **Done** (verified) |
+| Waiver claims | **Submitted**; verify Wed 10/28 after processing |
+| #24 Burden ↔ Cook | **Dropped**: Yahoo shows −42 for Gospel; not fair to an 0-7 team |
