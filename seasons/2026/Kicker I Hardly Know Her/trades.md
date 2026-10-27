@@ -655,3 +655,50 @@ Courtland Sutton on 10/24 at 10:48 pm and are still Dak-only at QB. **Fallback A
 (dropping MarShawn Lloyd), so they now have a healthy QB. Brigid added Jacoby Brissett on 10/25. **Next:** Mahomes's market is thin.
 Re-check at Tuesday's first Wk8 check (`trade-finder`). Options: Harvey (Knights; depth only), another Warren ask with a sweetener, or hold
 Mahomes as Allen insurance through BUF's remaining schedule.
+
+## Wk8 first check (2026-10-27, `scout-league 8` → `trade-finder` → `trade-analyzer`)
+
+**Context.** We're 2-5 (114.1/game, 3rd in the league; 10.4% playoff odds). Trades used: 2 of 15. Deadline Nov 21 (safe date), 3.5 weeks out.
+3 veto votes cancel a trade. Our need is still **RB2**: Brown RB16 and Gordon RB19 this week (ECR 10/27). Our spares: Tucker (WR25, 12.2 avg), Corum
+(RB22, 9.2 avg, 44% snaps in Wk7), Pitts (TE9, spare once Likely is back in Wk9), Mahomes (QB14).
+
+**Bench surplus, league-wide (starter-quality bench players: QB/TE top 12, RB top 24, WR top 30):**
+- **QB is a glut.** Lawrence (Brigid), Daniels (Russini), Lamar (Dusty), Caleb (Rayrays), Burrow (Gospel) and our Mahomes are all spare. Only the Knights
+  (Dak) and Brian (Maye) carry one QB. **Mahomes has almost no trade value now**, and the Knights have already said no.
+- **RB sellers:** Gospel (**James Cook RB6, benched**), Dusty (Tuten RB13), Brigid (Hall RB20), Russini (Pollard RB18), Brian (Mason RB23).
+- **WR buyers:** Gospel (Bernard WR27, Downs WR38 in their lineup) and the Knights (Malik Washington WR37 starts while Nabers is on bye).
+
+### 24. Luther Burden III ↔ James Cook III (vs. True & Living 12th Gospel) — analyzed 2026-10-27, TOP PICK
+
+**Status:** analyzed, not sent (the user decides).
+**Give:** Burden (WR15, FLEX36; 12.9 avg Wks 4-7, 21.7 in Wk7; CHI bye Wk10). **Receive:** Cook (RB6, FLEX9; 18.1 avg; BUF bye already done).
+**Verdict: favors us; plausible.**
+- **Us:** Cook replaces Gordon at RB (RB6 vs. RB19). Gordon moves to flex, where he's level with Burden (FLEX35 vs. FLEX36). So the weekly gain is about
+  Cook minus Burden: **+4 to +5 a week**. That's the same size as the Warren deal, which `season-lessons.md` priced at +10 to +16 points of playoff odds.
+  We keep Tucker and Corum as depth.
+- **Gospel:** they're **benching Cook** (RB6) behind Stevenson (RB17) and Judkins (RB21), and starting Bernard (WR27) and Downs (WR38). Burden would start
+  for them every week, so their lineup gains about +5 at WR and loses nothing they actually start. At 0-7 (0.2% odds) they're playing for pride, and they're
+  the busiest manager in the league, so they will answer.
+- **Risks:** RB6 for WR15 looks lopsided on rankings, which could draw veto votes. Gospel can point to the WR need. Burden's CHI bye in Wk10 leaves Tucker
+  as our WR3 that week. Cook has no injury tag (no 2026 report found).
+- **Pitch:** "You're benching Cook every week behind Stevenson and Judkins. Burden starts for you over Downs and Bernard right away: 21.7 last week,
+  8 catches for 95 the week before."
+- **Before sending:** check Yahoo's "Evaluate Trade" screen. If it tells Gospel the deal costs them, lead the note with the bench fact.
+
+### 25. Tre Tucker + Blake Corum ↔ James Cook III (vs. True & Living 12th Gospel) — analyzed 2026-10-27, fallback to #24
+
+**Give:** Tucker (WR25) + Corum (RB22). **Receive:** Cook. **Verdict: favors us on the lineup; costs depth.**
+- **Us:** the same Cook-for-Gordon gain, and we keep Burden. But we lose both bye/injury fill-ins (Tucker 24.2 and 18.8 in his last two games; Corum's
+  role is growing). WR4 would be empty for CHI's Wk10 bye.
+- **Gospel:** Tucker fills their WR need less well than Burden (WR25 vs. WR15). Corum is a 5th RB they don't need, and a 2-for-1 means they have to drop someone.
+- **Use it** only if Gospel says no to #24 but wants more volume, or would rather not take Burden.
+
+### Re-checks of open entries (2026-10-27)
+
+- **#19 Mahomes ↔ Warren (Knights): dead.** Rejected 10/26, and the Knights now **start** Warren at flex (FLEX18). Don't re-pitch.
+- **#11 Mahomes ↔ Tuten (Dusty): dead.** Dusty has Cousins, and Lamar (Q) is back on their bench. They are benching Tuten (FLEX19) for M. Wilson (FLEX41),
+  but they've said no twice.
+- **Mahomes: hold as Allen insurance.** There's no buyer in a QB glut. He costs a bench spot, not points. Revisit if a contender loses its QB.
+- **#21 Corum ↔ McConkey, #22 Pitts ↔ Addison (Brian): watch.** Brian's TE (T. Warren) is O, so **Pitts becomes a TE trade chip after Wk8**. But Brian is
+  inactive, and nothing he has (Mason RB23, McConkey WR29) upgrades us.
+- **#17 Burden ↔ A. Jones (Maria): dropped** (10/24). #24 uses Burden better.

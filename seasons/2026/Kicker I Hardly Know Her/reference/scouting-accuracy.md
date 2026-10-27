@@ -79,3 +79,12 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 7 | Dusty Bottoms | winner | Dusty loses to Gospel | Dusty W 120.8-105.16 | miss |
 | 7 | Smokin Base Brian | manager | Brian starts the same 4 zeros (3 byes + T. Warren O) | Yes: BTJ, Rodriguez (JAX bye), Dicker (LAC bye), T. Warren (O) | hit |
 | 7 | Smokin Base Brian | score | Brian under 90 | 67.54 | hit |
+| 8 | J's Pancakes vs. Queen | winner | We win (forecast ~114 vs. ~111) | | |
+| 8 | Queen of the Damned | score | Queen scores 100-120 | | |
+| 8 | Queen of the Damned | weakness | Her starting QB scores under 15 | | |
+| 8 | Queen of the Damned | weakness | Chase under 15 | | |
+| 8 | Queen of the Damned | weakness | Titans DEF under 6 | | |
+| 8 | Dusty Bottoms | manager | Dusty starts at least one player on bye | | |
+| 8 | Dusty Bottoms | injury | Lamar starts and plays | | |
+| 8 | True & Living 12th Gospel | lineup | Cook starts in Wk8 (for whoever owns him) | | |
+| 8 | True & Living 12th Gospel | luck | Gospel scores above the league median | | |
