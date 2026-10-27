@@ -23,48 +23,59 @@ Week 7 is partial: reports were written after TNF, so no prediction is logged wh
 
 | Type | Hits | Misses | Pushes | Rate |
 |---|---|---|---|---|
-| (filled in by `post-game-check` from Wk7 on) | | | | |
+| lineup | 4 | 1 | 1 | 80% |
+| injury | 3 | 2 | 0 | 60% |
+| score | 2 | 1 | 0 | 67% |
+| luck | 1 | 1 | 0 | 50% |
+| manager | 1 | 1 | 0 | 50% |
+| weakness | 4 | 5 | 0 | 44% |
+| strength | 1 | 2 | 0 | 33% |
+| trend | 1 | 2 | 0 | 33% |
+| winner | 2 | 4 | 0 | 33% |
+| **All (through Wk7)** | **19** | **19** | **1** | **50%** |
+
+Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is far too small to trust any type yet.
 
 ## Predictions
 
 | Wk | Team | Type | Prediction | Actual | Result |
 |---|---|---|---|---|---|
-| 7 | J's Pancakes vs. Maria | score | Us ~127 (script 126.4), Maria ~117 (script 113.7) | | |
-| 7 | J's Pancakes vs. Maria | winner | We win | | |
-| 7 | 4th Qtr Maria | weakness | Fannin scores fewer than Likely | | |
-| 7 | 4th Qtr Maria | weakness | Jameson Williams under 10 | | |
-| 7 | 4th Qtr Maria | injury | Henry's output tracks Lamar's status (under 10 if Huntley starts) | | |
-| 7 | 4th Qtr Maria | injury | Puka plays; note whether Maria handled his status right | | |
-| 7 | 4th Qtr Maria | strength | LAR-LV or HOU-NYG is a shootout that spikes her score | | |
-| 7 | 4th Qtr Maria | lineup | Stroud vs. Stafford (near coin flip; whoever scores more) | | |
-| 7 | True & Living 12th Gospel | luck | Scores near the league median (luck read: record < scoring) | | |
-| 7 | True & Living 12th Gospel | lineup | Downs (started) vs. Keenan Allen (bench) | | |
-| 7 | True & Living 12th Gospel | trend | Bernard gets 8+ targets again | | |
-| 7 | True & Living 12th Gospel | injury | Judkins gets a full workload (14+ carries) back from his ankle | | |
-| 7 | True & Living 12th Gospel | weakness | Smack under 8 | | |
-| 7 | True & Living 12th Gospel | lineup | Love (started) vs. Burrow (bench) | | |
-| 7 | Queen of the Damned | winner | Queen beats Brian, near 115.8 | | |
-| 7 | Queen of the Damned | weakness | Kraft under 10 | | |
-| 7 | Queen of the Damned | weakness | Dobbins under 10 | | |
-| 7 | Queen of the Damned | luck | Queen scores below the league median again | | |
-| 7 | Russini's Source | winner | Russini beats Brigid (129.2 vs. 91.2) | | |
-| 7 | Russini's Source | lineup | A.J. Brown (flex, TNF) < Braelon Allen (bench) | | |
-| 7 | Russini's Source | strength | Gibbs is a top-5 RB this week | | |
-| 7 | Russini's Source | trend | Golden gets 8+ targets | | |
-| 7 | Man Coverage Brigid | manager | Lawrence stays in the lineup on his bye | | |
-| 7 | Man Coverage Brigid | weakness | Henderson under 6 | | |
-| 7 | Man Coverage Brigid | strength | Smith-Njigba is a top-5 WR this week | | |
-| 7 | Man Coverage Brigid | score | Brigid under 100 | | |
-| 7 | Knights Who Say Ni | winner | Knights beat Rayrays, 130+ | | |
-| 7 | Knights Who Say Ni | weakness | Prescott under 18 | | |
-| 7 | Knights Who Say Ni | trend | Nabers gets 10+ targets | | |
-| 7 | Knights Who Say Ni | lineup | Higgins (started) vs. DeVonta Smith (bench), if Smith plays | | |
-| 7 | THE Lil Unk Rayrays | lineup | Bryce Young scores under Caleb Williams' 22.1 (benching Caleb was wrong) | | |
-| 7 | THE Lil Unk Rayrays | weakness | Andrews under 6 | | |
-| 7 | THE Lil Unk Rayrays | winner | Rayrays lose to Knights | | |
-| 7 | Dusty Bottoms | injury | Lamar plays | | |
-| 7 | Dusty Bottoms | weakness | Skattebo under 6 | | |
-| 7 | Dusty Bottoms | injury | Jacobs gets 12+ carries in his first game back | | |
-| 7 | Dusty Bottoms | winner | Dusty loses to Gospel | | |
-| 7 | Smokin Base Brian | manager | Brian starts the same 4 zeros (3 byes + T. Warren O) | | |
-| 7 | Smokin Base Brian | score | Brian under 90 | | |
+| 7 | J's Pancakes vs. Maria | score | Us ~127 (script 126.4), Maria ~117 (script 113.7) | Us 105.98, Maria 114.12 (Maria within 15, us off by 21) | miss |
+| 7 | J's Pancakes vs. Maria | winner | We win | L 105.98-114.12 | miss |
+| 7 | 4th Qtr Maria | weakness | Fannin scores fewer than Likely | Fannin 10.1, Likely 2.2 | miss |
+| 7 | 4th Qtr Maria | weakness | Jameson Williams under 10 | 23.6 | miss |
+| 7 | 4th Qtr Maria | injury | Henry's output tracks Lamar's status (under 10 if Huntley starts) | Huntley started (Lamar O); Henry 5.4 on 17 carries | hit |
+| 7 | 4th Qtr Maria | injury | Puka plays; note whether Maria handled his status right | Played (85% snaps), 17.8; Maria started him correctly | hit |
+| 7 | 4th Qtr Maria | strength | LAR-LV or HOU-NYG is a shootout that spikes her score | No spike: Kyren 17.1, Puka 17.8, Stroud 16.52, Marks 8.6; Maria 114 vs. ~117 forecast | miss |
+| 7 | 4th Qtr Maria | lineup | Stroud vs. Stafford (near coin flip; whoever scores more) | Stafford 18.5 > Stroud 16.52 (we'd have told her Stafford) | hit |
+| 7 | True & Living 12th Gospel | luck | Scores near the league median (luck read: record < scoring) | 105.16 vs. median 105.57 | hit |
+| 7 | True & Living 12th Gospel | lineup | Downs (started) vs. Keenan Allen (bench) | Downs 2.8, Allen 4.6 (we said start Allen) | hit |
+| 7 | True & Living 12th Gospel | trend | Bernard gets 8+ targets again | 5 targets | miss |
+| 7 | True & Living 12th Gospel | injury | Judkins gets a full workload (14+ carries) back from his ankle | 17 carries, 22.9 | hit |
+| 7 | True & Living 12th Gospel | weakness | Smack under 8 | 6 | hit |
+| 7 | True & Living 12th Gospel | lineup | Love (started) vs. Burrow (bench) | Burrow 28.88 > Love 17.96 (ECR/our pick was Love) | miss |
+| 7 | Queen of the Damned | winner | Queen beats Brian, near 115.8 | W 117.22-67.54 | hit |
+| 7 | Queen of the Damned | weakness | Kraft under 10 | 12.8 | miss |
+| 7 | Queen of the Damned | weakness | Dobbins under 10 | 8.3 (benched) | hit |
+| 7 | Queen of the Damned | luck | Queen scores below the league median again | 117.22 vs. 105.57 | miss |
+| 7 | Russini's Source | winner | Russini beats Brigid (129.2 vs. 91.2) | L 88.52-94.58 | miss |
+| 7 | Russini's Source | lineup | A.J. Brown (flex, TNF) < Braelon Allen (bench) | 6.3 < 16.4 | hit |
+| 7 | Russini's Source | strength | Gibbs is a top-5 RB this week | 14.8, RB18 | miss |
+| 7 | Russini's Source | trend | Golden gets 8+ targets | 12 targets | hit |
+| 7 | Man Coverage Brigid | manager | Lawrence stays in the lineup on his bye | Brigid added Brissett and started him (16.48) | miss |
+| 7 | Man Coverage Brigid | weakness | Henderson under 6 | 3.3 | hit |
+| 7 | Man Coverage Brigid | strength | Smith-Njigba is a top-5 WR this week | 26.8, WR1 | hit |
+| 7 | Man Coverage Brigid | score | Brigid under 100 | 94.58 | hit |
+| 7 | Knights Who Say Ni | winner | Knights beat Rayrays, 130+ | W 121.88-91.32 (won, but under 130) | miss |
+| 7 | Knights Who Say Ni | weakness | Prescott under 18 | 23.28 | miss |
+| 7 | Knights Who Say Ni | trend | Nabers gets 10+ targets | 9 targets | miss |
+| 7 | Knights Who Say Ni | lineup | Higgins (started) vs. DeVonta Smith (bench), if Smith plays | Smith O (moved to IR) | push |
+| 7 | THE Lil Unk Rayrays | lineup | Bryce Young scores under Caleb Williams' 22.1 (benching Caleb was wrong) | 7.42 < 22.1 | hit |
+| 7 | THE Lil Unk Rayrays | weakness | Andrews under 6 | 3.8 | hit |
+| 7 | THE Lil Unk Rayrays | winner | Rayrays lose to Knights | L 91.32-121.88 | hit |
+| 7 | Dusty Bottoms | injury | Lamar plays | Out; Dusty added Cousins and started him (20.4) | miss |
+| 7 | Dusty Bottoms | weakness | Skattebo under 6 | 18.6 | miss |
+| 7 | Dusty Bottoms | injury | Jacobs gets 12+ carries in his first game back | 11 carries, 17.6 | miss |
+| 7 | Dusty Bottoms | winner | Dusty loses to Gospel | Dusty W 120.8-105.16 | miss |
+| 7 | Smokin Base Brian | manager | Brian starts the same 4 zeros (3 byes + T. Warren O) | Yes: BTJ, Rodriguez (JAX bye), Dicker (LAC bye), T. Warren (O) | hit |
+| 7 | Smokin Base Brian | score | Brian under 90 | 67.54 | hit |

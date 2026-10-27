@@ -318,6 +318,7 @@ swapped for his best-ranked such player (each bench player used once), for both 
 | 4 | Russini | L by 1.5 | Likely for Sadiq +10.1 | Golden for Vele −4.2; Kincaid for Kelce −1.3 | **W by 14.1** |
 | 5 | Knights | W by 1.6 | none | none | W by 1.6 |
 | 6 | Gospel | W by 15.5 | Kamara for Miller +5.9 | Downs for Bernard −13.5 | W by 34.9 |
+| 7 | Maria | L by 8.1 | none | Barkley for Marks +5.5; Panthers for Patriots −6 | L by 7.6 |
 
 1. **Our own against-ECR calls cost one game outright: Wk4 (Sadiq over Likely).** Following ECR on our side alone would make us 3-3,
    not 2-4. Wk2 is closer than it looks: ECR's whole lineup still loses by 1.0, because Stevenson over Dowdle would have cost 2.3.
@@ -371,6 +372,23 @@ regressed halfway to the league average, weekly spread 22; ties broken on points
 
 **Takeaway:** get #19 done, and soon (Rule 3; Rayrays is selling QBs too). Re-run `playoff-odds.js` after each week; the Wk5 estimate
 in `league-patterns.md` is superseded.
+
+**After Wk7** (`node yahoo/playoff-odds.js 7`, 2026-10-26; Wks 8-15 simulated):
+
+| Team | Record | PF/game | Proj. wins | Playoff odds |
+|---|---|---|---|---|
+| Knights | 5-2 | 127.2 | 9.9 | 91.5% |
+| Brigid | 6-1 | 113.4 | 10.2 | 88.1% |
+| Russini | 5-2 | 113.2 | 9.2 | 71.0% |
+| Queen | 5-2 | 112.7 | 9.0 | 66.6% |
+| Maria | 4-3 | 113.7 | 8.2 | 49.7% |
+| Rayrays | 3-4 | 104.0 | 6.8 | 11.2% |
+| Dusty | 3-4 | 104.6 | 6.7 | 10.9% |
+| **Us** | **2-5** | **114.1** | **6.2** | **10.4%** |
+| Brian | 2-5 | 85.6 | 4.7 | 0.3% |
+| Gospel | 0-7 | 110.2 | 4.0 | 0.2% |
+
+The Maria game was the two-game swing: we went from 21% to 10.4%, and she went from 36% to 49.7%. We're 3rd in points per game but 8th in odds.
 
 ## Recurring mistakes (the part we can fix)
 
@@ -470,6 +488,8 @@ the ladder isn't earning its place.
 | 6 | Luther Burden III | WR | No report | No designation | None | No | Low | Low | Low | **39% vs. 65%** (Wks 3-5) | Limited (cause not found) | 13.5 | 10.64 | Above avg |
 | 6 | Blake Corum | RB | No report | No designation | None (role risk only) | No | Low | Low | Low | 28% vs. 24% | Full | 13.0 | 11.67 | Above avg |
 | 6 | Tre Tucker | WR | No report | No designation | None (role risk only) | No | Low | Low | Low | 70% vs. 66% | Full | 24.2 | 10.64 | Above avg |
+| 7 | Isaiah Likely | TE | Full | No designation | Knee/groin (soft tissue, earlier) | Yes (game 3 of 3) | Low | Medium | Medium | 86% vs. 79% (Wks 4-6) | Full | 2.2 | 8.08 | Below avg |
+| 7 | George Pickens | WR | Limited Thu, full Fri/Sat | No designation (Q midweek) | Shoulder | No | Low | Low | Low | — (MNF snaps not in Sleeper yet) | — | 13.7 | 11.63 | Above avg |
 
 **Week 6 note (2026-10-20):** the one **High**-tier player, Kamara (Q, back; limited all week), was **benched** for Kendre Miller,
 so he isn't a starter row. He played 26% of snaps vs. 32% average over Wks 3-5 (not a 10+ drop, so Full by the snap test) and scored
@@ -481,6 +501,11 @@ Burden's snap drop came with no injury tag, so the Low tier can't be blamed for 
 followed the rules. The opponent's best bench swaps (Loveland for Watson +7.6, Pierce for Stevenson +9.4) would have beaten us by 1.5,
 so the margin was **their mistakes plus Tucker's 2 TDs**, both outside our control. Process slip: trade #17 was planned for Sunday
 night and never sent or formally dropped (no cost this time).
+
+**Cross-week audit, Wk7 (L 105.98-114.12):** hindsight-best lineup +22.4 (Corum for Brown, Pitts for Likely, Tucker for Pickens), all against
+ECR and outside the windows. **Knowable gap: 0** (the grader finds no ECR swaps on our side). If both teams had followed ECR: L by 7.6, so chance.
+Likely (Medium tier, game 3 of 3 back) played 86% of snaps but saw 4 targets: a quiet game, not a limited one. **Process slip:** check #4
+confirmed the lineup on 2-day-old ECR; check #5's re-pull found Rodgers over Mahomes (+6.08). Proposed fix: re-pull ECR at every check.
 
 **Recently returned** (column added 2026-10-08): "Yes (game N of 2/3)" when the `lineup-advice`
 bump applied, meaning within 2 games of the last Q/D/O or missed game, or 3 for soft tissue. Log

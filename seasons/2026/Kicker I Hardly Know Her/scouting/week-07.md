@@ -65,6 +65,10 @@ Sources: [SI, Puka](https://www.si.com/nfl/rams/onsi/rams-puka-nacua-injury-upda
 [Athlon, Barkley](https://athlonsports.com/nfl/philadelphia-eagles/saquon-barkley-sends-clear-message-regarding-his-status-for-monday-night-football),
 [NBC Sports, Lamar](https://www.nbcsports.com/fantasy/football/player-news/2026-10-23/lamar-jackson-ankle-practicing-again-on-friday), [ESPN, Lamar](https://www.espn.com/nfl/story/_/id/50241195/lamar-jackson-practice-unclear-vs-bengals-week-7).
 
+### How it played out (2026-10-26)
+
+Hits: Henry under 10 with Huntley (5.4), Puka played, Stafford > Stroud. Misses: our own forecast and "we win" (105.98, L), Fannin > Likely (10.1 vs. 2.2), J. Williams 23.6, no shootout spike. **Bad reads:** the forecast (Likely, Brown and Fitzgerald all busted, and that's mostly variance) and J. Williams. Fannin > Likely was luck (Likely's 4 targets).
+
 ## Other-team analysis: True & Living 12th Gospel (not our opponent this week; Wk15 rematch; 2026-10-23, Fri)
 
 Gospel plays **Dusty Bottoms** in Wk7. We beat them 128.2-112.7 in Wk6 and
@@ -107,6 +111,10 @@ convert that surplus. (c) Stevenson is the player we dropped Sep 30 (see `league
 Sources: [NBC Sports, Judkins](https://www.nbcsports.com/fantasy/football/player-news/2026-10-23/judkins-not-on-final-report-sampson-questionable),
 [RotoBaller, Judkins](https://www.rotoballer.com/player-news/quinshon-judkins-cleared-to-play-in-week-7/1973773).
 
+### How it played out (2026-10-26)
+
+Hits: median score (105.16), Allen > Downs, Judkins' workload (17 carries), Smack under 8. Misses: Bernard's targets (5), Love > Burrow (Burrow 28.88 on the bench). Love vs. Burrow was an ECR call that lost, so it's luck. **Bad read:** Bernard's role.
+
 ## Other-team analysis: Queen of the Damned (our Wk8 opponent; 2026-10-23, Fri)
 
 **Season:** 4-2, avg 112.0. 146.7 / 111.0 / 96.9 / 102.6 / 116.5 / 98.4. **Above the league median only 2 of 6 weeks**, and both wins in close games (1.6, 3.5)
@@ -135,6 +143,10 @@ two players we wanted (McPherson, Strange), so expect them on the waiver wire ag
 
 **Post-game grading:** (a) Queen beats Brian, score near 115.8; (b) Kraft under 10; (c) Dobbins under 10; (d) Queen scores below the league median again (luck read).
 
+### How it played out (2026-10-26)
+
+Hits: beat Brian, near the forecast (117.22), Dobbins under 10. Misses: Kraft 12.8 (a TD; 6.8 without it, so luck), and "below the median" (117.22). **Bad read:** the luck call. Queen scored well this week.
+
 ## Other-team analysis: Russini's Source (Wk13 opponent; 2026-10-23, Fri)
 
 **Season:** 5-1, avg 117.3. 116.1 / 130.0 / 123.0 / 104.7 / 143.3 / 86.8. Two close wins (4.4, 1.5), one close loss (0.3), 3 of 6 weeks above the median: a good team with a
@@ -159,6 +171,10 @@ Bench: Daniels (QB, WAS bye; 21.4 avg), **Braelon Allen (RB12, FLEX23)**, Metcal
 **Why it matters to us:** Wk13 opponent. They have spare QB and RB like several teams; since we're long at QB too, the fit isn't QB-for-QB.
 
 **Post-game grading:** (a) Russini beats Brigid; (b) A.J. Brown < Braelon Allen (the lineup call); (c) Gibbs top-5 RB this week; (d) Golden 8+ targets (trend).
+
+### How it played out (2026-10-26)
+
+Hits: A.J. Brown < Braelon Allen, Golden 8+ targets (12). Misses: Russini lost to Brigid (88.52), Gibbs RB18. Pollard scored 35 on their bench. **Bad read:** the winner call, which leaned on Brigid's Lawrence-on-bye zero (she fixed it).
 
 ## Other-team analysis: Man Coverage Brigid (Wk11 opponent; 2026-10-23, Fri)
 
@@ -186,6 +202,10 @@ a starter on bye with a QB11 on the bench is exactly that blind spot. (3) Eagles
 
 **Post-game grading:** (a) Brigid leaves Lawrence in (inactive-manager read) and loses; (b) Henderson under 6; (c) JSN top-5 WR; (d) Brigid scores under 100.
 
+### How it played out (2026-10-26)
+
+Hits: Henderson under 6, JSN WR1, under 100 (94.58). Miss: "Lawrence stays in the lineup". She added Brissett. **Bad read:** the manager read; Brigid is more active than "set and forget".
+
 ## Other-team analysis: Knights Who Say Ni (Wk14 opponent; 2026-10-23, Fri)
 
 **Season:** 4-2, avg **128.0, the league high**. 111.7 / 117.3 / 123.0 / 138.7 / 131.0 / 146.5: rising every week from Wk3. Above the median 5 of 6 weeks; losses by 4.4 and 1.6.
@@ -212,6 +232,10 @@ strengthens a team we play late. Weigh that, but it's one game against a weekly 
 
 **Post-game grading:** (a) Knights beat Rayrays and score 130+; (b) Prescott under 18; (c) Nabers 10+ targets; (d) Higgins vs. D. Smith (if Smith plays).
 
+### How it played out (2026-10-26)
+
+Hit: none outright. Misses: 130+ (they won with 121.88), Prescott 23.28, Nabers 9 targets (near miss); Higgins vs. Smith a push (Smith O). **Bad read:** Prescott fading. Note they moved Warren into the flex (15.2).
+
 ## Other-team analysis: THE Lil Unk Rayrays (Wk10 opponent; 2026-10-23, Fri)
 
 **Season:** 3-3, avg 106.1. 135.9 / 78.2 / 132.4 / 105.8 / 107.1 / 77.2: **the most boom-or-bust team in the league** (two weeks under 80, two over 130).
@@ -237,6 +261,10 @@ Bench: **Caleb Williams (QB5): 22.1 on TNF, on the bench**; **Waddle (FLEX55)**;
 **Why it matters to us:** Wk10 opponent. The most active trader and QB-hungry per `league-patterns.md`, but now holding two QBs, so they're **more likely to sell a QB than buy one.**
 
 **Post-game grading:** (a) Bryce Young < 22.1 (Caleb's banked TNF score: was benching Caleb wrong?); (b) Douglas (3.8) < Waddle; (c) Andrews under 6; (d) Rayrays lose to Knights.
+
+### How it played out (2026-10-26)
+
+Hits: Bryce Young under Caleb's 22.1 (7.42), Andrews under 6, lost to the Knights. All three held.
 
 ## Other-team analysis: Dusty Bottoms (Wk9 opponent; 2026-10-23, Fri)
 
@@ -266,6 +294,10 @@ Jacobs' first game since reinstatement may be limited (LaFleur: "to be determine
 Sources: [NFL.com, LaFleur on Jacobs](https://www.nfl.com/news/packers-head-coach-matt-lafleur-says-josh-jacobs-game-status-for-week-7-to-be-determined),
 [Yahoo, Rapoport on Jacobs](https://sports.yahoo.com/articles/ian-rapoport-josh-jacobs-indicates-172957007.html), [NBC Sports, Lamar](https://www.nbcsports.com/fantasy/football/player-news/2026-10-23/lamar-jackson-ankle-practicing-again-on-friday).
 
+### How it played out (2026-10-26)
+
+Misses: Lamar played (no; they added Cousins, 20.4), Skattebo under 6 (18.6), Jacobs 12+ carries (11), lost to Gospel (won 120.8). **Bad reads:** Lamar's return, and underrating Dusty's ability to patch a hole (Cousins) and Skattebo's role.
+
 ## Other-team analysis: Smokin Base Brian (Wk12 opponent; 2026-10-23, Fri)
 
 **Season:** 2-4, avg **88.6, the league low**. 100.1 / 77.5 / 90.6 / 99.5 / 91.3 / 72.8. **Never above the median.** No moves found all season (`league-patterns.md`).
@@ -290,3 +322,8 @@ Bench: Addison (WR38), Mason (IR-R, RB26), McConkey (Q, LAC bye), J. Love (O), C
 **Why it matters to us:** Wk12 opponent: probably a free win if they stay inactive. It also hands **Queen (our Wk8 opponent) an easy win this week.** An inactive manager won't answer trades.
 
 **Post-game grading:** (a) Brian starts the same 4 zeros (inactive read); (b) Brian scores under 90; (c) Brian loses.
+
+### How it played out (2026-10-26)
+
+Hits: the same 4 zeros, under 90 (67.54). The "inactive manager" read holds.
+

@@ -13,6 +13,38 @@ FLEX ~10 from `season-lessons.md`; QB/WR/K/DEF windows are placeholders, since n
 **Caveats:** pairs aren't independent (one starter is compared with several bench players), the windows hold small samples, and the
 Sunday rankings can differ from what a manager saw when he set his lineup.
 
+## Weeks 1-7 (graded 2026-10-26): 607 pairs
+
+| Group | ECR gap | Pairs | ECR favorite won | Excl. TDs | Calls against ECR | Points lost going against ECR |
+|---|---|---|---|---|---|---|
+| QB | ≤3 (coin-flip window) | 7 | 5 (71%) | 5 (71%) | 2 | −1.3 |
+| QB | >3 | 31 | 21 (68%) | 21 (68%) | 6 | 1.6 |
+| RB | ≤3 (coin-flip window) | 11 | 4 (36%) | 6 (55%) | 5 | 6.6 |
+| RB | >3 | 139 | 104 (75%) | 110 (79%) | 4 | −0.2 |
+| WR | ≤5 (coin-flip window) | 11 | 8 (73%) | 8 (73%) | 6 | 20.4 |
+| WR | >5 | 175 | 116 (66%) | 116 (66%) | 5 | −2.0 |
+| TE | ≤5 (coin-flip window) | 14 | 6 (43%) | 6 (43%) | 5 | 35.7 |
+| TE | >5 | 24 | 12 (50%) | 13 (54%) | 5 | −24.8 |
+| FLEX | ≤10 (coin-flip window) | 20 | 8 (40%) | 8 (40%) | 11 | −5.9 |
+| FLEX | >10 | 162 | 120 (74%) | 126 (78%) | 6 | 12.7 |
+| K | ≤3 | 1 | 1 | 1 | 0 | 0 |
+| K | >3 | 3 | 1 | 1 | 0 | 0 |
+| DEF | >3 | 1 | 0 | 0 | 1 | −6 |
+
+FLEX, RB vs. WR: RB-favored pairs 31 of 41 (76%), 3 of 7 within 25 spots; WR-favored 18 of 34 (53%), 3 of 7 within 25 spots.
+
+**What moved in Wk7 (89 new pairs):**
+1. **Inside the windows the favorite won 31 of 63 (49%); outside, 373 of 531 (70%)** (QB/RB/WR/TE/FLEX; after Wk6: 24 of 48 and 331 of 465). The window idea still holds.
+2. **The TE watch item holds:** >5 spots, 12 of 24 (50%). Ours went the same way (Likely TE5 vs. Pitts TE11, 2.2 vs. 10.7). Decide at Wk10.
+3. **FLEX inside 10 spots dropped to 40% (20 pairs)**, and going against ECR there gained 5.9. That's still coin-flip territory, so the
+   later-kickoff tiebreak stands. FLEX >10 held at 74%.
+4. **QB in-team pairs: 71% even inside 3 spots (n=7).** No case for a QB window yet.
+5. **Our calls against ECR: none in Wk7** (the grader found no swaps on our side). Maria's two netted her about +0.5.
+
+**QB/DEF/K across teams (Wks 1-7):** QB 178 of 315 (57%), DEF 167 of 292 (57%), K 127 of 285 (45%). By tier: QB 1-5 22.1 avg,
+6-12 19.3, 13+ 17.0 (tiers still separate QBs); DEF 1-5 7.6, 6-12 4.7, 13+ 6.1 (near random below the top 5); K 1-5 8.5, 6-12 10.2,
+13+ 8.9 (**no tier effect**). DEF rankings are still near a coin flip (~57%), and kickers still look random.
+
 ## Weeks 1-6 (graded 2026-10-23, regraded 2026-10-24): 518 pairs
 
 | Group | ECR gap | Pairs | ECR favorite won | Excl. TDs | Calls against ECR | Points lost going against ECR |
@@ -98,7 +130,7 @@ By ECR gap between the two starters (better-ranked scored more):
 **Watch:** if DEF stays near 55% through ~Wk10, consider holding one solid defense instead of streaming, and test that in the waiver
 log (`waiver-log.md`).
 
-## Manager habits (Wks 1-6, regraded 2026-10-24)
+## Manager habits (Wks 1-7, refreshed 2026-10-26)
 
 How often each manager started someone over a higher-ranked bench player (`--summary` prints this table each week). Each call
 is the swap ECR would have made, with a bench player counted once a week. Net effect is on that team's score: + means going against
@@ -106,21 +138,20 @@ ECR gained them points.
 
 | Team | Games | Calls against ECR | Paid off / cost | Net effect on their score |
 |---|---|---|---|---|
-| Russini's Source | 6 | 7 | 4 / 2 | +0.4 |
-| J's Pancakes (us) | 6 | 7 | 2 / 5 | −24.4 |
-| THE Lil Unk Rayrays | 6 | 5 | 4 / 1 | +14.7 |
-| Smokin Base Brian | 6 | 5 | 3 / 2 | +8.8 |
-| 4th Qtr Maria | 6 | 3 | 1 / 2 | −22.8 |
-| Dusty Bottoms | 6 | 3 | 0 / 3 | −18.2 |
-| True & Living 12th Gospel | 6 | 2 | 2 / 0 | +14.3 |
-| Queen of the Damned | 6 | 1 | 1 / 0 | +15.8 |
-| Man Coverage Brigid | 6 | 0 | — | 0 |
-| Knights Who Say Ni | 6 | 0 | — | 0 |
+| Russini's Source | 7 | 8 | 5 / 2 | +7.5 |
+| THE Lil Unk Rayrays | 7 | 7 | 4 / 3 | −3.0 |
+| J's Pancakes (us) | 7 | 7 | 2 / 5 | −24.4 |
+| 4th Qtr Maria | 7 | 5 | 2 / 3 | −22.3 |
+| Smokin Base Brian | 7 | 5 | 3 / 2 | +8.8 |
+| Dusty Bottoms | 7 | 3 | 0 / 3 | −18.2 |
+| True & Living 12th Gospel | 7 | 3 | 2 / 1 | +0.7 |
+| Man Coverage Brigid | 7 | 2 | 2 / 0 | +4.8 |
+| Queen of the Damned | 7 | 2 | 1 / 1 | +14.9 |
+| Knights Who Say Ni | 7 | 1 | 1 / 0 | +7.2 |
 
-**What it says:** 33 calls in 60 team-games, netting about −11 league-wide, so going on a hunch neither helps nor hurts on average.
-No one has shown skill: Rayrays's 4 of 5 would happen ~19% of the time by coin flip, and Queen's +15.8 is one call. Our −24.4 is all
-Wks 1-4 (before ECR-first). For opponents: Maria is the likeliest to leave points on her bench; Queen, Brigid and Knights set ECR
-lineups, so expect no help there. Lineup calls rarely separate teams here; rosters and luck do.
+**Wk7 changes:** we made no calls against ECR (still 7, all from Wks 1-6). Rayrays's Wk7 calls cost them 17.7 (mostly benching Caleb's 22.12 for
+Bryce Young's 7.42). Brigid and the Knights broke their zeros, with one or two calls each, and both paid off. Still no evidence anyone has
+skill at going against ECR.
 
 *Replaced 2026-10-24:* the first version of this table summed every pair, so one bench player could count against several starters
 (it gave us 10 calls instead of 7, and its numbers disagreed with this one for every manager).

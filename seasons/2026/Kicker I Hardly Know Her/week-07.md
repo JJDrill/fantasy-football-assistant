@@ -305,6 +305,86 @@ and McBride are missing yardage in the scrape. Settle it in post-game.
 | St. Brown Q | **New → Tue 10/27** |
 | Drop Rodgers when Allen returns | **Carried over → Tue 10/27** |
 
+## Post-game review (2026-10-26, Mon night; `post-game-check`)
+
+Data: `get-matchup 7`, `run-challenge 7`, `get-alerts 8 7`, Sleeper Wks 4-7, `grade-league-decisions 7` + `--summary`, `playoff-odds 7`.
+All live and final (pre-stat-correction). No questions needed. `get-scoreboard` was skipped: `run-challenge` already returns every matchup score.
+Sleeper doesn't have MNF snap counts yet (Pickens).
+
+**Result: L 105.98 – 114.12 vs. 4th Qtr Maria. We're 2-5** (798.74 PF, 114.1/game, 3rd-best per game). Burden 21.7, St. Brown 19.7 (153 yds),
+Gordon 16.8, Pickens 13.7, Rodgers 13.08, Vikings 10, Brown 7.8, Likely 2.2, Fitzgerald 1. Bench: **Tucker 18.8, Corum 16.6**, Pitts 10.7,
+Mahomes 7.0, Miller 4.3. Maria: J. Williams 23.6, Puka 17.8, Kyren 17.1, Stroud 16.52, Reichard 13, Fannin 10.1; bench Nix 26.28, Stafford 18.5, Barkley 14.1.
+
+**Recap.** Maria brought a QB room deep enough to bench 26 points of Bo Nix and still win, which is either genius or a cry for help.
+We answered with Luther Burden's 130-yard Thursday and Amon-Ra's 153, then sent Isaiah Likely out to catch two balls for 12 yards in
+Gronk Memorial week, a tribute so far from 69 that Gronk would file a complaint. Ryan Fitzgerald kicked one point, which is technically
+better than zero. The bench (Tucker 18.8, Corum 16.6) would have won it, and nobody ranked a single one of them over a starter.
+Pickens needed 22 on Monday night and gave us 13.7 with a touchdown: enough to look respectable, not enough to make it close.
+
+### Decision scorecard (graded on what we knew at decision time)
+
+| # | Decision (when) | What we knew then | Outcome vs. alternative | Cell | Controllable? |
+|---|---|---|---|---|---|
+| 1 | Gordon (RB21) over Corum (RB22-24) at RB (10/20, kept 10/21) | RB coin flip (~3 spots); usage lopsided for Gordon (56-84% snaps vs. 15-29%) | 16.8 vs. 16.6 (+0.2). Ex-TD 10.8 vs. 10.6 | **Right call, paid off** | Yes |
+| 2 | Chase Brown (RB15) at RB (10/20) | 14+ spots ahead of every bench RB | 7.8 vs. Corum 16.6 (**−8.8**). Ex-TD 7.8 vs. 10.6. Corum jumped to 44% snaps / 17 carries; nothing before lock pointed to it | **Right call, bad luck** | Pick yes; Corum's role spike no |
+| 3 | St. Brown (WR5) over Tucker (WR30) (10/20) | Clear ECR gap | 19.7 vs. 18.8 (+0.9) | **Right call, paid off** | Yes |
+| 4 | Pickens (WR14-19, Q → cleared Sat) over Tucker (WR30) (10/22-10/24) | Limited Thu, full Fri/Sat, no designation; 11-spot ECR gap | 13.7 vs. 18.8 (**−5.1**). Ex-TD 7.7 vs. 12.8 | **Right call, bad luck** | Pick yes; outcome no |
+| 5 | Likely (TE4-5) over Pitts (TE11-13) | Gap 6+, outside the TE window; targets 13/11 vs. 6/7 | 2.2 vs. 10.7 (**−8.5**). Ex-TD 2.2 vs. 4.7. Likely saw 4 targets after 11-13 | **Right call, bad luck** | Pick yes; outcome no |
+| 6 | Burden at W/R/T over Corum (10/21) | FLEX45 vs. 57, outside the 10-spot window; clean injury report | 21.7 vs. 16.6 (+5.1) | **Right call, paid off** | Yes |
+| 7 | Drop Chiefs DEF; Vikings (DST1-2) at DEF (10/20) | DST1, IND implied 17.5 | Vikings 10 (DEF avg 4.4) | **Right call, paid off** | Mostly chance in size |
+| 8 | Claim Pitts, drop Kamara (10/20) | Likely's Wk8 bye cover; Kamara RB27, NO bye Wk8 | Pitts 10.7 on our bench; Kamara 9.7 elsewhere; no Wk7 cost | **Right call, paid off** (pays off in Wk8) | Yes |
+| 9 | Add Fitzgerald (K6-7), drop Pineiro (K13) after McPherson was claimed (10/21) | Top FA kicker by ECR; covers Pineiro's Wk8 bye | 1 vs. Pineiro 1 (push). McPherson 5 | **Right call, bad luck** (kickers ~random: 45% league-wide) | Pick yes; outcome no |
+| 10 | Re-pitch #11 Mahomes ↔ Tuten (10/21) | Lamar not practicing; Dusty cut Cousins | Rejected 10/22; no cost | **Right call** (no result) | Yes |
+| 11 | **Late QB swap: Montgomery → IR, add Rodgers (QB12), bench Mahomes (QB15)** (10/24, Sat night) | ECR re-pulled 10/25 had Mahomes 11 → 15; PIT 23.5 vs. KC 20.0 implied | 13.08 vs. 7.0 (**+6.08**) | **Right call, paid off** | Yes |
+| 12 | Check #4 (10/24, Sat) confirmed the lineup on **10/22 ECR** | Ranks were 2 days old; Mahomes had already slid | Caught 30 min later by check #5's re-pull. Without it, −6.08 | **Wrong call, got away with it** | Yes, a process gap |
+| 13 | Send #19 Mahomes ↔ Warren Sat night, not earlier (10/20 → 10/24) | `season-lessons.md` said move fast (+10-16 playoff odds); held as "after Wk7" | Rejected 10/26. Nothing suggests an earlier send changes the answer | **Right call** (no result; timing was the user's call) | Yes |
+
+### Controllable vs. chance
+
+- **Our side:** the hindsight-best lineup was **+22.4** (Corum for Brown +8.8, Pitts for Likely +8.5, Tucker for Pickens +5.1) → 128.38.
+  **The gap we could have known about: 0.** The grader finds **no swaps ECR would have made on our side** (`grade-league-decisions`).
+  None of the three is inside a coin-flip window: Brown vs. Corum 14 spots, Likely vs. Pitts 6, Pickens vs. Tucker 11.
+- **Smallest flip:** either Corum for Brown (+8.8) or Pitts for Likely (+8.5) alone. **Both chance** (against ECR, beyond the windows).
+- **Their side:** Maria's two calls against ECR netted her about +0.5 (Barkley over Marks would have gained her 5.5; Panthers over Patriots gained her 6). **If both teams followed ECR: L by 7.6.**
+  Nix's 26.28 on her bench was ECR-correct (QB14 vs. Stroud QB7). So the loss didn't come from her mistakes either.
+- **What it came down to:** Likely's quietest game of the season (4 targets), Brown's 7.8 on 75% of snaps, Fitzgerald's 1, and a Corum TD on the
+  bench. The one late call we controlled (Rodgers) gained 6.08; without it we lose by 14.2.
+
+### Lessons learned and proposed process updates
+
+1. **Proposed (process): re-pull ECR at every pre-game check before confirming the lineup.** Evidence: Wk7 check #4 confirmed the lineup on
+   10/22 ranks; Mahomes had slid QB12 → QB15 by then, and check #5's re-pull found +6.08. n=1, but it's free and closes a clear gap.
+   Wording for `pre-game-check` Step 4 (the lineup bullet): *"Re-pull FantasyPros ECR (`fantasypros-ecr.js`) at every check, not just the
+   first. Never confirm a lineup on ranks more than ~24h old, and re-rank each slot's best bench or free-agent alternative."*
+   Scope: **all seasons** (Structural: it's about how ranks are used, not a 2026 finding). Recommendation: **change now**.
+2. **No start/sit rule changes.** Every lineup call followed ECR. The three bad results were all beyond the windows, and two were TD-driven.
+3. **Watch: a QB window.** League-wide, QB pairs ≤3 spots apart: the favorite won 5 of 7 (71%); across-team QB comparisons 57% (n=315). Our Rodgers
+   call at 3 spots paid off. Not enough to set a window yet; keep "follow ECR at QB" as is. **Watch.**
+4. **Watch, unchanged: the TE item.** The TE favorite won 12 of 24 at >5 spots (50%) and 6 of 14 at ≤5 (43%). Likely vs. Pitts (gap 6) went to the
+   lower-ranked TE this week. Still ~50% everywhere; decide at Wk10 per the checklist.
+5. **Watch: kickers.** The better-ranked kicker scored more in 45% of 285 pairs. Fitzgerald (K7) scored 1. Promoting "kickers are
+   interchangeable" is due for a decision at Wk10.
+6. **Scouting:** 19 hits, 19 misses, 1 push (50%) in a partial first week. Too small to change anything.
+
+### Challenge: Gronk Memorial (starting TE whose receiving yards are closest to 69)
+
+**Winner: Brock Bowers, 73 yds (4 off): Dusty Bottoms.** Then Kittle 88 (19), Kraft 48 (21), Fannin 91 (22), Kelce 44 (25), McBride 111 (42),
+Andrews 23 (46), LaPorta 18 (51), **Likely 12 (57): we were 9th of 10**; Warren (O) 0. Sleeper `rec_yd`, pre-stat-correction.
+
+### Scouting accuracy (Wk7, partial)
+
+19 hits / 19 misses / 1 push (50%). Best types: **lineup 4-1** and **injury 3-2**. Worst: **winner 2-4** and **weakness 4-5**. Biggest miss: **our own
+forecast** (us ~127, actual 105.98, and "we win"). Also missed: Dusty over Gospel, Brigid over Russini.
+
+### Hand-offs to pre-game
+
+- St. Brown is tagged Q after Wk7 (153 yds; cause not found). Check before Wk8.
+- Allen is back: drop Rodgers. Move Montgomery IR → BN if his tag drops to Q (Error #845).
+- Likely's Wk8 bye: Pitts starts at TE.
+- Corum hit 44% of snaps and 17 carries (vs. 15-29%). Check for a role change in the Wk8 ranks.
+- Mahomes market: #19 rejected and Dusty has Cousins. Re-scan at the Wk8 first check.
+- Pickens' Wk7 snaps: not in Sleeper yet.
+
 ## Other-team analysis
 
 Moved 2026-10-23 to `scouting/week-07.md` (all 9 other teams, graded in `reference/scouting-accuracy.md`).
