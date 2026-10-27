@@ -282,6 +282,29 @@ DEF streaming. Her Puka (Q) is starting; Barkley (Q) is on her bench. League: Kn
 **Final pre-lock note (2026-10-24, late):** the user is away Sunday (sailing), so no late swaps. No Sunday starter has a tag, so no hedge is
 needed. Pickens (MNF) can still be checked Monday if the user is free.
 
+## Pre-game check #6 (2026-10-26, Mon before MNF; later check)
+
+Auth refreshed by the user. Scripts (one at a time): `get-matchup 7`, `get-alerts 7 3`, `run-challenge 7`. All worked.
+
+**Score: us 92.28, Maria 114.12, and Maria is done** (Barkley on her bench). **Pickens (DAL at PHI) is our last player and needs 21.84+ to win.**
+No swap is possible: every bench player has played except Allen (bye). Pickens has no Yahoo tag. Searches found no new news on him.
+**The QB swap paid off: Rodgers 13.08 vs. Mahomes 7.0 (+6.08).** Tucker scored 18.8 and Corum 16.6 on the bench. Grade those in post-game.
+
+**New tag: St. Brown Q** (19.7 pts; the cause wasn't found in tonight's search). Hand-off to Tuesday's Wk8 check.
+
+**Challenge (Gronk, TE yards closest to 69):** Likely scored 2.2 pts, so we're out. Known yards: Kittle 88, Kelce 44, Andrews 23. Kraft, Bowers, Fannin
+and McBride are missing yardage in the scrape. Settle it in post-game.
+
+**Trades:** #19 **rejected** (see `trades.md`). Dusty added Cousins, so the Tuten fallback is dead too.
+
+| Item | Status |
+|---|---|
+| #19 Mahomes ↔ Warren | **Done: rejected 10/26** |
+| Pickens trade watch | **Done for Wk7:** still on DAL, no tag. Recheck Wk8 (NFL deadline Nov 10) |
+| Mahomes trade | **Carried over → Tue 10/27** first Wk8 check |
+| St. Brown Q | **New → Tue 10/27** |
+| Drop Rodgers when Allen returns | **Carried over → Tue 10/27** |
+
 ## Other-team analysis
 
 Moved 2026-10-23 to `scouting/week-07.md` (all 9 other teams, graded in `reference/scouting-accuracy.md`).

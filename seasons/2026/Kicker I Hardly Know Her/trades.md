@@ -649,3 +649,9 @@ and Allen is the only QB. **If declined:** go to Fallback A (#11 third pitch to 
 - **#22 Pitts ↔ Addison (Brian): hold until after Wk8.** Pitts is Likely's Wk8 bye cover.
 - **If #19 lands:** RB becomes the surplus (Brown, Warren, Gordon, Corum, Miller, plus Montgomery on IR) and WR the thin spot (Tucker is WR4).
   Then run `trade-finder` for a Gordon/Corum → WR deal. Brian (RB-needy, six WRs) is the obvious partner.
+
+**Update (2026-10-26), #19: REJECTED.** The user reported the Knights declined trade id 13. `get-alerts 7 3` shows nothing pending. The Knights added
+Courtland Sutton on 10/24 at 10:48 pm and are still Dak-only at QB. **Fallback A (#11 Tuten) is dead:** Dusty added **Kirk Cousins** on 10/25
+(dropping MarShawn Lloyd), so they now have a healthy QB. Brigid added Jacoby Brissett on 10/25. **Next:** Mahomes's market is thin.
+Re-check at Tuesday's first Wk8 check (`trade-finder`). Options: Harvey (Knights; depth only), another Warren ask with a sweetener, or hold
+Mahomes as Allen insurance through BUF's remaining schedule.
