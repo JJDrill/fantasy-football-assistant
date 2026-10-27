@@ -17,6 +17,8 @@ one team's quirk. A rule here that next season's data contradicts goes back to "
 1. **Check every starter for bye, Out/Doubtful and IR before each lineup lock.** *Structural.* A bye or inactive starter is a
    guaranteed 0, and it's the most common avoidable mistake. Wk7 2026: 5 such starters across 2 of 9 other teams in one bye week,
    vs. 1 in 40 team-weeks over Wks 1-4. Bye weeks are when other managers leak the most points.
+   **Confirm the lineup on fresh rankings:** re-pull ECR at every check, never more than ~24h old. Ranks move during the week
+   (Wk7 2026: Mahomes went from QB11 to QB15 between Tue and Sat, and a re-pull found +6.08).
 2. **Re-rank the whole position group each week, bench included.** *Structural.* Never frame it as only "current starter vs. the
    new option." 2026: Likely sat for weeks because every TE call was "Pitts vs. the new guy" (`season-lessons.md`).
 3. **Expert consensus (FantasyPros ECR) first, with Vegas totals, then tiebreakers.** *Provisional (2026).* League-wide replay of

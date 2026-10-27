@@ -357,6 +357,7 @@ Pickens needed 22 on Monday night and gave us 13.7 with a touchdown: enough to l
    Wording for `pre-game-check` Step 4 (the lineup bullet): *"Re-pull FantasyPros ECR (`fantasypros-ecr.js`) at every check, not just the
    first. Never confirm a lineup on ranks more than ~24h old, and re-rank each slot's best bench or free-agent alternative."*
    Scope: **all seasons** (Structural: it's about how ranks are used, not a 2026 finding). Recommendation: **change now**.
+   **Applied 2026-10-26 (user approved):** added to `pre-game-check` Step 4 and `methodology/rules.md` Rule 1.
 2. **No start/sit rule changes.** Every lineup call followed ECR. The three bad results were all beyond the windows, and two were TD-driven.
 3. **Watch: a QB window.** League-wide, QB pairs ≤3 spots apart: the favorite won 5 of 7 (71%); across-team QB comparisons 57% (n=315). Our Rodgers
    call at 3 spots paid off. Not enough to set a window yet; keep "follow ECR at QB" as is. **Watch.**
