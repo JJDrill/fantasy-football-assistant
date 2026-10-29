@@ -166,3 +166,40 @@ DEF has won 57% of the time, and top-5 DEFs average 7.6 vs. 4.7 for ranks 6-12.
 | Drop Rodgers; Montgomery IR → BN; Allen/Pitts | **Done** (verified) |
 | Waiver claims | **Submitted**; verify Wed 10/28 after processing |
 | #24 Burden ↔ Cook | **Dropped**: Yahoo shows −42 for Gospel; not fair to an 0-7 team |
+
+## Pre-game check #2 (2026-10-28, Wed; user: "looks like we have a few Q's")
+
+Scripts (one at a time): `get-alerts 8 2`, `get-matchup 8`, `fantasypros-ecr.js` (Wk8, updated 10/29, 15-19 experts). All worked.
+
+**Claims processed (Oct 28, 1:06 am):** Jaguars added (Vikings dropped) and Shrader added (Fitzgerald dropped). Claim 3 (Rams) failed on its own, as
+planned, because the Vikings were already gone. Waiver priority is now 10 (last). No pending claims or trades.
+
+**Lineup (fresh ECR): confirmed, no changes.** Allen QB1; Brown RB15, Gordon RB19 (Corum RB23); St. Brown WR6, Pickens WR14; Pitts TE10;
+Burden FLEX41 (Corum FLEX50, Tucker FLEX57); Shrader K5; Jaguars DST1. Note that Shrader kicks for IND against our Jaguars DEF, so a big
+Jaguars day usually means a quieter one for Shrader. It's a small offset and not worth a move (kickers are near random).
+
+**Q tags (both expected to play; recheck Thu/Fri):**
+- **St. Brown (Q, ankle):** DNP Wed. Campbell: ramp him up Thursday, "should be good," but also "we'll see when we get there."
+  [NBC/Rotoworld](https://www.nbcsports.com/fantasy/football/player-news/2026-10-28/st-brown-ankle-held-out-of-wednesdays-practice),
+  [RotoWire](https://www.rotowire.com/football/headlines/amon-ra-st-brown-injury-sits-out-wednesdays-practice-644793).
+- **Pickens (Q, shoulder + new hamstring):** limited Wed. Dallas only held a walkthrough, so it's an estimate. No game designation yet.
+  [RotoWire](https://www.rotowire.com/football/headlines/george-pickens-injury-remains-limited-wednesday-644813),
+  [NBC/Rotoworld](https://www.nbcsports.com/fantasy/football/player-news/2026-10-28/george-pickens-shoulder-hamstring-limited-wed).
+- **Montgomery (Q):** HOU bye, bench. Doesn't matter this week.
+- **Fallback if one WR is ruled out:** Burden moves to WR and Corum goes to FLEX (FLEX50 vs. Tucker FLEX57, a coin flip broken by Corum's growing role).
+  If both are out, Burden and Tucker take WR and Corum FLEX. If a decision goes to Sunday, check the inactives ~90 minutes before that game.
+
+**Opponent:** Queen still starts Herbert (QB). Chase is Q. She added the Bengals DEF (Titans out).
+
+| Item | Status |
+|---|---|
+| Claims (Jaguars, Shrader, Rams fallback) | **Done**: Jaguars and Shrader won; Rams failed as planned |
+| St. Brown / Pickens practice reports | **Carried over → Thu 10/29 and Fri 10/30** |
+| Vegas totals | **Carried over → Thu 10/29** |
+
+## Injury/Availability Report (cached, 2026-10-28)
+
+| Player | Status | Note | Checked | Source |
+|---|---|---|---|---|
+| Amon-Ra St. Brown | Q, ankle | DNP Wed; ramp Thu; expected to play | 2026-10-28 | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-10-28/st-brown-ankle-held-out-of-wednesdays-practice) |
+| George Pickens | Q, shoulder/hamstring | Limited Wed (walkthrough estimate); no designation | 2026-10-28 | [RotoWire](https://www.rotowire.com/football/headlines/george-pickens-injury-remains-limited-wednesday-644813) |
