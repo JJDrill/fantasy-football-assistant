@@ -124,6 +124,7 @@ A small upgrade (Tucker is WR31). If Montgomery's tag drops back to Q while he's
 
 | Item | Status |
 |---|---|
+| Add KC Concepcion Jr. (open bench spot) | **Done** (11/04): on BN, verified `get-matchup 9`. Bench is full again |
 | Wed practice reports (St. Brown, Pickens) | **Done**: both limited, expected to play |
 | Thu/Fri reports + final designations | **Carried over → Fri 11/6** |
 | Final check (Vegas totals, lock-day ECR) | **Carried over → Sat 11/7 or Sun 11/8** |
