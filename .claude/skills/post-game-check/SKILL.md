@@ -70,6 +70,11 @@ Chains `weekly-recap` and `challenge-tracker`.
 7. **Recap and challenge.**
    - Invoke `weekly-recap` (the short, fun version).
    - Invoke `challenge-tracker` for the final result (note it's pre-stat-correction).
+   - **Top 3, league-wide** (added 2026-11-03): from `run-challenge.js` (every team's starters and bench), rank every eligible
+     entry under that week's rule and post a table of the **top 3** with team, player, the stat the rule scores and the
+     gap to 1st, so we can see how close it was. Add our best entry as a 4th row if we're not in the top 3. If the rule turns on
+     a stat Yahoo doesn't show (e.g. yards, longest play), pull it from Sleeper (`getWeekStats`). Put the table under
+     "Challenge" in the week file and in the summary.
 
 8. **Update the tracking logs** (record outcomes; these don't make next-week decisions):
    - **Source accuracy:** for each close call logged in
@@ -161,7 +166,7 @@ Chains `weekly-recap` and `challenge-tracker`.
    - **Controllable vs. chance:** the margin, what we could have known, and what was luck
    - **Lessons learned and proposed process updates** (from Step 9): each with evidence and
      a change now / watch / no change recommendation. "None this week" is a fine answer
-   - **Challenge:** winner, and where we finished
+   - **Challenge:** winner, the top-3 table (stat and gap to 1st), and where we finished
    - **Scouting accuracy:** this week's hit rate, by type, and the biggest miss
    - **Hand-offs to pre-game:** one line each, no analysis (e.g. "Burden's snaps dropped,
      check before Wk7")

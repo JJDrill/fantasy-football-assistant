@@ -289,8 +289,17 @@ waiver log (Jaguars, Shrader; Pitts/Rodgers "Since"), scouting accuracy (9 rows)
 
 ### Challenge: Jerry Rice Week (pre-stat-correction)
 
-**Knights Who Say Ni win with Tee Higgins, 32.5.** Then Chase 25.6 (Queen), M. Wilson 22.8 (Dusty), Smith-Njigba 20.8 (Brigid), Nacua 19.5 (Maria).
-Ours: Burden 15.1 (7th), St. Brown 9.1, Pickens 5.8.
+Rule: highest-scoring starting WR, league-wide (FLEX counts). Receiving stats from Sleeper.
+
+| # | Team | Player | Pts | Line | Gap to 1st |
+|---|---|---|---|---|---|
+| 1 | **Knights Who Say Ni** | Tee Higgins (CIN) | **32.5** | 10/155/2 on 11 targets | — |
+| 2 | Queen of the Damned | Ja'Marr Chase (CIN) | 25.6 | 11/141/1 on 16 targets | −6.9 |
+| 3 | Dusty Bottoms | Michael Wilson (ARI, FLEX) | 22.8 | 8/111/1 on 15 targets, +17 rush yds | −9.7 |
+| 7 | J's Pancakes (us) | Luther Burden III (CHI, FLEX) | 15.1 | 7/56/1 on 9 targets | −17.4 |
+
+**Not close:** Higgins won by about one TD. The top two were Bengals teammates in the same game; Higgins scored the extra TD, while Chase
+had more catches and targets. Next: Smith-Njigba 20.8 (Brigid), Nacua 19.5 (Maria). Ours: St. Brown 9.1, Pickens 5.8.
 
 ### Hand-offs to pre-game
 
