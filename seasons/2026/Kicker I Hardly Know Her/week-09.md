@@ -106,12 +106,34 @@ Lamar is on waivers until Nov 6. We have Mahomes behind Allen, so we don't need 
 
 Still open: Wed-Fri practice reports for St. Brown and Pickens, then the final check Sat 11/7 or Sun 11/8.
 
+## Pre-game check #3 (2026-11-04, Wed evening): two Q tags, Montgomery to IR
+
+Scripts: `get-matchup 9` (ECR from check #2, same day). The user moved **Montgomery to IR** (tag now **O**), which opens a bench spot.
+**Pickens and St. Brown are now Q.**
+
+**Wednesday practice reports:**
+- **St. Brown: limited, new rib injury.** The Lions only held a walkthrough, so this is an estimate. Limited is a good sign. Tier: **Medium**.
+- **Pickens: limited, hamstring only** (shoulder dropped off the report). Expected to play at IND. Tier: **Medium**.
+
+**Lineup: confirmed, no changes.** Both stay in, since WR5 and WR17 are far above any bench option (Tucker WR31). Both play Sunday 1pm, so if either is ruled
+out Friday or before kickoff, the swap is: **Burden to WR, Corum (RB24) to FLEX** (or Tucker to WR if only one slot opens). Both teams post their final
+designations Friday.
+
+**Open bench spot:** optional free add of **KC Concepcion Jr. (CLE, WR30, FA)**, with no drop needed. It adds WR depth for two Q receivers and Burden's Wk10 bye.
+A small upgrade (Tucker is WR31). If Montgomery's tag drops back to Q while he's on IR, move him to BN before any add (Error #845).
+
+| Item | Status |
+|---|---|
+| Wed practice reports (St. Brown, Pickens) | **Done**: both limited, expected to play |
+| Thu/Fri reports + final designations | **Carried over → Fri 11/6** |
+| Final check (Vegas totals, lock-day ECR) | **Carried over → Sat 11/7 or Sun 11/8** |
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
 |---|---|---|---|---|
-| Amon-Ra St. Brown | No Yahoo tag | Ankle (Wk7-8). 72% snaps in Wk8; no Wk9 report yet | 2026-11-03 | `get-matchup 9`; Sleeper |
-| George Pickens | No Yahoo tag | Shoulder + hamstring (Wk8, Q, limited all week). 57% snaps in Wk8; no Wk9 report yet | 2026-11-03 | `get-matchup 9`; [Fantasy Footballers](https://www.thefantasyfootballers.com/news/645112/george-pickens-questionable-for-sunday/) |
-| David Montgomery | Q | Groin; back from HOU bye; no Wk9 report found | 2026-11-03 | `get-matchup 9` |
+| Amon-Ra St. Brown | Q | Rib (new) + ankle history. Limited Wed (walkthrough estimate); expected to play | 2026-11-04 | `get-matchup 9`; [Detroit News](https://www.detroitnews.com/story/sports/nfl/lions/2026/11/04/lions-amon-ra-st-brown-limited-practice-report-dolphins-matchup/92615660007/) |
+| George Pickens | Q | Hamstring (shoulder off the report). Limited Wed; expected to play at IND | 2026-11-04 | `get-matchup 9`; [NBC Sports](https://www.nbcsports.com/fantasy/football/player-news/2026-11-04/george-pickens-hamstring-limited-to-begin-week) |
+| David Montgomery | O (IR slot) | Groin; moved to IR by user 11/04 | 2026-11-04 | `get-matchup 9` |
 | Lamar Jackson (Dusty) | O → IR | Thumb surgery, out 4+ games | 2026-11-03 | [NBC News](https://www.nbcnews.com/sports/nfl/ravens-qb-lamar-jackson-ruled-out-thumb-injury-rcna606848) |
 | Harold Fannin Jr. (claim target) | No tag | 86% snaps, 12 targets in Wk8 | 2026-11-03 | `get-free-agents TE`; Sleeper |
