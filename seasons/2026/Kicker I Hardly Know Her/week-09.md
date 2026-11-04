@@ -82,9 +82,29 @@ Dusty forecasts ~125 if they add a QB (their forecast already counts Lamar's 16.
 | Wk8 hand-off: Lamar's status | **Done**: thumb surgery → IR, 4+ games. Opened trade #26 |
 | Wk8 hand-off: Montgomery's tag | **Done**: still Q, RB53, bench |
 | Start Likely, bench Pitts | **Done** (verified 11/03, `get-matchup 9`) |
-| Claim Fannin, drop Pitts | **Submitted** (pending, claim 1, processes Nov 4; verified `get-alerts 9 1`). Verify Wed after processing |
+| Claim Fannin, drop Pitts | **Lost** (11/04): 4th Qtr Maria got him on waivers (dropped Panthers DEF). Pitts stays as backup TE. See check #2 |
 | #26 Mahomes ↔ Coleman | **Dropped** (11/03): Yahoo Evaluate shows us +0.94 for the season vs. Dusty +65.98; Coleman's bye is Wk10 too. Mahomes: hold |
 | Vegas totals, final injury reports, lock-day ECR re-pull | **Carried over → final check, Sat 11/7 or Sun 11/8** |
+
+## Pre-game check #2 (2026-11-04, Wed): lost the Fannin claim
+
+Scripts (one at a time): `get-alerts 9 2`, `fantasypros-ecr.js` (Wk9, 11/04, 15 experts), `get-free-agents` TE/RB/WR. Waivers have cleared, so most players are now
+free agents (first come, first served). Our waiver priority moved from 10 to **6**, since four teams used claims ahead of us.
+
+**Waivers that processed overnight:** Maria got Fannin (dropped Panthers DEF). Rayrays got Waddle (dropped Egbuka). Knights got Bates (K). True & Living got the
+Texans DEF. Dusty added Cousins and Mike Washington Jr. as free agents (RB33, 175k adds league-wide), and dropped Lamar (O) and Omar Cooper.
+
+**Is there a fallback? No. Nothing on the wire beats what we already have:**
+
+| Slot | Ours (ECR 11/04) | Best free agent | Verdict |
+|---|---|---|---|
+| TE backup | Pitts TE12 | Gesicki TE15, Dulcich TE17 | **Keep Pitts.** Likely (TE6) still starts |
+| RB bench | Corum RB24 | Kamara RB32, Washington (taken), Price RB34 | Keep |
+| WR bench | Tucker WR31 | Concepcion WR30 | A 1-spot gap at our WR5; not worth a move |
+
+Lamar is on waivers until Nov 6. We have Mahomes behind Allen, so we don't need him. Lineup unchanged from check #1 (Likely at TE).
+
+Still open: Wed-Fri practice reports for St. Brown and Pickens, then the final check Sat 11/7 or Sun 11/8.
 
 ## Injury/Availability Report (cached)
 
