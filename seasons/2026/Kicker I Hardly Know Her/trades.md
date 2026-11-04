@@ -708,3 +708,31 @@ Mahomes as Allen insurance through BUF's remaining schedule.
 - **#21 Corum ↔ McConkey, #22 Pitts ↔ Addison (Brian): watch.** Brian's TE (T. Warren) is O, so **Pitts becomes a TE trade chip after Wk8**. But Brian is
   inactive, and nothing he has (Mason RB23, McConkey WR29) upgrades us.
 - **#17 Burden ↔ A. Jones (Maria): dropped** (10/24). #24 uses Burden better.
+
+## Wk9 first check (2026-11-03, `scout-league 9` → `trade-analyzer`)
+
+### 26. Patrick Mahomes ↔ Jonah Coleman (vs. Dusty Bottoms) — analyzed 2026-11-03, TOP PICK, not sent
+
+**Status:** analyzed, not sent (the user decides). Fallback: **26b. Mahomes ↔ Cam Skattebo.** Not a re-pitch of #11: Tuten is off the table (rejected twice).
+
+**Give:** Patrick Mahomes (QB, bench; QB9 Wk9, 18.5 avg). **Receive:** Jonah Coleman (RB, DEN; RB16 / FLEX27 Wk9, 9.9 avg over 4 games).
+
+**Why now:** "Revisit if a contender loses its QB" (10/27 re-check) just happened. **Lamar Jackson is having thumb surgery and going on IR, out at least
+4 more games** ([NBC News](https://www.nbcnews.com/sports/nfl/ravens-qb-lamar-jackson-ruled-out-thumb-injury-rcna606848),
+[Bleacher Report](https://bleacherreport.com/articles/25520010-lamar-jackson-injury-update-ravens-qb-undergo-surgery-after-exiting-1st-play-return)). Dusty
+has **no other QB** (Cousins is gone) and Lamar is still in their QB slot. The best waiver QBs are Willis (QB13) and Shough (QB14), and claims process
+**Wed Nov 4**, so the window is today. Last time (#11) Dusty answered a QB need with a waiver add (Cousins), so expect a "no."
+
+**Verdict: fair, slight lean to us.**
+- **Us:** Coleman's role is growing: snaps 40% → 49% → 66%, carries 10 / 9 / 11, 5 targets in Wk8 (18.4). RB16 vs. Gordon RB22 / Corum RB25, so about
+  **+2 to +3 a week** at RB2, and he covers Burden's Wk10 bye at FLEX. Cost: no QB insurance for Allen (waiver QBs at QB13-14 would be the fallback).
+- **Dusty:** Mahomes over a waiver QB is about **+3 a week** for 4+ weeks. Coleman is their FLEX starter, but they have Tuten, Jacobs, Skattebo and four
+  WRs (Diggs, Moore, M. Wilson, Cooper) to fill it, so they lose little.
+- **Wk9 (we play them):** it helps them this week by roughly as much as Coleman helps us. A wash.
+- **The catch: Dusty is a direct playoff rival** (4-4, 31.2% vs. our 15.3%). A trade that helps both sides about equally doesn't gain us ground
+  on them, only on Queen, Maria and the 6-2 teams. Still positive for us; just smaller than it looks.
+
+**26b, Skattebo (NYG, RB19, Q):** 56-77% snaps and 12-20 carries when healthy, but he's Q with no Wk9 practice report yet. Use him only if Dusty
+wants to keep Coleman.
+
+**League rules:** the trade deadline is **Nov 21** (rules; Yahoo says Nov 28), and 3 veto votes cancel a trade. This one is balanced, so the veto risk is low.

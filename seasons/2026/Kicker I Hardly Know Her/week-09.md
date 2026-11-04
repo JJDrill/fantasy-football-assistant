@@ -1,0 +1,97 @@
+# Week 9 — vs. Dusty Bottoms (4-4)
+
+## Pre-game check #1 (2026-11-03, Tue; `pre-game-check`, first check of the week)
+
+Scripts (one at a time): `get-matchup 9`, `get-alerts 9 3`, `fantasypros-ecr.js` (Wk9, posted 11/04, 10-12 experts), `get-matchup 10` (byes),
+`get-free-agents` (RB, WR, TE, QB), `get-yahoo-suggestions`, `scout-league 9`. All worked. No pending claims or trades. Waiver priority 10 (last),
+IR 0 of 2. **Free agents are on waivers until Wed Nov 4**, so adds are claims.
+
+### Lineup (ECR 11/04): 1 change
+
+| Slot | Set now | Recommended | ECR | Decided by |
+|---|---|---|---|---|
+| QB | Allen | Allen | QB2 (Mahomes QB9) | ECR |
+| RB | Brown | Brown | RB13 | ECR |
+| RB | Gordon | Gordon | RB22 (Corum RB25) | RB coin flip (3 spots) → usage: Gordon 82% snaps, 19 carries in Wk8 vs. Corum 31%, 11 |
+| WR | St. Brown | St. Brown | WR5 | ECR |
+| WR | Pickens | Pickens | WR17 (Burden WR16; both start) | ECR |
+| TE | **Pitts** | **Likely** | **TE6 vs. Pitts TE13** | ECR (7 spots, outside the ~5 TE window); Likely is back from his bye |
+| W/R/T | Burden | Burden | FLEX36 (Pickens 37 at WR; Corum FLEX56) | ECR (20 flex spots over Corum) |
+| K | Shrader (vs. DAL) | Shrader | K8 | Kickers interchangeable; he doesn't face our DEF |
+| DEF | Jaguars (at BAL) | Jaguars | DST1 | ECR |
+
+Bench ranked: Mahomes QB9, Corum RB25, Tucker WR30, Pitts TE13, Miller RB47, Montgomery RB53 (Q).
+
+**Health (Tue; no Wk9 practice reports yet):** Yahoo shows no tag on St. Brown or Pickens. Both played limited snaps in Wk8 (St. Brown 72% vs. 87%; Pickens
+57% vs. 79%). Working tiers: **St. Brown Low/Medium** (ankle, game 2 of 2 since returning), **Pickens Medium** (new hamstring, soft tissue: limited risk). Recheck
+the Wed-Fri reports. Fallback if one is out: Burden to WR, Corum to FLEX. Montgomery: Q, bench.
+
+### Moves
+
+1. **Now: start Likely at TE, Pitts to BN.**
+2. **Waiver claim (processes Wed Nov 4): Harold Fannin Jr. (TE7), drop Kyle Pitts (TE13).** Fannin's role is big and growing: 86% snaps, 9 then 12 targets
+   in Wks 7-8 (10.1, 18.4). Pitts is at 55% snaps and 5 targets. Fannin becomes Likely's backup and a real start option (TE6 vs. TE7 is inside the TE window;
+   targets would decide). We're last in priority, so expect to lose it if anyone else claims him. Dropping Pitts kills the Brian #22 idea (inactive manager,
+   no loss).
+3. **Trade #26 (user's call): Mahomes ↔ Jonah Coleman (Dusty).** Send today, before Dusty can claim a waiver QB. See below.
+
+**Byes:** Wk9 none. **Wk10: Burden (CHI).** Cover: Pickens and St. Brown at WR, Corum at FLEX (or Coleman, if #26 lands).
+
+### Waiver scan (`waiver-targets`)
+
+Only TE is an upgrade (Fannin above). Best RB Kamara RB32 (we dropped him; below Corum), best WR Waddle WR28 (bench at best), best QB Willis QB13. K/DEF: keep Shrader and the
+Jaguars (DST1).
+
+### Yahoo add/drop suggestions
+
+| Yahoo suggests | ECR (11/04) | Verdict |
+|---|---|---|
+| Add Jaylen Waddle, drop Tre Tucker | Waddle WR28 vs. Tucker WR30 | **Pass.** A 2-spot gap for our WR5; not worth a claim |
+| Add Xavier Worthy, drop Kendre Miller | Worthy WR47 (2.6-2.8 the last two weeks) | **Pass.** He wouldn't play for us |
+| Sit/start tab: Likely, Pitts | Likely TE6, Pitts TE13 | **Agree:** start Likely (move 1) |
+
+### Trades (`trade-analyzer`, full write-up in `trades.md`)
+
+- **#26 Mahomes ↔ Jonah Coleman (Dusty): fair, slight lean to us; top pick.** Lamar had thumb surgery and is going on IR (4+ games), and Dusty has no other QB. Coleman (RB16; snaps
+  40% → 49% → 66%) would replace Gordon (RB22) at RB2, about +2 to +3 a week, and covers Burden's Wk10 bye. Caveats: Dusty usually fixes a QB need
+  on waivers (they added Cousins after #11), and they're a direct rival (31.2% vs. our 15.3%), so the trade helps them about as much as us. Fallback 26b: Skattebo (Q).
+  Don't re-pitch Tuten (rejected twice).
+- **Others:** Brigid is short at RB (Wilson RB59 and Perine RB44 start) but is set-and-forget; hold Corum as a possible chip later.
+
+### Challenge: If at First You Don't Succeed
+
+Rule: "Starting QB with the most incomplete passes." Ours: Allen. No lineup impact: we wouldn't start a worse QB to chase incompletions.
+
+### Scouting (`team-scout`, `scouting/week-09.md`)
+
+Dusty forecasts ~125 if they add a QB (their forecast already counts Lamar's 16.0 average). We forecast ~120 once Likely is at TE: **close to a coin flip.**
+**Their strengths:** Bowers TE1 (17.2 avg), a deep RB room (Jacobs, Tuten, Coleman, Skattebo), Lamb WR3, Aubrey K1. **Their weaknesses:** **no QB** (Lamar out
+4+ games), four Q tags, and the worst ECR habit in the league (−18.2). Wk10 opponent Rayrays: weakest scorer we face soon (96.9 avg), still benching Caleb for Bryce Young.
+
+### Legal watch list (refreshed 11/03)
+
+- **Jacobs (Dusty):** no NFL decision; the review is still open, so a suspension is still possible. He starts against us this week.
+- **Pickens (ours):** nothing new; still Unverified. He played Wk8.
+
+### Open to-dos
+
+| Item | Status |
+|---|---|
+| Wk8 hand-off: Pickens/St. Brown snaps were down | **Carried over → Wed-Fri** practice reports (no Wk9 reports yet) |
+| Wk8 hand-off: re-rank RB2 | **Done**: Gordon RB22 vs. Corum RB25 = coin flip; usage keeps Gordon |
+| Wk8 hand-off: Lamar's status | **Done**: thumb surgery → IR, 4+ games. Opened trade #26 |
+| Wk8 hand-off: Montgomery's tag | **Done**: still Q, RB53, bench |
+| Start Likely, bench Pitts | **New → user, now** |
+| Claim Fannin, drop Pitts | **New → user, submit today**; verify Wed after processing |
+| #26 Mahomes ↔ Coleman | **New → user's call, today** |
+| Vegas totals, final injury reports, lock-day ECR re-pull | **Carried over → final check, Sat 11/7 or Sun 11/8** |
+
+## Injury/Availability Report (cached)
+
+| Player | Status | Note | Checked | Source |
+|---|---|---|---|---|
+| Amon-Ra St. Brown | No Yahoo tag | Ankle (Wk7-8). 72% snaps in Wk8; no Wk9 report yet | 2026-11-03 | `get-matchup 9`; Sleeper |
+| George Pickens | No Yahoo tag | Shoulder + hamstring (Wk8, Q, limited all week). 57% snaps in Wk8; no Wk9 report yet | 2026-11-03 | `get-matchup 9`; [Fantasy Footballers](https://www.thefantasyfootballers.com/news/645112/george-pickens-questionable-for-sunday/) |
+| David Montgomery | Q | Groin; back from HOU bye; no Wk9 report found | 2026-11-03 | `get-matchup 9` |
+| Lamar Jackson (Dusty) | O → IR | Thumb surgery, out 4+ games | 2026-11-03 | [NBC News](https://www.nbcnews.com/sports/nfl/ravens-qb-lamar-jackson-ruled-out-thumb-injury-rcna606848) |
+| Harold Fannin Jr. (claim target) | No tag | 86% snaps, 12 targets in Wk8 | 2026-11-03 | `get-free-agents TE`; Sleeper |

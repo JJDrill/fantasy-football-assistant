@@ -90,3 +90,9 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 8 | Dusty Bottoms | injury | Lamar starts and plays | Started, ruled out: 0 | miss |
 | 8 | True & Living 12th Gospel | lineup | Cook starts in Wk8 (for whoever owns him) | Started for Gospel, 17.1 | hit |
 | 8 | True & Living 12th Gospel | luck | Gospel scores above the league median | 131.58 vs. median 103.40 | hit |
+| 9 | Dusty Bottoms | manager | Dusty starts a healthy QB (anyone but Lamar) | | |
+| 9 | Dusty Bottoms | score | Dusty scores 110+ | | |
+| 9 | Dusty Bottoms | strength | Bowers outscores Likely | | |
+| 9 | Dusty Bottoms | injury | Tuten (Q) plays | | |
+| 9 | THE Lil Unk Rayrays | lineup | Rayrays starts Bryce Young over Caleb Williams again | | |
+| 9 | THE Lil Unk Rayrays | score | Rayrays scores under 105 | | |
