@@ -81,9 +81,9 @@ Dusty forecasts ~125 if they add a QB (their forecast already counts Lamar's 16.
 | Wk8 hand-off: re-rank RB2 | **Done**: Gordon RB22 vs. Corum RB25 = coin flip; usage keeps Gordon |
 | Wk8 hand-off: Lamar's status | **Done**: thumb surgery → IR, 4+ games. Opened trade #26 |
 | Wk8 hand-off: Montgomery's tag | **Done**: still Q, RB53, bench |
-| Start Likely, bench Pitts | **New → user, now** |
-| Claim Fannin, drop Pitts | **New → user, submit today**; verify Wed after processing |
-| #26 Mahomes ↔ Coleman | **New → user's call, today** |
+| Start Likely, bench Pitts | **Done** (verified 11/03, `get-matchup 9`) |
+| Claim Fannin, drop Pitts | **Submitted** (pending, claim 1, processes Nov 4; verified `get-alerts 9 1`). Verify Wed after processing |
+| #26 Mahomes ↔ Coleman | **User is considering** (11/03); send before Wed waivers if at all |
 | Vegas totals, final injury reports, lock-day ECR re-pull | **Carried over → final check, Sat 11/7 or Sun 11/8** |
 
 ## Injury/Availability Report (cached)
