@@ -13,6 +13,48 @@ FLEX ~10 from `season-lessons.md`; QB/WR/K/DEF windows are placeholders, since n
 **Caveats:** pairs aren't independent (one starter is compared with several bench players), the windows hold small samples, and the
 Sunday rankings can differ from what a manager saw when he set his lineup.
 
+## Weeks 1-8 (graded 2026-11-03): 696 pairs
+
+| Group | ECR gap | Pairs | ECR favorite won | Excl. TDs | Calls against ECR | Points lost going against ECR |
+|---|---|---|---|---|---|---|
+| QB | ≤3 (coin-flip window) | 8 | 6 (75%) | 6 (75%) | 3 | 1.3 |
+| QB | >3 | 36 | 24 (67%) | 24 (67%) | 7 | 6.6 |
+| RB | ≤3 (coin-flip window) | 12 | 5 (42%) | 7 (58%) | 5 | 6.6 |
+| RB | >3 | 158 | 116 (73%) | 123 (78%) | 5 | −10.5 |
+| WR | ≤5 (coin-flip window) | 14 | 9 (64%) | 9 (64%) | 8 | 23.7 |
+| WR | >5 | 200 | 133 (67%) | 135 (68%) | 7 | 0.2 |
+| TE | ≤5 (coin-flip window) | 17 | 9 (53%) | 9 (53%) | 7 | 43.3 |
+| TE | >5 | 25 | 13 (52%) | 14 (56%) | 5 | −24.8 |
+| FLEX | ≤10 (coin-flip window) | 23 | 10 (43%) | 10 (43%) | 11 | −5.9 |
+| FLEX | >10 | 187 | 139 (74%) | 147 (79%) | 9 | 12.3 |
+| K | ≤3 | 1 | 1 | 1 | 0 | 0 |
+| K | >3 | 4 | 1 | 1 | 0 | 0 |
+| DEF | ≤3 | 1 | 1 | 1 | 1 | 11 |
+| DEF | >3 | 2 | 1 | 1 | 1 | −6 |
+
+FLEX, RB vs. WR: RB-favored pairs 36 of 48 (75%), 3 of 8 within 25 spots; WR-favored 21 of 38 (55%), 5 of 9 within 25 spots.
+
+Watch-item splits (computed from `scouting/data/week-0N-decisions.json`, Wks 1-8): **RB gap 4-8:** 14 of 28 (50%; 54% ex-TD).
+**WR gap ≤20:** 57 of 99 (58%). **TE, neither in the top 3:** 12 of 28 (43%); one of them top 3: 10 of 15 (67%). **FLEX gap 11-25:** 25 of 36 (69%).
+
+**What moved in Wk8 (89 new pairs):**
+1. **Inside the windows the favorite won 8 of 11 (73%) this week; cumulative 39 of 74 (53%). Outside: 52 of 75 (69%) this week; cumulative
+   425 of 606 (70%).** The window idea still holds.
+2. **The TE watch item holds:** >5 spots, 13 of 25 (52%), and TEs outside the top 3 are 43% at any gap. On track for the Wk10 proposal
+   ("TE outside the top 3: every call is a toss-up").
+3. **RB gap 4-8 is a coin flip (50%, n=28)**, which supports widening the RB window from ~3 to ~8 at Wk10. Our Gordon vs. Corum (gap 7) went
+   to the underdog by a TD.
+4. **WR within 20 spots: 58% (n=99)**, near the 55% trigger for a WR window. **FLEX 11-25: 69%**, above the ~60% that would justify
+   widening the FLEX window, so keep FLEX at ~10.
+5. **FLEX RB lean (suggestion 7):** close RB-favored pairs 3 of 8, WR-favored 5 of 9. The close column doesn't lean RB, so the Wk10
+   check is leaning toward dropping the suggestion.
+6. **Our calls against ECR: none in Wk8** (third week running). Queen made none either.
+
+**QB/DEF/K across teams (Wks 1-8):** QB 211 of 360 (59%), DEF 198 of 335 (59%), K 149 of 327 (46%). By tier: QB 1-5 22.1, 6-12 18.7,
+13+ 15.9; DEF 1-5 8.2, 6-12 4.4, 13+ 6.7; K 1-5 8.2, 6-12 9.9, 13+ 8.4. **Wk8 alone was a strong ranking week** (QB 73%, DEF 72%; top-5
+DEFs averaged 12.2), which nudged DEF from 57% to 59%: still near a coin flip below the top 5. **Kickers still look random (46%).** Close QBs
+(gap 1-3 across teams was 51% through Wk6) still argue for a wider QB window; that matters for trades more than our lineup (Allen is QB1-5).
+
 ## Weeks 1-7 (graded 2026-10-26): 607 pairs
 
 | Group | ECR gap | Pairs | ECR favorite won | Excl. TDs | Calls against ECR | Points lost going against ECR |
@@ -130,7 +172,7 @@ By ECR gap between the two starters (better-ranked scored more):
 **Watch:** if DEF stays near 55% through ~Wk10, consider holding one solid defense instead of streaming, and test that in the waiver
 log (`waiver-log.md`).
 
-## Manager habits (Wks 1-7, refreshed 2026-10-26)
+## Manager habits (Wks 1-8, refreshed 2026-11-03)
 
 How often each manager started someone over a higher-ranked bench player (`--summary` prints this table each week). Each call
 is the swap ECR would have made, with a bench player counted once a week. Net effect is on that team's score: + means going against
@@ -138,20 +180,20 @@ ECR gained them points.
 
 | Team | Games | Calls against ECR | Paid off / cost | Net effect on their score |
 |---|---|---|---|---|
-| Russini's Source | 7 | 8 | 5 / 2 | +7.5 |
-| THE Lil Unk Rayrays | 7 | 7 | 4 / 3 | −3.0 |
-| J's Pancakes (us) | 7 | 7 | 2 / 5 | −24.4 |
-| 4th Qtr Maria | 7 | 5 | 2 / 3 | −22.3 |
-| Smokin Base Brian | 7 | 5 | 3 / 2 | +8.8 |
-| Dusty Bottoms | 7 | 3 | 0 / 3 | −18.2 |
-| True & Living 12th Gospel | 7 | 3 | 2 / 1 | +0.7 |
-| Man Coverage Brigid | 7 | 2 | 2 / 0 | +4.8 |
-| Queen of the Damned | 7 | 2 | 1 / 1 | +14.9 |
-| Knights Who Say Ni | 7 | 1 | 1 / 0 | +7.2 |
+| Russini's Source | 8 | 10 | 5 / 4 | −4.8 |
+| THE Lil Unk Rayrays | 8 | 9 | 4 / 5 | −16.6 |
+| Smokin Base Brian | 8 | 8 | 5 / 3 | +15.8 |
+| J's Pancakes (us) | 8 | 7 | 2 / 5 | −24.4 |
+| 4th Qtr Maria | 8 | 5 | 2 / 3 | −22.3 |
+| Knights Who Say Ni | 8 | 3 | 1 / 2 | +4.7 |
+| Dusty Bottoms | 8 | 3 | 0 / 3 | −18.2 |
+| True & Living 12th Gospel | 8 | 3 | 2 / 1 | +0.7 |
+| Man Coverage Brigid | 8 | 2 | 2 / 0 | +4.8 |
+| Queen of the Damned | 8 | 2 | 1 / 1 | +14.9 |
 
-**Wk7 changes:** we made no calls against ECR (still 7, all from Wks 1-6). Rayrays's Wk7 calls cost them 17.7 (mostly benching Caleb's 22.12 for
-Bryce Young's 7.42). Brigid and the Knights broke their zeros, with one or two calls each, and both paid off. Still no evidence anyone has
-skill at going against ECR.
+**Wk8 changes:** we made no calls against ECR (still 7, all from Wks 1-6). Russini (2 calls, −12.3) and Rayrays (2, −13.6) gave points back. Brian
+(3 calls, +7.0) and the Knights (2, −2.5) moved too. Still no evidence anyone has skill at going against ECR. Note that Dusty's Lamar (O) start
+isn't in this table: the grader skips Out players.
 
 *Replaced 2026-10-24:* the first version of this table summed every pair, so one bench player could count against several starters
 (it gave us 10 calls instead of 7, and its numbers disagreed with this one for every manager).

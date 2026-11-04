@@ -319,6 +319,7 @@ swapped for his best-ranked such player (each bench player used once), for both 
 | 5 | Knights | W by 1.6 | none | none | W by 1.6 |
 | 6 | Gospel | W by 15.5 | Kamara for Miller +5.9 | Downs for Bernard −13.5 | W by 34.9 |
 | 7 | Maria | L by 8.1 | none | Barkley for Marks +5.5; Panthers for Patriots −6 | L by 7.6 |
+| 8 | Queen | W by 1.7 | none | none | W by 1.7 (her Strange-for-Washington, against ECR, would have won it by 1.7: chance) |
 
 1. **Our own against-ECR calls cost one game outright: Wk4 (Sadiq over Likely).** Following ECR on our side alone would make us 3-3,
    not 2-4. Wk2 is closer than it looks: ECR's whole lineup still loses by 1.0, because Stevenson over Dowdle would have cost 2.3.
@@ -390,6 +391,24 @@ in `league-patterns.md` is superseded.
 
 The Maria game was the two-game swing: we went from 21% to 10.4%, and she went from 36% to 49.7%. We're 3rd in points per game but 8th in odds.
 
+**After Wk8** (`node yahoo/playoff-odds.js 8`, 2026-11-03; Wks 9-15 simulated):
+
+| Team | Record | PF/game | Proj. wins | Playoff odds |
+|---|---|---|---|---|
+| Knights | 6-2 | 128.1 | 10.4 | 96.5% |
+| Russini | 6-2 | 112.5 | 9.5 | 80.4% |
+| Brigid | 6-2 | 109.5 | 9.7 | 79.6% |
+| Queen | 5-3 | 110.8 | 8.5 | 54.6% |
+| Maria | 4-4 | 113.1 | 7.7 | 38.5% |
+| Dusty | 4-4 | 110.1 | 7.6 | 31.2% |
+| **Us** | **3-5** | **112.2** | **6.7** | **15.3%** |
+| Rayrays | 3-5 | 96.9 | 6.0 | 3.1% |
+| Gospel | 1-7 | 112.8 | 4.6 | 0.8% |
+| Brian | 2-6 | 87.2 | 4.4 | 0.1% |
+
+Beating Queen moved us from 10.4% to 15.3% (she fell from 66.6% to 54.6%). Maria and Dusty both sit at 4-4, a game ahead of us; Dusty (Wk9) is
+now a direct rival at 31.2%.
+
 ## Recurring mistakes (the part we can fix)
 
 1. **The TE blind spot: Likely never got re-ranked.** Targets by week: Likely 8 / 10 / 5 / 12;
@@ -434,7 +453,8 @@ no matchup grades, process vs. outcome, judge on points scored, read the trade m
    the best places to pitch. Dusty: rejected trade id 12, don't re-pitch that deal (`trades.md`).
 6. **Suggestion: kickers are interchangeable** (2026-10-24, league grading Wks 1-6: better-ranked kicker won 40%). Start any kicker
    whose team plays that week, preferring indoors or good weather. No waiver priority, no backup kicker, no lineup time on K matchups;
-   put that roster spot and attention on an RB handcuff instead. **Promotion check ~Wk10:** if the better-ranked kicker still wins
+   put that roster spot and attention on an RB handcuff instead. **When choosing between kickers, skip the one whose team faces our
+   DEF** (added 2026-11-03 after Wk8: Shrader scored 1 against our Jaguars' 20; a good DEF day starves that kicker, and the swap is free). **Promotion check ~Wk10:** if the better-ranked kicker still wins
    under ~50% across 10 weeks of league grading, propose it for `methodology/rules.md` as an all-seasons Provisional rule.
 7. **Suggestion: in a close FLEX call, lean RB over WR** (2026-10-24, league grading Wks 1-6). Within ~25 FLEX spots, start the RB,
    then use the later kickoff (Rule 1) as the next tiebreak. FLEX ECR's RB picks won 72% against WRs, its WR picks only 53%, and RBs
@@ -489,7 +509,9 @@ the ladder isn't earning its place.
 | 6 | Blake Corum | RB | No report | No designation | None (role risk only) | No | Low | Low | Low | 28% vs. 24% | Full | 13.0 | 11.67 | Above avg |
 | 6 | Tre Tucker | WR | No report | No designation | None (role risk only) | No | Low | Low | Low | 70% vs. 66% | Full | 24.2 | 10.64 | Above avg |
 | 7 | Isaiah Likely | TE | Full | No designation | Knee/groin (soft tissue, earlier) | Yes (game 3 of 3) | Low | Medium | Medium | 86% vs. 79% (Wks 4-6) | Full | 2.2 | 8.08 | Below avg |
-| 7 | George Pickens | WR | Limited Thu, full Fri/Sat | No designation (Q midweek) | Shoulder | No | Low | Low | Low | — (MNF snaps not in Sleeper yet) | — | 13.7 | 11.63 | Above avg |
+| 7 | George Pickens | WR | Limited Thu, full Fri/Sat | No designation (Q midweek) | Shoulder | No | Low | Low | Low | 60% vs. 88% (Wks 5-6) (filled 2026-11-03) | Limited | 13.7 | 11.63 | Above avg |
+| 8 | Amon-Ra St. Brown | WR | DNP Wed; Thu/Fri not logged | Q (Friday report not found) | Ankle (hurt Wk7, finished game) | Yes (game 1 of 2) | Medium | Medium | Medium | **72% vs. 87%** (Wks 4, 5, 7) | Limited | 9.1 | 11.80 | Below avg |
+| 8 | George Pickens | WR | Limited Wed/Thu/Fri | Q, "expected to play" | Shoulder + **new hamstring** (soft tissue) | Yes (Q in Wk7) | Low | High | High (retro, 2026-11-03; no tier set pre-game) | **57% vs. 79%** (Wks 5-7) | Limited | 5.8 | 11.80 | Below avg |
 
 **Week 6 note (2026-10-20):** the one **High**-tier player, Kamara (Q, back; limited all week), was **benched** for Kendre Miller,
 so he isn't a starter row. He played 26% of snaps vs. 32% average over Wks 3-5 (not a 10+ drop, so Full by the snap test) and scored
@@ -506,6 +528,14 @@ night and never sent or formally dropped (no cost this time).
 ECR and outside the windows. **Knowable gap: 0** (the grader finds no ECR swaps on our side). If both teams had followed ECR: L by 7.6, so chance.
 Likely (Medium tier, game 3 of 3 back) played 86% of snaps but saw 4 targets: a quiet game, not a limited one. **Process slip:** check #4
 confirmed the lineup on 2-day-old ECR; check #5's re-pull found Rodgers over Mahomes (+6.08). Proposed fix: re-pull ECR at every check.
+
+**Cross-week audit, Wk8 (W 99.16-97.48):** hindsight-best lineup +6.4 (Corum for Gordon: Corum's TD, 0.4 ex-TD). **Knowable gap: 0**
+(no ECR swaps either side; following ECR on both sides leaves the margin at +1.68). Every decision graded "Right call"; the two coin-flip
+losses (Pitts over Hockenson −12.2, Shrader over Fitzgerald −8) were chance. Queen's Strange-for-Washington swap (+3.4, against ECR) would
+have beaten us, so the win was luck at the margin, while the Jaguars claim (+13) and Allen over her Herbert were the controllable edge.
+Both Q WRs (St. Brown Medium, Pickens High retro) played limited snaps and finished below average; no comparable bench option existed.
+**Process slip:** no check logged after Wed (Thu/Fri reports, Vegas, lock-day ECR); cost 0. Ladder record now: High-tier started 2,
+both below avg and Limited/bust (Sadiq, Pickens); Medium 3, 2 below avg.
 
 **Recently returned** (column added 2026-10-08): "Yes (game N of 2/3)" when the `lineup-advice`
 bump applied, meaning within 2 games of the last Q/D/O or missed game, or 3 for soft tissue. Log

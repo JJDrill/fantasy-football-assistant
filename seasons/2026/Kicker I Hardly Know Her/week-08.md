@@ -203,3 +203,98 @@ Jaguars day usually means a quieter one for Shrader. It's a small offset and not
 |---|---|---|---|---|
 | Amon-Ra St. Brown | Q, ankle | DNP Wed; ramp Thu; expected to play | 2026-10-28 | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-10-28/st-brown-ankle-held-out-of-wednesdays-practice) |
 | George Pickens | Q, shoulder/hamstring | Limited Wed (walkthrough estimate); no designation | 2026-10-28 | [RotoWire](https://www.rotowire.com/football/headlines/george-pickens-injury-remains-limited-wednesday-644813) |
+
+## Post-game review (2026-11-03, Tue; `post-game-check`)
+
+Scripts (one at a time): `get-matchup 8`, `get-scoreboard 8`, `run-challenge 8`, `get-alerts 9 7`, Sleeper Wks 4-8, `grade-league-decisions 8`
++ `--summary`, `playoff-odds 8`. All worked; `get-matchup` and the grader each needed one retry after a Yahoo page timeout.
+Final injury designations looked up afterward: Pickens Q, limited all three practices, "expected to play"
+([Fantasy Footballers](https://www.thefantasyfootballers.com/news/645112/george-pickens-questionable-for-sunday/)). St. Brown's Friday report wasn't found
+(last item: Campbell "should be good", [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-10-26/st-brown-ankle-should-be-good-for-week-8)).
+
+### Result: W 99.16-97.48 (3-5)
+
+**Recap:** Queen brought Ja'Marr Chase (25.6), D'Andre Swift (26.9, three TDs) and a Purdy-sized hole at QB, and the hole is what she
+lost by. Justin Herbert gave her 9.78, Josh Allen gave us 27.56. That gap alone was worth more than ten times the final margin. The
+Jaguars DEF (20: two picks, a fumble return TD, 7 points allowed) did the rest, and that streaming claim paid off. Kyle Pitts got 1.6
+to cover Likely's bye, and Spencer Shrader kicked 1 point, *against our own Jaguars*. It held together by 1.68 anyway. In the Jerry
+Rice challenge, Burden's 15.1 was our best WR, 7th league-wide. The $10 goes to Tee Higgins.
+
+### Decision log and scorecard
+
+What we knew at decision time comes from the checks above (ECR 10/27 and the 10/29 update; grader = FantasyPros' final Sunday ECR).
+
+| # | Decision | What we knew | Result vs. alternative | Cell | Controllable / chance |
+|---|---|---|---|---|---|
+| 1 | Allen at QB over Mahomes | QB1 vs. QB14 (Sun QB1 vs. QB18) | 27.56 vs. 25.44, **+2.12** | Right call, paid off | Controllable |
+| 2 | Drop Rodgers; Montgomery IR → BN | QB17, PIT bye Wk9, needed to clear Error #845 | No cost (Rodgers wasn't needed) | Right call, paid off | Controllable |
+| 3 | Jaguars DEF claim (drop Vikings) | DST1 vs. DST7 | 20 vs. ~7 (Sleeper), **+13** (Rams fallback: 11) | Right call, paid off | ECR call; size was chance (DEF TD) |
+| 4 | Shrader K claim (drop Fitzgerald) | K2/K5 vs. K14; kickers ~random. We noted he kicks against our DEF and let it ride | 1 vs. 9, **−8** | Right call, bad luck | Chance (the offset we noted showed up) |
+| 5 | Pitts at TE (Likely bye); pass on Hockenson | Pitts TE9-10 vs. Hockenson TE10, a coin flip; targets even (Pitts 6/7/5, Hockenson 13/1/5) | 1.6 vs. 13.8, **−12.2** (ex-TD −6.2) | Right call, bad luck | Chance |
+| 6 | Gordon at RB over Corum | RB19 vs. RB23 Wed (Sun RB20 vs. RB27, gap 7, outside the ~3 window); usage Gordon 83% / 25 carries vs. 44% / 17 | 6.9 vs. 13.3, **−6.4** (ex-TD 6.9 vs. 7.3, −0.4) | Right call, bad luck | Chance (Corum's TD; Gordon got 19 carries on 82% of snaps) |
+| 7 | Burden at FLEX over Corum | FLEX36 vs. 47 Tue, **41 vs. 50 Wed (gap 9, inside the ~10 window)**, 42 vs. 53 Sun (gap 11, outside) | 15.1 vs. 13.3, **+1.8** (ex-TD 9.1 vs. 7.3) | Right call, paid off | Controllable. See the process note on the window and suggestion 7 |
+| 8 | Start St. Brown (Q, ankle) and Pickens (Q, shoulder + new hamstring) | Both expected to play; next options Tucker (WR25) / Corum (FLEX50), far behind | 9.1 and 5.8. Hindsight best: Burden to WR, Corum FLEX, **+7.5** over Pickens | Right call, bad luck | Chance. Both played limited snaps (see tier tracker); no comparable bench option |
+| 9 | Drop #24/#25 (Burden ↔ Cook) | Yahoo evaluator +36.7 us / −42.0 Gospel; veto risk, fairness | Cook 17.1 for Gordon, Gordon to FLEX for Burden: **+2.0** for us this week | Right call, paid off (not a points call) | Controllable |
+| 10 | Pass on Yahoo's suggestions (White, Hockenson, Meyers) | White RB24 wouldn't start; Meyers WR46 | White 13.0 (bench anyway); Hockenson see #5 | Right call | — |
+
+**No "Wrong call" cells this week.** Process notes (no points lost):
+- **No check recorded after Wed 10/28.** The Thu/Fri practice rechecks (St. Brown, Pickens) and Vegas totals were carried over and never logged, so
+  the "re-pull ECR at every check" rule (Wk7) has no record of a lock-day pull. Sunday's ECR backed the same lineup (the grader finds no swaps), so it
+  cost nothing. If a final check happened, it wasn't written down.
+- **The Wed FLEX call sat inside the ~10 window (gap 9) without being flagged**, and suggestion 7 (lean RB within ~25 FLEX spots) pointed to
+  Corum the whole week. The lineup followed ECR. By Sunday the gap was 11 (outside), so ECR's pick was correct under Rule 1. The open question
+  is suggestion 7: see Lessons.
+
+### Margin analysis
+
+- **Hindsight-best lineup (our roster):** Corum for Gordon, **+6.4**. Pitts had no bench alternative (Likely on bye); K/DEF were fixed.
+  Pulling free agents in too (Hockenson) would add +12.2, a coin flip at decision time.
+- **Knowable gap before lock: 0.** The grader finds no ECR swaps on our side. Gordon vs. Corum was 7 spots on Sunday (outside the RB window),
+  and usage agreed.
+- **Opponent:** the grader finds no ECR swaps for Queen either. In hindsight, **Strange (6.5) at FLEX for P. Washington (3.1) would have
+  won it for her by 1.72**, but ECR favored Washington, so that's chance. Her real hole was knowable (Herbert QB26 for Purdy's bye), and she
+  didn't fix it: −17.8 against Allen.
+- **What flips a 1.68 win:** almost anything. Her Strange swap (+3.4), one of Swift's 3 TDs, or Flowers (0 on 5 targets) catching
+  one more ball. If both teams had followed ECR, the margin is still +1.68. **This was a coin flip that landed our way.** Our controllable
+  edge was the Jaguars claim (+13) and Allen over Herbert; the K claim gave back 8.
+
+### Lessons learned → proposed process updates (propose only; nothing applied)
+
+1. **Kicker tiebreak: don't pick a kicker who faces our DEF** (this season, `season-lessons.md` suggestion 6). Evidence: structural, not
+   this week's result. A good day for our DEF means few points for that kicker (here 20 vs. 1), and since kickers are interchangeable
+   (46% across 327 cross-team pairs, Wks 1-8), skipping him costs nothing. Proposed wording, appended to suggestion 6: *"When choosing
+   between kickers, skip the one whose team faces our DEF."* **Recommendation: change now** (it's free; n=1, so it isn't a rule
+   about outcomes). **Applied 2026-11-03** (user approved).
+2. **Suggestion 7 (lean RB in a close FLEX call) still has no backing in close pairs.** Wks 1-8: inside 25 FLEX spots, the RB favorite
+   won 3 of 8 and the WR favorite 5 of 9; overall the RB favorite won 36 of 48 (75%) and the WR favorite 21 of 38 (55%). It was live this week
+   (Corum vs. Burden) and we didn't apply it. **Recommendation: watch → Wk10**, leaning toward dropping it, per the Wk10 check.
+3. **Final-check discipline:** the Wk8 file has no lock-day check (Thu/Fri reports, Vegas, ECR re-pull). Cost 0 this week. Proposed
+   wording for `pre-game-check`: *"Every week ends with a logged final check on Sat or Sun (ECR re-pull, final injury designations, inactives
+   for any Q starter). If it finds nothing, log 'no changes'."* **Recommendation: watch.** One unlogged week isn't a pattern, and the
+   check may have happened without a write-up (open question). **2026-11-03:** the user thinks a Thursday check happened but it
+   wasn't recorded. **Adopted instead:** commit every check, even a no-change one (`pre-game-check` step 6, `post-game-check` step 11), so the record exists.
+4. **Q-tagged WRs played limited snaps (St. Brown −15 pts, Pickens −22).** Tier ladder now: High-tier starters 2 of 2 below average (Sadiq,
+   Pickens retro); Medium 2 of 3 below. The ladder looks right, but we had no comparable bench option either time. **No change**: it informs
+   tiebreaks only, which is what the ladder already does.
+5. **RB 4-8 gap (Rule 1 window):** 14 of 28 (50%) through Wk8. Gordon vs. Corum (gap 7) was one of them, and a usage tiebreak would have
+   picked Gordon anyway. **Watch → Wk10** (on track for the proposed widening to ~8).
+
+**No rule changes from this week's results.** Every graded cell is a "Right call," and the losses came from chance.
+
+### Tracking logs updated
+
+Source accuracy (2 calls), injury-tier tracker (St. Brown, Pickens), cross-week audit, "Our games, re-scored" (Wk8), playoff odds (15.3%),
+waiver log (Jaguars, Shrader; Pitts/Rodgers "Since"), scouting accuracy (9 rows) and `scouting/week-08.md` "How it played out",
+`league-decisions.md` (Wks 1-8 + manager habits). No trades were executed, so `trades.md` gets no "how it played out" line.
+
+### Challenge: Jerry Rice Week (pre-stat-correction)
+
+**Knights Who Say Ni win with Tee Higgins, 32.5.** Then Chase 25.6 (Queen), M. Wilson 22.8 (Dusty), Smith-Njigba 20.8 (Brigid), Nacua 19.5 (Maria).
+Ours: Burden 15.1 (7th), St. Brown 9.1, Pickens 5.8.
+
+### Hand-offs to pre-game
+
+- Pickens and St. Brown both played ~15-30 snap-% below normal: check Wk9 practice reports for both.
+- Corum has scored a TD in 4 straight games on 28-44% of snaps; Gordon got 19 carries for 6.9. Re-rank RB2 by Wk9 ECR.
+- Dusty (Wk9 opponent) started Lamar (O) for a 0 and still scored 148.7: check Lamar's Wk9 status.
+- Montgomery returns from the HOU bye (Q): recheck his tag.

@@ -165,3 +165,6 @@ Chains `weekly-recap` and `challenge-tracker`.
    - **Scouting accuracy:** this week's hit rate, by type, and the biggest miss
    - **Hand-offs to pre-game:** one line each, no analysis (e.g. "Burden's snaps dropped,
      check before Wk7")
+
+11. **Commit the review** (added 2026-11-03), and again after applying any approved process updates. Commit on the current
+   branch with a message naming the week (e.g. `Wk9 post-game: ...`). Commit only; don't push or open a PR unless asked.

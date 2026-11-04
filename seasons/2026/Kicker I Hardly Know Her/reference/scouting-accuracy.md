@@ -23,17 +23,19 @@ Week 7 is partial: reports were written after TNF, so no prediction is logged wh
 
 | Type | Hits | Misses | Pushes | Rate |
 |---|---|---|---|---|
-| lineup | 4 | 1 | 1 | 80% |
-| injury | 3 | 2 | 0 | 60% |
-| score | 2 | 1 | 0 | 67% |
-| luck | 1 | 1 | 0 | 50% |
-| manager | 1 | 1 | 0 | 50% |
-| weakness | 4 | 5 | 0 | 44% |
+| lineup | 5 | 1 | 1 | 83% |
+| score | 3 | 1 | 0 | 75% |
+| luck | 2 | 1 | 0 | 67% |
+| injury | 3 | 3 | 0 | 50% |
+| weakness | 5 | 6 | 1 | 45% |
+| winner | 3 | 4 | 0 | 43% |
+| manager | 1 | 2 | 0 | 33% |
 | strength | 1 | 2 | 0 | 33% |
 | trend | 1 | 2 | 0 | 33% |
-| winner | 2 | 4 | 0 | 33% |
-| **All (through Wk7)** | **19** | **19** | **1** | **50%** |
+| **All (through Wk8)** | **24** | **22** | **2** | **52%** |
 
+Wk8 alone: 5 hits, 3 misses, 1 push (63%). Biggest miss: "Chase under 15" (25.6). His low average was a slow start, not a trend: don't
+score a WR3 as a weakness off a season average.
 Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is far too small to trust any type yet.
 
 ## Predictions
@@ -79,12 +81,12 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 7 | Dusty Bottoms | winner | Dusty loses to Gospel | Dusty W 120.8-105.16 | miss |
 | 7 | Smokin Base Brian | manager | Brian starts the same 4 zeros (3 byes + T. Warren O) | Yes: BTJ, Rodriguez (JAX bye), Dicker (LAC bye), T. Warren (O) | hit |
 | 7 | Smokin Base Brian | score | Brian under 90 | 67.54 | hit |
-| 8 | J's Pancakes vs. Queen | winner | We win (forecast ~114 vs. ~111) | | |
-| 8 | Queen of the Damned | score | Queen scores 100-120 | | |
-| 8 | Queen of the Damned | weakness | Her starting QB scores under 15 | | |
-| 8 | Queen of the Damned | weakness | Chase under 15 | | |
-| 8 | Queen of the Damned | weakness | Titans DEF under 6 | | |
-| 8 | Dusty Bottoms | manager | Dusty starts at least one player on bye | | |
-| 8 | Dusty Bottoms | injury | Lamar starts and plays | | |
-| 8 | True & Living 12th Gospel | lineup | Cook starts in Wk8 (for whoever owns him) | | |
-| 8 | True & Living 12th Gospel | luck | Gospel scores above the league median | | |
+| 8 | J's Pancakes vs. Queen | winner | We win (forecast ~114 vs. ~111) | W 99.16-97.48 | hit |
+| 8 | Queen of the Damned | score | Queen scores 100-120 | 97.48 (forecast 111.1, off by 13.6: within 15) | hit |
+| 8 | Queen of the Damned | weakness | Her starting QB scores under 15 | Herbert 9.78 (she never added a QB) | hit |
+| 8 | Queen of the Damned | weakness | Chase under 15 | 25.6 (16 targets) | miss |
+| 8 | Queen of the Damned | weakness | Titans DEF under 6 | She swapped to the Bengals (4) | push |
+| 8 | Dusty Bottoms | manager | Dusty starts at least one player on bye | Fixed both (Skattebo benched, Bucs DEF), but started Lamar (O) for 0 | miss |
+| 8 | Dusty Bottoms | injury | Lamar starts and plays | Started, ruled out: 0 | miss |
+| 8 | True & Living 12th Gospel | lineup | Cook starts in Wk8 (for whoever owns him) | Started for Gospel, 17.1 | hit |
+| 8 | True & Living 12th Gospel | luck | Gospel scores above the league median | 131.58 vs. median 103.40 | hit |

@@ -35,22 +35,29 @@ Sources:
 | 7 | RB2 | Gordon | Corum | Gordon (56-84% snaps, 9-18 carries vs. 15-29%, 5-9) | Gordon (RB21 vs. RB24, 10/22) | — | — | Gordon (RB coin flip, usage tiebreak) | 16.8 | 16.6 | ✓ | ✓ | — | — | ✓ | 10.8 | 10.6 | ✓ | ✓ | ✓ |
 | 7 | QB | Rodgers (FA add) | Mahomes | — | Rodgers (QB12 vs. QB15, 10/25; PIT 23.5 vs. KC 20.0) | — | — | Rodgers (Sat-night swap) | 13.08 | 7.0 | — | ✓ | — | — | ✓ | 13.08 | 7.0 | — | ✓ | ✓ |
 | 7 | TE | Likely | Pitts | Likely (targets 13/11 vs. 6/7) | Likely (TE5 vs. TE11; gap 6, just outside the window) | — | — | Likely | 2.2 | 10.7 | ✗ | ✗ | — | — | ✗ | 2.2 | 4.7 | ✗ | ✗ | ✗ |
+| 8 | RB2 | Gordon | Corum | Gordon (83% snaps / 25 carries in Wk7 vs. 44% / 17) | Gordon (RB19 vs. RB23 Wed; RB20 vs. RB27 Sun) | — | — | Gordon (outside the RB window by Sun; usage agreed) | 6.9 | 13.3 | ✗ | ✗ | — | — | ✗ | 6.9 | 7.3 | ✗ | ✗ | ✗ |
+| 8 | Flex | Burden | Corum | — (mixed: Burden 39-61% snaps, 4-8 tgt; Corum 28-44%, 9-17 carries) | Burden (FLEX41 vs. 50 Wed, inside the window; 42 vs. 53 Sun) | — | — | Burden (ECR; suggestion 7's RB lean not applied) | 15.1 | 13.3 | — | ✓ | — | — | ✓ | 9.1 | 7.3 | — | ✓ | ✓ |
 
 ## Running record
 
 | Source | Correct | Wrong | Hit rate | Ex-TD correct | Ex-TD wrong | Ex-TD hit rate |
 |---|---|---|---|---|---|---|
-| Usage | 4 | 5 | 44% | 5 | 4 | 56% |
-| ECR | 7 | 3 | 70% | 6 | 4 | 60% |
+| Usage | 4 | 6 | 40% | 5 | 5 | 50% |
+| ECR | 8 | 4 | 67% | 7 | 5 | 58% |
 | Props | 0 | 0 | — | 0 | 0 | — |
 | Matchup | 0 | 0 | — | — | — | — |
-| Final call | 6 | 4 | 60% | 7 | 3 | 70% |
+| Final call | 7 | 5 | 58% | 8 | 4 | 67% |
 
 Through Wk6 (6 calls), **with TDs removed, usage and ECR are dead even at 3-3.** The whole difference from the raw record is one
 call: Kamara's receiving TD in Wk6, which flips it from usage to ECR. Too few calls to separate them yet; ECR-first stays the rule.
 
 Through Wk7 (10 calls): ECR 7-3 (6-4 ex-TD), usage 4-5 (5-4 ex-TD; it had no opinion on the QB call). In all four Wk7 calls usage and ECR
 agreed, so they don't separate the sources. The one miss (Likely vs. Pitts) was outside the TE window, and both sources had Likely.
+
+Through Wk8 (12 calls): ECR 8-4 (7-5 ex-TD), usage 4-6 (5-5 ex-TD), final call 7-5 (8-4 ex-TD). **Wk8 scored (2026-11-03, `post-game-check`):**
+RB2 Gordon vs. Corum was a **right call, bad luck**: Gordon kept the role (82% snaps, 19 carries) and Corum's TD decided it (6.9 vs. 7.3 ex-TD, a
+coin flip by production). Flex Burden vs. Corum: **right call, paid off** both ways. Usage and ECR still haven't disagreed on a call since Wk6, so the
+record can't separate them yet. No rule change.
 
 ## Notes
 

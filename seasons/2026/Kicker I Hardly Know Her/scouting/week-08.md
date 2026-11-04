@@ -53,6 +53,13 @@ Our Rodgers drop puts one more QB on the wire, but Shough (QB13) ranks above him
 
 **Post-game grading:** (a) we win; (b) Queen scores 100-120; (c) her QB scores under 15 (whoever starts); (d) Chase scores under 15; (e) Titans DEF under 6.
 
+### How it played out (2026-11-03)
+
+We won 99.16-97.48 (hit), and Queen's 97.48 was within 15 of the 111 forecast (hit). **The QB read was the game:** she never added a QB,
+and Herbert scored 9.78 (hit). **Chase under 15 was a bad read** (25.6 on 16 targets): it treated his slow start as a weakness when he was
+ranked WR3 that week. The Titans DEF row is a push: she streamed the Bengals (4) instead, so "stream a DEF" was right, but her pick wasn't
+better. Luck: Swift's 3 TDs (26.9) and a Strange-for-Washington FLEX swap would have beaten us. 3 hits, 1 miss, 1 push.
+
 ## Other-team analysis: Dusty Bottoms (our Wk9 opponent; 2026-10-27, Tue)
 
 **Season:** 3-4, 104.6 avg (7th), 3 weeks above the median, close games 0-1. **Luck read:** about even.
@@ -69,6 +76,13 @@ Houston DEF (**bye**). Bench: Lamar (Q, QB4), Tuten (RB13), Diggs (WR22), DJ Moo
 
 **Post-game grading (Wk8):** (a) Dusty starts at least one player on bye; (b) Lamar starts and plays.
 
+### How it played out (2026-11-03)
+
+Both misses. Dusty fixed both bye slots (Skattebo benched, Bucs DEF added), so the "sloppy lineup" read missed on its own terms, but then
+started **Lamar (O) for a 0** (whether he was a late scratch isn't known). The underlying read (lineup management
+is a weakness) held, but the prediction as worded missed. He still scored 148.7 (Tuten 28.9, Bowers 24.7, M. Wilson 22.8). **For Wk9: their ceiling
+is high even with a hole.**
+
 ## Other-team analysis: True & Living 12th Gospel (live trade partner, #24; 2026-10-27, Tue)
 
 **Season:** 0-7, 110.2 avg (6th), 3 weeks above the median, **close games 0-3. Luck read: the unluckiest team in the league**, a median scorer with no wins.
@@ -84,3 +98,8 @@ gaps of 11-15 and 6. (3) K24 and DST17.
 **Why it matters to us:** that's exactly #24 (Burden ↔ Cook). They're busy, they'll answer, and they need a WR. We play them again in Wk15.
 
 **Post-game grading:** (a) Cook starts for Gospel in Wk8 (whoever owns him); (b) Gospel scores above the league median.
+
+### How it played out (2026-11-03)
+
+Both hits. Gospel started Cook (17.1) and Burrow (42.48, the week's top QB), and scored 131.58 (median 103.40). That confirms the
+"unluckiest team" read: a median-plus scorer now 1-7. Our Wk15 rematch is harder than the record says.
