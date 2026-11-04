@@ -83,7 +83,7 @@ Dusty forecasts ~125 if they add a QB (their forecast already counts Lamar's 16.
 | Wk8 hand-off: Montgomery's tag | **Done**: still Q, RB53, bench |
 | Start Likely, bench Pitts | **Done** (verified 11/03, `get-matchup 9`) |
 | Claim Fannin, drop Pitts | **Submitted** (pending, claim 1, processes Nov 4; verified `get-alerts 9 1`). Verify Wed after processing |
-| #26 Mahomes ↔ Coleman | **User is considering** (11/03); send before Wed waivers if at all |
+| #26 Mahomes ↔ Coleman | **Dropped** (11/03): Yahoo Evaluate shows us +0.94 for the season vs. Dusty +65.98; Coleman's bye is Wk10 too. Mahomes: hold |
 | Vegas totals, final injury reports, lock-day ECR re-pull | **Carried over → final check, Sat 11/7 or Sun 11/8** |
 
 ## Injury/Availability Report (cached)

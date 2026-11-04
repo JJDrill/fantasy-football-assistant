@@ -736,3 +736,11 @@ has **no other QB** (Cousins is gone) and Lamar is still in their QB slot. The b
 wants to keep Coleman.
 
 **League rules:** the trade deadline is **Nov 21** (rules; Yahoo says Nov 28), and 3 veto votes cancel a trade. This one is balanced, so the veto risk is low.
+
+**Update (2026-11-03): DROPPED** (user checked Yahoo's Evaluate screen). Yahoo: **us +0.94 for the season** (Wk9 +0.72, Wk11 +0.22, even elsewhere), **Dusty
++65.98** (Wk9 +19.23, then +8.85 to +17.22 a week). Two corrections to the analysis above:
+- **Coleman's bye is Wk10**, the same as Burden's, so he doesn't cover it. That claim was wrong.
+- **Our gain was overstated.** By Yahoo's projections Coleman barely changes our best lineup.
+Yahoo's Dusty number compares Mahomes with an empty QB slot (Lamar, O). Against a waiver QB (~15) it's more like +3 to +5 a week. That's still far more
+than our gain, it goes to a direct playoff rival (including in our Wk9 game), and it costs our Allen insurance. **Lesson: check the Evaluate screen (and
+the received player's bye week) before calling a trade "fair."** Mahomes: hold. Only a deal clearly in our favor is worth sending to Dusty.
