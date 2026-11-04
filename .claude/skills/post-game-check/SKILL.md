@@ -73,8 +73,20 @@ Chains `weekly-recap` and `challenge-tracker`.
    - **Top 3, league-wide** (added 2026-11-03): from `run-challenge.js` (every team's starters and bench), rank every eligible
      entry under that week's rule and post a table of the **top 3** with team, player, the stat the rule scores and the
      gap to 1st, so we can see how close it was. Add our best entry as a 4th row if we're not in the top 3. If the rule turns on
-     a stat Yahoo doesn't show (e.g. yards, longest play), pull it from Sleeper (`getWeekStats`). Put the table under
-     "Challenge" in the week file and in the summary.
+     a stat Yahoo doesn't show (e.g. yards, longest play), pull it from Sleeper (`getWeekStats`). Make **two versions**
+     (added 2026-11-03):
+     - **For us:** the markdown table above, with our row. It goes under "Challenge" in the week file and in the summary.
+     - **To share with the league:** top 3 only, no row for us, as plain text in a fenced code block so it copies cleanly from
+       the terminal and pastes into any group chat (markdown tables don't survive chat apps). One line per place, medals for
+       rank, the stat line in plain words, and the gap to 1st. Example:
+       ```
+       🏈 Wk8 Jerry Rice Week: top starting WR
+       🥇 Knights Who Say Ni: Tee Higgins, 32.5 (10 rec, 155 yds, 2 TD)
+       🥈 Queen of the Damned: Ja'Marr Chase, 25.6 (11 rec, 141 yds, 1 TD), 6.9 back
+       🥉 Dusty Bottoms: Michael Wilson, 22.8 (8 rec, 111 yds, 1 TD), 9.7 back
+       (Pre-stat-correction)
+       ```
+       Save it in the week file too, under "Challenge", as "Shareable".
 
 8. **Update the tracking logs** (record outcomes; these don't make next-week decisions):
    - **Source accuracy:** for each close call logged in
@@ -166,7 +178,8 @@ Chains `weekly-recap` and `challenge-tracker`.
    - **Controllable vs. chance:** the margin, what we could have known, and what was luck
    - **Lessons learned and proposed process updates** (from Step 9): each with evidence and
      a change now / watch / no change recommendation. "None this week" is a fine answer
-   - **Challenge:** winner, the top-3 table (stat and gap to 1st), and where we finished
+   - **Challenge:** winner, the top-3 table with our row (stat and gap to 1st), where we finished, and the shareable
+     top-3 block (code block, ready to paste)
    - **Scouting accuracy:** this week's hit rate, by type, and the biggest miss
    - **Hand-offs to pre-game:** one line each, no analysis (e.g. "Burden's snaps dropped,
      check before Wk7")

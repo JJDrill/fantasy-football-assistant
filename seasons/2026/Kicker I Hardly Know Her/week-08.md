@@ -301,6 +301,16 @@ Rule: highest-scoring starting WR, league-wide (FLEX counts). Receiving stats fr
 **Not close:** Higgins won by about one TD. The top two were Bengals teammates in the same game; Higgins scored the extra TD, while Chase
 had more catches and targets. Next: Smith-Njigba 20.8 (Brigid), Nacua 19.5 (Maria). Ours: St. Brown 9.1, Pickens 5.8.
 
+**Shareable** (top 3 only; paste into the group chat):
+
+```
+🏈 Wk8 Jerry Rice Week: top starting WR
+🥇 Knights Who Say Ni: Tee Higgins, 32.5 (10 rec, 155 yds, 2 TD)
+🥈 Queen of the Damned: Ja'Marr Chase, 25.6 (11 rec, 141 yds, 1 TD), 6.9 back
+🥉 Dusty Bottoms: Michael Wilson, 22.8 (8 rec, 111 yds, 1 TD), 9.7 back
+(Pre-stat-correction)
+```
+
 ### Hand-offs to pre-game
 
 - Pickens and St. Brown both played ~15-30 snap-% below normal: check Wk9 practice reports for both.
