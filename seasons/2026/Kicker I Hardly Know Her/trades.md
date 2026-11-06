@@ -381,7 +381,7 @@ the Knights just lost to us. Still a free long shot. If it's sent, send it after
 
 ## 14. Tetairoa McMillan ↔ Chase Brown (vs. THE Lil Unk Rayrays) — proposed 2026-10-13
 
-**Status:** **Accepted 2026-10-13 (12:36 pm), in the veto window, not processed yet** (McMillan was still on our roster per `get-matchup 6` right after). Raymond: "I was no shit looking at this exact trade last night just thought you might not go for it." Watch for 3 veto votes. Originally **proposed 2026-10-13** as McMillan ↔ Brown, straight up (verified pending via `get-alerts 6 1`, Yahoo trade id 10). The original Burden ↔ Brown version was analyzed first and judged too lopsided (see below).
+**Status:** **PROCESSED 2026-10-16** (see the 10/16 update below). Accepted 2026-10-13 (12:36 pm), then the veto window (McMillan was still on our roster per `get-matchup 6` right after). Raymond: "I was no shit looking at this exact trade last night just thought you might not go for it." Watch for 3 veto votes. Originally **proposed 2026-10-13** as McMillan ↔ Brown, straight up (verified pending via `get-alerts 6 1`, Yahoo trade id 10). The original Burden ↔ Brown version was analyzed first and judged too lopsided (see below).
 
 **Give:** Luther Burden III (WR, CHI, bye Wk10). **Receive:** Chase Brown (RB, CIN, bye **Wk6**).
 
