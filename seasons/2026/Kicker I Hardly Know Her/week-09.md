@@ -204,8 +204,8 @@ Dusty is unchanged (Cousins at QB, Coleman at FLEX, Skattebo now **D** on their 
 
 | Player | Status | Note | Checked | Source |
 |---|---|---|---|---|
-| Amon-Ra St. Brown | Q | Rib (new) + ankle history. Limited Wed (walkthrough estimate) and Thu; expected to play | 2026-11-05 | `get-matchup 9`; [NBC Sports](https://www.nbcsports.com/fantasy/football/player-news/2026-11-05/st-brown-rib-gets-in-limited-practice-thursday), [Detroit News](https://www.detroitnews.com/story/sports/nfl/lions/2026/11/04/lions-amon-ra-st-brown-limited-practice-report-dolphins-matchup/92615660007/) |
-| George Pickens | Q | Hamstring (shoulder off the report). Limited Wed and Thu; expected to play at IND | 2026-11-05 | `get-matchup 9`; [NBC Sports](https://www.nbcsports.com/fantasy/football/player-news/2026-11-05/george-pickens-hamstring-limited-again-thursday) |
+| Amon-Ra St. Brown | Q | Rib + ankle history. Limited Wed-Fri; Q on final report; "all good, just a little banged up" | 2026-11-07 | `get-matchup 9`; [Lions injury report 11/6](https://detroitlions.com/news/lions-at-dolphins-injury-report-nov-6-branch-stbrown-reed) |
+| George Pickens | Q | Hamstring. Limited Wed-Fri; Q on final report; HC "hopeful" | 2026-11-07 | `get-matchup 9`; [NBC Sports 11/6](https://www.nbcsports.com/fantasy/football/player-news/2026-11-06/george-pickens-hamstring-questionable-in-week-9) |
 | David Montgomery | O (IR slot) | Groin; moved to IR by user 11/04 | 2026-11-04 | `get-matchup 9` |
 | Lamar Jackson (Dusty) | O → IR | Thumb surgery, out 4+ games | 2026-11-03 | [NBC News](https://www.nbcnews.com/sports/nfl/ravens-qb-lamar-jackson-ruled-out-thumb-injury-rcna606848) |
 | Harold Fannin Jr. (claim target) | No tag | 86% snaps, 12 targets in Wk8 | 2026-11-03 | `get-free-agents TE`; Sleeper |
