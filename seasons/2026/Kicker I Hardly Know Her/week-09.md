@@ -197,7 +197,7 @@ Dusty is unchanged (Cousins at QB, Coleman at FLEX, Skattebo now **D** on their 
 |---|---|
 | Fri reports + final designations | **Done**: both Q, limited all week, expected to play |
 | Final check (Vegas totals, lock-day ECR) | **Done**: ECR 11/07 confirms lineup; Vegas partial, no impact |
-| Add Kamara, drop Kendre Miller | **Open (user's move)** → verify at the Sunday check |
+| Add Kamara, drop Kendre Miller | **Done** (11/7): Kamara on BN, Miller gone; starters unchanged (verified `get-matchup 9`) |
 | Sunday inactives (~11:30am ET) for St. Brown and Pickens | **Carried over → Sun 11/8** |
 
 ## Injury/Availability Report (cached)
