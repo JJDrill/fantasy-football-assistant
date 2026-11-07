@@ -158,6 +158,48 @@ Rayrays started Drew Lock over Bryce Young and streamed the Bills DEF (our Wk10 
 | Fri reports + final designations | **Carried over → Fri 11/6** |
 | Final check (Vegas totals, lock-day ECR) | **Carried over → Sat 11/7 or Sun 11/8** |
 
+## Pre-game check #5 (2026-11-07, Sat; final check)
+
+Scripts (one at a time): `get-matchup 9`, `get-alerts 9 2`, `fantasypros-ecr.js` (Wk9, **11/07, 40 experts**), `get-free-agents RB`. All worked.
+No pending claims or trades. Waiver priority 6, IR 1 of 2 (Montgomery still **O**, so no Error #845 risk). **Jaguars DEF already played Thursday: 11 pts** (locked).
+
+**Lineup: confirmed, no changes.**
+
+| Slot | Starter (ECR 11/07, was 11/06) | Best alternative |
+|---|---|---|
+| QB | Allen QB2 | Mahomes QB8 |
+| RB | Brown RB11 (11), Gordon RB17 (18) | Corum RB25, Kamara RB31 (FA) |
+| WR | St. Brown WR5 (Q), Pickens WR16 (16, Q) | Concepcion WR29, Tucker WR32 |
+| TE | Likely TE6 | Pitts TE12 |
+| FLEX | Burden WR14 (15) | Corum RB25 |
+| K | Shrader K10 (vs. DAL) | Interchangeable; pass |
+| DEF | Jaguars (11 pts, done) | — |
+
+**Friday designations: both Q receivers stay Q, both limited all week (Wed-Fri).**
+- **St. Brown (rib): Q.** Said Thursday he's "all good, just a little banged up." Tier: **Medium**, likely plays. [Lions injury report 11/6](https://detroitlions.com/news/lions-at-dolphins-injury-report-nov-6-branch-stbrown-reed)
+- **Pickens (hamstring): Q.** Schottenheimer is "hopeful." Soft-tissue issue, limited all week. Tier: **Medium**. [NBC Sports 11/6](https://www.nbcsports.com/fantasy/football/player-news/2026-11-06/george-pickens-hamstring-questionable-in-week-9)
+- Both play Sunday 1pm ET, so inactives post ~11:30am ET Sunday. **If either is inactive: Burden to WR, Corum (RB25) to FLEX.** If both are out: Tucker or Concepcion to the second WR spot.
+
+**News: the Saints released Kendre Miller today (11/7)** ([PFT](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-release-rb-kendre-miller)). He's now dead weight on our bench (Yahoo tag NA; 15k drops league-wide).
+That leaves **Kamara** (FA, RB31; ECR may not yet reflect today's news) as New Orleans' lead back alongside Estime, with Etienne on IR and Donaldson out.
+- **Recommended move: add Alvin Kamara, drop Kendre Miller.** Free agent, no claim needed. He's RB3 depth behind Corum this week, a Wk10 FLEX option during Burden's bye,
+  and could pass Corum once ranks update. No relock risk: Kamara has cleared waivers (status FA), and we'll never need Miller back.
+
+**Vegas (partial):** DET -6.5, total 50.5 (≈28.5 implied for DET); DAL -6 at IND (no total found). Both are favorable spots, and every slot's ECR gap is wide enough that Vegas doesn't change anything.
+[rg.org](https://rg.org/news/football/packers-vs-patriots-bills-vs-vikings-nfl-week-9-odds-and-best-bets), [Complex](https://www.complex.com/bets/a/matt-burke/nfl-week-9-odds-point-spreads-totals)
+
+**Alerts:** Kendre Miller dropping (released, above). Shrader, Tucker and Pitts "adding" are normal churn. Montgomery dropping: he's on IR (known). Rayrays added Jadarian Price and dropped Mark Andrews.
+Dusty is unchanged (Cousins at QB, Coleman at FLEX, Skattebo now **D** on their bench); forecast still ~125 vs. our ~120.
+
+**Challenge:** Allen's incompletions; no lineup impact.
+
+| Item | Status |
+|---|---|
+| Fri reports + final designations | **Done**: both Q, limited all week, expected to play |
+| Final check (Vegas totals, lock-day ECR) | **Done**: ECR 11/07 confirms lineup; Vegas partial, no impact |
+| Add Kamara, drop Kendre Miller | **Open (user's move)** → verify at the Sunday check |
+| Sunday inactives (~11:30am ET) for St. Brown and Pickens | **Carried over → Sun 11/8** |
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
@@ -167,3 +209,4 @@ Rayrays started Drew Lock over Bryce Young and streamed the Bills DEF (our Wk10 
 | David Montgomery | O (IR slot) | Groin; moved to IR by user 11/04 | 2026-11-04 | `get-matchup 9` |
 | Lamar Jackson (Dusty) | O → IR | Thumb surgery, out 4+ games | 2026-11-03 | [NBC News](https://www.nbcnews.com/sports/nfl/ravens-qb-lamar-jackson-ruled-out-thumb-injury-rcna606848) |
 | Harold Fannin Jr. (claim target) | No tag | 86% snaps, 12 targets in Wk8 | 2026-11-03 | `get-free-agents TE`; Sleeper |
+| Kendre Miller | NA (released) | Saints released him 11/7 | 2026-11-07 | `get-alerts 9 2`; [PFT](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-release-rb-kendre-miller) |
