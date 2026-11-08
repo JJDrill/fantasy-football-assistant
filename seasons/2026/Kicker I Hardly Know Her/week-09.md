@@ -263,7 +263,7 @@ Fresh `get-free-agents` (RB, TE; WR from earlier this morning) against ECR 11/08
 
 | Item | Status |
 |---|---|
-| Kamara to FLEX, Corum to BN | **Open (user's move before 10am PT)** |
+| Kamara to FLEX, Corum to BN | **Done** (9:03am PT, verified `get-matchup 9`). Final lineup set; no inactive starters |
 
 ## Injury/Availability Report (cached)
 
