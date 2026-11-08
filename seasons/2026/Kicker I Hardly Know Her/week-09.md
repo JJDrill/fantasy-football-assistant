@@ -231,6 +231,24 @@ Dusty is unchanged (Cousins at QB, Coleman at FLEX, Skattebo now **D** on their 
 | Sunday inactives | **Done**: Pickens out, St. Brown in |
 | Burden to WR, Corum to FLEX | **Done** (8:48am PT, verified `get-matchup 9`): Pickens on BN, no inactive starters |
 
+## Pre-game check #8 (2026-11-08, Sun 8:55am PT): Pickens to IR? Anyone to add?
+
+Fresh `get-free-agents` (RB, TE; WR from earlier this morning) against ECR 11/08, plus `get-alerts 9 1`.
+
+**Correction to check #7:** Singletary wasn't a free agent. Brigid added him Sat 8:34pm PT; check #7 used Saturday's free-agent list. No harm done (verdict was pass).
+
+**Add someone for today? No.** The best free agent is Omar Cooper Jr. (FLEX68), below Corum (59), Kamara (65) and Concepcion (67). Nobody on the wire beats a starter or a bench player.
+
+**Pickens to IR:** worth trying. IR is 1 of 2 (Montgomery). Yahoo only offers the IR slot for eligible tags, and NA may not qualify. If it doesn't, leave him on BN.
+- **Caveat:** Yahoo resets tags weekly. If he's Q again for Wk10, his IR slot becomes illegal and every add fails (Error #845) until he's back on BN. He'll need a bench spot again by Wk10 anyway: with Burden on bye, he's a likely starter if healthy.
+- **Use of the open spot:** keep it for Tuesday's Wk10 waiver run (WR depth for Burden's bye and Pickens' hamstring), not a Sunday add.
+
+| Item | Status |
+|---|---|
+| Pickens to IR | **Open (user's move; may not be allowed for NA)** |
+| Sunday add | **Dropped**: no free agent beats our bench |
+| Wk10 WR depth (Burden bye + Pickens) | **Carried over → Wk10 check #1 (Tue 11/10)** |
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
