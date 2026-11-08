@@ -213,12 +213,30 @@ Dusty is unchanged (Cousins at QB, Coleman at FLEX, Skattebo now **D** on their 
 |---|---|
 | Sunday inactives (~8:30am PT) | **Carried over → ~8:30am PT today** |
 
+## Pre-game check #7 (2026-11-08, Sun 8:45am PT): Pickens inactive
+
+`get-matchup 9`: **Pickens NA (inactive)**. **St. Brown's Q tag cleared: active.** ECR re-pulled (11/08, 39 experts).
+
+**1 change: Burden from FLEX to WR, Corum to FLEX.**
+
+| FLEX option | ECR (FLEX, 11/08) | Verdict |
+|---|---|---|
+| **Corum** (at WAS) | 59 | **Start** |
+| Kamara (vs. CLE) | 65 | Bench; Miller's release didn't lift him past Corum |
+| Concepcion / Tucker | 67 / 74 | Bench |
+| Singletary (FA, NYG at PHI; Skattebo D) | 52 | **Pass**: 7 spots in the FLEX 50-60 range is under a point, and it costs a drop (Tucker) |
+
+| Item | Status |
+|---|---|
+| Sunday inactives | **Done**: Pickens out, St. Brown in |
+| Burden to WR, Corum to FLEX | **Open (user's move before 10am PT)** |
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
 |---|---|---|---|---|
-| Amon-Ra St. Brown | Q | Rib + ankle history. Limited Wed-Fri; Q on final report; "all good, just a little banged up" | 2026-11-07 | `get-matchup 9`; [Lions injury report 11/6](https://detroitlions.com/news/lions-at-dolphins-injury-report-nov-6-branch-stbrown-reed) |
-| George Pickens | Q | Hamstring. Limited Wed-Fri; Q on final report; HC "hopeful" | 2026-11-07 | `get-matchup 9`; [NBC Sports 11/6](https://www.nbcsports.com/fantasy/football/player-news/2026-11-06/george-pickens-hamstring-questionable-in-week-9) |
+| Amon-Ra St. Brown | Active (Q cleared 11/8) | Rib + ankle history. Limited Wed-Fri; Q on final report; "all good, just a little banged up" | 2026-11-07 | `get-matchup 9`; [Lions injury report 11/6](https://detroitlions.com/news/lions-at-dolphins-injury-report-nov-6-branch-stbrown-reed) |
+| George Pickens | NA (inactive) | Hamstring; inactive Wk9 | 2026-11-08 | `get-matchup 9` |
 | David Montgomery | O (IR slot) | Groin; moved to IR by user 11/04 | 2026-11-04 | `get-matchup 9` |
 | Lamar Jackson (Dusty) | O → IR | Thumb surgery, out 4+ games | 2026-11-03 | [NBC News](https://www.nbcnews.com/sports/nfl/ravens-qb-lamar-jackson-ruled-out-thumb-injury-rcna606848) |
 | Harold Fannin Jr. (claim target) | No tag | 86% snaps, 12 targets in Wk8 | 2026-11-03 | `get-free-agents TE`; Sleeper |
