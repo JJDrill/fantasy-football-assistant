@@ -200,6 +200,19 @@ Dusty is unchanged (Cousins at QB, Coleman at FLEX, Skattebo now **D** on their 
 | Add Kamara, drop Kendre Miller | **Done** (11/7): Kamara on BN, Miller gone; starters unchanged (verified `get-matchup 9`) |
 | Sunday inactives (~11:30am ET) for St. Brown and Pickens | **Carried over → Sun 11/8** |
 
+## Pre-game check #6 (2026-11-08, Sun morning)
+
+`get-matchup 9`: both still **Q** on Yahoo. That's expected: Yahoo keeps the Q tag until the inactive list posts (~11:30am ET for 1pm games). CIN-ATL is already underway (Brown 4.5, Pitts 1.3 on BN).
+
+- **St. Brown: expected to play.** Pelissero says he's "good to go," and Rapoport says he's expected to play. Not official until inactives. [SI](https://www.si.com/betting/amon-ra-st-brown-injury-update-betting-impact-for-lions-vs-dolphins-in-nfl-week-9-2026), [Yahoo](https://sports.yahoo.com/articles/detroit-lions-amon-ra-st-042316022.html)
+- **Pickens: truly undecided.** No morning report yet. Coach "hopeful," limited all week, a game-time call. [SI](https://www.si.com/betting/george-pickens-injury-update-betting-impact-for-cowboys-vs-colts-in-nfl-week-9-2026)
+
+**Lineup: unchanged for now.** At ~11:30am ET: if Pickens (or St. Brown) is inactive, **Burden to WR, Corum to FLEX**. If both are out: Burden + Concepcion at WR, Corum at FLEX.
+
+| Item | Status |
+|---|---|
+| Sunday inactives (~11:30am ET) | **Carried over → 11:30am ET today** |
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
