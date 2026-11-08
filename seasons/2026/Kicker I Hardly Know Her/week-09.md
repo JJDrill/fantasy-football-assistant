@@ -245,16 +245,32 @@ Fresh `get-free-agents` (RB, TE; WR from earlier this morning) against ECR 11/08
 
 | Item | Status |
 |---|---|
-| Pickens to IR | **Open (user's move; may not be allowed for NA)** |
+| Pickens to IR | **Done** (verified 8:58am PT; tag now O; IR 2 of 2) |
 | Sunday add | **Dropped**: no free agent beats our bench |
 | Wk10 WR depth (Burden bye + Pickens) | **Carried over → Wk10 check #1 (Tue 11/10)** |
+
+## Pre-game check #9 (2026-11-08, Sun 9:00am PT): Kamara or Corum at FLEX
+
+`get-matchup 9`: Pickens on IR (tag **O**), IR 2 of 2, bench 5 of 6 (one open spot). `get-yahoo-suggestions`: sit/start tab names Kamara and Corum; add/drop suggests Malik Washington for Pitts.
+
+**FLEX: start Kamara over Corum (1 change).** ECR 11/08: Corum RB26 (FLEX59), Kamara RB29 (FLEX65). That's a coin flip (3 RB spots), so usage decides:
+- **Kamara:** the Saints cut Kendre Miller (the team's carries leader) on Sat, Etienne is on IR, Donaldson is out. Only Kamara and Estime are left, so Kamara becomes the lead back. CBS (Richard) calls him a low-end RB2 with a large workload. Estime may vulture goal-line work. Yahoo shows no injury tag (a Nov 4 back Q has cleared). [CBS](https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-week-9-dave-richards-tough-startsit-calls-clear-up-your-toughest-flex-decisions/), [FantasyPros Primer](https://www.fantasypros.com/2026/11/the-primer-week-9-edition-2026-fantasy-football/2/)
+- **Corum:** a 32%-snap backup to Kyren Williams (11 carries, 73 yds, TD in Wk8). Touchdown-dependent with a capped role. [SI](https://www.si.com/nfl/rams/onsi/rams-winners-losers-chargers-blake-corum)
+- Many of the ECR rankings predate Saturday's release, so the 3-spot gap probably understates Kamara. Yahoo agrees.
+
+**Free agents:** nothing new. The best available player is still Omar Cooper Jr. (FLEX68), below everyone on our bench. Keep the open bench spot for the Wk10 waiver run.
+**Yahoo add/drop: Malik Washington for Pitts: pass.** Washington is FLEX75 (below Tucker), and Pitts is our only backup TE (his game is already underway, 2.4 pts).
+
+| Item | Status |
+|---|---|
+| Kamara to FLEX, Corum to BN | **Open (user's move before 10am PT)** |
 
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
 |---|---|---|---|---|
 | Amon-Ra St. Brown | Active (Q cleared 11/8) | Rib + ankle history. Limited Wed-Fri; Q on final report; "all good, just a little banged up" | 2026-11-07 | `get-matchup 9`; [Lions injury report 11/6](https://detroitlions.com/news/lions-at-dolphins-injury-report-nov-6-branch-stbrown-reed) |
-| George Pickens | NA (inactive) | Hamstring; inactive Wk9 | 2026-11-08 | `get-matchup 9` |
+| George Pickens | O (IR slot) | Hamstring; inactive Wk9; moved to IR 11/8. Tag may reset to Q for Wk10 (Error #845 risk) | 2026-11-08 | `get-matchup 9` |
 | David Montgomery | O (IR slot) | Groin; moved to IR by user 11/04 | 2026-11-04 | `get-matchup 9` |
 | Lamar Jackson (Dusty) | O → IR | Thumb surgery, out 4+ games | 2026-11-03 | [NBC News](https://www.nbcnews.com/sports/nfl/ravens-qb-lamar-jackson-ruled-out-thumb-injury-rcna606848) |
 | Harold Fannin Jr. (claim target) | No tag | 86% snaps, 12 targets in Wk8 | 2026-11-03 | `get-free-agents TE`; Sleeper |
