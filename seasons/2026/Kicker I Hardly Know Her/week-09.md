@@ -229,7 +229,7 @@ Dusty is unchanged (Cousins at QB, Coleman at FLEX, Skattebo now **D** on their 
 | Item | Status |
 |---|---|
 | Sunday inactives | **Done**: Pickens out, St. Brown in |
-| Burden to WR, Corum to FLEX | **Open (user's move before 10am PT)** |
+| Burden to WR, Corum to FLEX | **Done** (8:48am PT, verified `get-matchup 9`): Pickens on BN, no inactive starters |
 
 ## Injury/Availability Report (cached)
 
