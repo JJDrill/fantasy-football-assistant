@@ -275,3 +275,27 @@ Fresh `get-free-agents` (RB, TE; WR from earlier this morning) against ECR 11/08
 | Lamar Jackson (Dusty) | O → IR | Thumb surgery, out 4+ games | 2026-11-03 | [NBC News](https://www.nbcnews.com/sports/nfl/ravens-qb-lamar-jackson-ruled-out-thumb-injury-rcna606848) |
 | Harold Fannin Jr. (claim target) | No tag | 86% snaps, 12 targets in Wk8 | 2026-11-03 | `get-free-agents TE`; Sleeper |
 | Kendre Miller | NA (released) | Saints released him 11/7 | 2026-11-07 | `get-alerts 9 2`; [PFT](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-release-rb-kendre-miller) |
+
+## Live snapshot (2026-11-08, Sun 11:15pm PT; MNF still to play)
+
+Not the post-game review: no logs updated. Rerun `post-game-check 9` after BUF at MIN (Mon 11/9, 5:15pm PT).
+
+**Score: 92.90 vs. Dusty 110.14 (down 17.24).** Left to play: **Allen (ours) vs. Jefferson (theirs)**, same game.
+We need **Allen − Jefferson ≥ 17.25** (17.24 exactly is a tie). Season half-PPR averages (Sleeper): Allen 27.5 (18.3-40.8, 7 games), Jefferson 12.1 (4.2-27.2, 6 games).
+Expected gap ~15.4, so it's **about 40%**, a little worse than a coin flip.
+
+**Provisional decision notes (finalize after MNF):**
+| Call | Pts | Alternative | Early read |
+|---|---|---|---|
+| Kamara over Corum at FLEX (coin flip, usage tiebreak) | 6.4 | Corum 11.8 | Right call, bad luck (−5.4) |
+| Likely over Pitts at TE | 13.8 | Pitts 3.8 | Right call, paid off (+10.0) |
+| Burden to WR after Pickens inactive | 17.2 | Concepcion 16.8 | Right call, paid off |
+| Gordon RB2 (RB17) over Corum (RB25) | 6.9 | Corum 11.8 | Right call, bad luck (−4.9), outside the window |
+| Concepcion benched (FLEX67 vs. Kamara 65) | 16.8 on BN | — | Coin flip, went against us (−10.4 vs. Kamara) |
+| Dropped Mahomes ↔ Coleman trade (#26) | — | Coleman 16.8 at Dusty FLEX | Worth ~15.5 swing in hindsight; a reasonable call at the time (Yahoo Evaluate +0.94 vs. +65.98). Grade after MNF |
+
+Hindsight-best lineup (Corum at RB2, Concepcion at FLEX) = +15.3, which still wouldn't cover the 17.24 on its own. Knowable gap so far: ~0.
+Dusty's own miss: Jacobs (0.5) started over Michael Wilson (9.0) on their bench.
+
+**Challenge (most incompletions):** Stafford (4th Qtr Maria) and Maye (Smokin Base Brian) tied at **17**, Caleb Williams 15, Prescott 13. Allen needs **18** to win outright (17 ties).
+His season high is 13 (avg ~10), so it's a long shot. `challenges.md` lists no tiebreak for Wk9: ask the commissioner if it stays 17-17.
