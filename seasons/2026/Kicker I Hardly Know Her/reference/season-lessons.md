@@ -481,6 +481,8 @@ no matchup grades, process vs. outcome, judge on points scored, read the trade m
    *Caveat (2026-10-24, once the grader split it out):* the 10 close RB-vs-WR pairs don't back this yet. The favored RB won 1 of 5
    and the favored WR 2 of 5, so close calls look like coin flips either way. The lean rests on the overall split; treat it as the
    weakest suggestion here until close pairs build up.
+   *Wk9 update (2026-11-10):* close pairs now run against it (RB-favored 4 of 12, WR-favored 6 of 11). User chose **watch**; decide at the Wk10
+   post-game. Meanwhile it no longer screens anyone out of a FLEX coin flip: every player inside ~10 FLEX spots gets compared (`lineup-advice`).
 
 *Superseded 2026-10-11: "usage → Vegas → health → matchup grade" for every position. That made usage
 primary at RB/WR, which the backtest didn't support.*

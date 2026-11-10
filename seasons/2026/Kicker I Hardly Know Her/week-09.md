@@ -350,9 +350,9 @@ Dusty's Josh Jacobs scored 0.5 and they won anyway; that's how the week went.
    (2 FLEX spots behind Kamara, 79-93% snaps, the best usage of the three) was screened out by suggestion 7's RB lean. Cost 10.4 (4.4 ex-TD). n=1.
    Proposed wording (`lineup-advice`, FLEX step): *"In a FLEX coin flip, list every bench player inside ~10 FLEX spots of the starter, any position, and
    break the tie across all of them."* Scope: all seasons (a checklist step, not a ranking rule). **Recommendation: change now** (no cost; it's
-   completeness, not a call on who wins).
+   completeness, not a call on who wins). **Applied 2026-11-10** (user approved): added to `lineup-advice` step 1, Flex.
 2. **Suggestion 7 (lean RB in a close FLEX call): the evidence has turned against it.** Close RB-favored pairs 4 of 12 (33%), WR-favored 6 of 11 (55%),
-   Wks 1-9. **Recommendation: watch one more week**, then decide at the scheduled Wk10 check (currently leaning toward dropping it). Scope: this season.
+   Wks 1-9. **Recommendation: watch one more week**, then decide at the scheduled Wk10 check (currently leaning toward dropping it). Scope: this season. **User: watch** (2026-11-10); decide in the Wk10 post-game.
 3. **Usage vs. ECR on close calls:** ex-TD, usage now 9-5 and ECR 9-7 (16 calls), all inside coin-flip windows where usage is already the tiebreak.
    **No change** (it supports the current order: ECR first, usage breaks ties).
 4. **Medium health tier:** 4 Medium starters, 3 below average, St. Brown Limited by snaps both weeks, plus Pickens inactive. **Watch**; too few to move

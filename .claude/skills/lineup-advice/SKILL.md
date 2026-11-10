@@ -117,6 +117,11 @@ Gives start/sit recommendations for the user's team for a given week.
         so start the player with the **later kickoff**. Yahoo lets you swap a player until his
         own kickoff, so that keeps the swap option open longest, e.g. if the other guy is ruled
         out late. Don't spend research time on close flex calls.
+        **In a FLEX coin flip, list every bench player inside ~10 FLEX spots of the starter, any
+        position, and break the tie across all of them** (added 2026-11-10). Don't narrow to the
+        top two or to one position first. Wk9: check #9 weighed Kamara vs. Corum only, and
+        Concepcion (2 spots behind Kamara, the most snaps of the three) was never compared; he
+        scored 16.8 on the bench vs. Kamara's 6.4.
       - **Recently-returned players:** the bump stays a tiebreaker. Don't bench a returning
         player across a big ECR gap. Maria benched Puka (WR7) in his Wk4 return for WR22/WR27,
         and he scored 23.2 on the bench.
