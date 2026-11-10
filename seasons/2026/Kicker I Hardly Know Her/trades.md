@@ -749,3 +749,43 @@ the received player's bye week) before calling a trade "fair."** Mahomes: hold. 
 15.64 for Dusty). Had it gone through, Coleman for Gordon (6.9) is +9.9 for us; Dusty loses about 6.4 at FLEX (next best: Juwan Johnson 10.4) and gains
 0.84 at QB. That's a ~15.5-point swing on a 10.68 loss, so **we'd have won by ~4.8**. Still the right call on what we knew (Yahoo +0.94 us vs. +65.98
 Dusty, a direct rival, and Dusty might not have accepted). Grade: **right call, bad luck.** Dusty is now 5-4 at 53% playoff odds.
+
+## Wk10 first check (2026-11-10, `scout-league 10` → `trade-finder` → `trade-analyzer`)
+
+**Context.** We're 3-6 (111.6/game, 4th; **8.4% playoff odds**). Trades used: 2 of 15. **Deadline Nov 21** (safe date): 11 days. 3 veto votes cancel a trade.
+Our need: **WR depth** while Pickens' hamstring lingers (Burden is back Wk11). Our spares: Kamara (RB22, lost early downs), Corum (RB16, Wk11 bye), Mahomes (QB8),
+Pitts (TE13), plus Judkins if the Wed claim lands.
+
+**Bench surplus, league-wide (QB/TE top 12, RB top 24, WR top 30 on a bench):** QB: Daniels (Russini), Love (Gospel), Stroud (Maria): a glut, so Mahomes has no
+market. RB: Charbonnet (Rayrays), Marks (Maria), Skattebo (Dusty), Allen (Russini). WR: **G. Wilson (Brigid, WR17)**, Rice (Knights, WR18), Moore/Diggs (Dusty),
+Metcalf (Russini), Tate (Queen). **RB buyers:** Brigid (Singletary RB40 starts), Queen (Hampton RB34), Gospel (White RB25, Stevenson D).
+
+### 27. Blake Corum ↔ Garrett Wilson (vs. Man Coverage Brigid) — analyzed 2026-11-10, not worth sending
+
+**Give:** Corum (RB16, FLEX34; 10.0 avg; LAR bye Wk11). **Receive:** Garrett Wilson (WR17, FLEX35; 11.5 avg; **concussion protocol**, missed Wk9, TBD Wk10; NYJ bye Wk13).
+**Verdict: favors Brigid.** Corum and Wilson are level for us (FLEX34 vs. 35), so our lineup barely changes. For Brigid, Corum replaces Singletary (RB40, 6.9 avg)
+at RB2, about +3 a week, and Wilson is a bench player for her. Yahoo Evaluate would likely show her well ahead. Not worth it.
+
+### 27b. Alvin Kamara ↔ Garrett Wilson (vs. Man Coverage Brigid) — analyzed 2026-11-10, TOP PICK (low priority), not sent
+
+**Status:** analyzed, not sent (the user decides).
+**Give:** Kamara (RB22, FLEX51; 8.7 avg; 6 carries in Wk9 after Estimé took early downs; no bye left). **Receive:** Wilson (as above).
+**Verdict: fair, slight lean to us.**
+- **Us:** a FLEX51 bench RB becomes a FLEX35 WR. Wilson starts when Pickens or Burden is out, and in Wk11 (Corum and Concepcion on bye) he'd be our FLEX
+  over Kamara: about **+2 to +3 in those weeks**, ~0 otherwise. Bye check: NYJ Wk13 (Pickens DAL Wk14, so no overlap).
+- **Brigid:** Kamara (RB22) over Singletary (RB40) is about **+2 a week** at RB2, and she gives up a bench WR who's concussed. She still has Smith-Njigba, Olave
+  and Coker at WR.
+- **Yahoo Evaluate:** likely small for both sides (Kamara ~ +2 for her, Wilson ~ +1 for us). If it shows either side 20+ ahead, rethink.
+- **Risks:** Wilson's concussion (if he doesn't clear, we've swapped a playing RB for an injured WR). Brigid is set-and-forget (2 roster moves all season), so
+  she may not answer. Brigid is 3rd (70%), not one of the teams we're chasing for 4th (Dusty 53%, Queen 42%), so helping her a little costs us little.
+  She's our Wk11 opponent, and Kamara would start against us that week.
+- **Pitch:** "Singletary is your RB2. Kamara's a starting back with no bye left; Wilson's in the concussion protocol and on your bench."
+- **Before sending:** check Yahoo's Evaluate screen, and Wilson's Wed practice status (if he's cleared, his price goes up and she's less likely to sell).
+
+### Re-checks of open entries (2026-11-10)
+
+- **#24/#25 Cook (Gospel):** dropped 10/27; don't re-pitch. Cook is RB5 and Gospel just dropped Judkins.
+- **#19 Warren (Knights), #11 Tuten (Dusty):** dead.
+- **#21/#22 (Brian):** watch only; Brian is inactive.
+- **#26 Mahomes ↔ Coleman (Dusty):** dropped 11/3; Dusty is now 5-4 and a direct rival (53%). Don't revive.
+- **Mahomes:** hold. Three teams have a spare QB, so there's no market.

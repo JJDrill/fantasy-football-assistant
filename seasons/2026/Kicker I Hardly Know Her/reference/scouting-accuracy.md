@@ -98,3 +98,9 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 9 | Dusty Bottoms | injury | Tuten (Q) plays | Played: 36% snaps, 12 carries, 8.9 | hit |
 | 9 | THE Lil Unk Rayrays | lineup | Rayrays starts Bryce Young over Caleb Williams again | Started Caleb (16.76) | miss |
 | 9 | THE Lil Unk Rayrays | score | Rayrays scores under 105 | 116.76 | miss |
+| 10 | THE Lil Unk Rayrays | score | Rayrays scores 87-117 (forecast 102.3) | | |
+| 10 | THE Lil Unk Rayrays | weakness | Lock (QB17, oblique) scores under 15 | | |
+| 10 | THE Lil Unk Rayrays | strength | Bijan + Javonte combine for 30+ | | |
+| 10 | THE Lil Unk Rayrays | weakness | Rayrays' TE scores under 8 | | |
+| 10 | Man Coverage Brigid | manager | Brigid starts a bye-week K or DEF | | |
+| 10 | Man Coverage Brigid | score | Brigid scores 81-111 (forecast 95.7) | | |
