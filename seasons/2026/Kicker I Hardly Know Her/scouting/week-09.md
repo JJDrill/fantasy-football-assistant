@@ -53,6 +53,12 @@ don't fix QB, we're clear favorites. Trade #26 would help both of us about equal
 
 **Post-game grading:** (a) Dusty starts a healthy QB (anyone but Lamar); (b) Dusty scores 110+; (c) Bowers outscores Likely; (d) Tuten plays.
 
+### How it played out (2026-11-10)
+
+**4 of 4 hits.** (a) They added Cousins on 11/4 (15.64). (b) 117.44, inside our ~125 forecast's 15-point band. (c) Bowers 18.8 vs. Likely 13.8. (d) Tuten played
+(36% snaps, 12 carries, 8.9). Good reads, not luck: the QB fix was predictable from their #11 history. **What we didn't see:** Jacobs (Q) played 15% of snaps
+for 0.5, and Coleman (16.8) and Lamb (28.5) carried them. We scored 106.76 against our ~120 forecast (Allen's 13.86, a season low, was most of the miss).
+
 ## Other-team analysis: THE Lil Unk Rayrays (our Wk10 opponent; 2026-11-03, Tue)
 
 **Season:** 3-5, 96.9 avg (8th), 3 weeks above the median, close games 0-1. Playoff odds 3.1%. **Luck read:** their record matches their scoring.
@@ -67,6 +73,12 @@ Charbonnet (W/R/T, FLEX73); Myers (K7); Seahawks DEF (DST2). Bench: Douglas, Egb
 **Why it matters to us:** our Wk10 opponent, and the weakest scoring team we face soon. Burden is on bye that week, so our FLEX gets thinner. No trade overlap.
 
 **Post-game grading (Wk9):** (a) Rayrays starts Bryce Young over Caleb Williams again; (b) Rayrays scores under 105.
+
+### How it played out (2026-11-10)
+
+**0 of 2.** (a) **Bad read:** they went back to Caleb (16.76, 15 incompletions, 3rd in the challenge). Two straight weeks of a habit isn't a rule; the
+12-spot QB gap made a switch likely. (b) 116.76 vs. "under 105": mostly a consequence of (a) plus a 116 day against Maria. Their 99.1 average still
+makes them the weakest scorer we face soon, but don't count on the Young habit for Wk10.
 
 ## Sources
 

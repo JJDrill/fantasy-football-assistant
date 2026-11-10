@@ -11,13 +11,15 @@ available = the top scorer at that position who was a free agent when we added, 
 
 | Wk | Added | Pos | ECR | Started? | Pts | Excl. TDs | Dropped (pts) | Best available (pts) | Grade | Since | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 7 | Kyle Pitts Sr. (claim) | TE | TE12 | No (bench; Wk8 bye cover) | 10.7 | 4.7 | Kamara (9.7, on the wire) | — | Right call, paid off (cover for Likely's Wk8 bye) | Wk7: 0 starts; Wk8: 1 start, 1.6 (Likely bye cover) | Won the 10/21 claim at priority 8 |
+| 7 | Kyle Pitts Sr. (claim) | TE | TE12 | No (bench; Wk8 bye cover) | 10.7 | 4.7 | Kamara (9.7, on the wire) | — | Right call, paid off (cover for Likely's Wk8 bye) | Wk7: 0 starts; Wk8: 1 start, 1.6 (Likely bye cover); Wk9: bench, 3.8 | Won the 10/21 claim at priority 8 |
 | 7 | Ryan Fitzgerald | K | K6-7 | Yes | 1 | 1 | Pineiro (1) | McPherson was gone (Queen); Santos/Gay not checked | Right call, bad luck (kickers ~random) | Wk7: 1 start, 1.0; dropped Wk8 for Shrader (scored 9 in Wk8) | Also covers Pineiro's Wk8 bye |
 | 7 | Aaron Rodgers | QB | QB12 | Yes | 13.08 | 13.08 | None (Montgomery → IR) | Shough QB13 (not checked) | Right call, paid off (+6.08 vs. Mahomes) | Wk7: 1 start, 13.08; dropped 10/27 | Drop when Allen returns Wk8 |
-| 8 | Jaguars (claim, 1st) | DEF | DST1 (vs. IND) | Yes | 20 | 14 (one DEF TD) | Vikings (~7, Sleeper scoring; at DET) | Rams DST2 (11, our fallback; started by Gospel in Wk8) | Right call, paid off (+13) | Wk8: 1 start, 20 | Claims processed 10/28 1:06 am; priority 8 → 10 |
-| 8 | Spencer Shrader (claim, 2nd) | K | K2 Tue / K5 Wed | Yes | 1 | 1 | Fitzgerald (9) | — (not checked; kickers ~random) | Right call, bad luck (−8). Kicked against our own DEF: noted, not acted on | Wk8: 1 start, 1.0 | See the proposed K tiebreak in `week-08.md` Lessons |
+| 8 | Jaguars (claim, 1st) | DEF | DST1 (vs. IND) | Yes | 20 | 14 (one DEF TD) | Vikings (~7, Sleeper scoring; at DET) | Rams DST2 (11, our fallback; started by Gospel in Wk8) | Right call, paid off (+13) | Wk8: 1 start, 20; Wk9: 1 start, 11 (DEF avg 7.9). 2 starts, 15.5 per start | Claims processed 10/28 1:06 am; priority 8 → 10 |
+| 8 | Spencer Shrader (claim, 2nd) | K | K2 Tue / K5 Wed | Yes | 1 | 1 | Fitzgerald (9) | — (not checked; kickers ~random) | Right call, bad luck (−8). Kicked against our own DEF: noted, not acted on | Wk8: 1 start, 1.0; Wk9: 1 start, 16 (K avg 12.6). 2 starts, 8.5 per start | See the proposed K tiebreak in `week-08.md` Lessons |
+| 9 | KC Concepcion Jr. | WR | WR30 | No (bench; FLEX66-67 at lock, behind Kamara) | 16.8 | 10.8 | None (open spot after Montgomery → IR) | — (Waddle, the best WR, was claimed by Rayrays the night before) | Right call, paid off (free depth for two Q WRs and Burden's Wk10 bye; best bench scorer) | Wk9: 0 starts | Added 11/4 3:40pm, free agent. His 16.8 sat on our bench in a 10.7-pt loss (see `week-09.md` review) |
+| 9 | Alvin Kamara | RB | RB31 (FLEX65 Sun) | Yes (FLEX) | 6.4 | 6.4 | Kendre Miller (released by NO; 0) | — (best FA Sun: Omar Cooper Jr. FLEX68) | Right call, bad luck: a free upgrade over a cut player; 49% snaps but only 6 carries, so the lead-back role didn't show up | Wk9: 1 start, 6.4 | Added 11/7 2:14pm, free agent. Lost the Fannin claim (11/4) at priority 10 |
 
 ## What it says so far
 
-**Adds logged so far: 5** (Wks 7-8; the season cap is 60, and earlier adds weren't counted). Nothing to read yet. Look for patterns by position once there are 8+ rows: do DEF streams beat holding one defense, do RB adds ever become
+**Adds logged so far: 7** (Wks 7-9; the season cap is 60, and earlier adds weren't counted). Nothing to read yet (Wk9: two free-agent adds, no claims won). Look for patterns by position once there are 8+ rows: do DEF streams beat holding one defense, do RB adds ever become
 starters, and does the dropped player come back to hurt us?

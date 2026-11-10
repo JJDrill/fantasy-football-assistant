@@ -23,19 +23,21 @@ Week 7 is partial: reports were written after TNF, so no prediction is logged wh
 
 | Type | Hits | Misses | Pushes | Rate |
 |---|---|---|---|---|
-| lineup | 5 | 1 | 1 | 83% |
-| score | 3 | 1 | 0 | 75% |
+| lineup | 5 | 2 | 1 | 71% |
+| score | 4 | 2 | 0 | 67% |
 | luck | 2 | 1 | 0 | 67% |
-| injury | 3 | 3 | 0 | 50% |
+| injury | 4 | 3 | 0 | 57% |
 | weakness | 5 | 6 | 1 | 45% |
 | winner | 3 | 4 | 0 | 43% |
-| manager | 1 | 2 | 0 | 33% |
-| strength | 1 | 2 | 0 | 33% |
+| manager | 2 | 2 | 0 | 50% |
+| strength | 2 | 2 | 0 | 50% |
 | trend | 1 | 2 | 0 | 33% |
-| **All (through Wk8)** | **24** | **22** | **2** | **52%** |
+| **All (through Wk9)** | **28** | **24** | **2** | **54%** |
 
 Wk8 alone: 5 hits, 3 misses, 1 push (63%). Biggest miss: "Chase under 15" (25.6). His low average was a slow start, not a trend: don't
 score a WR3 as a weakness off a season average.
+Wk9 alone: 4 hits, 2 misses (67%). Every Dusty read hit; both Rayrays reads missed. Biggest miss: "Rayrays starts Young over Caleb again": they
+switched back to Caleb, and with him scored 116.76. A manager habit can break in one week; weight a lineup-habit read less when the gap is that wide (QB8 vs. QB20).
 Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is far too small to trust any type yet.
 
 ## Predictions
@@ -90,9 +92,9 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 8 | Dusty Bottoms | injury | Lamar starts and plays | Started, ruled out: 0 | miss |
 | 8 | True & Living 12th Gospel | lineup | Cook starts in Wk8 (for whoever owns him) | Started for Gospel, 17.1 | hit |
 | 8 | True & Living 12th Gospel | luck | Gospel scores above the league median | 131.58 vs. median 103.40 | hit |
-| 9 | Dusty Bottoms | manager | Dusty starts a healthy QB (anyone but Lamar) | | |
-| 9 | Dusty Bottoms | score | Dusty scores 110+ | | |
-| 9 | Dusty Bottoms | strength | Bowers outscores Likely | | |
-| 9 | Dusty Bottoms | injury | Tuten (Q) plays | | |
-| 9 | THE Lil Unk Rayrays | lineup | Rayrays starts Bryce Young over Caleb Williams again | | |
-| 9 | THE Lil Unk Rayrays | score | Rayrays scores under 105 | | |
+| 9 | Dusty Bottoms | manager | Dusty starts a healthy QB (anyone but Lamar) | Cousins (added 11/4 as a free agent), 15.64 | hit |
+| 9 | Dusty Bottoms | score | Dusty scores 110+ | 117.44 | hit |
+| 9 | Dusty Bottoms | strength | Bowers outscores Likely | Bowers 18.8, Likely 13.8 | hit |
+| 9 | Dusty Bottoms | injury | Tuten (Q) plays | Played: 36% snaps, 12 carries, 8.9 | hit |
+| 9 | THE Lil Unk Rayrays | lineup | Rayrays starts Bryce Young over Caleb Williams again | Started Caleb (16.76) | miss |
+| 9 | THE Lil Unk Rayrays | score | Rayrays scores under 105 | 116.76 | miss |

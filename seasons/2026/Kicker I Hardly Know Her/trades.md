@@ -744,3 +744,8 @@ wants to keep Coleman.
 Yahoo's Dusty number compares Mahomes with an empty QB slot (Lamar, O). Against a waiver QB (~15) it's more like +3 to +5 a week. That's still far more
 than our gain, it goes to a direct playoff rival (including in our Wk9 game), and it costs our Allen insurance. **Lesson: check the Evaluate screen (and
 the received player's bye week) before calling a trade "fair."** Mahomes: hold. Only a deal clearly in our favor is worth sending to Dusty.
+
+**How it played out (2026-11-10, Wk9; not executed):** Coleman scored **16.8** at Dusty's FLEX against us; Mahomes scored 16.48 on our bench (Cousins
+15.64 for Dusty). Had it gone through, Coleman for Gordon (6.9) is +9.9 for us; Dusty loses about 6.4 at FLEX (next best: Juwan Johnson 10.4) and gains
+0.84 at QB. That's a ~15.5-point swing on a 10.68 loss, so **we'd have won by ~4.8**. Still the right call on what we knew (Yahoo +0.94 us vs. +65.98
+Dusty, a direct rival, and Dusty might not have accepted). Grade: **right call, bad luck.** Dusty is now 5-4 at 53% playoff odds.

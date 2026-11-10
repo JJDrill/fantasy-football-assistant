@@ -299,3 +299,102 @@ Dusty's own miss: Jacobs (0.5) started over Michael Wilson (9.0) on their bench.
 
 **Challenge (most incompletions):** Stafford (4th Qtr Maria) and Maye (Smokin Base Brian) tied at **17**, Caleb Williams 15, Prescott 13. Allen needs **18** to win outright (17 ties).
 His season high is 13 (avg ~10), so it's a long shot. `challenges.md` lists no tiebreak for Wk9: ask the commissioner if it stays 17-17.
+
+## Post-game review (2026-11-10, `post-game-check`)
+
+Scripts (one at a time): `get-matchup 9`, `get-scoreboard 9`, `run-challenge 9`, `get-alerts 10 7`, `grade-league-decisions 9` + `--summary`,
+`scout-league 9`, `playoff-odds 9`; Sleeper Wk6-9 stats. All worked. Yahoo left `inc` blank for 4 QBs (Lawrence, Purdy, Caleb, Maye); Sleeper filled them.
+
+### Result: L 106.76-117.44 (now 3-6)
+
+Allen needed to beat Jefferson by 17.25 on Monday night and beat him by 6.56: Allen had his season low (13.86: 21 of 31, 234 yds, 1 TD, 1 INT) while
+Jefferson caught 3 of 11 targets for 7.3. Lamb (28.5), Bowers (18.8) and Coleman (16.8) carried Dusty; Burden (17.2) and Shrader (16) led us.
+
+**Recap:** Dusty Bottoms showed up with Kirk Cousins as a waiver-wire rental and still won. CeeDee Lamb dropped 28.5, Jonah Coleman (yes, the guy we
+almost traded for) put up 16.8 from the FLEX, and Bowers did Bowers things. Our side had Burden (17.2) and a 16-point Spencer Shrader game, but Josh
+Allen picked Monday night for his season low and Kamara's "lead back" promotion came with six carries. Meanwhile KC Concepcion put up 16.8 on our bench.
+Dusty's Josh Jacobs scored 0.5 and they won anyway; that's how the week went.
+
+### Decision scorecard
+
+| Decision | What we knew then | Cell | Pts vs. alternative | Controllable? |
+|---|---|---|---|---|
+| Likely over Pitts at TE (check #1) | TE6 vs. TE13, outside the ~5 window; targets agreed | Right call, paid off | +10.0 | Controllable |
+| Fannin claim, drop Pitts (#1) | TE7, 86% snaps, 9-12 tgt; priority 10 | Right call, no result (Maria won the claim) | — | — |
+| Drop trade #26 Mahomes ↔ Coleman (#1) | Yahoo Evaluate +0.94 us vs. +65.98 Dusty; direct rival; Coleman bye Wk10 | Right call, bad luck | ~15.5 swing; would have won by ~4.8 | Chance (and Dusty might have said no) |
+| Add Concepcion to the open spot (#3) | WR30, free, no drop; depth for two Q WRs + Wk10 bye | Right call, paid off (16.8, best bench score) | — (didn't start) | Controllable |
+| Keep Shrader, pass on Fairbairn K2 (#4) | Kickers interchangeable (suggestion 6) | Right call, paid off | Shrader 16 (K avg 12.6) | Chance |
+| Add Kamara, drop Kendre Miller (#5) | Miller released; Kamara FA, RB31 | Right call (free upgrade) | Miller 0 | Controllable |
+| Gordon at RB2 over Corum | RB17 vs. RB26 at lock, outside the RB window; 82% snaps | Right call, bad luck | −4.9 (ex-TD Gordon +1.1) | Chance (Corum's TD) |
+| Pickens out → Burden to WR, Corum to FLEX (#7) | Pickens inactive; planned fallback | Right call, paid off | Burden 17.2 | Controllable |
+| Pickens to IR (#8) | Opens a bench spot for Wk10 waivers | Right call | 0 | — |
+| No Sunday add (#8) | Best FA Omar Cooper FLEX68, below our bench | Right call | — | — |
+| Kamara over Corum at FLEX (#9) | RB29 vs. RB26: coin flip; role change (Miller cut, Etienne IR) as tiebreak | Right call, bad luck | −5.4 (ex-TD Kamara +0.6) | Chance (Corum's TD; Kamara got 6 carries) |
+| Concepcion left on BN at FLEX (#9) | FLEX67 vs. Kamara 65 (inside the window); suggestion 7 leans RB; not compared directly | Right call under current rules, bad luck | −10.4 (−4.4 ex-TD) | Chance by the rules, but see Lessons |
+| Allen over Mahomes at QB | QB2 vs. QB8 Sun (QB5 in final Sunday ECR) | Right call, bad luck | −2.6 | Chance |
+
+**No "Wrong call" cells.**
+
+### Controllable vs. chance
+
+- **Hindsight-best lineup: +17.9** (Concepcion for Kamara +10.4, Corum for Gordon +4.9, Mahomes for Allen +2.6), a ~7-point win.
+- **Smallest flip:** two swaps. Concepcion alone is 0.28 short; Concepcion + Corum (+15.3) or Concepcion + Mahomes (+13.0) flips it. Every one of those
+  is inside a coin-flip window or TD-driven. **Knowable gap: 0.**
+- **Re-scored (grader):** our only swap vs. ECR was Corum for Kamara (+5.4, a 1-spot coin flip); Dusty had none. Both following ECR: L by 5.3. **Chance.**
+- **Dusty's mistakes:** Jacobs (Q; 15% snaps, 0.5) over Wilson (9.0) and Juwan Johnson (10.4). It didn't decide anything.
+- **Luck in one line:** Allen's season low on the one night we needed his ceiling, and Corum's TD going the wrong way on both RB calls.
+
+### Lessons learned → proposed process updates
+
+1. **FLEX coin flips: compare every player inside the window, not just the top two.** Evidence: Wk9 check #9 weighed Kamara vs. Corum only; Concepcion
+   (2 FLEX spots behind Kamara, 79-93% snaps, the best usage of the three) was screened out by suggestion 7's RB lean. Cost 10.4 (4.4 ex-TD). n=1.
+   Proposed wording (`lineup-advice`, FLEX step): *"In a FLEX coin flip, list every bench player inside ~10 FLEX spots of the starter, any position, and
+   break the tie across all of them."* Scope: all seasons (a checklist step, not a ranking rule). **Recommendation: change now** (no cost; it's
+   completeness, not a call on who wins).
+2. **Suggestion 7 (lean RB in a close FLEX call): the evidence has turned against it.** Close RB-favored pairs 4 of 12 (33%), WR-favored 6 of 11 (55%),
+   Wks 1-9. **Recommendation: watch one more week**, then decide at the scheduled Wk10 check (currently leaning toward dropping it). Scope: this season.
+3. **Usage vs. ECR on close calls:** ex-TD, usage now 9-5 and ECR 9-7 (16 calls), all inside coin-flip windows where usage is already the tiebreak.
+   **No change** (it supports the current order: ECR first, usage breaks ties).
+4. **Medium health tier:** 4 Medium starters, 3 below average, St. Brown Limited by snaps both weeks, plus Pickens inactive. **Watch**; too few to move
+   the ladder.
+5. **Trade #26 and Allen's dud:** right call, bad luck both. **No change.**
+
+### Challenge: If at First You Don't Succeed (most incompletions, starting QB)
+
+| Place | Team | QB | Incompletions | Line | Gap to 1st |
+|---|---|---|---|---|---|
+| T-1 | 4th Qtr Maria | Matthew Stafford | 17 | 26 of 43, 228 yds | — |
+| T-1 | Smokin Base Brian | Drake Maye | 17 | 21 of 38, 299 yds | — |
+| 3 | THE Lil Unk Rayrays | Caleb Williams | 15 | 22 of 37, 279 yds | 2 |
+| T-5 | **J's Pancakes** | **Josh Allen** | **10** | 21 of 31, 234 yds | 7 |
+
+**Tie: no tiebreak is listed for Wk9** in `challenges.md` (only Wk6 has one), so the commissioner has to rule (split it, or use Wk6's higher team score:
+Maria 93.3 vs. Brian 84.56). Pre-stat-correction; Sleeper counts (Yahoo left 4 QBs blank).
+
+**Shareable:**
+```
+🏈 Wk9 If at First You Don't Succeed: most incompletions by a starting QB
+🥇 4th Qtr Maria: Matthew Stafford, 17 inc (26 of 43, 228 yds)
+🥇 Smokin Base Brian: Drake Maye, 17 inc (21 of 38, 299 yds), tied
+🥉 THE Lil Unk Rayrays: Caleb Williams, 15 inc (22 of 37, 279 yds), 2 back
+(Pre-stat-correction; no Wk9 tiebreak in the rules, commish's call)
+```
+
+### Scouting accuracy
+
+Wk9: 4 hits, 2 misses (67%). Dusty 4 of 4 (manager, score, strength, injury); Rayrays 0 of 2 (lineup, score). Biggest miss: "Rayrays starts Young over
+Caleb again." They went back to Caleb and scored 116.76. Season: 28-24 (54%).
+
+### Logs updated
+
+Source accuracy (4 calls), injury-tier tracker (St. Brown; Pickens note), cross-week audit, re-scored games, playoff odds (8.4%), waiver log (Concepcion,
+Kamara; Since columns), trades.md #26 hindsight, scouting accuracy, `scouting/week-09.md` "How it played out", league-decisions (Wks 1-9, manager habits).
+
+### Hand-offs to pre-game
+
+- Kamara got 6 carries on 49% snaps despite Miller's release; recheck NO's backfield before starting him in Wk10.
+- Pickens is on IR with an O tag; if his tag drops to Q, move him to BN before any add (Error #845).
+- Burden shows a Yahoo Q tag (on bye Wk10); check before Wk11.
+- Rayrays went back to Caleb; don't count on the Young habit in Wk10.
+- `run-challenge.js` leaves `inc` blank for some QBs; fix before the Wk12/15 QB challenges (Wk15 uses `lng`).
+- Wk10 post-game checks due: kicker promotion, suggestion 7, RB window to ~8, TE "outside the top 3" proposal.

@@ -37,16 +37,20 @@ Sources:
 | 7 | TE | Likely | Pitts | Likely (targets 13/11 vs. 6/7) | Likely (TE5 vs. TE11; gap 6, just outside the window) | — | — | Likely | 2.2 | 10.7 | ✗ | ✗ | — | — | ✗ | 2.2 | 4.7 | ✗ | ✗ | ✗ |
 | 8 | RB2 | Gordon | Corum | Gordon (83% snaps / 25 carries in Wk7 vs. 44% / 17) | Gordon (RB19 vs. RB23 Wed; RB20 vs. RB27 Sun) | — | — | Gordon (outside the RB window by Sun; usage agreed) | 6.9 | 13.3 | ✗ | ✗ | — | — | ✗ | 6.9 | 7.3 | ✗ | ✗ | ✗ |
 | 8 | Flex | Burden | Corum | — (mixed: Burden 39-61% snaps, 4-8 tgt; Corum 28-44%, 9-17 carries) | Burden (FLEX41 vs. 50 Wed, inside the window; 42 vs. 53 Sun) | — | — | Burden (ECR; suggestion 7's RB lean not applied) | 15.1 | 13.3 | — | ✓ | — | — | ✓ | 9.1 | 7.3 | — | ✓ | ✓ |
+| 9 | RB2 | Gordon | Corum | Gordon (82% snaps, 19 carries Wk8 vs. 31%, 11) | Gordon (RB22 vs. RB25 Tue; RB17 vs. RB26 Sun, outside the window) | — | — | Gordon | 6.9 | 11.8 | ✗ | ✗ | — | — | ✗ | 6.9 | 5.8 | ✓ | ✓ | ✓ |
+| 9 | Flex | Kamara | Corum | Kamara (role change: Miller released Sat, Etienne IR; Corum a 31-44% backup) | Corum (RB26 vs. RB29; FLEX59 vs. 65) | — | — | Kamara (RB coin flip, role-change tiebreak) | 6.4 | 11.8 | ✗ | ✓ | — | — | ✗ | 6.4 | 5.8 | ✓ | ✗ | ✓ |
+| 9 | Flex | Kamara | Concepcion | Concepcion (79-83% snaps, 10/4 tgt Wks 7-8 vs. Kamara 26-56%) | Kamara (FLEX65 vs. 67) | — | — | Kamara (not compared directly; suggestion 7's RB lean) | 6.4 | 16.8 | ✓ | ✗ | — | — | ✗ | 6.4 | 10.8 | ✓ | ✗ | ✗ |
+| 9 | TE | Likely | Pitts | Likely (tgt 11/4 Wks 6-7 vs. Pitts 7/5/5) | Likely (TE6 vs. TE12-13; gap 6-7, outside the window) | — | — | Likely | 13.8 | 3.8 | ✓ | ✓ | — | — | ✓ | 7.8 | 3.8 | ✓ | ✓ | ✓ |
 
 ## Running record
 
 | Source | Correct | Wrong | Hit rate | Ex-TD correct | Ex-TD wrong | Ex-TD hit rate |
 |---|---|---|---|---|---|---|
-| Usage | 4 | 6 | 40% | 5 | 5 | 50% |
-| ECR | 8 | 4 | 67% | 7 | 5 | 58% |
+| Usage | 6 | 8 | 43% | 9 | 5 | 64% |
+| ECR | 10 | 6 | 63% | 9 | 7 | 56% |
 | Props | 0 | 0 | — | 0 | 0 | — |
 | Matchup | 0 | 0 | — | — | — | — |
-| Final call | 7 | 5 | 58% | 8 | 4 | 67% |
+| Final call | 8 | 8 | 50% | 11 | 5 | 69% |
 
 Through Wk6 (6 calls), **with TDs removed, usage and ECR are dead even at 3-3.** The whole difference from the raw record is one
 call: Kamara's receiving TD in Wk6, which flips it from usage to ECR. Too few calls to separate them yet; ECR-first stays the rule.
@@ -58,6 +62,11 @@ Through Wk8 (12 calls): ECR 8-4 (7-5 ex-TD), usage 4-6 (5-5 ex-TD), final call 7
 RB2 Gordon vs. Corum was a **right call, bad luck**: Gordon kept the role (82% snaps, 19 carries) and Corum's TD decided it (6.9 vs. 7.3 ex-TD, a
 coin flip by production). Flex Burden vs. Corum: **right call, paid off** both ways. Usage and ECR still haven't disagreed on a call since Wk6, so the
 record can't separate them yet. No rule change.
+
+Through Wk9 (16 calls): ECR 10-6 (9-7 ex-TD), usage 6-8 (9-5 ex-TD), final call 8-8 (11-5 ex-TD). **Wk9 scored (2026-11-10, `post-game-check`):**
+**Corum's rushing TD decided both Corum calls.** Ex-TD, Gordon (6.9) and Kamara (6.4) both beat Corum (5.8), so both are **right call, bad luck**. Usage and ECR
+disagreed twice: Kamara vs. Corum (a TD flip; usage right ex-TD) and Kamara vs. Concepcion (usage right both ways, by 10.4 / 4.4). **Ex-TD, usage now leads
+ECR for the first time, 9-5 vs. 9-7**, all of it from coin-flip calls where usage is the tiebreak anyway. 16 calls; watch, no rule change.
 
 ## Notes
 
