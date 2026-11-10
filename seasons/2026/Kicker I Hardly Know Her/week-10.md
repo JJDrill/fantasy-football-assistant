@@ -132,3 +132,12 @@ and Javonte (RB9, 16.4), Seahawks DST3 at LV. **Their weaknesses:** QB is Drew L
 | Drew Lock (Rayrays) | Q (oblique) | Expected to start; Darnold out | 2026-11-10 | [CBS Sports](https://www.cbssports.com/nfl/news/seahawks-plan-to-start-drew-lock-in-week-10-despite-oblique-injury-sam-darnold-to-miss-another-game/) |
 
 Vegas: [Fox Sports](https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-10-lines-spreads-results-all-14-games), [Covers](https://www.covers.com/nfl/week-10-odds-opening-lines-2026), [Sportsbook Review](https://www.sportsbookreview.com/picks/nfl/week-10-odds-betting-lines-2026/).
+
+## Moves verified (2026-11-10, Tue, after check #1)
+
+Verified with `get-matchup.js 10` and `get-alerts.js 10`:
+- **Lineup:** QB Allen, RB Gordon / Brown, WR St. Brown / Pickens (Q), TE Likely, FLEX Corum, K Shrader, DEF Jaguars. Bench: Kamara, Burden (bye),
+  Pitts, Mahomes (Q), Tucker, Concepcion. **Done** (moves 1-3).
+- **Montgomery dropped** 11:22am (to waivers). IR now 0 of 2, so nothing blocks claims. **Done** (move 4).
+- **Claims pending, process Wed Nov 11, priority 6:** #1 Judkins / drop Tucker, #2 Estimé / drop Tucker. **Done** (move 5); order is right.
+- Still open: Pickens practice reports Wed-Fri (fallback Concepcion), Likely locks Thu 5:15pm PT.
