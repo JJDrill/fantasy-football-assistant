@@ -141,3 +141,33 @@ Verified with `get-matchup.js 10` and `get-alerts.js 10`:
 - **Montgomery dropped** 11:22am (to waivers). IR now 0 of 2, so nothing blocks claims. **Done** (move 4).
 - **Claims pending, process Wed Nov 11, priority 6:** #1 Judkins / drop Tucker, #2 Estimé / drop Tucker. **Done** (move 5); order is right.
 - Still open: Pickens practice reports Wed-Fri (fallback Concepcion), Likely locks Thu 5:15pm PT.
+
+## Check #2 (2026-11-12, Thu, before Likely locks 5:15pm PT)
+
+Data: `get-matchup.js 10`, `get-alerts.js 10 3`, FantasyPros ECR re-pull (updated 11/13, 28-36 experts), news searches below.
+
+**Lineup: confirmed, no changes.** QB Allen (QB1), RB Gordon (RB13) / Brown (RB15), WR St. Brown (WR4, Q) / Pickens (WR18, Q), TE Likely (TE4),
+FLEX Corum (FLEX37), K Shrader (K6), DEF Jaguars (DST3).
+
+- **Claims:** Judkins **added** Nov 11 1:18am (dropped Tucker); Estimé claim didn't run (same drop). No pending claims or trades. IR 0 of 2.
+- **FLEX window (~10 spots of Corum 37):** Likely 42 and Pickens 44 are already starting; Judkins 51, Concepcion 55, Kamara 63 are outside it. Corum stays.
+- **St. Brown (Q, rib):** limited Wed and Thu; reports expect him to play. Not soft tissue → **Medium** tier. WR4, start. **Munich game: kicks off
+  Sun 6:30am PT**, so he locks early.
+- **Pickens (Q, hamstring):** limited Wed and Thu; Friday report decides. Soft tissue, missed Wk9 → **High** tier. Kickoff Sun 1:25pm PT, inactives
+  ~11:55am PT, but every fallback (Concepcion, Judkins: CLE vs HOU) **kicks off 10am PT**, so the call has to be made by 10am on Friday's designation:
+  Q and practicing → start Pickens (WR18 vs. Concepcion WR24); Doubtful/Out or a DNP Friday → Concepcion. Carried over to check #3 (Fri/Sat).
+- **Likely (TNF vs. WAS, MetLife, outdoor):** no injury tag. Weather: 52°F, rain chance 72-95%, wind ~10-15 mph, gusts to 20. Rain flag logged, but TE4
+  vs. Pitts TE13 is outside the ~5-spot TE window, and wind stays under 15 sustained. **Start Likely.**
+- **Mahomes:** Q tag cleared; bench (QB8 behind Allen QB1).
+- **Alerts:** Kamara being dropped league-wide (10.3k drops): matches his role loss to Estimé (RB28 now), no new news. Shrader/Concepcion being added: normal.
+
+**Open to-dos:** Pickens Friday report (carried over to check #3); props/final ECR re-pull Sat-Sun (carried over); St. Brown locks 6:30am PT Sunday.
+
+Sources: [Yahoo (St. Brown limited)](https://sports.yahoo.com/articles/amon-ra-st-brown-remains-231702152.html),
+[Pride of Detroit](https://www.prideofdetroit.com/detroit-lions-injuries/180416/lions-patriots-week-10-injury-report-jared-goff-limited-dj-wonnum-returns-to-practice),
+[NBC Sports (Pickens)](https://www.nbcsports.com/fantasy/football/player-news/2026-11-12/george-pickens-hamstring-limited-again-in-wk-10),
+[Rotowire (Pickens)](https://www.rotowire.com/football/headlines/george-pickens-injury-another-limited-session-647405),
+[Patriots.com (Munich 9:30am ET)](https://patriots.com/news/patriots-to-face-lions-in-week-10-international-game-on-november-15-2026),
+[Dimers (SF-DAL 4:25 ET)](https://www.dimers.com/bet-hub/nfl/schedule/2026_10_dal_sf),
+[SI (TNF weather)](https://www.si.com/nfl/commanders/onsi/commanders-giants-weather-forecast-week-10),
+[The Big Lead (TNF weather)](https://www.thebiglead.com/giants-commanders-weather-forecast-inclement-conditions-impact-nfc-east-showdown/)
