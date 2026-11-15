@@ -171,3 +171,29 @@ Sources: [Yahoo (St. Brown limited)](https://sports.yahoo.com/articles/amon-ra-s
 [Dimers (SF-DAL 4:25 ET)](https://www.dimers.com/bet-hub/nfl/schedule/2026_10_dal_sf),
 [SI (TNF weather)](https://www.si.com/nfl/commanders/onsi/commanders-giants-weather-forecast-week-10),
 [The Big Lead (TNF weather)](https://www.thebiglead.com/giants-commanders-weather-forecast-inclement-conditions-impact-nfc-east-showdown/)
+
+## Check #3 (2026-11-14, Sat)
+
+Auth: Yahoo session OK (`get-matchup.js 10`, `get-alerts.js 10 3` both ran). ECR re-pulled (FantasyPros, updated 11/15, 23-39 experts).
+
+**Lineup: confirmed, no changes.** Likely already played: **23.2** (TNF). No pending claims or trades; IR 0 of 2.
+
+| Slot | Player | ECR | Final report | Tier | Call |
+|---|---|---|---|---|---|
+| WR | St. Brown | WR4 (4-5) | **Q** (rib), limited Wed-Fri; Fowler "surprised if he didn't play" | **High** (limited all week + Q), not soft tissue | Start: 20 spots over Concepcion (WR24); tier only matters when close |
+| WR | Pickens | WR18 (15-20) | **Off the report**, full practice Fri | Low → **Medium** (recently-returned bump, soft tissue, game 1 of 3) | Start over Concepcion (WR24) |
+| FLEX | Corum | FLEX38 | — | Low | Start: Pickens 41 already starting; Judkins 49, Concepcion 54, Kamara 75 outside the window |
+| RB | Gordon / Brown | RB13 / RB14 | no tags | Low | Start (Judkins RB22, Kamara RB30) |
+| QB / K / DEF | Allen / Shrader / Jaguars | QB1 / K6 / DST3 | — | — | Start |
+
+**Sunday timing (PT):** St. Brown kicks off **6:30am** in Munich; Lions inactives ~5:00am. If he's inactive, swap in **Concepcion** (CLE vs. HOU,
+10am). Pickens 1:25pm. Props skipped: no close calls left.
+
+**To-dos:** Pickens Friday report: **done** (cleared). Final ECR re-pull: **done**. Props: **dropped** (no close call). St. Brown inactive check
+Sun ~5am PT: **carried over** (user, or a Sunday check).
+
+Sources: [NBC Sports (Pickens cleared)](https://www.nbcsports.com/fantasy/football/player-news/2026-11-13/george-pickens-hamstring-cleared-to-face-49ers),
+[Yahoo (Pickens off report)](https://sports.yahoo.com/articles/george-pickens-not-week-10-224744403.html),
+[DetroitLions.com (Fri report)](https://www.detroitlions.com/news/lions-vs-patriots-injury-report-nov-13-stbrown-vaki-goff),
+[CBS Sports (St. Brown Q)](https://www.cbssports.com/fantasy/football/news/lions-amon-ra-st-brown-listed-as-questionable-626596),
+[Heavy (St. Brown)](https://heavy.com/sports/nfl/detroit-lions/amon-ra-stbrown-injury/)
