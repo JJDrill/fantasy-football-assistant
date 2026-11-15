@@ -197,3 +197,39 @@ Sources: [NBC Sports (Pickens cleared)](https://www.nbcsports.com/fantasy/footba
 [DetroitLions.com (Fri report)](https://www.detroitlions.com/news/lions-vs-patriots-injury-report-nov-13-stbrown-vaki-goff),
 [CBS Sports (St. Brown Q)](https://www.cbssports.com/fantasy/football/news/lions-amon-ra-st-brown-listed-as-questionable-626596),
 [Heavy (St. Brown)](https://heavy.com/sports/nfl/detroit-lions/amon-ra-stbrown-injury/)
+
+### Deep dive: St. Brown vs. Concepcion at WR (2026-11-14, Sat, user asked)
+
+**Verdict: keep St. Brown.** Every new factor is neutral or favors him, except his falling snap share and the risk of re-hurting the rib.
+
+| Factor | St. Brown (DET vs. NE, Munich, 6:30am PT) | Concepcion (CLE vs. HOU, 10am PT) | Edge |
+|---|---|---|---|
+| ECR | WR4 (4-5) | WR24 (21-28) | StB, big |
+| Props (Tier 1-ish) | rec yds 77.5-81.5 (FanDuel), 6+ catches in 9 of last 10 | ~48.5 rec yds, 4.5 rec (PrizePicks/Winks) | StB, ~30 yds + 2 catches |
+| Rough half-PPR from props, before TDs | ~11 | ~7 | StB |
+| Targets, Wks 4-9 | 11/11/11/8/10 | 8/1/6/10/4/6 | StB |
+| Snap share | 96/86/78/72/75%: **falling since Wk5**, rib since Wk8 | 92/16/82/79/83/93%: rising | Conc (role trend) |
+| Points, last 3 | 19.7 / 9.1 / 12.6 | 19.2 / 5.2 / 16.8 (Wk9: 64-yd TD) | Even; Conc's spikes were 1 long play each |
+| Health | Q (rib), limited Wed-Fri; Fowler: missing would be "a major surprise"; Wk9 played 75% snaps, 12.6 (near his avg) on the same profile | Healthy | Conc (re-injury/early-exit risk on a contact injury) |
+| QB | Goff: chest, limited Wed, **full Thu-Fri**; but 10.0 and 6.3 pts the last two weeks | **QB change:** Watson back from concussion; Wk9's 16.8 came with **Sanders** (297 yds), "instant chemistry" reported | StB (Conc loses the QB he connected with) |
+| Teammates | C Cade Mays **Out** (OL); S Joseph, CB Reed Out (defense, not his output); J. Williams, LaPorta no designation | Denzel Boston (WR) **Q**, toe: if out, more targets for Conc | Slight Conc |
+| Matchup | NE 29th in receiving yards allowed (175/g) | HOU pass rush 5th in pressure rate, but Hunter Out, Anderson Q | StB |
+| Weather | Munich: ~48°F, dry, wind ~4 mph | Cleveland: ~45°F, wind 10-14 mph gusting 16, 23-44% showers; one older forecast 25-35 mph; total fell 54→49 | StB |
+| Hedge | Inactives ~5:00am PT; once active, he's locked at 6:30 | Kicks off 10am, so he can still come in if StB is inactive | — |
+
+**Things we hadn't weighed before:** (1) Concepcion's QB switches back to Watson, which cuts the case for him; (2) Cleveland wind, which also cuts it;
+(3) St. Brown's snap share is falling, which is a real trend, but his targets haven't dropped (10 on 44 snaps in Wk9); (4) the Lions' starting
+center is out. None of them closes a 20-spot ECR gap and a ~30-yard prop gap. The rib re-injury risk is the main downside, and even assuming
+a 20-25% chance of an early exit at about half his output, his expected score (~13) beats Concepcion's (~9-10).
+
+Sources: [FTN (StB prop)](https://ftnfantasy.com/nfl/best-nfl-week-10-player-prop-bets-patriots-lions-2026),
+[Forbes (StB prop, NE pass D)](https://www.forbes.com/sites/joshshepardson/2026/11/13/nfl-week-10-international-series-best-player-props-patriots-vs-lions/),
+[NBC Sports (StB Q)](https://www.nbcsports.com/fantasy/football/player-news/2026-11-13/amon-ra-st-brown-ribs-questionable-for-week-10),
+[PrizePicks (Concepcion)](https://www.prizepicks.com/playbook-article/nfl-week-10-start-em-sit-em-wrs-kc-concepcion-vs-denzel-boston),
+[Yahoo/Winks (Concepcion)](https://sports.yahoo.com/fantasy/article/fantasy-football-rankings-hayden-winks-wr-blueprint-for-week-10-181400793.html),
+[Sports Interaction (Watson returns)](https://news.sportsinteraction.com/nfl/story/texans-vs-browns-odds-prediction-111526-216053),
+[Detroit Sports Nation (Lions final report)](https://detroitsportsnation.com/detroit-lions-final-injury-report-patriots-november-13/richardknight/detroit-lions/11/13/2026/507504/),
+[Dawgs by Nature (Browns/Texans injuries)](https://www.dawgsbynature.com/cleveland-browns-news/137974/browns-texans-week-10-injuries-denzel-boston-will-anderson-marvin-harrison-danielle-hunter),
+[Dawgs by Nature (CLE weather)](https://www.dawgsbynature.com/cleveland-browns-game-information/137119/texans-vs-browns-weather-forecast-first-half-of-game-could-see-rain-showers),
+[CBS Sports (CLE wind)](https://www.cbssports.com/nfl/news/gusty-winds-rainy-weather-could-impact-browns-vs-texans-packers-vs-jaguars-in-week-10),
+[timeanddate (Munich)](https://www.timeanddate.com/weather/germany/munich)
