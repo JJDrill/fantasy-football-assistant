@@ -233,3 +233,16 @@ Sources: [FTN (StB prop)](https://ftnfantasy.com/nfl/best-nfl-week-10-player-pro
 [Dawgs by Nature (CLE weather)](https://www.dawgsbynature.com/cleveland-browns-game-information/137119/texans-vs-browns-weather-forecast-first-half-of-game-could-see-rain-showers),
 [CBS Sports (CLE wind)](https://www.cbssports.com/nfl/news/gusty-winds-rainy-weather-could-impact-browns-vs-texans-packers-vs-jaguars-in-week-10),
 [timeanddate (Munich)](https://www.timeanddate.com/weather/germany/munich)
+
+## Check #4 (2026-11-15, Sun 5:55am PT)
+
+**Lineup: final, no changes.** **St. Brown is ACTIVE** (Lions inactives: Reed, Mays, Joseph; Yahoo Q tag cleared). Patriots CB Carlton Davis III
+is inactive, which helps St. Brown. No tags on any other starter. ECR re-pull (11/15): unchanged (Gordon RB14, Brown RB13, Corum RB19/FLEX38,
+Pickens WR18 vs. Concepcion WR23, Shrader K6, Jaguars DST3). No pending claims or trades.
+
+Opponent (Rayrays) moved Shough (NO) into QB over Lock, and Charbonnet into FLEX over Price.
+
+**To-dos:** St. Brown inactive check: **done** (active). All Wk10 to-dos closed.
+
+Sources: [DetroitLions.com (inactives)](https://www.detroitlions.com/news/inactives-lions-vs-patriots-stbrown-vaki-cisco),
+[Patriots.com (inactives)](https://www.patriots.com/news/inactives-analysis-patriots-wr-a-j-brown-rb-rhamondre-stevenson-officially-active-for-sunday-s-game-vs-lions-in-munich)
