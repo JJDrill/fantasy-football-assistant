@@ -271,7 +271,7 @@ waivers instead (Kenyon Sadiq claim).
 fumble in Wk3 ([FantasyPros](https://www.fantasypros.com/nfl/news/611180/jake-ferguson-finds-end-zone-week-3.php)).
 Dropped for the same reason as #9.
 
-## 11. Patrick Mahomes ↔ Bhayshul Tuten (vs. Dusty Bottoms) — proposed 2026-10-06, rejected 2026-10-07 — re-pitch recommended 2026-10-21
+## 11. Patrick Mahomes ↔ Bhayshul Tuten (vs. Dusty Bottoms) — proposed 2026-10-06, rejected 2026-10-07 — re-pitched 2026-10-21, rejected again 2026-10-22
 
 **Status:** **Rejected 2026-10-07.** Proposed 2026-10-06 evening (Mahomes for Tuten straight up). Dusty instead **added Kirk Cousins** off waivers at 7:30 am Oct 7 (dropping Kalif Raymond), which closed their QB need.
 
@@ -381,7 +381,7 @@ the Knights just lost to us. Still a free long shot. If it's sent, send it after
 
 ## 14. Tetairoa McMillan ↔ Chase Brown (vs. THE Lil Unk Rayrays) — proposed 2026-10-13
 
-**Status:** **Accepted 2026-10-13 (12:36 pm), in the veto window, not processed yet** (McMillan was still on our roster per `get-matchup 6` right after). Raymond: "I was no shit looking at this exact trade last night just thought you might not go for it." Watch for 3 veto votes. Originally **proposed 2026-10-13** as McMillan ↔ Brown, straight up (verified pending via `get-alerts 6 1`, Yahoo trade id 10). The original Burden ↔ Brown version was analyzed first and judged too lopsided (see below).
+**Status:** **PROCESSED 2026-10-16** (see the 10/16 update below). Accepted 2026-10-13 (12:36 pm), then the veto window (McMillan was still on our roster per `get-matchup 6` right after). Raymond: "I was no shit looking at this exact trade last night just thought you might not go for it." Watch for 3 veto votes. Originally **proposed 2026-10-13** as McMillan ↔ Brown, straight up (verified pending via `get-alerts 6 1`, Yahoo trade id 10). The original Burden ↔ Brown version was analyzed first and judged too lopsided (see below).
 
 **Give:** Luther Burden III (WR, CHI, bye Wk10). **Receive:** Chase Brown (RB, CIN, bye **Wk6**).
 
@@ -595,3 +595,197 @@ is settled. Sources: [Draft Sharks](https://www.draftsharks.com/fantasy-football
 
 **Update (2026-10-21), #11: PROPOSED (re-pitch).** Mahomes ↔ Tuten, straight up, with the Lamar-ankle note. Verified pending via
 `get-alerts 7 1` (Yahoo trade id 12). **If accepted:** add Rodgers (QB14, PIT at NO), drop Miller, start Rodgers before Sunday.
+
+**Update (2026-10-21, evening), #11:** still pending (trade id 12, `get-alerts 7 2`). Lamar's Thursday practice report isn't out yet; Wednesday was a DNP. Verdict unchanged.
+Wk7 cost if accepted is now smaller: Rodgers QB13 vs. Mahomes QB12 (ECR 10/22).
+
+**Update (2026-10-22), #11: REJECTED again.** User reported Dusty declined the re-pitch (trade id 12). `get-alerts 7 2` shows nothing pending. Dusty made no QB move after the offer: they're still Lamar-only, having dropped Cousins on Oct 21 at 8:00 am. So they're riding Lamar's ankle, or will stream a QB, rather than pay Tuten. That's twice they've passed on Mahomes ↔ Tuten, so **don't pitch it a third time** unless their roster changes (e.g., Lamar is ruled out and no free-agent QB is worth starting). **Lineup impact:** none. Mahomes stays and covers Allen's Wk7 bye as already set, so there's no need to add Rodgers or drop Miller.
+
+## Sat-night re-check (2026-10-24, Wk7; `get-all-rosters` → `trade-analyzer`)
+
+**Context.** Rodgers was added and starts at QB in Wk7 (Mahomes fell to QB15, ECR 10/25), so **Mahomes is on our bench** and has no
+role after this week: Allen is back from his bye in Wk8. We're 2-4, 8th of 10. Trades used: 2 of 15. Deadline Nov 21 (safe date).
+3 veto votes cancel a trade. Any deal sent now goes through Yahoo's 2-day veto window and processes after the Wk7 games lock, so it
+costs neither side anything this week.
+
+**QB needs league-wide (rosters 10/24):** Dusty: Lamar only, **tagged O and still in their QB slot**. Knights: Dak only. Brian: Maye only
+(NE bye Wk11). Every other team carries two or three QBs.
+
+- **#19 Mahomes ↔ Jaylen Warren (Knights, 4-2): favors us. TOP PICK; send now.** Warren is **RB11 this week** (range 7-14), on their
+  **bench** behind McCaffrey, Walker and Hubbard (RB10, their flex). They also roster Harvey (RB26) and Allgeier (RB30). For us he'd start
+  at RB2 over Gordon (RB19), Corum (RB29) and Miller (RB28): the RB2 hole `season-lessons.md` says to fix with a better RB. Playoff odds
+  value: +10 to +16 points (`season-lessons.md`). PIT's backfield: Warren handles early downs, and Rico Dowdle (knee, limited Wed) is the
+  other back. Gainwell's move to TB in 2026 is **Unverified**.
+  **Risk to us:** Allen becomes our only QB. Free agents Shough (QB13) and Cousins are fine one-week fill-ins if he's hurt. BUF's bye is already done.
+  **Odds:** moderate at best. The Knights don't need a QB unless Dak gets hurt, so this is insurance for a contender with an RB to spare.
+  **Pitch:** "Warren's your 4th RB and sits every week. Dak's your only QB, so one injury and your season's on the waiver wire.
+  Mahomes is a top-12 QB for any week you need him."
+- **Fallback A: #11, a third pitch to Dusty (2-4) for Mahomes ↔ Tuten.** The 10/22 condition for re-pitching is partly met: Lamar is O again, and
+  Dusty has made no QB move. But free agents Shough and Cousins are still there, and they've said no twice. Send it only if the Knights decline.
+- **Fallback B: Mahomes ↔ RJ Harvey (Knights).** Harvey is RB26, below Gordon, so he'd be depth, not an upgrade. Only worth it if
+  Mahomes would otherwise be dropped.
+- **Brian (Maye only): pass.** Inactive manager, nothing we need at RB.
+
+**Update (2026-10-24):** recommended sending #19 now (user to send in the Yahoo app).
+
+**Update (2026-10-24), #19: Yahoo's "Evaluate Trade" screen** (user's PDF; projected optimal lineups, Wks 7-17):
+- **Us: +25.04.** Wk7 and Wk9 even. Every other week is positive: Wk8 +3.49, **Wk10 +5.70**, Wks 11-13 +1.5 to +2.0, and the **playoffs
+  (Wks 14-17) +3.07 / +2.11 / +3.73 / +1.94**. Season ranks: Warren O-Rank 28 (92.3 pts, 117.1 projected), Mahomes O-Rank 75 (97.1, 187.7).
+- **Knights: +16.80.** Almost all of it is **+19.30 in Wk14**, Dak's DAL bye and the Knights' first playoff week, when they have no other QB. They lose 3.04
+  in Wk8 and less than 1 point in Wks 16-17.
+- **Why this matters:** for #11, Yahoo told Dusty the deal cost them 46.5, and they said no twice. **Here both sides see a gain**, so the Knights
+  get a screen that sells the deal for us. It also makes a veto (3 votes) unlikely. **Verdict: still favors us; send it.**
+- **Pitch, updated:** lead with Wk14: "Dak's bye is Wk14, your first playoff week, and you have no other QB. Yahoo has this at +16.8
+  for you. Warren sits on your bench every week."
+
+**Update (2026-10-24), #19: PROPOSED.** Mahomes ↔ Warren, straight up, with the Wk14 Dak-bye note. Verified pending via `get-alerts 7 1`
+(Yahoo trade id 13). **If accepted:** the 2-day veto window means it processes after Wk7 locks. Warren starts at RB2 from Wk8 (over Gordon),
+and Allen is the only QB. **If declined:** go to Fallback A (#11 third pitch to Dusty) or B (Harvey).
+
+**Other open ideas, re-checked 2026-10-24 (rosters from tonight's `get-all-rosters`): send nothing else until #19 is answered.**
+- **#17 Burden ↔ Aaron Jones (Maria): dropped.** If Warren arrives we have RBs to spare, and Burden (21.7 on TNF) is our WR3. Maria is also this week's opponent.
+- **#21 Corum ↔ McConkey (Brian): hold until #19 is answered.** It only works once Warren makes Corum spare. McConkey is tagged Q again, and Brian
+  hasn't answered anything all season.
+- **#22 Pitts ↔ Addison (Brian): hold until after Wk8.** Pitts is Likely's Wk8 bye cover.
+- **If #19 lands:** RB becomes the surplus (Brown, Warren, Gordon, Corum, Miller, plus Montgomery on IR) and WR the thin spot (Tucker is WR4).
+  Then run `trade-finder` for a Gordon/Corum → WR deal. Brian (RB-needy, six WRs) is the obvious partner.
+
+**Update (2026-10-26), #19: REJECTED.** The user reported the Knights declined trade id 13. `get-alerts 7 3` shows nothing pending. The Knights added
+Courtland Sutton on 10/24 at 10:48 pm and are still Dak-only at QB. **Fallback A (#11 Tuten) is dead:** Dusty added **Kirk Cousins** on 10/25
+(dropping MarShawn Lloyd), so they now have a healthy QB. Brigid added Jacoby Brissett on 10/25. **Next:** Mahomes's market is thin.
+Re-check at Tuesday's first Wk8 check (`trade-finder`). Options: Harvey (Knights; depth only), another Warren ask with a sweetener, or hold
+Mahomes as Allen insurance through BUF's remaining schedule.
+
+## Wk8 first check (2026-10-27, `scout-league 8` → `trade-finder` → `trade-analyzer`)
+
+**Context.** We're 2-5 (114.1/game, 3rd in the league; 10.4% playoff odds). Trades used: 2 of 15. Deadline Nov 21 (safe date), 3.5 weeks out.
+3 veto votes cancel a trade. Our need is still **RB2**: Brown RB16 and Gordon RB19 this week (ECR 10/27). Our spares: Tucker (WR25, 12.2 avg), Corum
+(RB22, 9.2 avg, 44% snaps in Wk7), Pitts (TE9, spare once Likely is back in Wk9), Mahomes (QB14).
+
+**Bench surplus, league-wide (starter-quality bench players: QB/TE top 12, RB top 24, WR top 30):**
+- **QB is a glut.** Lawrence (Brigid), Daniels (Russini), Lamar (Dusty), Caleb (Rayrays), Burrow (Gospel) and our Mahomes are all spare. Only the Knights
+  (Dak) and Brian (Maye) carry one QB. **Mahomes has almost no trade value now**, and the Knights have already said no.
+- **RB sellers:** Gospel (**James Cook RB6, benched**), Dusty (Tuten RB13), Brigid (Hall RB20), Russini (Pollard RB18), Brian (Mason RB23).
+- **WR buyers:** Gospel (Bernard WR27, Downs WR38 in their lineup) and the Knights (Malik Washington WR37 starts while Nabers is on bye).
+
+### 24. Luther Burden III ↔ James Cook III (vs. True & Living 12th Gospel) — analyzed 2026-10-27, TOP PICK
+
+**Status:** analyzed, not sent (the user decides).
+**Give:** Burden (WR15, FLEX36; 12.9 avg Wks 4-7, 21.7 in Wk7; CHI bye Wk10). **Receive:** Cook (RB6, FLEX9; 18.1 avg; BUF bye already done).
+**Verdict: favors us; plausible.**
+- **Us:** Cook replaces Gordon at RB (RB6 vs. RB19). Gordon moves to flex, where he's level with Burden (FLEX35 vs. FLEX36). So the weekly gain is about
+  Cook minus Burden: **+4 to +5 a week**. That's the same size as the Warren deal, which `season-lessons.md` priced at +10 to +16 points of playoff odds.
+  We keep Tucker and Corum as depth.
+- **Gospel:** they're **benching Cook** (RB6) behind Stevenson (RB17) and Judkins (RB21), and starting Bernard (WR27) and Downs (WR38). Burden would start
+  for them every week, so their lineup gains about +5 at WR and loses nothing they actually start. At 0-7 (0.2% odds) they're playing for pride, and they're
+  the busiest manager in the league, so they will answer.
+- **Risks:** RB6 for WR15 looks lopsided on rankings, which could draw veto votes. Gospel can point to the WR need. Burden's CHI bye in Wk10 leaves Tucker
+  as our WR3 that week. Cook has no injury tag (no 2026 report found).
+- **Pitch:** "You're benching Cook every week behind Stevenson and Judkins. Burden starts for you over Downs and Bernard right away: 21.7 last week,
+  8 catches for 95 the week before."
+- **Before sending:** check Yahoo's "Evaluate Trade" screen. If it tells Gospel the deal costs them, lead the note with the bench fact.
+- **Update (2026-10-27): DROPPED, not sent (the user's call).** Yahoo's evaluator: **+36.71 for us, −42.03 for Gospel** over Wks 8-17 (Wk8 +4.80 / −4.80).
+  Yahoo values Cook at 150.45 projected points remaining vs. Burden 105.27, and it assumes Gospel would start Cook, so the "she benches him" argument
+  doesn't show on the screen she'd see. A ~40-point gap against an 0-7 manager is exactly what draws veto votes, and the user wasn't comfortable sending it.
+  Agreed: our +4 to +5 a week matches Yahoo's own +3.7 average, which is the same as Gospel's loss. It's a transfer, not a mutual win. A version that's
+  fair to her would have to add a starter of ours, which cancels our gain, so there's no fair Cook deal to send. #25 has the same problem. Don't re-pitch Cook.
+
+### 25. Tre Tucker + Blake Corum ↔ James Cook III (vs. True & Living 12th Gospel) — analyzed 2026-10-27, fallback to #24
+
+**Give:** Tucker (WR25) + Corum (RB22). **Receive:** Cook. **Verdict: favors us on the lineup; costs depth.**
+- **Us:** the same Cook-for-Gordon gain, and we keep Burden. But we lose both bye/injury fill-ins (Tucker 24.2 and 18.8 in his last two games; Corum's
+  role is growing). WR4 would be empty for CHI's Wk10 bye.
+- **Gospel:** Tucker fills their WR need less well than Burden (WR25 vs. WR15). Corum is a 5th RB they don't need, and a 2-for-1 means they have to drop someone.
+- **Use it** only if Gospel says no to #24 but wants more volume, or would rather not take Burden.
+- **Update (2026-10-27): DROPPED** along with #24. It's just as one-sided for Gospel (Tucker and Corum are worth less to her than Burden).
+
+### Re-checks of open entries (2026-10-27)
+
+- **#19 Mahomes ↔ Warren (Knights): dead.** Rejected 10/26, and the Knights now **start** Warren at flex (FLEX18). Don't re-pitch.
+- **#11 Mahomes ↔ Tuten (Dusty): dead.** Dusty has Cousins, and Lamar (Q) is back on their bench. They are benching Tuten (FLEX19) for M. Wilson (FLEX41),
+  but they've said no twice.
+- **Mahomes: hold as Allen insurance.** There's no buyer in a QB glut. He costs a bench spot, not points. Revisit if a contender loses its QB.
+- **#21 Corum ↔ McConkey, #22 Pitts ↔ Addison (Brian): watch.** Brian's TE (T. Warren) is O, so **Pitts becomes a TE trade chip after Wk8**. But Brian is
+  inactive, and nothing he has (Mason RB23, McConkey WR29) upgrades us.
+- **#17 Burden ↔ A. Jones (Maria): dropped** (10/24). #24 uses Burden better.
+
+## Wk9 first check (2026-11-03, `scout-league 9` → `trade-analyzer`)
+
+### 26. Patrick Mahomes ↔ Jonah Coleman (vs. Dusty Bottoms) — analyzed 2026-11-03, TOP PICK, not sent
+
+**Status:** analyzed, not sent (the user decides). Fallback: **26b. Mahomes ↔ Cam Skattebo.** Not a re-pitch of #11: Tuten is off the table (rejected twice).
+
+**Give:** Patrick Mahomes (QB, bench; QB9 Wk9, 18.5 avg). **Receive:** Jonah Coleman (RB, DEN; RB16 / FLEX27 Wk9, 9.9 avg over 4 games).
+
+**Why now:** "Revisit if a contender loses its QB" (10/27 re-check) just happened. **Lamar Jackson is having thumb surgery and going on IR, out at least
+4 more games** ([NBC News](https://www.nbcnews.com/sports/nfl/ravens-qb-lamar-jackson-ruled-out-thumb-injury-rcna606848),
+[Bleacher Report](https://bleacherreport.com/articles/25520010-lamar-jackson-injury-update-ravens-qb-undergo-surgery-after-exiting-1st-play-return)). Dusty
+has **no other QB** (Cousins is gone) and Lamar is still in their QB slot. The best waiver QBs are Willis (QB13) and Shough (QB14), and claims process
+**Wed Nov 4**, so the window is today. Last time (#11) Dusty answered a QB need with a waiver add (Cousins), so expect a "no."
+
+**Verdict: fair, slight lean to us.**
+- **Us:** Coleman's role is growing: snaps 40% → 49% → 66%, carries 10 / 9 / 11, 5 targets in Wk8 (18.4). RB16 vs. Gordon RB22 / Corum RB25, so about
+  **+2 to +3 a week** at RB2, and he covers Burden's Wk10 bye at FLEX. Cost: no QB insurance for Allen (waiver QBs at QB13-14 would be the fallback).
+- **Dusty:** Mahomes over a waiver QB is about **+3 a week** for 4+ weeks. Coleman is their FLEX starter, but they have Tuten, Jacobs, Skattebo and four
+  WRs (Diggs, Moore, M. Wilson, Cooper) to fill it, so they lose little.
+- **Wk9 (we play them):** it helps them this week by roughly as much as Coleman helps us. A wash.
+- **The catch: Dusty is a direct playoff rival** (4-4, 31.2% vs. our 15.3%). A trade that helps both sides about equally doesn't gain us ground
+  on them, only on Queen, Maria and the 6-2 teams. Still positive for us; just smaller than it looks.
+
+**26b, Skattebo (NYG, RB19, Q):** 56-77% snaps and 12-20 carries when healthy, but he's Q with no Wk9 practice report yet. Use him only if Dusty
+wants to keep Coleman.
+
+**League rules:** the trade deadline is **Nov 21** (rules; Yahoo says Nov 28), and 3 veto votes cancel a trade. This one is balanced, so the veto risk is low.
+
+**Update (2026-11-03): DROPPED** (user checked Yahoo's Evaluate screen). Yahoo: **us +0.94 for the season** (Wk9 +0.72, Wk11 +0.22, even elsewhere), **Dusty
++65.98** (Wk9 +19.23, then +8.85 to +17.22 a week). Two corrections to the analysis above:
+- **Coleman's bye is Wk10**, the same as Burden's, so he doesn't cover it. That claim was wrong.
+- **Our gain was overstated.** By Yahoo's projections Coleman barely changes our best lineup.
+Yahoo's Dusty number compares Mahomes with an empty QB slot (Lamar, O). Against a waiver QB (~15) it's more like +3 to +5 a week. That's still far more
+than our gain, it goes to a direct playoff rival (including in our Wk9 game), and it costs our Allen insurance. **Lesson: check the Evaluate screen (and
+the received player's bye week) before calling a trade "fair."** Mahomes: hold. Only a deal clearly in our favor is worth sending to Dusty.
+
+**How it played out (2026-11-10, Wk9; not executed):** Coleman scored **16.8** at Dusty's FLEX against us; Mahomes scored 16.48 on our bench (Cousins
+15.64 for Dusty). Had it gone through, Coleman for Gordon (6.9) is +9.9 for us; Dusty loses about 6.4 at FLEX (next best: Juwan Johnson 10.4) and gains
+0.84 at QB. That's a ~15.5-point swing on a 10.68 loss, so **we'd have won by ~4.8**. Still the right call on what we knew (Yahoo +0.94 us vs. +65.98
+Dusty, a direct rival, and Dusty might not have accepted). Grade: **right call, bad luck.** Dusty is now 5-4 at 53% playoff odds.
+
+## Wk10 first check (2026-11-10, `scout-league 10` → `trade-finder` → `trade-analyzer`)
+
+**Context.** We're 3-6 (111.6/game, 4th; **8.4% playoff odds**). Trades used: 2 of 15. **Deadline Nov 21** (safe date): 11 days. 3 veto votes cancel a trade.
+Our need: **WR depth** while Pickens' hamstring lingers (Burden is back Wk11). Our spares: Kamara (RB22, lost early downs), Corum (RB16, Wk11 bye), Mahomes (QB8),
+Pitts (TE13), plus Judkins if the Wed claim lands.
+
+**Bench surplus, league-wide (QB/TE top 12, RB top 24, WR top 30 on a bench):** QB: Daniels (Russini), Love (Gospel), Stroud (Maria): a glut, so Mahomes has no
+market. RB: Charbonnet (Rayrays), Marks (Maria), Skattebo (Dusty), Allen (Russini). WR: **G. Wilson (Brigid, WR17)**, Rice (Knights, WR18), Moore/Diggs (Dusty),
+Metcalf (Russini), Tate (Queen). **RB buyers:** Brigid (Singletary RB40 starts), Queen (Hampton RB34), Gospel (White RB25, Stevenson D).
+
+### 27. Blake Corum ↔ Garrett Wilson (vs. Man Coverage Brigid) — analyzed 2026-11-10, not worth sending
+
+**Give:** Corum (RB16, FLEX34; 10.0 avg; LAR bye Wk11). **Receive:** Garrett Wilson (WR17, FLEX35; 11.5 avg; **concussion protocol**, missed Wk9, TBD Wk10; NYJ bye Wk13).
+**Verdict: favors Brigid.** Corum and Wilson are level for us (FLEX34 vs. 35), so our lineup barely changes. For Brigid, Corum replaces Singletary (RB40, 6.9 avg)
+at RB2, about +3 a week, and Wilson is a bench player for her. Yahoo Evaluate would likely show her well ahead. Not worth it.
+
+### 27b. Alvin Kamara ↔ Garrett Wilson (vs. Man Coverage Brigid) — analyzed 2026-11-10, TOP PICK (low priority), not sent
+
+**Status:** analyzed, not sent (the user decides).
+**Give:** Kamara (RB22, FLEX51; 8.7 avg; 6 carries in Wk9 after Estimé took early downs; no bye left). **Receive:** Wilson (as above).
+**Verdict: fair, slight lean to us.**
+- **Us:** a FLEX51 bench RB becomes a FLEX35 WR. Wilson starts when Pickens or Burden is out, and in Wk11 (Corum and Concepcion on bye) he'd be our FLEX
+  over Kamara: about **+2 to +3 in those weeks**, ~0 otherwise. Bye check: NYJ Wk13 (Pickens DAL Wk14, so no overlap).
+- **Brigid:** Kamara (RB22) over Singletary (RB40) is about **+2 a week** at RB2, and she gives up a bench WR who's concussed. She still has Smith-Njigba, Olave
+  and Coker at WR.
+- **Yahoo Evaluate:** likely small for both sides (Kamara ~ +2 for her, Wilson ~ +1 for us). If it shows either side 20+ ahead, rethink.
+- **Risks:** Wilson's concussion (if he doesn't clear, we've swapped a playing RB for an injured WR). Brigid is set-and-forget (2 roster moves all season), so
+  she may not answer. Brigid is 3rd (70%), not one of the teams we're chasing for 4th (Dusty 53%, Queen 42%), so helping her a little costs us little.
+  She's our Wk11 opponent, and Kamara would start against us that week.
+- **Pitch:** "Singletary is your RB2. Kamara's a starting back with no bye left; Wilson's in the concussion protocol and on your bench."
+- **Before sending:** check Yahoo's Evaluate screen, and Wilson's Wed practice status (if he's cleared, his price goes up and she's less likely to sell).
+
+### Re-checks of open entries (2026-11-10)
+
+- **#24/#25 Cook (Gospel):** dropped 10/27; don't re-pitch. Cook is RB5 and Gospel just dropped Judkins.
+- **#19 Warren (Knights), #11 Tuten (Dusty):** dead.
+- **#21/#22 (Brian):** watch only; Brian is inactive.
+- **#26 Mahomes ↔ Coleman (Dusty):** dropped 11/3; Dusty is now 5-4 and a direct rival (53%). Don't revive.
+- **Mahomes:** hold. Three teams have a spare QB, so there's no market.

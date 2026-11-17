@@ -49,7 +49,7 @@ Chains `weekly-recap` and `challenge-tracker`.
    | **Bad process** | **Wrong call, got away with it**: don't repeat it | **Wrong call, cost us** |
 
    - **Process** = was it the best call on the information available then, under our
-     rules (`season-lessons.md` "Rules going forward", ECR-first by position, health
+     rules (`methodology/rules.md` for all seasons, `season-lessons.md` "This season's rules", health
      tiers)? A coin flip (a 1-3 spot ECR gap) called with a sensible tiebreak is good
      process **whichever way it lands**.
    - **Outcome** = points vs. the alternative, from the box score.
@@ -70,6 +70,23 @@ Chains `weekly-recap` and `challenge-tracker`.
 7. **Recap and challenge.**
    - Invoke `weekly-recap` (the short, fun version).
    - Invoke `challenge-tracker` for the final result (note it's pre-stat-correction).
+   - **Top 3, league-wide** (added 2026-11-03): from `run-challenge.js` (every team's starters and bench), rank every eligible
+     entry under that week's rule and post a table of the **top 3** with team, player, the stat the rule scores and the
+     gap to 1st, so we can see how close it was. Add our best entry as a 4th row if we're not in the top 3. If the rule turns on
+     a stat Yahoo doesn't show (e.g. yards, longest play), pull it from Sleeper (`getWeekStats`). Make **two versions**
+     (added 2026-11-03):
+     - **For us:** the markdown table above, with our row. It goes under "Challenge" in the week file and in the summary.
+     - **To share with the league:** top 3 only, no row for us, as plain text in a fenced code block so it copies cleanly from
+       the terminal and pastes into any group chat (markdown tables don't survive chat apps). One line per place, medals for
+       rank, the stat line in plain words, and the gap to 1st. Example:
+       ```
+       🏈 Wk8 Jerry Rice Week: top starting WR
+       🥇 Knights Who Say Ni: Tee Higgins, 32.5 (10 rec, 155 yds, 2 TD)
+       🥈 Queen of the Damned: Ja'Marr Chase, 25.6 (11 rec, 141 yds, 1 TD), 6.9 back
+       🥉 Dusty Bottoms: Michael Wilson, 22.8 (8 rec, 111 yds, 1 TD), 9.7 back
+       (Pre-stat-correction)
+       ```
+       Save it in the week file too, under "Challenge", as "Shareable".
 
 8. **Update the tracking logs** (record outcomes; these don't make next-week decisions):
    - **Source accuracy:** for each close call logged in
@@ -90,15 +107,65 @@ Chains `weekly-recap` and `challenge-tracker`.
    - **Matchup grades are retired** (2026-10-11, 7/21). Don't score them.
    - **Trades executed that week:** add a dated "how it played out" line to the entry in
      `trades.md` (both sides' points that week). Don't scan for new trades.
+   - **Waiver log** (added 2026-10-24; league grading can't see roster moves): one row per add we
+     made that week in `reference/waiver-log.md` (DEF and K streams included), from `get-alerts.js`
+     `userTeamTransactions`. Record his ECR when added (from that week's pre-game notes, or archived
+     FantasyPros `?week=N`), whether he started, his points (and excluding TDs), the dropped player's
+     points that week, and the best player we could have had instead (the top scorer at that position
+     who was a free agent at add time, if `get-free-agents.js` notes or the week file show it; else
+     "—"). Grade it like a decision: process first (was it the best add on what we knew?), then
+     outcome. For an earlier add still rostered, update its "Since" column (weeks started, points per start).
+   - **Scouting accuracy** (added 2026-10-23, for learning): fill in Actual and Result
+     (**hit / miss / push**, with the numbers) for that week's rows in
+     `reference/scouting-accuracy.md`, then update its hit-rate-by-type table. Use the
+     scoring rules in that file's header. Under each `## Other-team analysis: <team>` section in
+     `scouting/week-NN.md`, add a short `### How it played out`: the hits and misses, and which
+     misses were bad reads vs. luck. `scout-league.js <week>` re-run after the week gives every
+     team's final roster points, which settles most rows.
+   - **League-wide start/sit grading** (added 2026-10-23; the main evidence for our lineup rules):
+     run `node yahoo/grade-league-decisions.js <week>` (on its own, not alongside another Yahoo
+     script), then `node yahoo/grade-league-decisions.js --summary`. Add a dated section to
+     `reference/league-decisions.md` with the new cumulative table, and say what moved: is the
+     favorite still ~50% inside the coin-flip windows and well above it outside, and is the TE
+     watch item (favorite only ~50% even outside the window) holding? Note any of our own calls
+     that went against ECR outside a window. The summary also prints a **QB/DEF/K** table (added 2026-10-24:
+     starters compared across teams, plus average points by ECR tier). Update that section too, and say
+     whether DEF rankings are still near a coin flip (~55%), kickers still look random, and close QBs
+     (gap under ~8) are still a coin flip, which would mean widening the QB window. Same check for RB
+     pairs with a gap of 4-8 (beyond the current ~3 window): from Wk10, if those are still near 50%,
+     propose widening the RB window in "This season's rules" Rule 1 from ~3 to ~8 in Step 9. And for WR
+     pairs within ~20 spots: if still near 55% from Wk10, propose a WR window (~10-20) in Rule 1. And
+     for TE pairs where neither TE is top 3: if still near 50% at every gap from Wk10, propose "TE
+     outside the top 3: every call is a toss-up; decide on targets, then health tier" in Rule 1. And
+     for FLEX: `--summary` prints an RB-vs-WR table (split by which one FLEX ECR preferred, with a
+     within-25-spots column). From Wk10, if WR-favored pairs are still near 50% and RB-favored near 70%,
+     **and the close column now leans RB too**, propose making suggestion 7 ("lean RB in a close FLEX
+     call") a Rule; if the close column still looks like a coin flip, propose dropping the lean instead; if FLEX pairs at gap 11-25 are still near
+     60%, consider widening the FLEX window toward ~20. From Wk10,
+     if the better-ranked kicker is still winning under ~50%, propose promoting "kickers are
+     interchangeable" (`season-lessons.md` suggestion 6) to `methodology/rules.md` in Step 9.
+   - **Our game, re-scored** (added 2026-10-24): the grader saves `matchup` in that week's decisions
+     file, and `--summary` prints every week as a table: the margin, each side's swaps to the lineup ECR
+     would have set, and the margin if both had followed ECR. Use it in Step 6 (margin analysis): a loss
+     that flips only because of **our** swaps outside a coin-flip window is a "Wrong call, cost us"; one
+     that flips only on **their** swaps is chance. Add the week's row to the "Our games, re-scored" table
+     in `season-lessons.md`.
+   - **Manager habits:** refresh the "Manager habits" table in `league-decisions.md` from `--summary`.
+   - **Playoff odds** (added 2026-10-24): run `node yahoo/playoff-odds.js <week>` (on its own; it uses the Yahoo
+     profile) and update the odds table in `season-lessons.md` (playoffs section). This records where we stand;
+     pricing a trade with `--boost` is `pre-game-check`'s job.
 
 9. **Lessons learned → process updates.** This is the main output of the review. For each
    "Wrong call" cell, and for any pattern now showing in the running records
-   (source accuracy, health-tier tracker, cross-week audit), ask: **does a rule or skill need
-   to change?** Check it against "Rules going forward" in `season-lessons.md` and the
+   (source accuracy, scouting accuracy, waiver log, league-wide start/sit grading, health-tier tracker, cross-week audit), ask: **does a rule or skill need
+   to change?** Check it against `methodology/rules.md` (all seasons), "This season's rules" in `season-lessons.md`, and the
    `lineup-advice` / `pre-game-check` / `waiver-targets` skills. For each candidate change, give:
    - the evidence (which weeks or calls, and the sample size),
    - the exact proposed wording and where it goes,
-   - a recommendation: change now / watch (needs more weeks) / no change.
+   - a recommendation: change now / watch (needs more weeks) / no change,
+   - **scope** (added 2026-10-23): **all seasons** (`methodology/rules.md`; holds with any roster and
+     league, marked Structural or Provisional) or **this season** (`season-lessons.md`; marked Rule or
+     Suggestion). Also say if a this-season rule has earned promotion, or an all-seasons rule is contradicted.
    One week's "Right call, bad luck" result is never evidence for a change. Say "no process changes
    this week" when that's the honest answer. **Propose, don't apply.** The user decides,
    and changes are made after they say yes.
@@ -111,6 +178,11 @@ Chains `weekly-recap` and `challenge-tracker`.
    - **Controllable vs. chance:** the margin, what we could have known, and what was luck
    - **Lessons learned and proposed process updates** (from Step 9): each with evidence and
      a change now / watch / no change recommendation. "None this week" is a fine answer
-   - **Challenge:** winner, and where we finished
+   - **Challenge:** winner, the top-3 table with our row (stat and gap to 1st), where we finished, and the shareable
+     top-3 block (code block, ready to paste)
+   - **Scouting accuracy:** this week's hit rate, by type, and the biggest miss
    - **Hand-offs to pre-game:** one line each, no analysis (e.g. "Burden's snaps dropped,
      check before Wk7")
+
+11. **Commit the review** (added 2026-11-03), and again after applying any approved process updates. Commit on the current
+   branch with a message naming the week (e.g. `Wk9 post-game: ...`). Commit only; don't push or open a PR unless asked.

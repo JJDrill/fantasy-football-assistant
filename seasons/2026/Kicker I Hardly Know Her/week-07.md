@@ -177,6 +177,219 @@ impact; a TE is in the slot either way.
 | Post-game hand-off: Burden's snaps | **Done**: no cause found; benched this week on the flex rule anyway. Recheck the CHI report Wed |
 | Post-game hand-off: Mahomes spare after Wk7 | **Carried over**: #19 decision (send now / after Wk7), user's call |
 
+## Pre-game check #2 (2026-10-21, Wed evening; `pre-game-check`, later check, so first-of-week items skipped)
+
+Scripts (one at a time): `get-matchup 7`, `get-alerts 7 2`, `run-challenge 7`, `fantasypros-ecr.js` (10/22, 16-18 experts) all worked,
+after reinstalling Playwright's Chromium (`npx playwright install chromium`). The browser binary went missing after the 10/21 dependency bump.
+Waiver priority 8, IR 0 of 2, no pending claims. **Pending: trade id 12 (#11 Mahomes ↔ Tuten, Dusty)**, still unanswered.
+
+**Lineup: confirmed, no changes.** Mahomes; Gordon, Brown; Pickens, St. Brown; Likely; W/R/T Burden; K Fitzgerald; DEF Vikings.
+ECR moves since this morning: Mahomes QB11 → **QB12** (Rodgers QB13, so the Wk7 cost of the trade is now 1 spot), Pickens WR14 → **WR16**
+(range 14-20; Tucker WR30, so no change), Vikings DST1 → **DST2**, Fitzgerald K6, Burden FLEX45 vs. Corum FLEX57 (gap unchanged at 12,
+keep Burden). Gordon RB21 vs. Corum RB24 vs. Miller RB26: unchanged, keep Gordon (usage).
+
+**Health:** no Yahoo tags on any starter. Montgomery (Q) is on BN, not IR, so nothing blocks adds. Injury cache from earlier today is
+still fresh. Friday finals still to come.
+
+**Alert flags (`get-alerts`):** all of ours are "adding" (Vikings, Miller, Tucker, Pitts, Gordon, Corum): normal waiver churn, no concern.
+Opponent: **Patriots DEF, 76k drops.** That's Maria's DEF, and it's normal weekly DEF streaming. Their opponent is CHI (Burden), which is a
+small plus for us if anything. Maria's other moves: added Stroud (on her bench), dropped Hurts (IR) and Grupe (K, IR).
+
+**Challenge (Gronk Memorial):** TE receiving yards closest to 69. Field: Kelce (Q), Kittle, LaPorta, Kraft, Fannin, Andrews,
+**Likely** (ours), Bowers (Q), T. Warren (Q), McBride. No points yet.
+
+**To-do status (check #2):**
+
+| Item | Status |
+|---|---|
+| Trade #11 (id 12) | **Carried over**: pending. If accepted before Sunday: add Rodgers (QB13), drop Miller, start Rodgers. If Lamar practices fully Thu/Fri, expect a decline; #19 Warren after Wk7 |
+| Friday injury reports (Pickens' final is Sat) | **Carried over → Fri 10/23 / Sat 10/24** |
+| Weather recheck (SEA rain, CAR wind) | **Carried over → Sat 10/24** |
+| Pickens trade watch (NFL deadline Nov 10) | **Carried over → recheck before each lineup lock** |
+| Everything else in the 10/21 to-do table | **Done** (unchanged) |
+
+## Pre-game check #3 (2026-10-22, Thu before TNF; later check, so first-of-week items skipped)
+
+Scripts (one at a time): `get-alerts 7 2` (earlier today), `get-matchup 7`. Both worked. `run-challenge 7` skipped: no Wk7 games played yet, and the rule is known.
+No pending claims or trades. **Trade id 12 (#11 Mahomes ↔ Tuten) was rejected 10/22** (`trades.md` updated; don't re-pitch).
+
+**Lineup: confirmed, no changes.** Mahomes; Gordon, Brown; Pickens, St. Brown; Likely; W/R/T Burden; K Fitzgerald; DEF Vikings.
+
+**New tag: Pickens Q (shoulder).** He was limited in DAL's first practice (Thu, for a Monday game). ESPN's Todd Archer says it isn't expected to keep him
+out. He's been icing the shoulder after the last two games. **Keep starting him for now.** Since DAL plays Monday night, **decide by Sat/before
+Sunday's kickoff**: every bench option (Tucker WR30, Corum) plays Sunday and locks then. Sat final report → Q with full/limited Fri-Sat and
+"expected to play" = start Pickens. Doubtful/Out, or DNP Fri-Sat = start **Tucker**.
+Montgomery Q → **D** (bench; already out-expected, HOU Wk8 bye). Burden: no tag, not on CHI's final report (10/21), starts tonight.
+
+**To-do status (check #3):**
+
+| Item | Status |
+|---|---|
+| Trade #11 (id 12) | **Done: rejected 10/22.** No Rodgers add needed. Mahomes starts Wk7 |
+| Pickens shoulder (Q) | **New → Sat 10/24** final DAL report; swap to Tucker before Sunday kickoff if Doubtful/Out/DNP |
+| Friday injury reports (Pickens' final is Sat) | **Carried over → Fri 10/23 / Sat 10/24** |
+| Weather recheck (SEA rain, CAR wind) | **Carried over → Sat 10/24** |
+| Pickens trade watch (NFL deadline Nov 10) | **Carried over → recheck before each lineup lock** |
+| #19 Mahomes ↔ Warren (Knights) | **Carried over → after Wk7** (now the only live Mahomes idea) |
+
+## Pre-game check #4 (2026-10-24, Sat: Pickens final report and weather)
+
+**Pickens: no injury designation** on DAL's Saturday final report (limited Thu, **full Fri and Sat**). He told reporters the shoulder
+won't be an issue Monday. **Start him; no swap to Tucker.** Game context: PHI rules out WR DeVonta Smith; Barkley is Q. One low-tier
+source says CeeDee Lamb is out with an ankle injury, with no official designation found: **Unverified**. If true, more targets for Pickens.
+
+**Weather recheck (NWS hourly, 2026-10-24):** no flags.
+- KC at SEA (Mahomes, 5:20 pm PT): 54-55°F, wind 2 mph, 32-35% chance of light rain early, then dry. Same as Wednesday.
+- TB at CAR (Fitzgerald): sunny, 63-70°F, wind 10-12 mph NE, under the 15 mph kicker flag.
+
+**Lineup: confirmed, no changes.** Mahomes; Gordon, Brown; Pickens, St. Brown; Likely; W/R/T Burden; K Fitzgerald; DEF Vikings.
+
+| Item | Status |
+|---|---|
+| Pickens shoulder (Q) | **Done:** no designation on the Sat final report; starts |
+| Friday/Saturday injury reports | **Done** |
+| Weather recheck (SEA rain, CAR wind) | **Done:** no flags |
+| Pickens trade watch (NFL deadline Nov 10) | **Carried over → recheck before each lineup lock** |
+| #19 Mahomes ↔ Warren (Knights) | **Carried over → Tue 10/27** (playoff odds: worth +10 to +16 points, `season-lessons.md`) |
+
+## Pre-game check #5 (2026-10-24, Sat night; later check)
+
+Scripts (one at a time): `get-matchup 7`, `get-alerts 7 1`, `fantasypros-ecr.js` (updated 10/25, 21-23 experts), `get-free-agents QB`.
+All worked. No pending claims or trades. Waiver priority 8, IR 0 of 2. Burden scored **21.7** on TNF.
+
+**New: Montgomery's Yahoo tag is now O**, so he's IR-eligible again. Moving him to IR opens a real bench spot.
+
+**New: Mahomes slid to QB15** (range 11-25, std 2.94). He was QB11-12 earlier in the week. Free agents now ahead of him: **Aaron Rodgers QB12**
+(PIT at NO, range 12-18) and Shough QB13. PIT at NO is in Paris, **Sun 9:30 am ET / 6:30 am PT**, PIT −2.5 / 44.5 → **PIT 23.5** vs. **KC 20.0**.
+ECR and the implied total both point to Rodgers. There's no QB coin-flip window in `rules.md`; the rule is ECR first, with Vegas.
+**Recommendation (user's call): Montgomery → IR, add Rodgers (FA, no drop needed), start Rodgers, Mahomes to BN.** It's a small edge
+(~3 spots), but it costs nothing: Allen returns Wk8 and Rodgers can be dropped then. Downsides: Mahomes has the higher ceiling, and the move
+gives up flexibility because Rodgers locks at 6:30 am PT. **It must be done before then.** Skip it and keep Mahomes if that's inconvenient.
+Reminder: when Montgomery's tag drops back to Q, move him IR → BN before any add (Error #845).
+
+**Rest of the lineup: confirmed** (ECR 10/25): Gordon RB19 (Corum RB29, Miller RB28), Brown RB15, St. Brown WR3, Pickens WR19 (Tucker WR30),
+Likely TE5 (Pitts TE11), Fitzgerald K7, Vikings DST2. No Yahoo tags on any starter.
+
+**Alert flags:** ours (Miller, Tucker) are "adding", which is normal churn. Maria added the Panthers DEF (vs. TB, where Fitzgerald kicks for CAR): normal
+DEF streaming. Her Puka (Q) is starting; Barkley (Q) is on her bench. League: Knights added Malik Washington.
+
+| Item | Status |
+|---|---|
+| QB: Rodgers over Mahomes | **Done 10/24** (verified `get-matchup 7`): Montgomery IR (IR 1 of 2), Rodgers added and at QB, Mahomes BN. Drop Rodgers when Allen returns Wk8; move Montgomery IR → BN if his tag drops to Q |
+| Pickens trade watch (NFL deadline Nov 10) | **Carried over → recheck before MNF lock** (no news since check #4) |
+| #19 Mahomes ↔ Warren (Knights) | **Sent 10/24, pending (trade id 13)** ( Mahomes is benched, so a deal costs nothing this week). See `trades.md`, Sat-night re-check |
+
+**Final pre-lock note (2026-10-24, late):** the user is away Sunday (sailing), so no late swaps. No Sunday starter has a tag, so no hedge is
+needed. Pickens (MNF) can still be checked Monday if the user is free.
+
+## Pre-game check #6 (2026-10-26, Mon before MNF; later check)
+
+Auth refreshed by the user. Scripts (one at a time): `get-matchup 7`, `get-alerts 7 3`, `run-challenge 7`. All worked.
+
+**Score: us 92.28, Maria 114.12, and Maria is done** (Barkley on her bench). **Pickens (DAL at PHI) is our last player and needs 21.84+ to win.**
+No swap is possible: every bench player has played except Allen (bye). Pickens has no Yahoo tag. Searches found no new news on him.
+**The QB swap paid off: Rodgers 13.08 vs. Mahomes 7.0 (+6.08).** Tucker scored 18.8 and Corum 16.6 on the bench. Grade those in post-game.
+
+**New tag: St. Brown Q** (19.7 pts; the cause wasn't found in tonight's search). Hand-off to Tuesday's Wk8 check.
+
+**Challenge (Gronk, TE yards closest to 69):** Likely scored 2.2 pts, so we're out. Known yards: Kittle 88, Kelce 44, Andrews 23. Kraft, Bowers, Fannin
+and McBride are missing yardage in the scrape. Settle it in post-game.
+
+**Trades:** #19 **rejected** (see `trades.md`). Dusty added Cousins, so the Tuten fallback is dead too.
+
+| Item | Status |
+|---|---|
+| #19 Mahomes ↔ Warren | **Done: rejected 10/26** |
+| Pickens trade watch | **Done for Wk7:** still on DAL, no tag. Recheck Wk8 (NFL deadline Nov 10) |
+| Mahomes trade | **Carried over → Tue 10/27** first Wk8 check |
+| St. Brown Q | **New → Tue 10/27** |
+| Drop Rodgers when Allen returns | **Carried over → Tue 10/27** |
+
+## Post-game review (2026-10-26, Mon night; `post-game-check`)
+
+Data: `get-matchup 7`, `run-challenge 7`, `get-alerts 8 7`, Sleeper Wks 4-7, `grade-league-decisions 7` + `--summary`, `playoff-odds 7`.
+All live and final (pre-stat-correction). No questions needed. `get-scoreboard` was skipped: `run-challenge` already returns every matchup score.
+Sleeper doesn't have MNF snap counts yet (Pickens).
+
+**Result: L 105.98 – 114.12 vs. 4th Qtr Maria. We're 2-5** (798.74 PF, 114.1/game, 3rd-best per game). Burden 21.7, St. Brown 19.7 (153 yds),
+Gordon 16.8, Pickens 13.7, Rodgers 13.08, Vikings 10, Brown 7.8, Likely 2.2, Fitzgerald 1. Bench: **Tucker 18.8, Corum 16.6**, Pitts 10.7,
+Mahomes 7.0, Miller 4.3. Maria: J. Williams 23.6, Puka 17.8, Kyren 17.1, Stroud 16.52, Reichard 13, Fannin 10.1; bench Nix 26.28, Stafford 18.5, Barkley 14.1.
+
+**Recap.** Maria brought a QB room deep enough to bench 26 points of Bo Nix and still win, which is either genius or a cry for help.
+We answered with Luther Burden's 130-yard Thursday and Amon-Ra's 153, then sent Isaiah Likely out to catch two balls for 12 yards in
+Gronk Memorial week, a tribute so far from 69 that Gronk would file a complaint. Ryan Fitzgerald kicked one point, which is technically
+better than zero. The bench (Tucker 18.8, Corum 16.6) would have won it, and nobody ranked a single one of them over a starter.
+Pickens needed 22 on Monday night and gave us 13.7 with a touchdown: enough to look respectable, not enough to make it close.
+
+### Decision scorecard (graded on what we knew at decision time)
+
+| # | Decision (when) | What we knew then | Outcome vs. alternative | Cell | Controllable? |
+|---|---|---|---|---|---|
+| 1 | Gordon (RB21) over Corum (RB22-24) at RB (10/20, kept 10/21) | RB coin flip (~3 spots); usage lopsided for Gordon (56-84% snaps vs. 15-29%) | 16.8 vs. 16.6 (+0.2). Ex-TD 10.8 vs. 10.6 | **Right call, paid off** | Yes |
+| 2 | Chase Brown (RB15) at RB (10/20) | 14+ spots ahead of every bench RB | 7.8 vs. Corum 16.6 (**−8.8**). Ex-TD 7.8 vs. 10.6. Corum jumped to 44% snaps / 17 carries; nothing before lock pointed to it | **Right call, bad luck** | Pick yes; Corum's role spike no |
+| 3 | St. Brown (WR5) over Tucker (WR30) (10/20) | Clear ECR gap | 19.7 vs. 18.8 (+0.9) | **Right call, paid off** | Yes |
+| 4 | Pickens (WR14-19, Q → cleared Sat) over Tucker (WR30) (10/22-10/24) | Limited Thu, full Fri/Sat, no designation; 11-spot ECR gap | 13.7 vs. 18.8 (**−5.1**). Ex-TD 7.7 vs. 12.8 | **Right call, bad luck** | Pick yes; outcome no |
+| 5 | Likely (TE4-5) over Pitts (TE11-13) | Gap 6+, outside the TE window; targets 13/11 vs. 6/7 | 2.2 vs. 10.7 (**−8.5**). Ex-TD 2.2 vs. 4.7. Likely saw 4 targets after 11-13 | **Right call, bad luck** | Pick yes; outcome no |
+| 6 | Burden at W/R/T over Corum (10/21) | FLEX45 vs. 57, outside the 10-spot window; clean injury report | 21.7 vs. 16.6 (+5.1) | **Right call, paid off** | Yes |
+| 7 | Drop Chiefs DEF; Vikings (DST1-2) at DEF (10/20) | DST1, IND implied 17.5 | Vikings 10 (DEF avg 4.4) | **Right call, paid off** | Mostly chance in size |
+| 8 | Claim Pitts, drop Kamara (10/20) | Likely's Wk8 bye cover; Kamara RB27, NO bye Wk8 | Pitts 10.7 on our bench; Kamara 9.7 elsewhere; no Wk7 cost | **Right call, paid off** (pays off in Wk8) | Yes |
+| 9 | Add Fitzgerald (K6-7), drop Pineiro (K13) after McPherson was claimed (10/21) | Top FA kicker by ECR; covers Pineiro's Wk8 bye | 1 vs. Pineiro 1 (push). McPherson 5 | **Right call, bad luck** (kickers ~random: 45% league-wide) | Pick yes; outcome no |
+| 10 | Re-pitch #11 Mahomes ↔ Tuten (10/21) | Lamar not practicing; Dusty cut Cousins | Rejected 10/22; no cost | **Right call** (no result) | Yes |
+| 11 | **Late QB swap: Montgomery → IR, add Rodgers (QB12), bench Mahomes (QB15)** (10/24, Sat night) | ECR re-pulled 10/25 had Mahomes 11 → 15; PIT 23.5 vs. KC 20.0 implied | 13.08 vs. 7.0 (**+6.08**) | **Right call, paid off** | Yes |
+| 12 | Check #4 (10/24, Sat) confirmed the lineup on **10/22 ECR** | Ranks were 2 days old; Mahomes had already slid | Caught 30 min later by check #5's re-pull. Without it, −6.08 | **Wrong call, got away with it** | Yes, a process gap |
+| 13 | Send #19 Mahomes ↔ Warren Sat night, not earlier (10/20 → 10/24) | `season-lessons.md` said move fast (+10-16 playoff odds); held as "after Wk7" | Rejected 10/26. Nothing suggests an earlier send changes the answer | **Right call** (no result; timing was the user's call) | Yes |
+
+### Controllable vs. chance
+
+- **Our side:** the hindsight-best lineup was **+22.4** (Corum for Brown +8.8, Pitts for Likely +8.5, Tucker for Pickens +5.1) → 128.38.
+  **The gap we could have known about: 0.** The grader finds **no swaps ECR would have made on our side** (`grade-league-decisions`).
+  None of the three is inside a coin-flip window: Brown vs. Corum 14 spots, Likely vs. Pitts 6, Pickens vs. Tucker 11.
+- **Smallest flip:** either Corum for Brown (+8.8) or Pitts for Likely (+8.5) alone. **Both chance** (against ECR, beyond the windows).
+- **Their side:** Maria's two calls against ECR netted her about +0.5 (Barkley over Marks would have gained her 5.5; Panthers over Patriots gained her 6). **If both teams followed ECR: L by 7.6.**
+  Nix's 26.28 on her bench was ECR-correct (QB14 vs. Stroud QB7). So the loss didn't come from her mistakes either.
+- **What it came down to:** Likely's quietest game of the season (4 targets), Brown's 7.8 on 75% of snaps, Fitzgerald's 1, and a Corum TD on the
+  bench. The one late call we controlled (Rodgers) gained 6.08; without it we lose by 14.2.
+
+### Lessons learned and proposed process updates
+
+1. **Proposed (process): re-pull ECR at every pre-game check before confirming the lineup.** Evidence: Wk7 check #4 confirmed the lineup on
+   10/22 ranks; Mahomes had slid QB12 → QB15 by then, and check #5's re-pull found +6.08. n=1, but it's free and closes a clear gap.
+   Wording for `pre-game-check` Step 4 (the lineup bullet): *"Re-pull FantasyPros ECR (`fantasypros-ecr.js`) at every check, not just the
+   first. Never confirm a lineup on ranks more than ~24h old, and re-rank each slot's best bench or free-agent alternative."*
+   Scope: **all seasons** (Structural: it's about how ranks are used, not a 2026 finding). Recommendation: **change now**.
+   **Applied 2026-10-26 (user approved):** added to `pre-game-check` Step 4 and `methodology/rules.md` Rule 1.
+2. **No start/sit rule changes.** Every lineup call followed ECR. The three bad results were all beyond the windows, and two were TD-driven.
+3. **Watch: a QB window.** League-wide, QB pairs ≤3 spots apart: the favorite won 5 of 7 (71%); across-team QB comparisons 57% (n=315). Our Rodgers
+   call at 3 spots paid off. Not enough to set a window yet; keep "follow ECR at QB" as is. **Watch.**
+4. **Watch, unchanged: the TE item.** The TE favorite won 12 of 24 at >5 spots (50%) and 6 of 14 at ≤5 (43%). Likely vs. Pitts (gap 6) went to the
+   lower-ranked TE this week. Still ~50% everywhere; decide at Wk10 per the checklist.
+5. **Watch: kickers.** The better-ranked kicker scored more in 45% of 285 pairs. Fitzgerald (K7) scored 1. Promoting "kickers are
+   interchangeable" is due for a decision at Wk10.
+6. **Scouting:** 19 hits, 19 misses, 1 push (50%) in a partial first week. Too small to change anything.
+
+### Challenge: Gronk Memorial (starting TE whose receiving yards are closest to 69)
+
+**Winner: Brock Bowers, 73 yds (4 off): Dusty Bottoms.** Then Kittle 88 (19), Kraft 48 (21), Fannin 91 (22), Kelce 44 (25), McBride 111 (42),
+Andrews 23 (46), LaPorta 18 (51), **Likely 12 (57): we were 9th of 10**; Warren (O) 0. Sleeper `rec_yd`, pre-stat-correction.
+
+### Scouting accuracy (Wk7, partial)
+
+19 hits / 19 misses / 1 push (50%). Best types: **lineup 4-1** and **injury 3-2**. Worst: **winner 2-4** and **weakness 4-5**. Biggest miss: **our own
+forecast** (us ~127, actual 105.98, and "we win"). Also missed: Dusty over Gospel, Brigid over Russini.
+
+### Hand-offs to pre-game
+
+- St. Brown is tagged Q after Wk7 (153 yds; cause not found). Check before Wk8.
+- Allen is back: drop Rodgers. Move Montgomery IR → BN if his tag drops to Q (Error #845).
+- Likely's Wk8 bye: Pitts starts at TE.
+- Corum hit 44% of snaps and 17 carries (vs. 15-29%). Check for a role change in the Wk8 ranks.
+- Mahomes market: #19 rejected and Dusty has Cousins. Re-scan at the Wk8 first check.
+- Pickens' Wk7 snaps: not in Sleeper yet.
+
+## Other-team analysis
+
+Moved 2026-10-23 to `scouting/week-07.md` (all 9 other teams, graded in `reference/scouting-accuracy.md`).
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
@@ -188,4 +401,9 @@ impact; a TE is in the slot either way.
 | Patrick Mahomes | **Full practice Wed** (knee, listed as maintenance) | Low tier. KC's weapons are thinner: WR Rashee Rice (hamstring) DNP, Kelce (ankle) limited, RT Jaylon Moore (concussion) DNP, LT Simmons DNP (non-injury). Watch Fri | 2026-10-21 | [Seahawks.com](https://www.seahawks.com/news/2026-week-7-injury-report-chiefs-at-seahawks), [Arrowhead Pride](https://www.arrowheadpride.com/kansas-city-chiefs-injuries/213789/chiefs-seahawks-week-7-wednesday-injury-report-josh-simmons-misses-practice) |
 | Chase Brown (game context) | No tag | BAL QB Lamar Jackson (ankle) still not practicing; a backup QB for BAL could mean a more run-heavy CIN script | 2026-10-21 | [CBS Sports](https://www.cbssports.com/nfl/news/nfl-week-7-injury-report-ravens-lamar-jackson-jets-breece-hall/) |
 | George Pickens | Healthy; no tag | Called out for lack of effort after the Wk6 GB loss; Schottenheimer said it's on the staff to involve him more. Trade-candidate talk (ESPN's Solak; Jerry Jones open to it), NFL deadline Nov 10. Media noise, not a role change: 11 targets in Wk6, ECR WR14. Keep starting him; recheck for a trade before each lineup lock | 2026-10-21 | [Yahoo](https://sports.yahoo.com/articles/cowboys-wr-george-pickens-called-003839630.html), [Athlon](https://athlonsports.com/nfl/trending/cowboys-brian-schottenheimer-breaks-silence-on-george-pickens-problem) |
-| David Montgomery | Groin, week-to-week; HOU bye Wk8 | Likely out Wk7, back Wk9 at the earliest | 2026-10-20 | [RotoBaller](https://www.rotoballer.com/?p=1963820) |
+| George Pickens (Thu) | **Q, shoulder; limited Thu** (DAL's first practice for a MNF game) | Not expected to keep him out (ESPN's Archer); has iced it after the last two games. Two more practices before the Sat final report | 2026-10-22 | [NBC Sports/PFT](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-limited-in-thursdays-practice-with-shoulder-injury), [RotoWire](https://www.rotowire.com/football/headlines/george-pickens-injury-dealing-with-shoulder-injury-643793) |
+| George Pickens (Sat final) | **No designation**; full practice Fri and Sat | Says the shoulder won't be an issue Mon. CeeDee Lamb reportedly out (ankle), Unverified (low-tier source only) | 2026-10-24 | [PFT](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-george-pickens-cb-joey-porter-jr-have-no-injury-designation), [Yahoo](https://sports.yahoo.com/articles/cowboys-injuries-tyler-guyton-george-220017533.html), [Blogging the Boys](https://www.bloggingtheboys.com/dallas-cowboys-injuries/223758/injuries-demarvion-overshow-cobie-durant-play-eagles-game), [Hot Takes](https://hottakes.com/articles/george-pickens-clears-injury-report-leaving-cowboys-fans-to-worry-about-632c3f5a-d79b-4173-b3df-67e592bd3ccb) |
+| Patrick Mahomes (game context) | Full practice all week (knee, maintenance) | ECR fell to QB15 by 10/25. KC Wed: Rice (hamstring) DNP, Kelce (ankle) limited; Friday designations not found | 2026-10-24 | [Chiefs.com](https://www.chiefs.com/news/week-7-injury-report-chiefs-vs-seahawks-2026) |
+| Aaron Rodgers (FA candidate) | No injury listing found | PIT at NO (Paris, 9:30 am ET), PIT −2.5 / 44.5 | 2026-10-24 | [SI](https://www.si.com/betting/steelers-vs-saints-prediction-odds-spread-injuries-trends-for-nfl-week-7-2026), [Saints.com](https://www.neworleanssaints.com/news/injury-report-pittsburgh-steelers-vs-new-orleans-saints-2026-nfl-week-7-wednesday) |
+| David Montgomery | Yahoo tag **O** (was D) | IR-eligible again | 2026-10-24 | `get-matchup 7` |
+| David Montgomery | Groin, week-to-week; HOU bye Wk8 (Yahoo tag Q → **D** on 10/22) | Likely out Wk7, back Wk9 at the earliest | 2026-10-20 | [RotoBaller](https://www.rotoballer.com/?p=1963820) |

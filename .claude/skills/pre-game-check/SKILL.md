@@ -68,7 +68,11 @@ either individually, use those skills directly instead.
 4. **Run the rest of the checklist without further questions**, using whatever was
    gathered in Step 3:
    - Invoke the `lineup-advice` skill for start/sit recommendations against the
-     roster.
+     roster. **Re-pull FantasyPros ECR (`yahoo/fantasypros-ecr.js`) at every check, not
+     just the first** (added 2026-10-26). Never confirm a lineup on ranks more than ~24h
+     old, and re-rank each slot's best bench or free-agent alternative. In Wk7, a check
+     confirmed the lineup on 2-day-old ranks, and the re-pull 30 minutes later found
+     Rodgers over Mahomes (+6.08).
    - Cross-check for inactive/out/bye starters: if live roster data included status
      flags, check them directly. Regardless of whether flags were present, get each
      starter's injury/availability status per the shared cache protocol in
@@ -97,6 +101,10 @@ either individually, use those skills directly instead.
        add/drop against FantasyPros ECR, byes and planned cover adds, and give a one-line verdict
        on each. Yahoo works from its own projections, so treat these as names worth checking,
        not a signal. The trade tab is paid (Yahoo Fantasy Plus) and isn't read.
+     - **Invoke `team-scout`** (added 2026-10-23; uses `yahoo/scout-league.js`): a summary row for every team, full
+       reports only for this and next week's opponents and live trade partners, writing
+       `scouting/week-NN.md` and logging its predictions in `reference/scouting-accuracy.md`. Its trade fits feed
+       `trade-finder` below.
      - Invoke `trade-finder` (uses `yahoo/get-all-rosters.js`), and re-check every open
        or watch-list entry in `trades.md` against current rosters.
      - **Legal watch-list refresh:** check every open entry in
@@ -124,4 +132,9 @@ either individually, use those skills directly instead.
    - Open to-dos: each one's status (done / dropped / carried over)
    - (First check of the week) Byes and cover plan, top 2-3 waiver pickups, Yahoo's add/drop
      suggestions with a verdict on each, top trade
-     candidate (with its verdict) or "nothing worth pursuing", and legal watch-list changes
+     candidate (with its verdict) or "nothing worth pursuing", legal watch-list changes, and the `team-scout`
+     summary (opponent's top strengths and weaknesses, league-wide findings)
+
+6. **Commit every check** (added 2026-11-03). After the week file and any reference files are updated, commit them on the
+   current branch with a message naming the week and check (e.g. `Wk9 check #3 (Sat): ...`), even when the check found no
+   changes ("no changes" is the record that the check happened). Commit only; don't push or open a PR unless asked.

@@ -7,7 +7,9 @@ side-challenges.
 ## Status
 
 Yahoo's Fantasy Sports API access is pending approval (applied via
-[sports.yahoo.com/developer/access](https://sports.yahoo.com/developer/access/)). Until
+[sports.yahoo.com/developer/access](https://sports.yahoo.com/developer/access/); first
+application got no reply, **resubmitted 2026-10-21**). Until approved, API calls return
+`RBAC: access denied` — check with `node yahoo/smoke-test-leagues.js`. Until
 that comes through, all five skills below work in a **manual mode** — they'll ask you to
 paste or screenshot whatever they need from the Yahoo app instead of fetching it
 automatically. Once API access is approved and OAuth is set up (see below), the same
@@ -25,6 +27,7 @@ in `.claude/skills/<name>/SKILL.md`.
 | `waiver-targets` | Suggests free-agent pickups based on your roster needs. |
 | `trade-analyzer` | Evaluates a specific trade offer (your side vs. theirs). |
 | `weekly-recap` | Generates a flavorful, data-grounded recap/trash-talk writeup of your matchup. |
+| `team-scout` | Weekly scouting: a summary row for every team, plus full reports on this and next week's opponents and live trade partners (`node yahoo/scout-league.js <week>`). Separately, `node yahoo/grade-league-decisions.js <week>` grades every manager's start/sit calls to test our lineup rules (`reference/league-decisions.md`). |
 
 **Example prompts:**
 - "Who's winning this week's challenge?"
@@ -92,7 +95,7 @@ If a script ever fails with `NOT_LOGGED_IN`, just run `node yahoo/login.js` agai
 ```
 yahoo/                  Yahoo OAuth + API client (auth.js, client.js) and the weekly
                          challenge evaluator engine (challenge-config.js, evaluate-challenge.js)
-methodology/             Cross-season methodology (source tiering, injury-cache protocol)
+methodology/             Cross-season methodology (standing rules, source tiering, injury-cache protocol)
 seasons/2026/Kicker I Hardly Know Her/reference/
                          League rules, weekly challenge definitions, and other
                          2026/this-league-specific reference data
