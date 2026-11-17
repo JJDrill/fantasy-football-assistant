@@ -107,3 +107,9 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 10 | THE Lil Unk Rayrays | weakness | Rayrays' TE scores under 8 | Schultz 7.6 | hit |
 | 10 | Man Coverage Brigid | manager | Brigid starts a bye-week K or DEF | Fixed both: Pineiro (8) and Bengals (4) | miss |
 | 10 | Man Coverage Brigid | score | Brigid scores 81-111 (forecast 95.7) | 95.18 | hit |
+| 11 | Man Coverage Brigid | score | Brigid scores 85-115 (forecast 85.9 as set, ~98 with the bye fixed) | | |
+| 11 | Man Coverage Brigid | manager | Brigid starts G. Wilson (fixes the Smith-Njigba bye) | | |
+| 11 | Man Coverage Brigid | weakness | Brigid's RB2 scores under 8 | | |
+| 11 | J's Pancakes vs. Brigid | winner | We win | | |
+| 11 | Smokin Base Brian | manager | Brian starts at least one player on bye or IR | | |
+| 11 | Smokin Base Brian | score | Brian scores under 80 | | |

@@ -768,7 +768,9 @@ at RB2, about +3 a week, and Wilson is a bench player for her. Yahoo Evaluate wo
 
 ### 27b. Alvin Kamara ↔ Garrett Wilson (vs. Man Coverage Brigid) — analyzed 2026-11-10, TOP PICK (low priority), not sent
 
-**Status:** analyzed, not sent (the user decides).
+**Status:** **dropped 2026-11-17** (see the Wk11 re-check below). Was: analyzed, not sent.
+**Update (2026-11-17):** never sent. Wilson cleared the protocol (94% snaps, 14 targets, 12.1 in Wk10; WR14 for Wk11) while Kamara fell to RB31 / FLEX81
+(2 carries on 25% snaps). The gap is now one-sided for us, and Brigid has become the 4th seed (51%), a direct rival. Dropped.
 **Give:** Kamara (RB22, FLEX51; 8.7 avg; 6 carries in Wk9 after Estimé took early downs; no bye left). **Receive:** Wilson (as above).
 **Verdict: fair, slight lean to us.**
 - **Us:** a FLEX51 bench RB becomes a FLEX35 WR. Wilson starts when Pickens or Burden is out, and in Wk11 (Corum and Concepcion on bye) he'd be our FLEX
@@ -789,3 +791,41 @@ at RB2, about +3 a week, and Wilson is a bench player for her. Yahoo Evaluate wo
 - **#21/#22 (Brian):** watch only; Brian is inactive.
 - **#26 Mahomes ↔ Coleman (Dusty):** dropped 11/3; Dusty is now 5-4 and a direct rival (53%). Don't revive.
 - **Mahomes:** hold. Three teams have a spare QB, so there's no market.
+
+
+## Wk11 first check (2026-11-17, `scout-league 11` → `trade-finder` → `trade-analyzer`)
+
+**Market (bench players at starter level, Wk11 ECR):** Knights Warren (RB6), Walker (RB14), Rice (WR15); Russini Irving (RB12), Metcalf (WR20), Egbuka (WR23),
+Goff (QB10); Dusty Coleman (RB15), Diggs (WR19); Queen Hampton (RB24); Brigid G. Wilson (WR14); Rayrays Caleb (QB7); Brian Samuel (WR21), Odunze (WR27); us
+Burden (WR13, starting at FLEX this week), Mahomes (QB3). **Buyers:** Brigid (RB: Singletary RB42 starts), Maria (WR: Shakir WR38), Rayrays (TE: Schultz TE18),
+Gospel (WR: Cooper WR55; out of the race at 1.9%), Brian (inactive).
+**Playoff context (`playoff-odds.js 10`):** Queen 66.5%, Brigid 51.3%, Dusty 41%, Maria 25.3%, us 19.8%. Brigid, Dusty and Maria are now all direct rivals
+for 4th. Of the RB sellers, only Knights (99.8%) and Russini (91.5%) aren't rivals, and neither has a need we can fill (Knights start top-10 players
+everywhere; Russini's one weak spot is Kincaid at FLEX, and their own Irving sits behind him).
+
+### 27b re-check. Alvin Kamara ↔ Garrett Wilson (vs. Man Coverage Brigid) — 2026-11-17, dropped
+
+**Verdict: now favors us, and the partner is a direct rival.** Kamara RB31 / FLEX81 vs. Wilson WR14 / FLEX32. For Brigid, Kamara over Singletary (RB42) is maybe
++2 a week, and she loses her best bench WR (her WR3 when Smith-Njigba is on bye, as he is this week). Yahoo Evaluate would likely show us ahead and her near
+zero. A rival at 51% has no reason to say yes, and a version she'd accept helps her more than us. Deadline Fri 11/21. **Dropped.**
+
+### 28. Quinshon Judkins ↔ Garrett Wilson (vs. Man Coverage Brigid) — analyzed 2026-11-17, not worth sending
+
+**Status:** analyzed, not sent (idea dropped before proposing).
+**Give:** Judkins (RB21-22 in Wk10; CLE bye Wk11; 47% snaps, 10 carries, 5 targets in Wk10; Sampson out-snapped him). **Receive:** Wilson (WR14, FLEX32; NYJ bye Wk13).
+**Verdict: roughly fair on value, but it helps a direct rival more than it helps us.**
+- **Us:** Wilson would be our WR4 behind St. Brown (WR3), Pickens (WR8) and Burden (WR13), level with Burden at FLEX (FLEX32 vs. 34): a coin flip, so about
+  **+0 to +1 a week**, more only when a WR is hurt. Bye check: Wilson NYJ Wk13; Pickens DAL Wk14, Burden and St. Brown already used theirs, so no overlap problem.
+- **Brigid:** Judkins (~RB22) over Singletary (RB42, 5.8 avg) at RB2 is about **+3 to +4 a week** from Wk12 (Judkins is on bye Wk11, so not against us).
+- **Yahoo Evaluate:** likely Brigid clearly ahead (she gains a starter, we gain a bench player). Not lopsided enough to call unfair, but the gain is hers.
+- **Rival check:** Brigid is the 4th seed at 51.3%, one and a half games ahead of us. Handing her +3-4 a week for five weeks costs us more in the race than
+  a bench WR is worth. **Not worth sending.** Revisit only if Brigid falls out of the race (she won't before the deadline).
+
+### Re-checks of open entries (2026-11-17)
+
+- **#27 Corum ↔ Wilson:** still favors Brigid; and she's a rival now. Dead.
+- **#24/#25 Cook (Gospel), #19 Warren (Knights), #11 Tuten (Dusty):** dead.
+- **#26 Mahomes ↔ Coleman (Dusty):** dead; Dusty is a direct rival (41%).
+- **#21/#22 (Brian):** watch only; Brian is inactive, and he's our Wk12 opponent.
+- **Mahomes (QB3 this week):** hold. Russini (Goff), Rayrays (Caleb) and others carry spare QBs; no buyer before the deadline.
+- **Trade deadline Fri 11/21** (rules PDF; Yahoo says 11/28, unresolved). 2 of 15 trades used. **Nothing worth pursuing this week.**
