@@ -321,6 +321,7 @@ swapped for his best-ranked such player (each bench player used once), for both 
 | 7 | Maria | L by 8.1 | none | Barkley for Marks +5.5; Panthers for Patriots −6 | L by 7.6 |
 | 8 | Queen | W by 1.7 | none | none | W by 1.7 (her Strange-for-Washington, against ECR, would have won it by 1.7: chance) |
 | 9 | Dusty | L by 10.7 | Corum for Kamara +5.4 (inside the RB window: a coin flip) | none | L by 5.3 (chance: no swap outside a window on either side) |
+| 10 | Rayrays | W by 93.8 | none | none | W by 93.8 (season high, 176.54) |
 
 1. **Our own against-ECR calls cost one game outright: Wk4 (Sadiq over Likely).** Following ECR on our side alone would make us 3-3,
    not 2-4. Wk2 is closer than it looks: ECR's whole lineup still loses by 1.0, because Stevenson over Dowdle would have cost 2.3.
@@ -428,6 +429,24 @@ now a direct rival at 31.2%.
 Losing to Dusty was the two-game swing: we fell from 15.3% to 8.4% and they rose from 31.2% to 53%. We're 4th in points per game (111.6) and 8th in
 odds, two games behind 4th place with six to play. Rayrays (Wk10) is level with us on odds.
 
+**After Wk10** (`node yahoo/playoff-odds.js 10`, 2026-11-17; Wks 11-15 simulated):
+
+| Team | Record | PF/game | Proj. wins | Playoff odds |
+|---|---|---|---|---|
+| Knights | 8-2 | 133.2 | 11.1 | 99.8% |
+| Russini | 7-3 | 116.0 | 9.7 | 91.5% |
+| Queen | 6-4 | 113.1 | 8.6 | 66.5% |
+| Brigid | 6-4 | 105.2 | 8.5 | 51.3% |
+| Dusty | 5-5 | 113.2 | 7.7 | 41.0% |
+| Maria | 5-5 | 109.5 | 7.4 | 25.3% |
+| **Us** | **4-6** | **118.1** | **6.8** | **19.8%** |
+| Rayrays | 4-6 | 97.5 | 6.3 | 2.8% |
+| Gospel | 3-7 | 112.4 | 5.3 | 1.9% |
+| Brian | 2-8 | 81.5 | 3.7 | 0% |
+
+The 176.54 moved us from 8.4% to 19.8% and knocked Rayrays (8.5% → 2.8%) out of the race. We're **2nd in points per game (118.1)** and 7th in odds, one
+game behind Dusty and Maria (5-5) with five to play. Wk11 opponent Brigid (51.3%) is the 4th seed today, so Wk11 is another two-game swing.
+
 ## Recurring mistakes (the part we can fix)
 
 1. **The TE blind spot: Likely never got re-ranked.** Targets by week: Likely 8 / 10 / 5 / 12;
@@ -534,6 +553,8 @@ the ladder isn't earning its place.
 | 8 | Amon-Ra St. Brown | WR | DNP Wed; Thu/Fri not logged | Q (Friday report not found) | Ankle (hurt Wk7, finished game) | Yes (game 1 of 2) | Medium | Medium | Medium | **72% vs. 87%** (Wks 4, 5, 7) | Limited | 9.1 | 11.80 | Below avg |
 | 8 | George Pickens | WR | Limited Wed/Thu/Fri | Q, "expected to play" | Shoulder + **new hamstring** (soft tissue) | Yes (Q in Wk7) | Low | High | High (retro, 2026-11-03; no tier set pre-game) | **57% vs. 79%** (Wks 5-7) | Limited | 5.8 | 11.80 | Below avg |
 | 9 | Amon-Ra St. Brown | WR | Limited Wed/Thu/Fri | Q, "good to go" Sun (active) | **New rib** (ankle from Wk7 earlier) | Yes (game 2 of 2) | Medium | Medium | Medium | **75% vs. 87%** (Wks 4, 5, 7) | Limited | 12.6 | 13.29 | Below avg (just) |
+| 10 | Amon-Ra St. Brown | WR | Limited Wed/Thu/Fri | Q, active (expected to play) | Rib (contact, not soft tissue) | Yes (Q Wks 8-9) | Medium | High (limited all week + Q) | High | **66% vs. 87%** (Wks 4, 5, 7) | Limited (no exit report found) | 23.8 (11.8 ex-TD) | 12.18 | Above avg (2 TDs; just below ex-TD) |
+| 10 | George Pickens | WR | Limited Wed/Thu, full Fri | Off the report (cleared) | Hamstring (soft tissue), missed Wk9 | Yes (game 1 of 3) | Low | Medium | Medium | 89% vs. ~87% (Wks 4-6) | Full | 38.0 (20.0 ex-TD) | 12.18 | Above avg |
 
 **Week 6 note (2026-10-20):** the one **High**-tier player, Kamara (Q, back; limited all week), was **benched** for Kendre Miller,
 so he isn't a starter row. He played 26% of snaps vs. 32% average over Wks 3-5 (not a 10+ drop, so Full by the snap test) and scored
@@ -571,6 +592,12 @@ season low) vs. Jefferson (7.3) needed a 17.25-point gap and produced 6.6. Dusty
 didn't matter. Dropped trade #26 would have won it by ~4.8 in hindsight (Coleman 16.8 at our RB2, Dusty's FLEX down to Johnson); the drop was sound
 on Yahoo's Evaluate numbers. **No "Wrong call" cells.** One process note: check #9 compared only the two RBs at FLEX; Concepcion (2 FLEX spots behind
 Kamara, usage clearly ahead) wasn't weighed directly because suggestion 7's RB lean screened him out.
+
+**Cross-week audit, Wk10 (W 176.54-82.78):** season high and the league's top score. Hindsight-best lineup +13.48 (Mahomes for Allen +12.08, QB1 vs. QB8;
+Kamara for Gordon +1.4, two TDs on 25% snaps). **Knowable gap: 0**; no ECR swaps on either side. Rayrays' own misses (Shough over Lock, Myers over Stevens,
+Seahawks over Bills, Charbonnet over Price) total ~12 and didn't matter. Every decision graded "Right call"; both Q WRs started and paid off (Pickens 38.0,
+St. Brown 23.8). 11 rushing/receiving TDs set the size of the win, but ex-TD we still score ~110.5. **No "Wrong call" cells.** Ladder record now: High
+started 3 (2 busts; St. Brown Limited by snaps but saved by 2 TDs); Medium started 5 (3 below avg; Pickens Wk10 above).
 
 **Recently returned** (column added 2026-10-08): "Yes (game N of 2/3)" when the `lineup-advice`
 bump applied, meaning within 2 games of the last Q/D/O or missed game, or 3 for soft tissue. Log

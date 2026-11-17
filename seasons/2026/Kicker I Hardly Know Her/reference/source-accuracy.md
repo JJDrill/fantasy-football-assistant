@@ -41,16 +41,19 @@ Sources:
 | 9 | Flex | Kamara | Corum | Kamara (role change: Miller released Sat, Etienne IR; Corum a 31-44% backup) | Corum (RB26 vs. RB29; FLEX59 vs. 65) | — | — | Kamara (RB coin flip, role-change tiebreak) | 6.4 | 11.8 | ✗ | ✓ | — | — | ✗ | 6.4 | 5.8 | ✓ | ✗ | ✓ |
 | 9 | Flex | Kamara | Concepcion | Concepcion (79-83% snaps, 10/4 tgt Wks 7-8 vs. Kamara 26-56%) | Kamara (FLEX65 vs. 67) | — | — | Kamara (not compared directly; suggestion 7's RB lean) | 6.4 | 16.8 | ✓ | ✗ | — | — | ✗ | 6.4 | 10.8 | ✓ | ✗ | ✗ |
 | 9 | TE | Likely | Pitts | Likely (tgt 11/4 Wks 6-7 vs. Pitts 7/5/5) | Likely (TE6 vs. TE12-13; gap 6-7, outside the window) | — | — | Likely | 13.8 | 3.8 | ✓ | ✓ | — | — | ✓ | 7.8 | 3.8 | ✓ | ✓ | ✓ |
+| 10 | WR2 | St. Brown (Q rib, High) | Concepcion | St. Brown (10 tgt Wk9 vs. 6; snap share favored Concepcion 93% vs. 75%) | St. Brown (WR4 vs. WR24) | St. Brown (rec yds 77.5-81.5 vs. ~48.5) | — | St. Brown | 23.8 | 10.2 | ✓ | ✓ | ✓ | — | ✓ | 11.8 | 4.2 | ✓ | ✓ | ✓ |
+| 10 | WR2 | Pickens (Q hamstring, Medium) | Concepcion | Concepcion (79-93% snaps Wks 7-9; Pickens 57-60% then inactive) | Pickens (WR18 vs. WR23-24) | — | — | Pickens | 38.0 | 10.2 | ✗ | ✓ | — | — | ✓ | 20.0 | 4.2 | ✗ | ✓ | ✓ |
+| 10 | Flex | Corum | Judkins (nearest, FLEX49) | — (even: Corum 31-36% / 11 carries, Judkins 34-39% / 11-15) | Corum (FLEX38 vs. 49; Kamara 75) | — | — | Corum | 19.4 | 14.6 | — | ✓ | — | — | ✓ | 13.4 | 8.6 | — | ✓ | ✓ |
 
 ## Running record
 
 | Source | Correct | Wrong | Hit rate | Ex-TD correct | Ex-TD wrong | Ex-TD hit rate |
 |---|---|---|---|---|---|---|
-| Usage | 6 | 8 | 43% | 9 | 5 | 64% |
-| ECR | 10 | 6 | 63% | 9 | 7 | 56% |
-| Props | 0 | 0 | — | 0 | 0 | — |
+| Usage | 7 | 9 | 44% | 10 | 6 | 63% |
+| ECR | 13 | 6 | 68% | 12 | 7 | 63% |
+| Props | 1 | 0 | 100% | 1 | 0 | 100% |
 | Matchup | 0 | 0 | — | — | — | — |
-| Final call | 8 | 8 | 50% | 11 | 5 | 69% |
+| Final call | 11 | 8 | 58% | 14 | 5 | 74% |
 
 Through Wk6 (6 calls), **with TDs removed, usage and ECR are dead even at 3-3.** The whole difference from the raw record is one
 call: Kamara's receiving TD in Wk6, which flips it from usage to ECR. Too few calls to separate them yet; ECR-first stays the rule.
@@ -67,6 +70,10 @@ Through Wk9 (16 calls): ECR 10-6 (9-7 ex-TD), usage 6-8 (9-5 ex-TD), final call 
 **Corum's rushing TD decided both Corum calls.** Ex-TD, Gordon (6.9) and Kamara (6.4) both beat Corum (5.8), so both are **right call, bad luck**. Usage and ECR
 disagreed twice: Kamara vs. Corum (a TD flip; usage right ex-TD) and Kamara vs. Concepcion (usage right both ways, by 10.4 / 4.4). **Ex-TD, usage now leads
 ECR for the first time, 9-5 vs. 9-7**, all of it from coin-flip calls where usage is the tiebreak anyway. 16 calls; watch, no rule change.
+
+Through Wk10 (19 calls): ECR 13-6 (12-7 ex-TD), usage 7-9 (10-6 ex-TD), props 1-0, final call 11-8 (14-5 ex-TD). **Wk10 scored (2026-11-17,
+`post-game-check`):** all three calls **right call, paid off**, both ways. The one usage-vs-ECR disagreement (Pickens vs. Concepcion) went to ECR by 27.8
+(15.8 ex-TD): usage can't see a player returning from injury (all-seasons rule 3 already says so). The first props call (St. Brown) agreed with ECR. No rule change.
 
 ## Notes
 

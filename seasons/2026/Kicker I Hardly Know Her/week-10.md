@@ -246,3 +246,116 @@ Opponent (Rayrays) moved Shough (NO) into QB over Lock, and Charbonnet into FLEX
 
 Sources: [DetroitLions.com (inactives)](https://www.detroitlions.com/news/inactives-lions-vs-patriots-stbrown-vaki-cisco),
 [Patriots.com (inactives)](https://www.patriots.com/news/inactives-analysis-patriots-wr-a-j-brown-rb-rhamondre-stevenson-officially-active-for-sunday-s-game-vs-lions-in-munich)
+
+## Post-game review (2026-11-17, `post-game-check`)
+
+Scripts (one at a time): `get-matchup 10`, `get-scoreboard 10`, `run-challenge 10`, `get-alerts 11 7`, `grade-league-decisions 10` + `--summary`,
+`playoff-odds 10`; Sleeper Wk6-10 stats (matched by name: Sleeper's Yahoo-ID map missed most of our players). All worked.
+
+### Result: W 176.54-82.78 (now 4-6)
+
+The league's top score this week and our season high, winning by 93.76. Pickens came back from the hamstring for **38.0** (18 targets, 145 yds, 3 TD),
+Chase Brown added 24.3, St. Brown played through the rib for 23.8, and Likely set the tone on Thursday night with 23.2 in the rain. Rayrays started Shough
+(10.98) over Lock (15.6 on their bench), and Bijan + Javonte managed 22.9 between them.
+
+**Recap:** The Rayrays came in level with us on playoff odds and left with 82.78, the second-lowest score of the week. George Pickens, Q all week with a
+hamstring, caught three touchdowns and outscored their two WRs and their TE combined (38.0 vs. 26.5). Chase Brown scored twice, St. Brown shrugged off a
+rib injury in Munich for two more, and Mahomes put up 35.42 on our bench just to rub it in. Their big Sunday-morning move was benching Drew Lock for Tyler
+Shough, which cost them 4.6 points of a 93.8-point loss. Our one regret: Week 11's challenge is "largest margin of victory," and we spent this one a week early.
+
+### Decision scorecard
+
+| Decision | What we knew then | Cell | Pts vs. alternative | Controllable? |
+|---|---|---|---|---|
+| Pickens IR → WR over Concepcion (#1-2; confirmed Fri) | WR18 vs. WR23-24; High → Medium tier once off the report after a full Friday practice | Right call, paid off | +27.8 (ex-TD +15.8) | Controllable |
+| St. Brown over Concepcion (deep dive Sat) | WR4 vs. WR24; props ~30 yds ahead; Q rib, High tier | Right call, paid off | +13.6 (ex-TD +7.6) | Controllable |
+| Corum at FLEX over Kamara (#3) | FLEX34 vs. 51 Tue (38 vs. 75 Sun), outside the window; Kamara lost early downs | Right call, paid off | +4.5 vs. Kamara (ex-TD +10.5); +4.8 vs. Judkins | Controllable |
+| Gordon / Brown at RB over Kamara, Judkins | RB13-14 vs. RB22/RB30; Gordon 72-82% snaps | Brown: Right call, paid off. Gordon: Right call, bad luck | Gordon −1.4 vs. Kamara (ex-TD Gordon +10.6) | Chance (Kamara's 2 TDs on 25% snaps) |
+| Likely over Pitts despite rain (#2) | TE4 vs. TE13, outside the window; wind under 15 | Right call, paid off | +18.2 | Controllable |
+| Allen over Mahomes at QB | QB1 vs. QB8 all week; BUF ~30 implied | Right call, bad luck | −12.08 | Chance |
+| Shrader at K | K5-6; kickers interchangeable; doesn't face our DEF | Right call | 8 (K avg 9.3); no bench K | Chance |
+| Jaguars at DEF | DST1 → DST3 vs. TEN | Right call, bad luck | 3 (DEF avg 7.1); no bench DEF | Chance |
+| Drop Montgomery (#4) | Q on IR (illegal, blocked claims), groin since Wk5, RB56 | Right call, paid off | Montgomery inactive again (0) | Controllable |
+| Claim Judkins, drop Tucker (#5) | RB21 vs. WR36; RB is the scarce asset | Right call, paid off | Judkins 14.6 (BN) vs. Tucker 1.4 | Controllable |
+| Claim #2 Estimé (didn't run) | RB26, backup plan | — | Estimé 1.6 | — |
+| Trade #27b (Kamara ↔ G. Wilson) not sent yet | Low-priority top pick; Wilson in concussion protocol | Right call (no result this week) | Kamara 14.9 vs. Wilson 12.1, both benched | — |
+
+**No "Wrong call" cells.**
+
+### Controllable vs. chance
+
+- **Hindsight-best lineup: +13.48** (Mahomes for Allen +12.08, Kamara for Gordon +1.4) → 190.02. Both are chance: Allen was QB1, and Kamara's 14.9 was two
+  TDs on 25% of snaps (2.9 without them). **Knowable gap: 0.**
+- **Re-scored (grader):** no swaps against ECR on either side; margin 93.76 either way.
+- **Rayrays' mistakes:** Shough over Lock (−4.62), Charbonnet over Price (−1.5), Seahawks over Bills (−2), Myers over Stevens (−4): ~12 in all, nowhere
+  near mattering.
+- **What would have flipped it:** nothing realistic. Their best possible lineup was ~95; we'd have needed to lose ~82 points of our own.
+- **Luck in one line:** 11 rushing/receiving TDs among our starters (Pickens 3, Brown 2, St. Brown 2, Allen 2, Corum 1, Likely 1). Without them we score
+  ~110.5, still a comfortable win, so the win was roster and health (everyone active for the first time in weeks), with TDs setting the size.
+
+### Lessons learned → proposed process updates
+
+No "Wrong call" cells, so no lessons from our own calls. These come from the running records (Wk10 was the scheduled decision point for several):
+
+1. **RB coin-flip window ~3 → ~8.** Evidence (league-wide, Wks 1-10): RB gap 4-8, the favorite won **16 of 32 (50%; 56% ex-TD)**; ≤3 is 38% (63% ex-TD);
+   all gaps >3, 74%. Proposed wording (`season-lessons.md` "This season's rules" 1, RB line): *"Within ~8 ECR spots it's a coin flip: break it with
+   usage/role change, then health tier."* Scope: this season (a calibrated number; `rules.md` #3 already says recalibrate yearly). **Recommendation: change now.**
+2. **TE outside the top 3 is a toss-up at any gap.** Evidence: neither TE top 3, **16 of 34 (47%; 50% ex-TD)**; one of them top 3, 14 of 20 (70%).
+   Proposed wording (Rule 1, TE line): *"TE: if neither TE is top 3, every call is a toss-up: decide on targets, then health tier. A top-3 TE starts."*
+   Scope: this season. **Recommendation: change now.** (In practice Likely stays ahead of Pitts on targets.)
+3. **Drop suggestion 7 (lean RB in a close FLEX call).** Evidence: within 25 FLEX spots, RB-favored **5 of 13 (38%; 4 of 13 ex-TD)**, WR-favored 7 of 13
+   (54%). The close column doesn't lean RB, so per the scheduled Wk10 check: drop it. FLEX gap 11-25 is 69% (n=54), so the ~10 window stays.
+   **Recommendation: change now** (mark suggestion 7 superseded).
+4. **Promote "kickers are interchangeable" to `methodology/rules.md`.** Evidence: the better-ranked kicker won **198 of 410 (48%)** across teams, Wks 1-10;
+   by gap 47% / 50% / 46% / 52%; every ECR tier averages ~9.0-9.6. Proposed wording (new all-seasons rule under Lineup): *"Kickers are interchangeable.
+   Start any kicker whose team plays, preferring indoors or good weather. Don't spend waiver priority, a roster spot or lineup time on K rankings.
+   Provisional (2026: better-ranked K won 48% of 410 pairs)."* Keep suggestion 6's "skip the kicker facing our DEF" as the 2026 detail.
+   **Recommendation: change now** (Provisional).
+5. **QB: close QBs are a coin flip.** Evidence: within-team QB gap under 8, **15 of 30 (50%)**; across teams, gap 1-3 53%, 4-8 61%, 9-15 67%, 16+ 83%. This
+   week Allen (QB1) lost to Mahomes (QB8) by 12. Proposed wording (Rule 1, QB line): *"QB: ECR + Vegas. Within ~8 spots it's a coin flip: break it on
+   implied team total, then health tier."* Scope: this season. **Recommendation: watch / low stakes.** It wouldn't have changed Wk10 (BUF ~30 was the higher
+   total) and Allen is QB1-5 most weeks; it matters more for trade pricing.
+6. **No WR window.** WR gap ≤20: 77 of 129 (60%), above the ~55% trigger. **No change.**
+7. **DEF:** 61% across teams (n=414); top-5 DEFs average 8.3 vs. ~5.5 below. Rankings help a little. **No change.**
+8. **Health ladder:** High tier started 3 (Sadiq, Pickens Wk8, St. Brown Wk10): 2 busts, and St. Brown's 23.8 came on Limited snaps (66% vs. 87%) with 2 TDs
+   (11.8 ex-TD, just under the WR average of 12.2). Medium started 5, 3 below avg. **Watch.**
+
+### Challenge: Horseshoes and Hand Grenades (losing team with the smallest margin of defeat)
+
+| Place | Team | Lost to | Score | Margin | Gap to 1st |
+|---|---|---|---|---|---|
+| 1 | Man Coverage Brigid | 4th Qtr Maria | 95.18-96.90 | 1.72 | — |
+| 2 | Dusty Bottoms | Queen of the Damned | 133.68-149.16 | 15.48 | 13.76 |
+| 3 | Russini's Source | Knights Who Say Ni | 136.56-166.62 | 30.06 | 28.34 |
+| — | **J's Pancakes** | (won by 93.76) | 176.54-82.78 | not eligible | — |
+
+Winner: **Man Coverage Brigid** (pre-stat-correction). Coker (0.3) and Singletary (0.3) started while Perine (11.9) and G. Wilson (12.1) sat.
+
+**Shareable:**
+```
+🏈 Wk10 Horseshoes and Hand Grenades: closest loss
+🥇 Man Coverage Brigid: lost 95.18-96.90 to 4th Qtr Maria, by 1.72
+🥈 Dusty Bottoms: lost 133.68-149.16 to Queen of the Damned, by 15.48 (13.76 back)
+🥉 Russini's Source: lost 136.56-166.62 to Knights Who Say Ni, by 30.06 (28.34 back)
+(Pre-stat-correction)
+```
+
+### Scouting accuracy
+
+Wk10: 2 hits, 3 misses, 1 push (40%). Hits: Schultz under 8 (7.6), Brigid 81-111 (95.18). Misses: Rayrays 87-117 (82.78), Bijan + Javonte 30+ (22.9),
+Brigid starts a bye-week K or DEF (she fixed both). Push: Lock under 15 (benched for Shough). Biggest miss: **the Brigid manager read**: a set-and-forget
+manager still fixes glaring byes at K/DEF. Season: 30-27-3 (53%).
+
+### Logs updated
+
+Source accuracy (3 calls), injury-tier tracker (St. Brown, Pickens), cross-week audit, re-scored games, playoff odds (19.8%), waiver log (Judkins; Since
+columns), scouting accuracy, `scouting/week-10.md` "How it played out", league-decisions (Wks 1-10, manager habits). No trades executed.
+
+### Hand-offs to pre-game
+
+- Trade #27b (Kamara ↔ G. Wilson) still unsent; deadline Nov 21 (Fri). Wilson is back (94% snaps, 14 targets).
+- Wk11 byes: Corum, Concepcion, Pitts, Judkins.
+- St. Brown's snap share is down three straight games (72/75/66%); check the rib report.
+- Kamara: 2 carries on 25% snaps; the TDs hid a shrinking role.
+- `run-challenge.js` blank-`inc` fix still due before Wk12.
+- Wk11 challenge is "Fatality!" (largest margin of victory).

@@ -49,6 +49,13 @@ overlap our lineup decisions. No trade fit (they need TE; ours are Likely and Pi
 
 **Post-game grading:** (a) Rayrays scores 87-117 (forecast 102.3); (b) Lock scores under 15; (c) Bijan + Javonte combine for 30+; (d) Rayrays' TE scores under 8.
 
+### How it played out
+
+Rayrays scored **82.78** (miss, 19.5 under the forecast) and lost by 93.76. (a) **Miss**: mostly luck: Bijan 15.7 and Javonte 7.2 (c, **miss**) were both
+well under their averages, and McMillan put up 5.0. (b) **Push**: they benched Lock for Shough (10.98) on Sunday morning, and Lock scored 15.6 on the bench;
+that was a bad call by them (Shough was a fresh add), not a bad read by us. (d) **Hit**: Schultz 7.6. Their TE and QB weaknesses held; the RB strength didn't.
+They did start Charbonnet over Price (our "what we would tell them"), which cost them 1.5: a coin flip either way.
+
 ## Other-team analysis: Man Coverage Brigid (our Wk11 opponent and a trade fit; 2026-11-10, Tue)
 
 **Season:** 6-3, 106.3 avg, playoff odds 70%. A set-and-forget manager (2 calls against ECR all season, both paid off).
@@ -59,6 +66,12 @@ Achane on IR and Henderson Q.
 **Why it matters to us:** Wk11 opponent. **Trade fit #27b:** our Kamara for her bench G. Wilson (WR17, concussion protocol). See `trades.md`.
 
 **Post-game grading:** (a) Brigid starts a bye-week K or DEF (manager); (b) Brigid scores 81-111 (forecast 95.7).
+
+### How it played out
+
+Brigid scored **95.18** (hit, 0.5 off the forecast) and lost to Maria by 1.72, winning the Wk10 challenge. (a) **Miss**, a bad read: she picked up Pineiro
+and the Bengals. Set-and-forget doesn't mean she ignores a bye at K/DEF. Her lineup still leaked: Coker (0.3) and Singletary (0.3) started over Perine (11.9) and
+G. Wilson (12.1, back from the concussion protocol). Her RB2 hole is still there for Wk11 (our game) and for #27b.
 
 ## Sources
 

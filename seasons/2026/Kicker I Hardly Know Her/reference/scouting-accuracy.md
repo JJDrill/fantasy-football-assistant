@@ -24,20 +24,23 @@ Week 7 is partial: reports were written after TNF, so no prediction is logged wh
 | Type | Hits | Misses | Pushes | Rate |
 |---|---|---|---|---|
 | lineup | 5 | 2 | 1 | 71% |
-| score | 4 | 2 | 0 | 67% |
+| score | 5 | 3 | 0 | 63% |
 | luck | 2 | 1 | 0 | 67% |
 | injury | 4 | 3 | 0 | 57% |
-| weakness | 5 | 6 | 1 | 45% |
+| weakness | 6 | 6 | 2 | 50% |
 | winner | 3 | 4 | 0 | 43% |
-| manager | 2 | 2 | 0 | 50% |
-| strength | 2 | 2 | 0 | 50% |
+| manager | 2 | 3 | 0 | 40% |
+| strength | 2 | 3 | 0 | 40% |
 | trend | 1 | 2 | 0 | 33% |
-| **All (through Wk9)** | **28** | **24** | **2** | **54%** |
+| **All (through Wk10)** | **30** | **27** | **3** | **53%** |
 
 Wk8 alone: 5 hits, 3 misses, 1 push (63%). Biggest miss: "Chase under 15" (25.6). His low average was a slow start, not a trend: don't
 score a WR3 as a weakness off a season average.
 Wk9 alone: 4 hits, 2 misses (67%). Every Dusty read hit; both Rayrays reads missed. Biggest miss: "Rayrays starts Young over Caleb again": they
 switched back to Caleb, and with him scored 116.76. A manager habit can break in one week; weight a lineup-habit read less when the gap is that wide (QB8 vs. QB20).
+Wk10 alone: 2 hits, 3 misses, 1 push (40%). Biggest miss: "Brigid starts a bye-week K or DEF": even a set-and-forget manager fixes a glaring
+bye at K/DEF before Sunday. Don't score "leaves a bye in" as likely unless the manager has actually done it before. Rayrays' score (82.78) missed low
+because their QB change backfired and both RBs were held under 16.
 Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is far too small to trust any type yet.
 
 ## Predictions
@@ -98,9 +101,9 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 9 | Dusty Bottoms | injury | Tuten (Q) plays | Played: 36% snaps, 12 carries, 8.9 | hit |
 | 9 | THE Lil Unk Rayrays | lineup | Rayrays starts Bryce Young over Caleb Williams again | Started Caleb (16.76) | miss |
 | 9 | THE Lil Unk Rayrays | score | Rayrays scores under 105 | 116.76 | miss |
-| 10 | THE Lil Unk Rayrays | score | Rayrays scores 87-117 (forecast 102.3) | | |
-| 10 | THE Lil Unk Rayrays | weakness | Lock (QB17, oblique) scores under 15 | | |
-| 10 | THE Lil Unk Rayrays | strength | Bijan + Javonte combine for 30+ | | |
-| 10 | THE Lil Unk Rayrays | weakness | Rayrays' TE scores under 8 | | |
-| 10 | Man Coverage Brigid | manager | Brigid starts a bye-week K or DEF | | |
-| 10 | Man Coverage Brigid | score | Brigid scores 81-111 (forecast 95.7) | | |
+| 10 | THE Lil Unk Rayrays | score | Rayrays scores 87-117 (forecast 102.3) | 82.78 (off by 19.5) | miss |
+| 10 | THE Lil Unk Rayrays | weakness | Lock (QB17, oblique) scores under 15 | Benched for Shough (10.98); Lock 15.6 on the bench | push |
+| 10 | THE Lil Unk Rayrays | strength | Bijan + Javonte combine for 30+ | 15.7 + 7.2 = 22.9 | miss |
+| 10 | THE Lil Unk Rayrays | weakness | Rayrays' TE scores under 8 | Schultz 7.6 | hit |
+| 10 | Man Coverage Brigid | manager | Brigid starts a bye-week K or DEF | Fixed both: Pineiro (8) and Bengals (4) | miss |
+| 10 | Man Coverage Brigid | score | Brigid scores 81-111 (forecast 95.7) | 95.18 | hit |
