@@ -297,6 +297,9 @@ Shough, which cost them 4.6 points of a 93.8-point loss. Our one regret: Week 11
 
 No "Wrong call" cells, so no lessons from our own calls. These come from the running records (Wk10 was the scheduled decision point for several):
 
+**Applied 2026-11-17 (user approved all five):** RB window ~8, TE toss-up unless top 3, QB window ~8 (season-lessons Rule 1, `lineup-advice`,
+`grade-league-decisions.js` windows); suggestion 7 dropped; kickers promoted to `methodology/rules.md` 5b.
+
 1. **RB coin-flip window ~3 → ~8.** Evidence (league-wide, Wks 1-10): RB gap 4-8, the favorite won **16 of 32 (50%; 56% ex-TD)**; ≤3 is 38% (63% ex-TD);
    all gaps >3, 74%. Proposed wording (`season-lessons.md` "This season's rules" 1, RB line): *"Within ~8 ECR spots it's a coin flip: break it with
    usage/role change, then health tier."* Scope: this season (a calibrated number; `rules.md` #3 already says recalibrate yearly). **Recommendation: change now.**

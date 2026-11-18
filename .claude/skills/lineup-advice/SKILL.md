@@ -89,28 +89,32 @@ Gives start/sit recommendations for the user's team for a given week.
 
    | Position | 1st | 2nd | Then |
    |---|---|---|---|
-   | **TE** | ECR + Vegas | Targets, **only when the two TEs are within ~5 ECR spots** | Health tier |
-   | **RB** | ECR + Vegas (+ props when gathered) | **Within ~3 ECR spots:** usage (role changes first) | Health tier |
+   | **TE** | ECR + Vegas; a **top-3 TE starts** | **If neither TE is top 3:** targets (any gap) | Health tier |
+   | **RB** | ECR + Vegas (+ props when gathered) | **Within ~8 ECR spots:** usage (role changes first) | Health tier |
    | **WR** | ECR + Vegas (+ props when gathered) | Usage only for a clear role change | Health tier |
    | **W/R/T flex** | FLEX ECR (`half-point-ppr-flex.php`) | Within ~10 flex spots: **later kickoff** | Health tier |
-   | **QB / K / DEF** | ECR + Vegas | — | Health tier |
+   | **QB** | ECR + Vegas | **Within ~8 spots:** implied team total | Health tier |
+   | **K / DEF** | ECR + Vegas (kickers are interchangeable: `methodology/rules.md` 5b) | — | Health tier |
 
-   (Revised 2026-10-11 after the league-wide replay in `reference/league-replay-wk1-4.md`.)
+   (Revised 2026-10-11 after the league-wide replay in `reference/league-replay-wk1-4.md`; RB, TE and QB windows revised
+   2026-11-17 from league-wide grading, Wks 1-10: see `reference/season-lessons.md` Rule 1.)
 
    1. **Leading signal** per the table.
-      - **TE:** when two TEs are within ~5 ECR spots, start the one with more targets over the
-        last 2-3 games (Likely TE10 vs. Sadiq TE12 in Wk4: targets said Likely, who scored 10.1
-        to Sadiq's 0). Beyond ~5 spots, follow ECR. In Wk3, usage would have picked Juwan
+      - **TE:** if neither TE is top 3, it's a toss-up at any gap (revised 2026-11-17: league-wide the
+        better-ranked non-top-3 TE won 47%): start the one with more targets over the last 2-3 games
+        (Likely TE10 vs. Sadiq TE12 in Wk4: targets said Likely, who scored 10.1 to Sadiq's 0). A
+        top-3 TE starts. Usage can't see a returning player, so don't let targets bench a top-3 TE. In Wk3, usage would have picked Juwan
         Johnson (TE13) over Brock Bowers (TE3), who had 0 recent targets after missing time.
         Bowers scored more.
       - **WR:** follow ECR. Managers who overrode it league-wide were wrong 7 of 10 times
         (−28.6 pts), and every usage-vs.-ECR disagreement went ECR's way. Override only for a
         clear role change that ECR hasn't caught yet, and say so.
-      - **RB:** within ~3 ECR spots it's a coin flip (added 2026-10-20). Break it with usage,
+      - **RB:** within ~8 ECR spots it's a coin flip (added 2026-10-20 at ~3; widened to ~8 on 2026-11-17,
+        when gap 4-8 pairs league-wide were 50%). Break it with usage,
         role changes first (a depth-chart move, a snap or carry shift), then the health tier.
         Wk6: Kamara RB29 vs. Miller RB31. Miller had taken over the Wk5 role and Kamara was
         Q/limited, so start Miller. That was the right call even though one Kamara TD beat it.
-        Beyond ~3 spots, a clear **role change** caught by usage (step 5) can still override
+        Beyond ~8 spots, a clear **role change** caught by usage (step 5) can still override
         ECR when the rankings look stale, e.g. ECR was set before the teammate's injury news. Say so.
       - **Flex:** compare RB/WR/TE candidates on FantasyPros' FLEX ECR, not positional ranks.
         Within ~10 flex spots it's a coin flip (league-wide, managers and ECR each won 6 of 12),

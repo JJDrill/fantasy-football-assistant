@@ -25,12 +25,17 @@ one team's quirk. A rule here that next season's data contradicts goes back to "
    Wks 1-4: ECR-first was +36.6 points and 4 extra wins over 40 team-weeks; usage-first was −155 over 30.
    - **WR:** don't override ECR except for a clear role change it hasn't caught (overriding was wrong 7 of 10 times).
    - **Inside a narrow rank gap it's a coin flip:** break it with usage or role change, then health. 2026 starting values:
-     TE ~5 spots, RB ~3, FLEX ~10 (start the later kickoff). Recalibrate the window sizes each season.
+     TE ~5 spots, RB ~3, FLEX ~10 (start the later kickoff). Recalibrate the window sizes each season. *2026 recalibration (Wk10,
+     870 league-wide pairs):* RB ~8, QB ~8, TE "toss-up unless one is top 3", FLEX ~10, no WR window (`season-lessons.md` Rule 1).
    - Usage can't see a player returning from injury; don't let it override ECR for him.
 4. **Don't use defense-vs-position matchup grades.** *Provisional (2026).* They hit 33% (7/21) in 2026, and the matchup is already
    priced into ECR and Vegas totals.
 5. **A Q tag plus a low implied team total is a tiebreaker against the player** when the ranks are close. Prefer the healthy,
    steady-volume player. *Provisional (2026).*
+
+5b. **Kickers are interchangeable.** *Provisional (2026; promoted 2026-11-17 from `season-lessons.md` suggestion 6).* Start any kicker
+   whose team plays, preferring indoors or good weather. Don't spend waiver priority, a roster spot or lineup time on kicker rankings.
+   2026 league-wide: the better-ranked kicker won 198 of 410 pairs (48%), and every ECR tier averaged ~9.0-9.6 points.
 
 ## Judging our own decisions
 

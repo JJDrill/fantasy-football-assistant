@@ -23,9 +23,10 @@ const { normalizeName } = require('./fantasypros-ecr');
 const DATA_DIR = path.join(__dirname, '..', 'seasons', '2026', 'Kicker I Hardly Know Her', 'scouting', 'data');
 const USER_TEAM_ID = '2'; // J's Pancakes
 
-// ECR gap at or under which a call counts as a coin flip. TE/RB/FLEX are the 2026 windows from
-// season-lessons.md; QB/WR/K/DEF have no rule yet, so these are placeholders for the data to test.
-const WINDOWS = { QB: 3, RB: 3, WR: 5, TE: 5, FLEX: 10, K: 3, DEF: 3 };
+// ECR gap at or under which a call counts as a coin flip. RB/QB/FLEX are the 2026 windows from
+// season-lessons.md (RB and QB widened 3 → 8 on 2026-11-17). TE's rule is now "toss-up unless one is
+// top 3", which isn't a gap; 5 stays as the gap bucket. WR/K/DEF have no window; placeholders.
+const WINDOWS = { QB: 8, RB: 8, WR: 5, TE: 5, FLEX: 10, K: 3, DEF: 3 };
 const INACTIVE = ['O', 'D', 'IR', 'SUSP'];
 const round2 = (n) => Math.round(n * 100) / 100;
 

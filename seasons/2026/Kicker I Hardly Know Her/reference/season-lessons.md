@@ -468,13 +468,20 @@ no matchup grades, process vs. outcome, judge on points scored, read the trade m
 **Suggestion** (lean this way, and re-check as the season goes).
 
 1. **Rule: evidence order by position, with the 2026 tie windows** (applies all-seasons rules 2-5; revised 2026-10-11 after the
-   league-wide replay, `league-replay-wk1-4.md`; RB window added 2026-10-20):
-   - **TE:** ECR + Vegas → targets break ties **within ~5 ECR spots** → health tier.
+   league-wide replay, `league-replay-wk1-4.md`; RB window added 2026-10-20; **RB, TE and QB revised 2026-11-17** after the Wk10
+   post-game, user approved):
+   - **TE:** ECR + Vegas. **If neither TE is top 3, every call is a toss-up: decide on targets, then health tier. A top-3 TE starts.**
+     (League-wide Wks 1-10: neither top 3, the better-ranked TE won 16 of 34 (47%) at any gap; one of them top 3, 14 of 20 (70%).)
+     *Was: targets break ties within ~5 ECR spots.*
    - **RB:** ECR + Vegas → usage, mainly to catch role changes (a teammate hurt, a depth-chart move, a snap jump like Gordon's)
-     → health tier. **Within ~3 ECR spots it's a coin flip:** break it with usage/role change, then health tier (Wk6 Kamara vs. Miller).
-   - **WR:** ECR + Vegas. Override only for a clear role change ECR hasn't caught.
-   - **Flex:** FLEX ECR. Within ~10 flex spots it's a coin flip, so start the **later kickoff**.
-   - **QB/K/DEF:** ECR + Vegas → health tier.
+     → health tier. **Within ~8 ECR spots it's a coin flip:** break it with usage/role change, then health tier (Wk6 Kamara vs. Miller).
+     (Wks 1-10: gap 4-8, the favorite won 16 of 32 (50%); gap ≤3, 38%. *Was ~3.*)
+   - **WR:** ECR + Vegas. Override only for a clear role change ECR hasn't caught. (No window: within 20 spots the favorite still won 60%.)
+   - **Flex:** FLEX ECR. Within ~10 flex spots it's a coin flip: compare everyone in the window, any position, then start the
+     **later kickoff**. (Gap 11-25: 69%, so the window stays ~10.)
+   - **QB:** ECR + Vegas. **Within ~8 spots it's a coin flip: break it on implied team total, then health tier.** (Wks 1-10: within a
+     team, gap under 8, 15 of 30 (50%); across teams 53% at 1-3, 61% at 4-8.) Low stakes for us while Allen ranks QB1-5.
+   - **K/DEF:** ECR + Vegas → health tier. Kickers: see `methodology/rules.md` (interchangeable) and suggestion 6.
 2. **Rule: we're a playoff-scoring team; don't rebuild** (applies all-seasons rule 7; 2026-10-23). Through Wk6 we're 2-4 but **4th in
    average points (115.5)**, above the league median in 4 of 6 weeks, with losses by 2.5 and 1.5. Make changes that add points,
    not changes that react to the record.
@@ -492,9 +499,12 @@ no matchup grades, process vs. outcome, judge on points scored, read the trade m
 6. **Suggestion: kickers are interchangeable** (2026-10-24, league grading Wks 1-6: better-ranked kicker won 40%). Start any kicker
    whose team plays that week, preferring indoors or good weather. No waiver priority, no backup kicker, no lineup time on K matchups;
    put that roster spot and attention on an RB handcuff instead. **When choosing between kickers, skip the one whose team faces our
-   DEF** (added 2026-11-03 after Wk8: Shrader scored 1 against our Jaguars' 20; a good DEF day starves that kicker, and the swap is free). **Promotion check ~Wk10:** if the better-ranked kicker still wins
-   under ~50% across 10 weeks of league grading, propose it for `methodology/rules.md` as an all-seasons Provisional rule.
-7. **Suggestion: in a close FLEX call, lean RB over WR** (2026-10-24, league grading Wks 1-6). Within ~25 FLEX spots, start the RB,
+   DEF** (added 2026-11-03 after Wk8: Shrader scored 1 against our Jaguars' 20; a good DEF day starves that kicker, and the swap is free). **Promoted 2026-11-17** to `methodology/rules.md` (Lineup, "Kickers are
+   interchangeable", Provisional): better-ranked kicker won 198 of 410 (48%) over Wks 1-10. The DEF tiebreak above stays here as the 2026 detail.
+7. ~~**Suggestion: in a close FLEX call, lean RB over WR**~~ **Dropped 2026-11-17** (Wk10 post-game, user approved): within 25 FLEX spots the
+   favored RB won 5 of 13 and the favored WR 7 of 13 (Wks 1-10), so close RB-vs-WR calls are coin flips. Close FLEX calls follow Rule 1
+   (compare everyone in the window, then later kickoff). Original text kept below for the record.
+   *Original (2026-10-24, league grading Wks 1-6):* Within ~25 FLEX spots, start the RB,
    then use the later kickoff (Rule 1) as the next tiebreak. FLEX ECR's RB picks won 72% against WRs, its WR picks only 53%, and RBs
    at FLEX averaged 14.8 vs. 10.5 (66 RB-vs-WR pairs, only 10 of them close). **Wk10 check** in the FLEX section above.
    *Caveat (2026-10-24, once the grader split it out):* the 10 close RB-vs-WR pairs don't back this yet. The favored RB won 1 of 5

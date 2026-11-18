@@ -7,7 +7,8 @@ and refreshes the table below (`--summary` prints it across all graded weeks). R
 
 **How a "pair" works:** each starter in a team's final lineup is compared with every bench player who could have taken his slot and
 had a rank. Out/Doubtful/IR players are skipped, and so are tied scores. "Excl. TDs" removes 6 points per rushing/receiving TD to
-see who got the role, not the lucky score. "Coin-flip window": the ECR gap inside which our rules call it a toss-up (TE ~5, RB ~3,
+see who got the role, not the lucky score. "Coin-flip window": the ECR gap inside which our rules call it a toss-up (**from 2026-11-17 the grader uses RB 8 and QB 8**; tables
+dated before then used RB 3 and QB 3, so their inside/outside rows aren't directly comparable. Earlier text: TE ~5, RB ~3,
 FLEX ~10 from `season-lessons.md`; QB/WR/K/DEF windows are placeholders, since no rule has set them yet).
 
 **Caveats:** pairs aren't independent (one starter is compared with several bench players), the windows hold small samples, and the

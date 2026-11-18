@@ -104,8 +104,8 @@ Brigid forecast **85.9** as set (Smith-Njigba on bye in her lineup; ~98 if she s
 | Wk10 hand-off: Kamara's shrinking role | **Done**: bench (FLEX81); claim #1 drops him |
 | Wk10 hand-off: `run-challenge.js` blank `inc` | **Carried over → before Wk15** (Wk12's Uncle Rico rule uses QB points, not `inc`; Wk15 needs `lng`) |
 | Wk9 hand-off: Burden's Yahoo Q tag | **Done**: concussion from Wk9, cleared the protocol 11/17 |
-| Wk10 post-game: 5 proposed process updates | **Carried over → user** (waiting on approval) |
-| Moves 1-2 (lineup, claims) | **Carried over → user, before Wed processing** |
+| Wk10 post-game: 5 proposed process updates | **Done**: applied 2026-11-17 (see "Moves verified") |
+| Moves 1-2 (lineup, claims) | **Done**: verified 2026-11-17 (see "Moves verified") |
 | Thu: Shrader locks (TNF, 5:15pm PT) | **Carried over → Thu 11/19** |
 | Wed-Fri practice reports (St. Brown, Pickens, Burden) | **Carried over → Wed-Fri** |
 | Weather for outdoor games with a QB/WR/TE/K of ours (Allen vs. MIA in Buffalo, Likely vs. JAX at MetLife, Burden vs. NO at Soldier Field; DAL, DET, HOU are domes/roofs) | **Carried over → check #2** (Tuesday forecasts are 5 days out) |
@@ -125,3 +125,16 @@ Brigid forecast **85.9** as set (Smith-Njigba on bye in her lineup; ~98 if she s
 
 Vegas: [Covers (Wk11 lines as of 11/17)](https://www.covers.com/nfl/week-11-odds-opening-lines-2026). The CIN-WAS favorite is listed inconsistently on that page; re-check at check #2.
 Legal: [NBC Sports (Jacobs, no timetable)](https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-remains-on-commissioners-exempt-list-while-nfl-reviews-his-case).
+
+## Moves verified (2026-11-17, Tue, after check #1)
+
+Verified with `get-matchup.js 11` and `get-alerts.js 11 1`:
+- **Lineup:** QB Allen, RB Gordon / Brown, WR St. Brown / Pickens, TE Likely, **FLEX Burden**, K Shrader, DEF Jaguars. Bench: Corum (bye), Kamara, Pitts (bye),
+  Mahomes, Concepcion (bye), Judkins (bye). **Done** (move 1). No bye or inactive starter.
+- **Claims pending, process Wed Nov 18, priority 6:** #1 Tyson / drop Kamara, #2 Loveland / drop Pitts. **Done** (move 2); order is right.
+
+**Process updates applied** (Wk10 post-game, user approved): RB coin-flip window ~3 → ~8, TE "toss-up unless one is top 3", QB window ~8 on implied total,
+suggestion 7 (FLEX RB lean) dropped, "kickers are interchangeable" promoted to `methodology/rules.md` 5b. **Effect on this week: none.** Allen (QB2) vs.
+Mahomes (QB3) is now a coin flip, broken on implied total: BUF ~31 vs. KC ~28.5, so Allen. Likely is top 3 (TE3), so he starts. Gordon (RB18) vs. Kamara
+(RB31) is outside even the ~8 window. If Tyson's claim wins, Burden (FLEX34) vs. Tyson (FLEX41) is a FLEX coin flip (same game, same kickoff): decide at check #2
+on practice reports (Burden's first game back from the concussion) and usage.

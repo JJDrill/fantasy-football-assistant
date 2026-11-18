@@ -132,8 +132,7 @@ Chains `weekly-recap` and `challenge-tracker`.
      starters compared across teams, plus average points by ECR tier). Update that section too, and say
      whether DEF rankings are still near a coin flip (~55%), kickers still look random, and close QBs
      (gap under ~8) are still a coin flip, which would mean widening the QB window. Same check for RB
-     pairs with a gap of 4-8 (beyond the current ~3 window): from Wk10, if those are still near 50%,
-     propose widening the RB window in "This season's rules" Rule 1 from ~3 to ~8 in Step 9. And for WR
+     pairs with a gap of 4-8: **done 2026-11-17** (RB window widened to ~8; keep reporting whether gaps 9-15 stay well above 50%). And for WR
      pairs within ~20 spots: if still near 55% from Wk10, propose a WR window (~10-20) in Rule 1. And
      for TE pairs where neither TE is top 3: if still near 50% at every gap from Wk10, propose "TE
      outside the top 3: every call is a toss-up; decide on targets, then health tier" in Rule 1. And
