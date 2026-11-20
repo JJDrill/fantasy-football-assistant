@@ -44,6 +44,7 @@ Sources:
 | 10 | WR2 | St. Brown (Q rib, High) | Concepcion | St. Brown (10 tgt Wk9 vs. 6; snap share favored Concepcion 93% vs. 75%) | St. Brown (WR4 vs. WR24) | St. Brown (rec yds 77.5-81.5 vs. ~48.5) | — | St. Brown | 23.8 | 10.2 | ✓ | ✓ | ✓ | — | ✓ | 11.8 | 4.2 | ✓ | ✓ | ✓ |
 | 10 | WR2 | Pickens (Q hamstring, Medium) | Concepcion | Concepcion (79-93% snaps Wks 7-9; Pickens 57-60% then inactive) | Pickens (WR18 vs. WR23-24) | — | — | Pickens | 38.0 | 10.2 | ✗ | ✓ | — | — | ✓ | 20.0 | 4.2 | ✗ | ✓ | ✓ |
 | 10 | Flex | Corum | Judkins (nearest, FLEX49) | — (even: Corum 31-36% / 11 carries, Judkins 34-39% / 11-15) | Corum (FLEX38 vs. 49; Kamara 75) | — | — | Corum | 19.4 | 14.6 | — | ✓ | — | — | ✓ | 13.4 | 8.6 | — | ✓ | ✓ |
+| 11 | TE | Likely | Loveland (claimed 11/18) | Likely (11/6 tgt Wks 9-10 vs. Loveland 6/9 Wks 8-9) | Likely (TE3 vs. TE4, 11/20; first test of the top-3 TE rule) | — | — | Likely (pending Fri report) | | | | | | | | | | | | |
 
 ## Running record
 
