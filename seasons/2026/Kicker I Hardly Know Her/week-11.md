@@ -138,3 +138,47 @@ suggestion 7 (FLEX RB lean) dropped, "kickers are interchangeable" promoted to `
 Mahomes (QB3) is now a coin flip, broken on implied total: BUF ~31 vs. KC ~28.5, so Allen. Likely is top 3 (TE3), so he starts. Gordon (RB18) vs. Kamara
 (RB31) is outside even the ~8 window. If Tyson's claim wins, Burden (FLEX34) vs. Tyson (FLEX41) is a FLEX coin flip (same game, same kickoff): decide at check #2
 on practice reports (Burden's first game back from the concussion) and usage.
+
+## Check #2 (2026-11-19, Thu, before Shrader locks 5:15pm PT)
+
+Data: `get-matchup.js 11`, `get-alerts.js 11 3`, FantasyPros ECR re-pull (**updated 11/20, 27-36 experts**), news/schedule searches below.
+
+**Lineup: confirmed, no changes.** QB Allen (QB2), RB Brown (RB13) / Gordon (RB18), WR St. Brown (WR3) / Pickens (WR6), TE Likely (TE3), FLEX Burden
+(WR11, FLEX28), K Shrader (K14), DEF Jaguars (DST3).
+
+- **Claims: both won** (Nov 18 1:22am): **Tyson** added (Kamara dropped), **Loveland** added (Pitts dropped). Waiver priority now 8. No pending claims or trades.
+- **FLEX (window ~10 of Burden FLEX28):** Gordon (30) and Likely (39) already start; Loveland 40 and Tyson 45 are outside the window. Burden stays.
+- **TE (new rule: a top-3 TE starts):** Likely TE3 vs. Loveland **TE4** (1-5 range, CHI ~30 implied vs. NYG ~20). Likely is top 3, so he starts. Logged as a
+  close call for `source-accuracy.md` (the new rule's first test): Likely vs. Loveland.
+- **QB:** Allen QB2 vs. Mahomes QB4: inside the ~8 window, broken on implied total (BUF ~31 vs. KC ~28.5) → Allen.
+- **Injury tags (Yahoo, after the Wednesday report):** **Tyson Q** (bench; hamstring history; no news found on why). **No tag on St. Brown, Pickens or Burden**,
+  which suggests none of them was limited Wednesday; the practice reports themselves weren't findable by search. Tiers stay **Medium** for all three
+  (recently-returned bump only). Friday's final report settles it at check #3.
+- **Alerts:** Shrader is being dropped league-wide (7.9k drops): normal kicker churn (K14, IND ~15.5 implied). Kickers are interchangeable (rules 5b); he locks
+  tonight. Tyson being added (14k): matches his Wk10 role. Opponent flags (Henry, Singletary, Pineiro, Lemon dropped; Perine added) are Brigid's players
+  churning league-wide, no news.
+- **Brigid hasn't fixed Smith-Njigba's bye yet** (still in her WR slot; G. Wilson on the bench).
+
+**Kickoffs (PT):** Shrader **Thu 5:15pm** (IND at HOU). Sun **10:00am**: Allen + Gordon (MIA at BUF), St. Brown (TB at DET), Pickens (TEN at DAL), Burden + Tyson +
+Loveland (NO at CHI). Sun **1:25pm**: Likely + Jaguars (JAX at NYG). **Mon 5:15pm**: Brown (CIN at WAS).
+**Hedge:** if a 10am WR is ruled out at inactives (~8:30am PT), Tyson (Q) or Loveland (FLEX) can come in, since they kick off at 10am too. If Likely is ruled
+out (inactives ~11:55am), Loveland is already locked at 10am, so decide on Likely's Friday status at check #3: if he's Q/limited, start Loveland at TE.
+
+**Weather:** no usable forecast yet for Buffalo, MetLife or Soldier Field (searches returned older seasons). **Carried over → check #3 (Sat).**
+
+**To-dos:**
+| Item | Status |
+|---|---|
+| Claims (Tyson, Loveland) | **Done**: both added 11/18 |
+| Shrader locks Thu 5:15pm PT | **Done**: confirmed in lineup, no change |
+| Practice reports (St. Brown, Pickens, Burden; Likely) | **Carried over → check #3** (Fri final report) |
+| Weather (BUF, MetLife, Soldier Field) | **Carried over → check #3** |
+| Kickoff times | **Done** (above) |
+| CIN-WAS favorite (Covers listed it both ways) | **Dropped**: Brown starts either way (RB13; ~26 implied on a 52.5 total) |
+| `run-challenge.js` blank `inc` | **Carried over → before Wk15** |
+
+Sources: [Covers (lines)](https://www.covers.com/nfl/week-11-odds-opening-lines-2026), [CBS Sports (Wk11 schedule)](https://www.cbssports.com/nfl/schedule/2026/regular/11/),
+[sportsbrackets (printable schedule)](https://sportsbrackets.net/wp-content/uploads/2026/11/nfl-week-11-schedule-2026-printable.pdf),
+[Sun-Times (Burden cleared)](https://chicago.suntimes.com/bears/2026/11/17/bears-report-luther-burden-kyler-gordon-clears-concussion-protocol-shoulder-injury-nfl),
+[Fantasy Footballers (Likely Wk10)](https://www.thefantasyfootballers.com/news/647480/isaiah-likely-career-high-receiving-yardage-in-loss/),
+[RotoBaller (Tyson Q, Wk9)](https://www.rotoballer.com/?p=1985597)
