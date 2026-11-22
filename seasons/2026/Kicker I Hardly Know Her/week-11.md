@@ -182,3 +182,25 @@ Sources: [Covers (lines)](https://www.covers.com/nfl/week-11-odds-opening-lines-
 [Sun-Times (Burden cleared)](https://chicago.suntimes.com/bears/2026/11/17/bears-report-luther-burden-kyler-gordon-clears-concussion-protocol-shoulder-injury-nfl),
 [Fantasy Footballers (Likely Wk10)](https://www.thefantasyfootballers.com/news/647480/isaiah-likely-career-high-receiving-yardage-in-loss/),
 [RotoBaller (Tyson Q, Wk9)](https://www.rotoballer.com/?p=1985597)
+
+## Check #3 (2026-11-22, Sun 9:57am PT, final; 10am kickoffs 3 minutes away)
+
+Data: `get-matchup.js 11` only (no time for an ECR re-pull or searches before the 10am lock; the 11/20 ECR from check #2 is ~2 days old, which breaks the
+~24h rule, but every 10am player was locking as the check ran).
+
+**Lineup: final, no changes.** No Yahoo injury tag on any starter after the Friday report and inactives: St. Brown, Pickens, Burden, Allen, Gordon all
+active and untagged; Likely (1:25pm) and Brown (Mon) untagged. Tyson's Q tag is gone too (bench). **Shrader already played: 3** (TNF).
+- **Likely vs. Loveland:** Loveland locks at 10am, Likely kicks off 1:25pm. Likely has no tag, so he stays (TE3, top-3 rule). Nothing left to hedge after 10am:
+  no bench TE or FLEX plays later than 10am.
+- **Brigid fixed her bye:** G. Wilson in for Smith-Njigba, Perine in for Singletary. Her lineup is now ~98 on season averages vs. our ~112.
+
+**Process slip:** no Saturday check #3 was run, so Friday's final report, weather (Buffalo, MetLife, Soldier Field) and a lock-day ECR re-pull were never
+checked. Cost should be ~0 (no tags, no close call except Likely/Loveland, decided by rule), but it's the same slip as Wk8. Note for the post-game.
+
+**To-dos:**
+| Item | Status |
+|---|---|
+| Friday final report (St. Brown, Pickens, Burden, Likely) | **Done** (by Yahoo tags only: none tagged) |
+| Weather (BUF, MetLife, Soldier Field) | **Dropped**: games locking; no lineup option left to act on it |
+| Lock-day ECR re-pull | **Dropped**: no time before 10am; logged as a process slip |
+| `run-challenge.js` blank `inc` | **Carried over → before Wk15** |
