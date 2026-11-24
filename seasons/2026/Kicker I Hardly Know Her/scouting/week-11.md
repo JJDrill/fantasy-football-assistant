@@ -53,6 +53,14 @@ snaps last week) and Perine (RB39) behind him. (3) **FLEX Coker** (0.3 last week
 **Post-game grading:** (a) Brigid scores 85-115 (manager may fix the bye; forecast 85.9 as set, ~98 fixed); (b) Brigid starts G. Wilson (manager);
 (c) Brigid's RB2 scores under 8 (weakness); (d) we win (winner).
 
+### How it played out
+
+Brigid won 95.64-72.76. **Hits:** score (95.64, inside 85-115; the "~98 with the bye fixed" forecast was 2.4 off) and the manager read (she started
+G. Wilson, 5.4, and swapped Perine in for Singletary). **Misses:** RB2 under 8 (Perine 11.7, 71 receiving yds; a fair read of the player we expected her to
+start, missed because she made the swap we'd have told her to make) and **we win**, the big one: our ~112 forecast became 72.76 (seven starters below their
+position average). That's mostly luck, not a bad read: our hindsight-best lineup was 91.66, and she made no swaps against ECR. Kittle (TE2) and Breece Hall
+were her strengths as scouted (16.9, 17.5); Kittle's came from 2 TDs on 3 targets.
+
 ## Other-team analysis: Smokin Base Brian (our Wk12 opponent; 2026-11-17, Tue)
 
 **Season:** 2-8, 81.5 avg (last), 0% playoff odds. The least active manager, but he did make two adds on 11/15 (Samuel, Wan'Dale Robinson), and Samuel scored
@@ -64,3 +72,9 @@ Robinson IR, BTJ 4.4), RB2 Rodriguez (RB35).
 watch only).
 
 **Post-game grading:** (a) Brian starts at least one player on bye or IR (manager); (b) Brian scores under 80 (score).
+
+### How it played out
+
+Brian lost 53.1-116.16 to Maria. **Hit:** under 80 (53.1, the week's low). **Miss:** the bye/IR read: he started Bo Nix (Maye to IR) and fixed every bye/IR
+starter, but left his DEF slot empty (a zero we didn't predict in that form). Bad read, not luck: two late-season fixes in a row (Brigid's K/DEF in Wk10,
+Brian's here) say "leaves a hole in" is a weak bet. He still scored 53.1: Taylor 4.7, BTJ 8.3, Warren 2.7.

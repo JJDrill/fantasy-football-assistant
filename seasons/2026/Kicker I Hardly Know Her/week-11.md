@@ -204,3 +204,119 @@ checked. Cost should be ~0 (no tags, no close call except Likely/Loveland, decid
 | Weather (BUF, MetLife, Soldier Field) | **Dropped**: games locking; no lineup option left to act on it |
 | Lock-day ECR re-pull | **Dropped**: no time before 10am; logged as a process slip |
 | `run-challenge.js` blank `inc` | **Carried over → before Wk15** |
+
+## Post-game review (2026-11-24, `post-game-check`)
+
+Scripts (one at a time): `get-matchup 11`, `get-scoreboard 11`, `run-challenge 11`, `get-alerts 12 7`, `grade-league-decisions 11` + `--summary`,
+`playoff-odds 11`, `scout-league 11` (re-run); Sleeper Wk8-11 stats (matched by name). All worked; nothing asked of the user.
+
+### Result: L 72.76-95.64 (now 4-7)
+
+Our lowest score of the season, a week after our highest. Nobody on our side broke 21: Allen threw 2 INTs with no rushing (14.16), Chase Brown had 6 carries
+for 6 yards on Monday night (6.1), Burden saw 3 targets (2.3), and Likely, K and DEF added 10 between them. Brigid fixed her bye (G. Wilson in), started her
+best possible lineup, and Kittle's 2 TDs on 3 targets (16.9) plus Breece Hall (17.5) carried her. Playoff odds fell from 19.8% to **3%**.
+
+**Recap:** One week after hanging 176 on the Rayrays, J's Pancakes came out flat as, well, a pancake: 72.76, the 2nd-lowest score in the league.
+Josh Allen threw two picks while Mahomes put up 24.96 on our bench (the third straight week the benched QB won), and Colston Loveland, picked up on Wednesday,
+caught a TD on the bench while Likely managed one catch. Brigid didn't need anything fancy: George Kittle caught three passes, two of them for touchdowns,
+and Breece Hall did the rest. Even our perfect hindsight lineup (91.66) loses this one. On the bright side, Pickens (20.3) looks healthy, and next week's
+opponent, Smokin Base Brian, just scored 53.1 and left his DEF slot empty.
+
+### Decision scorecard
+
+| Decision | What we knew then | Cell | Pts vs. alternative | Controllable? |
+|---|---|---|---|---|
+| Allen over Mahomes at QB | QB2 vs. QB4 (11/20 and 11/22), inside the ~8 window; tiebreak implied total BUF ~31 vs. KC ~28.5 | Right call, bad luck | −10.8 | Chance (Allen 2 INTs, 0 rush yds) |
+| Likely over Loveland at TE (check #2 Thu; held at check #3 Sun 9:57am) | 11/20 ECR: TE3 vs. TE4, so "a top-3 TE starts." **Lock-day ECR (11/22) had Loveland TE1, Likely TE3**, and CHI ~30 vs. NYG ~20 implied, but no Saturday check ran and check #3 had no time to re-pull | **Wrong call, cost us** (small): `methodology/rules.md` 1 says confirm on ECR under ~24h old; we didn't | −6.4 (ex-TD −0.4) | Controllable (the skipped re-pull); the size was Loveland's TD |
+| Burden at FLEX over Loveland / Tyson | FLEX28 vs. 40 / 45 (11/20); FLEX27 vs. 38 / 41 (11/22): outside the ~10 window either way. Medium tier (game 1 back from concussion), off the report | Right call, bad luck | −8.1 vs. Loveland (ex-TD −2.1); +0.8 vs. Tyson | Chance (59% snaps, his usual share, but 3 targets) |
+| Gordon / Brown at RB | RB18 / RB13; Corum and Judkins on bye, Kamara dropped: no alternative | Right call, bad luck | 7.7 / 6.1 (RB avg 13.72); no active bench RB | Chance (Brown 6 carries, 59% snaps on MNF) |
+| St. Brown / Pickens at WR | WR3 / WR6; both Medium tier, off the report | Right call, paid off | +10.7 / +18.8 vs. Tyson | Controllable |
+| Shrader at K | K11-14; kickers interchangeable (rules 5b) | Right call, bad luck | 3 (K avg 9.2); no bench K | Chance |
+| Jaguars at DEF | DST3 (DST6 on 11/22) vs. NYG | Right call, bad luck | 3 (DEF avg 8.11); no bench DEF | Chance |
+| Claim #1 Tyson, drop Kamara | WR18 / FLEX41 vs. RB31 / FLEX81; Kamara 25% snaps, 2 carries in Wk10 | Right call (no score impact) | Tyson 1.5 (bench) vs. Kamara 6.7 elsewhere: one TD on **11%** snaps (0.7 ex-TD) | Chance |
+| Claim #2 Loveland, drop Pitts | TE5 vs. Pitts on bye (5.0 / 3.8 / 1.6 his last three) | Right call, paid off | Loveland 10.4 (bench) vs. Pitts 0 (bye) | Controllable |
+| Trades: #27b dropped, #28 not sent (deadline Fri 11/21) | Brigid a direct rival for 4th | Right call | G. Wilson 5.4 for her; Judkins on bye | — |
+| No Saturday check #3 (a do-nothing by default) | Friday report, weather, lock-day ECR never checked | **Wrong call** (process slip, 3rd time: Wk7, Wk8, Wk11) | Counted in the TE row (−6.4) | Controllable |
+
+**One "Wrong call" cell, and it's the same slip as Wk7 and Wk8: the lineup was confirmed on 2-day-old ECR.** It didn't decide the game: with Loveland at TE
+we still lose by 16.48.
+
+### Controllable vs. chance
+
+- **Hindsight-best lineup: +18.9** (Mahomes for Allen +10.8; Loveland for Burden at FLEX +8.1) → **91.66, still a 3.98-point loss.** No lineup we could have set wins.
+- **Knowable gap: +6.4 at most** (Loveland over Likely, had we re-pulled ECR before the 10am lock; 0.4 ex-TD). The grader agrees: our only swap against
+  lock-day ECR is Loveland for Likely, and if both teams follow ECR it's **L by 16.48**.
+- **Brigid's mistakes: none.** No swaps against ECR, and her bench (Singletary 1.5, Lemon 0.8, Murray 0) had nothing better.
+- **What would have flipped it:** nothing on our roster. We needed +22.89; the best possible set of swaps was +18.9. It needed production: Allen at his
+  season average (~20) plus Brown at the RB average (~14) is +13.6, still short.
+- **Luck in one line:** TDs favored Brigid 3 to 2 (Hall 1, Kittle 2 vs. St. Brown 1, Pickens 1), but ex-TD it's still 77.6 to 60.8. **A roster/production
+  loss, not a TD or lineup loss**: seven of our nine starters finished below their position's league average.
+
+### Lessons learned → proposed process updates
+
+**1. The lock-day check keeps slipping (3 times in 5 weeks).** Evidence: Wk7 (lineup confirmed on 2-day-old ECR; a re-pull 30 minutes later found +6.08), Wk8
+(no check after Wed; cost 0), Wk11 (no Saturday check; lock-day ECR flipped the TE call; cost 6.4, 0.4 ex-TD). The rule already exists (`methodology/rules.md` 1:
+re-pull ECR at every check, never more than ~24h old), so the wording isn't the problem: **the check isn't happening.** Proposed fix (scope: all seasons, a
+process step in `pre-game-check`, not a lineup rule):
+- At the end of check #1: *"Schedule the lock-day check: set a reminder (or a scheduled routine) for **Sunday ~8:45am PT** (after inactives, 75 minutes before
+  the 10am kickoffs) that runs a check with an ECR re-pull. Add a check before any Thursday/Saturday lock that involves a close call. A check that starts under
+  30 minutes before the lock confirms injuries only, and logs the skipped re-pull as a slip."*
+- Add to `season-lessons.md` "Recurring mistakes" as #5: *"The lock-day check slips (Wk7, Wk8, Wk11): lineups confirmed on 2-day-old ECR."*
+**Recommendation: change now.**
+
+**2. TE rule gap: two top-3 TEs.** Rule 1 (TE) covers "neither top 3" (toss-up) and "one top 3" (he starts), not both. Lock-day Wk11 was exactly that
+(Loveland TE1, Likely TE3). Proposed wording (`season-lessons.md` Rule 1, TE line, append): *"If both are top 3, ECR + Vegas decides (ECR-first)."*
+League-wide n=1, so this spells out the default rather than adding evidence. Scope: this season. **Recommendation: change now (clarification; low stakes).**
+
+**3. QB coin flips: the implied-total tiebreak is 0-3 for us** (Wk9 −2.6, Wk10 −12.08, Wk11 −10.8, Allen over Mahomes each time). League-wide, QB pairs within a
+team under 8 spots: **15 of 33 (45%)**, 0 of 3 this week. That confirms the window (it's a coin flip), but 3 of our own calls can't judge the tiebreak.
+**Recommendation: watch** (revisit at the Wk13 post-game).
+
+**Running records, no change needed:**
+- **League-wide windows (Wks 1-11, 945 pairs):** inside the windows the favorite won **61 of 119 (51%)**, outside **572 of 815 (70%)**. RB gap 9-15 still **68%**
+  (n=41), so the ~8 RB window holds. TE neither top 3: **50%** (n=36), backing the new rule. WR within 20: **61%** (no WR window). FLEX 11-25: **68%** (keep ~10).
+  K **49%** (n=452), DEF **61%**. **No change.**
+- **Health ladder:** Medium started 3: St. Brown Full / above avg, Pickens **Limited by snaps** (75% vs. ~88%) but 20.3, Burden Full / below avg. Medium is now
+  8 starts, 4 below avg. **Watch.**
+- **Source accuracy:** the TE call went against usage, ECR (11/20) and the call, both ways; lock-day ECR had it right. Covered by lesson 1.
+
+### Challenge: Fatality! (winning team with the largest margin of victory)
+
+| Place | Team | Beat | Score | Margin | Gap to 1st |
+|---|---|---|---|---|---|
+| 1 | 4th Qtr Maria | Smokin Base Brian | 116.16-53.10 | 63.06 | — |
+| 2 | Knights Who Say Ni | Queen of the Damned | 146.40-88.70 | 57.70 | 5.36 |
+| 3 | Dusty Bottoms | THE Lil Unk Rayrays | 129.00-102.24 | 26.76 | 36.30 |
+| — | **J's Pancakes** | (lost by 22.88) | 72.76-95.64 | not eligible | — |
+
+Winner: **4th Qtr Maria** (pre-stat-correction). Russini (25.56) and Brigid (22.88) were 4th and 5th. Our Wk10 margin (93.76) would have won it by 30.7.
+
+**Shareable:**
+```
+🏈 Wk11 Fatality!: biggest margin of victory
+🥇 4th Qtr Maria: beat Smokin Base Brian 116.16-53.10, by 63.06
+🥈 Knights Who Say Ni: beat Queen of the Damned 146.40-88.70, by 57.70 (5.36 back)
+🥉 Dusty Bottoms: beat THE Lil Unk Rayrays 129.00-102.24, by 26.76 (36.30 back)
+(Pre-stat-correction)
+```
+
+### Scouting accuracy
+
+Wk11: 3 hits, 3 misses (50%). Hits: Brigid 85-115 (95.64), Brigid starts G. Wilson, Brian under 80 (53.1). Misses: we win; Brigid's RB2 under 8 (she swapped
+Perine in, 11.7); Brian starts a bye/IR player (he fixed them all, but left his DEF slot empty). Biggest miss: **we win** (forecast ~112 vs. ~98): the forecast
+uses season averages, and seven of our starters came in below average at once. Season: 33-30-3 (52%).
+
+### Logs updated
+
+Source accuracy (TE call), injury-tier tracker (St. Brown, Pickens, Burden), cross-week audit, re-scored games, playoff odds (3%), waiver log (Tyson,
+Loveland; Since columns), scouting accuracy, `scouting/week-11.md` "How it played out", league-decisions (Wks 1-11, manager habits). No trades executed
+(deadline passed 11/21).
+
+### Hand-offs to pre-game
+
+- Wk12 vs. Smokin Base Brian (2-9; 53.1 this week, DEF slot left empty).
+- TE: Loveland (93% snaps, TD) vs. Likely (3 targets, 76% snaps): re-rank fresh.
+- Chase Brown: 59% snaps, 6 carries on MNF (down from 63-73%); check his role.
+- Pickens: 75% snaps vs. ~88% (Limited by the snap test) but 10 targets; check the hamstring.
+- Schedule the lock-day check (Sun ~8:45am PT) if lesson 1 is approved.
+- `run-challenge.js` blank-`inc` fix still due before Wk15.

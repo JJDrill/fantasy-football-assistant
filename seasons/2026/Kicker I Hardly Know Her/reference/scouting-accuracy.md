@@ -24,15 +24,15 @@ Week 7 is partial: reports were written after TNF, so no prediction is logged wh
 | Type | Hits | Misses | Pushes | Rate |
 |---|---|---|---|---|
 | lineup | 5 | 2 | 1 | 71% |
-| score | 5 | 3 | 0 | 63% |
+| score | 7 | 3 | 0 | 70% |
 | luck | 2 | 1 | 0 | 67% |
 | injury | 4 | 3 | 0 | 57% |
-| weakness | 6 | 6 | 2 | 50% |
-| winner | 3 | 4 | 0 | 43% |
-| manager | 2 | 3 | 0 | 40% |
+| weakness | 6 | 7 | 2 | 46% |
+| winner | 3 | 5 | 0 | 38% |
+| manager | 3 | 4 | 0 | 43% |
 | strength | 2 | 3 | 0 | 40% |
 | trend | 1 | 2 | 0 | 33% |
-| **All (through Wk10)** | **30** | **27** | **3** | **53%** |
+| **All (through Wk11)** | **33** | **30** | **3** | **52%** |
 
 Wk8 alone: 5 hits, 3 misses, 1 push (63%). Biggest miss: "Chase under 15" (25.6). His low average was a slow start, not a trend: don't
 score a WR3 as a weakness off a season average.
@@ -41,6 +41,9 @@ switched back to Caleb, and with him scored 116.76. A manager habit can break in
 Wk10 alone: 2 hits, 3 misses, 1 push (40%). Biggest miss: "Brigid starts a bye-week K or DEF": even a set-and-forget manager fixes a glaring
 bye at K/DEF before Sunday. Don't score "leaves a bye in" as likely unless the manager has actually done it before. Rayrays' score (82.78) missed low
 because their QB change backfired and both RBs were held under 16.
+Wk11 alone: 3 hits, 3 misses (50%). Biggest miss: "we win" (forecast ~112 vs. ~98): season-average forecasts can't see a week where seven of our
+starters finish below average at once. Brian fixed his bye/IR holes for the first time (but left his DEF slot empty), so even the least active manager
+fixes glaring zeros late in the season: same lesson as Brigid's Wk10 K/DEF fix.
 Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is far too small to trust any type yet.
 
 ## Predictions
@@ -107,9 +110,9 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 10 | THE Lil Unk Rayrays | weakness | Rayrays' TE scores under 8 | Schultz 7.6 | hit |
 | 10 | Man Coverage Brigid | manager | Brigid starts a bye-week K or DEF | Fixed both: Pineiro (8) and Bengals (4) | miss |
 | 10 | Man Coverage Brigid | score | Brigid scores 81-111 (forecast 95.7) | 95.18 | hit |
-| 11 | Man Coverage Brigid | score | Brigid scores 85-115 (forecast 85.9 as set, ~98 with the bye fixed) | | |
-| 11 | Man Coverage Brigid | manager | Brigid starts G. Wilson (fixes the Smith-Njigba bye) | | |
-| 11 | Man Coverage Brigid | weakness | Brigid's RB2 scores under 8 | | |
-| 11 | J's Pancakes vs. Brigid | winner | We win | | |
-| 11 | Smokin Base Brian | manager | Brian starts at least one player on bye or IR | | |
-| 11 | Smokin Base Brian | score | Brian scores under 80 | | |
+| 11 | Man Coverage Brigid | score | Brigid scores 85-115 (forecast 85.9 as set, ~98 with the bye fixed) | 95.64 | hit |
+| 11 | Man Coverage Brigid | manager | Brigid starts G. Wilson (fixes the Smith-Njigba bye) | Started (5.4) | hit |
+| 11 | Man Coverage Brigid | weakness | Brigid's RB2 scores under 8 | She swapped Perine in for Singletary: 11.7 | miss |
+| 11 | J's Pancakes vs. Brigid | winner | We win | L 72.76-95.64 | miss |
+| 11 | Smokin Base Brian | manager | Brian starts at least one player on bye or IR | Fixed them all (Nix at QB), but left his DEF slot empty | miss |
+| 11 | Smokin Base Brian | score | Brian scores under 80 | 53.1 | hit |

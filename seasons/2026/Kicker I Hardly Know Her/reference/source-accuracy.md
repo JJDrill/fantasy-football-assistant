@@ -44,17 +44,17 @@ Sources:
 | 10 | WR2 | St. Brown (Q rib, High) | Concepcion | St. Brown (10 tgt Wk9 vs. 6; snap share favored Concepcion 93% vs. 75%) | St. Brown (WR4 vs. WR24) | St. Brown (rec yds 77.5-81.5 vs. ~48.5) | — | St. Brown | 23.8 | 10.2 | ✓ | ✓ | ✓ | — | ✓ | 11.8 | 4.2 | ✓ | ✓ | ✓ |
 | 10 | WR2 | Pickens (Q hamstring, Medium) | Concepcion | Concepcion (79-93% snaps Wks 7-9; Pickens 57-60% then inactive) | Pickens (WR18 vs. WR23-24) | — | — | Pickens | 38.0 | 10.2 | ✗ | ✓ | — | — | ✓ | 20.0 | 4.2 | ✗ | ✓ | ✓ |
 | 10 | Flex | Corum | Judkins (nearest, FLEX49) | — (even: Corum 31-36% / 11 carries, Judkins 34-39% / 11-15) | Corum (FLEX38 vs. 49; Kamara 75) | — | — | Corum | 19.4 | 14.6 | — | ✓ | — | — | ✓ | 13.4 | 8.6 | — | ✓ | ✓ |
-| 11 | TE | Likely | Loveland (claimed 11/18) | Likely (11/6 tgt Wks 9-10 vs. Loveland 6/9 Wks 8-9) | Likely (TE3 vs. TE4, 11/20; first test of the top-3 TE rule) | — | — | Likely (pending Fri report) | | | | | | | | | | | | |
+| 11 | TE | Likely | Loveland (claimed 11/18) | Likely (11/6 tgt Wks 9-10 vs. Loveland 6/9 Wks 8-9) | Likely (TE3 vs. TE4, 11/20; first test of the top-3 TE rule) | — | — | Likely (top-3 rule; lock-day re-pull skipped: 11/22 ECR had Loveland TE1, Likely TE3) | 4.0 | 10.4 | ✗ | ✗ | — | — | ✗ | 4.0 | 4.4 | ✗ | ✗ | ✗ |
 
 ## Running record
 
 | Source | Correct | Wrong | Hit rate | Ex-TD correct | Ex-TD wrong | Ex-TD hit rate |
 |---|---|---|---|---|---|---|
-| Usage | 7 | 9 | 44% | 10 | 6 | 63% |
-| ECR | 13 | 6 | 68% | 12 | 7 | 63% |
+| Usage | 7 | 10 | 41% | 10 | 7 | 59% |
+| ECR | 13 | 7 | 65% | 12 | 8 | 60% |
 | Props | 1 | 0 | 100% | 1 | 0 | 100% |
 | Matchup | 0 | 0 | — | — | — | — |
-| Final call | 11 | 8 | 58% | 14 | 5 | 74% |
+| Final call | 11 | 9 | 55% | 14 | 6 | 70% |
 
 Through Wk6 (6 calls), **with TDs removed, usage and ECR are dead even at 3-3.** The whole difference from the raw record is one
 call: Kamara's receiving TD in Wk6, which flips it from usage to ECR. Too few calls to separate them yet; ECR-first stays the rule.
@@ -75,6 +75,13 @@ ECR for the first time, 9-5 vs. 9-7**, all of it from coin-flip calls where usag
 Through Wk10 (19 calls): ECR 13-6 (12-7 ex-TD), usage 7-9 (10-6 ex-TD), props 1-0, final call 11-8 (14-5 ex-TD). **Wk10 scored (2026-11-17,
 `post-game-check`):** all three calls **right call, paid off**, both ways. The one usage-vs-ECR disagreement (Pickens vs. Concepcion) went to ECR by 27.8
 (15.8 ex-TD): usage can't see a player returning from injury (all-seasons rule 3 already says so). The first props call (St. Brown) agreed with ECR. No rule change.
+
+
+Through Wk11 (20 calls): ECR 13-7 (12-8 ex-TD), usage 7-10 (10-7 ex-TD), props 1-0, final call 11-9 (14-6 ex-TD). **Wk11 scored (2026-11-24,
+`post-game-check`):** TE Likely vs. Loveland went against every source both ways (4.0 vs. 10.4; 4.0 vs. 4.4 ex-TD, so production was a near-tie and Loveland's
+TD set the size). On the 11/20 ECR the call followed the new top-3 rule, but the **lock-day ECR (11/22) had Loveland TE1**, and we never re-pulled it:
+graded **wrong call, cost us** for the skipped re-pull (process slip, Wk7/Wk8/Wk11), not for the rule. Not logged as a close call but worth noting: QB Allen
+(QB2) over Mahomes (QB4), a coin flip broken on implied total, lost by 10.8 (the tiebreak is 0-3 for us, Wks 9-11). No rule change from the sources themselves.
 
 ## Notes
 
