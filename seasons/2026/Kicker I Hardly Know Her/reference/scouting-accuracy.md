@@ -116,3 +116,7 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 11 | J's Pancakes vs. Brigid | winner | We win | L 72.76-95.64 | miss |
 | 11 | Smokin Base Brian | manager | Brian starts at least one player on bye or IR | Fixed them all (Nix at QB), but left his DEF slot empty | miss |
 | 11 | Smokin Base Brian | score | Brian scores under 80 | 53.1 | hit |
+| 12 | Smokin Base Brian | score | Brian scores under 85 (forecast 74.5 as set, empty DEF) | | |
+| 12 | Smokin Base Brian | manager | Brian's DEF slot is still empty at lock | | |
+| 12 | Smokin Base Brian | weakness | Jonathan Taylor scores under 12 | | |
+| 12 | J's Pancakes vs. Brian | winner | We win (forecast 119.2 vs. 74.5) | | |

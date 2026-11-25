@@ -1,0 +1,145 @@
+# Week 12 — vs. Smokin Base Brian (2-9)
+
+## Pre-game check #1 (2026-11-25, Wed 11:03am PT; `pre-game-check`, first check of the week)
+
+Scripts (one at a time): `get-matchup 12`, `get-alerts 12 3`, `fantasypros-ecr.js` (Wk12, **11/25, 25-26 experts**; FLEX, K, DST too), `get-free-agents`
+(RB, WR, TE, QB, K, DEF), `get-yahoo-suggestions`, `scout-league 12`, `get-matchup 13` (byes). All worked. Vegas from Covers (table "as of 11-24"; the
+article text differs on some totals, noted below). Waivers already processed overnight (Wed 1:13am); no pending claims. Waiver priority 5; IR 0 of 2.
+The trade deadline passed Fri 11/21. **No byes on our roster this week.**
+
+**Thanksgiving week: most of our lineup locks early.**
+
+| Kickoff (PT) | Game | Ours |
+|---|---|---|
+| **Wed 5:00pm (tonight)** | GB at LAR | **Corum** (BN) |
+| **Thu 10:00am** | CHI at DET | **St. Brown, Burden, Loveland** (BN) |
+| **Thu 1:30pm** | PHI at DAL | **Pickens** |
+| **Thu 5:20pm** | KC at BUF | **Allen, Mahomes** (BN) |
+| Sun 10:00am (confirm at check #2) | NYJ at MIA, NO at CIN, NYG at IND, TEN at JAX | Gordon, Brown, Likely, Shrader, Jaguars |
+| Sun 5:20pm (SNF) | LV at CLE | Judkins, Concepcion (BN) |
+| Sun (time not confirmed) | NO at CIN | Tyson (BN) |
+
+### Lineup (ECR 11/25): confirmed, no changes
+
+| Slot | Starter | Recommended | ECR (FLEX) | Vegas implied | Decided by |
+|---|---|---|---|---|---|
+| QB | Allen | Allen | QB2 (2-5) | BUF ~25 (−2.5, 47.5 vs. KC) | QB window: Mahomes QB8 is 6 spots back, inside ~8 → implied total: BUF ~25 vs. KC ~22.5 → Allen. Same game, so weather can't split them |
+| RB | Brown | Brown | RB10 (16) | CIN ~30 (−9.5, 50.5 vs. NO) | ECR + Vegas. Watch: 59% snaps, 6 carries in Wk11 |
+| RB | Gordon | Gordon | RB22 (39) | MIA ~18.5 (+3.5, 40.5 vs. NYJ) | **RB coin flip** with Corum RB21 and Judkins RB23 (1-2 spots) → usage: Gordon 71-72% snaps, 11-20 carries every week, the clearest lead role of the three. Corum's role is rising (36% → 51%, 17 carries in Wk10) but still split with Kyren; Judkins 34-47%. Vegas leans Corum (LAR ~23). Logged as a close call |
+| WR | St. Brown | St. Brown | WR4 (8) | DET ~27 (55.5 vs. CHI) | ECR. 79% snaps in Wk11, rib no longer listed |
+| WR | Pickens | Pickens | WR8 (18) | DAL ~28.5 (−8.5, 48.5 vs. PHI) | ECR. 75% snaps in Wk11 (Limited by the snap test) but 10 targets; hamstring game 3 of 3 |
+| TE | Likely | Likely | TE3 (2-4) | NYG ~24 (−6.5, 41.5 at IND, dome) | **A top-3 TE starts.** Loveland TE4 (2-5), CHI ~28.5. Likely also kicks off later (Sun vs. Thu). Logged as a close call; re-pull Thu before 10am |
+| W/R/T | Burden | Burden | WR14 / FLEX32 | CHI ~28.5 | **FLEX coin flip:** inside ~10 of Burden are Corum (35) and Gordon (39, at RB). Judkins 43 is 11 back. Later kickoff among Burden (Thu) and Corum (Wed) → Burden |
+| K | Shrader | Shrader | K19 | IND ~17.5 (dome) | Kickers interchangeable (rules 5b); doesn't face our DEF. **Wk13 bye** |
+| DEF | Jaguars | Jaguars | DST2 | TEN ~17 against them (JAX −14.5) | ECR + Vegas |
+
+**Bench ranked:** Mahomes QB8 (above). Corum RB21 / FLEX35 (coin flip, above; **locks tonight 5:00pm PT**). Judkins RB23 / FLEX43 (34-47% snaps, SNF). Loveland TE4 /
+FLEX49 (93% snaps, 3 targets, TD in Wk11). Concepcion WR27 / FLEX63 (79-93% snaps Wks 9-10; bye Wk11). Tyson WR34 / FLEX75 (50% snaps, 2 targets in Wk11).
+
+**Corum vs. Gordon is the only call that has to be made today.** If you'd rather follow Vegas (LAR ~23 vs. MIA ~18.5) and Corum's rising role, swap Corum in for
+Gordon before **5:00pm PT tonight**; after that Corum is locked out. The rules' tiebreak (usage) says Gordon, and it's a 1-spot ECR gap either way.
+
+### Usage (Sleeper, Wks 9-11: snaps / carries / targets)
+
+| Player | Wk9 | Wk10 | Wk11 |
+|---|---|---|---|
+| Gordon | 72% / 16 / 1 | 71% / 20 / 5 | 72% / 11 / 3 |
+| Brown | 63% / 9 / 3 | 73% / 10 / 9 | 59% / 6 / 8 |
+| Corum | 36% / 11 / 2 | 51% / 17 / 4 | bye |
+| Judkins | 34% / 15 / 1 | 47% / 10 / 5 | bye |
+| *Kyren Williams (LAR)* | 64% / 15 / 4 | 51% / 12 / 5 | bye |
+| St. Brown | 75% / 0 / 10 | 66% / 0 / 5 | 79% / 0 / 6 |
+| Pickens | inactive | 89% / 0 / 18 | 75% / 1 / 10 |
+| Burden | 56% / 0 / 10 | bye | 59% / 1 / 3 |
+| Concepcion | 93% / 1 / 6 | 79% / 1 / 8 | bye |
+| Tyson | 24% / 0 / 5 | 71% / 0 / 13 | 50% / 1 / 2 |
+| Likely | 75% / 0 / 6 | 88% / 0 / 11 | 76% / 0 / 3 |
+| Loveland | 87% / 0 / 6 | bye | 93% / 0 / 3 |
+
+**Role changes:** Corum up (Wk10: 51% snaps, out-carried Kyren 17 to 12). Brown down a little in Wk11 (59%, 6 carries) after 63-73%. Tyson back down (50%, 2 targets).
+Pickens' snaps dipped (75%) but targets held (10).
+
+### Moves
+
+**None.** No byes, no injury tags, no waiver upgrade (below). Lineup stands.
+
+**Byes:** Wk12 none. **Wk13: Shrader (IND).** Plan: add any kicker whose team plays in Wk13 after Sunday's games (drop Tyson, the weakest bench player at
+FLEX75, unless his role recovers), as a free-agent add next Tue/Wed. Kickers are interchangeable, so no claim needed.
+
+### Waiver scan (`waiver-targets`)
+
+| Free agent | ECR (FLEX) | Verdict |
+|---|---|---|
+| Jakobi Meyers (JAX WR) | FLEX68 | Pass: 7 spots ahead of Tyson (75), noise; Concepcion (63) is already ahead of both |
+| Braelon Allen (NYJ RB) | FLEX70 | Pass: behind Judkins (43); not a handcuff for anyone we start |
+| Mike Gesicki (TE, waivers to 11/27) / Pitts | FLEX92 / 103 | Pass: Loveland is the TE2 |
+| QB: Shough (W 11/27), Geno Smith | — | Pass: Mahomes is the backup |
+| K: Zvada (NYG), McLaughlin, Santos | — | Pass now; Wk13 kicker add (Shrader bye) next week |
+| DEF: Cowboys, Jets, Patriots | — | Pass: Jaguars DST2 |
+
+### Yahoo add/drop suggestions
+
+| Yahoo suggests | ECR | Verdict |
+|---|---|---|
+| Add Dominic Zvada (NYG K), drop Spencer Shrader | Zvada at IND, same game as Shrader | **Pass.** Kickers interchangeable; Shrader is in a dome. Revisit only as the Wk13 bye cover |
+| Sit/start tab | — | Empty |
+
+### Trades
+
+**Deadline passed Fri 11/21.** No trades possible; `trade-finder` skipped. Open `trades.md` entries are closed out below.
+
+### Alerts (`get-alerts 12 3`)
+
+- **Shrader dropping (51k drops):** normal kicker churn after his 3-point week; K19, IND ~17.5 implied. No news. Not a concern (kickers interchangeable).
+- **Tyson dropping (8.6k):** matches his Wk11 dip (50% snaps). He's bench-only for us.
+- **Concepcion adding (24k):** back from the bye; he's our WR3 depth.
+- Opponent flags: Nix and Maye being dropped (Maye O), Addison (D) dropped, Giants DEF heavily added (307k): Brian has the Giants on his bench with an
+  empty DEF slot. Croskey-Merritt and Rodriguez being added (role news in WAS/JAX). None affects us.
+- League: Brigid added Charbonnet and dropped Achane and Reed (both IR); Knights added Hockenson and Watson; Maria added McConkey and the Broncos DEF;
+  Rayrays added Cam Ward.
+
+### Challenge: Uncle Rico
+
+Rule: "Starting QB with the most fantasy points." **Allen (QB2) is a live entry**, and he starts anyway, so no lineup impact. His main rivals by ECR: the
+QB1 and the Thursday/Sunday QBs on other rosters (Prescott, Daniels, Lawrence, Stroud, Purdy, Burrow). Mahomes (our bench) can't count. Result in the Wk12 post-game.
+
+### Scouting (`team-scout`, `scouting/week-12.md`)
+
+Brian forecast **74.5** as set (empty DEF slot; ~89 if he fixes DEF and FLEX); we forecast **119.2**. **His strengths:** Jonathan Taylor (RB20), Giants DST5 if he
+starts them. **His weaknesses:** empty DEF, BTJ (FLEX172) at FLEX, Warren (1.4 / 2.7 last two), Nix QB17. Wk13 opponent: Russini (8-3, 97.2%).
+
+### Legal watch list (refreshed 11/25)
+
+- **Jacobs (Dusty):** no NFL decision found; latest coverage is still the Oct 16 reinstatement. Unchanged.
+- **Pickens (ours):** nothing new; no Tier 1 report. Stays Unverified.
+
+### Open to-dos
+
+| Item | Status |
+|---|---|
+| Wk11 hand-off: Wk12 vs. Brian | **Done**: scouted (forecast 119.2 vs. 74.5) |
+| Wk11 hand-off: re-rank TE (Loveland vs. Likely) | **Done**: Likely TE3, Loveland TE4 → Likely (top-3 rule). Re-pull Thu before 10am |
+| Wk11 hand-off: Chase Brown's role | **Done**: RB10, CIN ~30 implied; 59% snaps noted. Starts |
+| Wk11 hand-off: Pickens' snaps / hamstring | **Done**: no tag; WR8; 10 targets in Wk11. Starts. Thursday report to check at check #2 |
+| Wk11 hand-off: schedule the lock-day check | **Carried over → your OK on the Wk11 lessons** (not yet approved). Check #2 is needed **Thu by ~9:30am PT** regardless |
+| Wk11 post-game: 3 proposed process updates | **Carried over → waiting on your decision** |
+| `run-challenge.js` blank `inc` | **Carried over → before Wk15** |
+| Corum swap decision | **Carried over → today by 5:00pm PT** (recommendation: keep Gordon) |
+| Practice reports (St. Brown, Burden, Pickens; Allen) for Thursday games | **Carried over → check #2 (Thu morning)**: searches found no 2026 reports yet; no Yahoo tags |
+| Weather, Buffalo Thu night (Allen) | **Carried over → check #2** (no 2026 forecast found; Allen and Mahomes share the game, so it can't change the QB call) |
+| Sunday kickoff times | **Carried over → check #2** |
+| Wk13 kicker (Shrader bye) | **Carried over → Wk13 check #1** |
+
+## Injury/Availability Report (cached)
+
+| Player | Status | Note | Checked | Source |
+|---|---|---|---|---|
+| All 15 rostered players | No Yahoo tag | No 2026 practice reports found by search for the Thanksgiving games (Bears-Lions, Eagles-Cowboys, Chiefs-Bills) or GB-LAR | 2026-11-25 | Yahoo (`get-matchup 12`) |
+| George Pickens | No tag | Hamstring (soft tissue), missed Wk9; game 3 of 3 since → **Medium** (recently-returned bump, last game of it) | 2026-11-25 | Sleeper Wk11 (75% snaps, 10 targets) |
+| Luther Burden III | No tag | Concussion Wk9, cleared 11/17; game 2 of 2 → **Medium** | 2026-11-25 | — |
+| Amon-Ra St. Brown | No tag | Rib (Q Wks 8-10), off the report in Wk11; game 2 of 2 → **Medium** | 2026-11-25 | — |
+
+Vegas: [Covers (Wk12 lines, table as of 11-24; article text gives different totals for GB-LAR 44.5, PHI-DAL 47.5, KC-BUF 50.5)](https://www.covers.com/nfl/week-12-odds-opening-lines-2026).
+Schedule: [NFL.com (Thanksgiving slate)](https://www.nfl.com/news/thanksgiving-2026-nfl-schedule-release), [ProFootballTalk (Week 12 windows)](https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/week-12-has-nine-different-windows),
+[FBSchedules (flexed games)](https://fbschedules.com/nfl-schedule-2026-raiders-browns-flexed-to-sunday-night-football-in-week-12/).
+Legal: [Fox6 (Jacobs off the exempt list, Oct 16)](https://www.fox6now.com/sports/packers-josh-jacobs-removed-commissioner-exempt).

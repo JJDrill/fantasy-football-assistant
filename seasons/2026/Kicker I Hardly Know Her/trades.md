@@ -829,3 +829,9 @@ zero. A rival at 51% has no reason to say yes, and a version she'd accept helps 
 - **#21/#22 (Brian):** watch only; Brian is inactive, and he's our Wk12 opponent.
 - **Mahomes (QB3 this week):** hold. Russini (Goff), Rayrays (Caleb) and others carry spare QBs; no buyer before the deadline.
 - **Trade deadline Fri 11/21** (rules PDF; Yahoo says 11/28, unresolved). 2 of 15 trades used. **Nothing worth pursuing this week.**
+
+---
+
+**2026-11-25 (Wk12 pre-game check #1): the trade deadline passed Fri 11/21.** Every entry above still marked proposed, open, watch or "not proposed"
+is now **closed: deadline passed**. We executed 2 trades this season (#3 Tate ↔ Likely, cleared 9/17; #14 McMillan ↔ Chase Brown, processed 10/16). No new entries.
+

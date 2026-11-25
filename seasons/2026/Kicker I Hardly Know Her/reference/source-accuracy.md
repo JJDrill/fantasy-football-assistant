@@ -45,6 +45,9 @@ Sources:
 | 10 | WR2 | Pickens (Q hamstring, Medium) | Concepcion | Concepcion (79-93% snaps Wks 7-9; Pickens 57-60% then inactive) | Pickens (WR18 vs. WR23-24) | — | — | Pickens | 38.0 | 10.2 | ✗ | ✓ | — | — | ✓ | 20.0 | 4.2 | ✗ | ✓ | ✓ |
 | 10 | Flex | Corum | Judkins (nearest, FLEX49) | — (even: Corum 31-36% / 11 carries, Judkins 34-39% / 11-15) | Corum (FLEX38 vs. 49; Kamara 75) | — | — | Corum | 19.4 | 14.6 | — | ✓ | — | — | ✓ | 13.4 | 8.6 | — | ✓ | ✓ |
 | 11 | TE | Likely | Loveland (claimed 11/18) | Likely (11/6 tgt Wks 9-10 vs. Loveland 6/9 Wks 8-9) | Likely (TE3 vs. TE4, 11/20; first test of the top-3 TE rule) | — | — | Likely (top-3 rule; lock-day re-pull skipped: 11/22 ECR had Loveland TE1, Likely TE3) | 4.0 | 10.4 | ✗ | ✗ | — | — | ✗ | 4.0 | 4.4 | ✗ | ✗ | ✗ |
+| 12 | RB2 | Gordon | Corum | Gordon (71-72% snaps, 11-20 carries vs. Corum 36-51%, 11-17; Corum's role rising) | Corum (RB21 vs. RB22, 11/25; Vegas LAR ~23 vs. MIA ~18.5) | — | — | Gordon (RB coin flip, usage tiebreak) | | | | | | | | | | | | |
+| 12 | TE | Likely | Loveland | — (even: 3 targets each in Wk11; Likely 11 in Wk10) | Likely (TE3 vs. TE4, 11/25) | — | — | Likely (top-3 rule; re-pull Thu before 10am) | | | | | | | | | | | | |
+| 12 | QB | Allen | Mahomes | — | Allen (QB2 vs. QB8; inside ~8 → implied BUF ~25 vs. KC ~22.5) | — | — | Allen (tests the implied-total tiebreak, Wk11 lesson 3) | | | | | | | | | | | | |
 
 ## Running record
 
