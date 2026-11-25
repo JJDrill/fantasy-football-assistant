@@ -121,7 +121,7 @@ starts them. **His weaknesses:** empty DEF, BTJ (FLEX172) at FLEX, Warren (1.4 /
 | Wk11 hand-off: re-rank TE (Loveland vs. Likely) | **Done**: Likely TE3, Loveland TE4 → Likely (top-3 rule). Re-pull Thu before 10am |
 | Wk11 hand-off: Chase Brown's role | **Done**: RB10, CIN ~30 implied; 59% snaps noted. Starts |
 | Wk11 hand-off: Pickens' snaps / hamstring | **Done**: no tag; WR8; 10 targets in Wk11. Starts. Thursday report to check at check #2 |
-| Wk11 hand-off: schedule the lock-day check | **Carried over → your OK on the Wk11 lessons** (not yet approved). Check #2 is needed **Thu by ~9:30am PT** regardless |
+| Wk11 hand-off: schedule the lock-day check | **Done for Wk12**: check #2 scheduled for **Thu 11/26 8:57am PT** (session-only reminder in this Claude session; it fires only if the session is still open). The standing rule (Wk11 lesson 1) still awaits your OK |
 | Wk11 post-game: 3 proposed process updates | **Carried over → waiting on your decision** |
 | `run-challenge.js` blank `inc` | **Carried over → before Wk15** |
 | Corum swap decision | **Carried over → today by 5:00pm PT** (recommendation: keep Gordon) |
