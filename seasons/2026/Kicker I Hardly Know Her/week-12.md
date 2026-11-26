@@ -169,9 +169,20 @@ top-3 TE with the higher team total, so the swap stands either way.
 | Weather, Buffalo Thu night | **Dropped**: Allen and Mahomes share the game, can't change the call |
 | Sunday kickoff times | **Carried over → check #3 (Sun morning)** |
 | Likely final status (if kept) | **Carried over → check #3** (moot if swap made) |
-| Wk11 post-game: 3 proposed process updates | **Carried over → waiting on owner** |
+| Wk11 post-game: 3 proposed process updates | **Carried over → waiting on owner** (updated below: lesson 1 approved) |
 | `run-challenge.js` blank `inc` | **Carried over → before Wk15** |
 | Wk13 kicker (Shrader bye) | **Carried over → Wk13 check #1** |
+
+### Owner decisions (2026-11-26, after check #2)
+
+| Decision | Owner's answer | Status |
+|---|---|---|
+| TE swap: Loveland in for Likely (Q) before the 10:00am PT lock | **Yes, swap**: made in Yahoo by the owner before 10:00am PT | **Done, verified**: `get-matchup 12` at 9:30am PT shows Loveland at TE, Likely on BN. Rest of the lineup as recommended (Allen, Gordon, Brown, St. Brown, Pickens, Burden at W/R/T) |
+| Wk11 lesson 1: schedule the lock-day check (ECR re-pull) | **Approved** | **Applied**: `pre-game-check` Step 4 (first check of the week) now schedules a Sun ~8:45am PT check with an ECR re-pull, plus a check before any Thu/Sat lock with a close call; `season-lessons.md` recurring mistake #5 |
+| Wk11 lesson 2: TE rule, both top 3 → ECR + Vegas | — | **Carried over → waiting on owner** |
+| Wk11 lesson 3: QB implied-total tiebreak (0-3) | — | **Carried over → waiting on owner** (recommendation was "watch" to Wk13 post-game) |
+
+**Likely final status** to-do is now moot (he's benched). Check #3 (Sun ~8:45am PT, per the new rule) still covers Sunday kickoff times and inactives.
 
 ## Injury/Availability Report (cached)
 

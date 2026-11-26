@@ -113,6 +113,11 @@ either individually, use those skills directly instead.
        settled. Only clear `Unverified` with a Tier 1 source (`methodology/trusted-sources.md`).
        Append any new off-field flag from this pass, rumors included (marked `Unverified`).
      - Pick up any "Hand-offs to pre-game" lines in the previous week's post-game review.
+     - **Schedule the lock-day check** (added 2026-11-26, Wk11 post-game lesson 1, user approved; the lock-day
+       check slipped in Wk7, Wk8 and Wk11). At the end of check #1, set a reminder (or a scheduled routine) for
+       **Sunday ~8:45am PT** (after inactives, 75 minutes before the 10am kickoffs) that runs a check with an ECR
+       re-pull. Add a check before any Thursday/Saturday lock that involves a close call. A check that starts under
+       30 minutes before the lock confirms injuries only, and logs the skipped re-pull as a slip.
    - **Close out open to-dos, every check** (added 2026-10-20, after trade #17 was planned
      for "Sunday night" and quietly never sent). Re-read this week's file (and last week's,
      on the first check) for every "Still to do", "send after…", "Sunday:", checklist item

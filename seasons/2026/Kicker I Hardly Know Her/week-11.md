@@ -254,7 +254,10 @@ we still lose by 16.48.
 
 ### Lessons learned → proposed process updates
 
-**1. The lock-day check keeps slipping (3 times in 5 weeks).** Evidence: Wk7 (lineup confirmed on 2-day-old ECR; a re-pull 30 minutes later found +6.08), Wk8
+**Applied 2026-11-26 (user approved lesson 1 only):** lock-day check scheduling added to `pre-game-check` Step 4 (first check of the week),
+and recurring mistake #5 added to `season-lessons.md`. Lessons 2 and 3 are **still pending** the owner's decision.
+
+**1. [APPROVED, applied 2026-11-26] The lock-day check keeps slipping (3 times in 5 weeks).** Evidence: Wk7 (lineup confirmed on 2-day-old ECR; a re-pull 30 minutes later found +6.08), Wk8
 (no check after Wed; cost 0), Wk11 (no Saturday check; lock-day ECR flipped the TE call; cost 6.4, 0.4 ex-TD). The rule already exists (`methodology/rules.md` 1:
 re-pull ECR at every check, never more than ~24h old), so the wording isn't the problem: **the check isn't happening.** Proposed fix (scope: all seasons, a
 process step in `pre-game-check`, not a lineup rule):
@@ -318,5 +321,5 @@ Loveland; Since columns), scouting accuracy, `scouting/week-11.md` "How it playe
 - TE: Loveland (93% snaps, TD) vs. Likely (3 targets, 76% snaps): re-rank fresh.
 - Chase Brown: 59% snaps, 6 carries on MNF (down from 63-73%); check his role.
 - Pickens: 75% snaps vs. ~88% (Limited by the snap test) but 10 targets; check the hamstring.
-- Schedule the lock-day check (Sun ~8:45am PT) if lesson 1 is approved.
+- Schedule the lock-day check (Sun ~8:45am PT) if lesson 1 is approved. (Lesson 1 approved 2026-11-26; now a standing `pre-game-check` step.)
 - `run-challenge.js` blank-`inc` fix still due before Wk15.

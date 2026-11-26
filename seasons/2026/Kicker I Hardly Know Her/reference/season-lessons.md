@@ -478,6 +478,8 @@ to win out and have most of them lose. Still 4th in points per game (114.0).
    `matchup-grade-accuracy.md`.
 4. **The "inactive" hedge covers only half the Q-tag risk.** A late-game backup protects against a
    scratch, but not against "active but limited or bad," because the player locks at kickoff.
+5. **The lock-day check slips (Wk7, Wk8, Wk11): lineups confirmed on 2-day-old ECR.** (Added 2026-11-26, Wk11 post-game
+   lesson 1, user approved. Fix: `pre-game-check` now schedules the lock-day check at the end of check #1.)
 
 ## This season's rules (2026)
 
