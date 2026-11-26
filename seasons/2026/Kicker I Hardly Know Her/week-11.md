@@ -255,7 +255,9 @@ we still lose by 16.48.
 ### Lessons learned → proposed process updates
 
 **Applied 2026-11-26 (user approved lesson 1 only):** lock-day check scheduling added to `pre-game-check` Step 4 (first check of the week),
-and recurring mistake #5 added to `season-lessons.md`. Lessons 2 and 3 are **still pending** the owner's decision.
+and recurring mistake #5 added to `season-lessons.md`. Lessons 2 and 3 were decided 2026-11-26 (after Wk12 check #2): **lesson 2 approved and
+applied** (TE both-top-3 clause in `season-lessons.md` Rule 1 and `lineup-advice` Step 8); **lesson 3: watching, revisit at the Wk13 post-game** (not applied;
+carry-forward in `post-game-check` and `season-lessons.md` Rule 1 QB line).
 
 **1. [APPROVED, applied 2026-11-26] The lock-day check keeps slipping (3 times in 5 weeks).** Evidence: Wk7 (lineup confirmed on 2-day-old ECR; a re-pull 30 minutes later found +6.08), Wk8
 (no check after Wed; cost 0), Wk11 (no Saturday check; lock-day ECR flipped the TE call; cost 6.4, 0.4 ex-TD). The rule already exists (`methodology/rules.md` 1:
@@ -267,11 +269,11 @@ process step in `pre-game-check`, not a lineup rule):
 - Add to `season-lessons.md` "Recurring mistakes" as #5: *"The lock-day check slips (Wk7, Wk8, Wk11): lineups confirmed on 2-day-old ECR."*
 **Recommendation: change now.**
 
-**2. TE rule gap: two top-3 TEs.** Rule 1 (TE) covers "neither top 3" (toss-up) and "one top 3" (he starts), not both. Lock-day Wk11 was exactly that
+**2. [APPROVED, applied 2026-11-26] TE rule gap: two top-3 TEs.** Rule 1 (TE) covers "neither top 3" (toss-up) and "one top 3" (he starts), not both. Lock-day Wk11 was exactly that
 (Loveland TE1, Likely TE3). Proposed wording (`season-lessons.md` Rule 1, TE line, append): *"If both are top 3, ECR + Vegas decides (ECR-first)."*
 League-wide n=1, so this spells out the default rather than adding evidence. Scope: this season. **Recommendation: change now (clarification; low stakes).**
 
-**3. QB coin flips: the implied-total tiebreak is 0-3 for us** (Wk9 −2.6, Wk10 −12.08, Wk11 −10.8, Allen over Mahomes each time). League-wide, QB pairs within a
+**3. [WATCHING, revisit at Wk13 post-game; owner decision 2026-11-26] QB coin flips: the implied-total tiebreak is 0-3 for us** (Wk9 −2.6, Wk10 −12.08, Wk11 −10.8, Allen over Mahomes each time). League-wide, QB pairs within a
 team under 8 spots: **15 of 33 (45%)**, 0 of 3 this week. That confirms the window (it's a coin flip), but 3 of our own calls can't judge the tiebreak.
 **Recommendation: watch** (revisit at the Wk13 post-game).
 

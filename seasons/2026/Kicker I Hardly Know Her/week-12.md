@@ -179,8 +179,8 @@ top-3 TE with the higher team total, so the swap stands either way.
 |---|---|---|
 | TE swap: Loveland in for Likely (Q) before the 10:00am PT lock | **Yes, swap**: made in Yahoo by the owner before 10:00am PT | **Done, verified**: `get-matchup 12` at 9:30am PT shows Loveland at TE, Likely on BN. Rest of the lineup as recommended (Allen, Gordon, Brown, St. Brown, Pickens, Burden at W/R/T) |
 | Wk11 lesson 1: schedule the lock-day check (ECR re-pull) | **Approved** | **Applied**: `pre-game-check` Step 4 (first check of the week) now schedules a Sun ~8:45am PT check with an ECR re-pull, plus a check before any Thu/Sat lock with a close call; `season-lessons.md` recurring mistake #5 |
-| Wk11 lesson 2: TE rule, both top 3 → ECR + Vegas | — | **Carried over → waiting on owner** |
-| Wk11 lesson 3: QB implied-total tiebreak (0-3) | — | **Carried over → waiting on owner** (recommendation was "watch" to Wk13 post-game) |
+| Wk11 lesson 2: TE rule, both top 3 → ECR + Vegas | **Approved** | **Applied**: `season-lessons.md` Rule 1 TE line ("If both are top 3, ECR + Vegas decides (ECR-first)") and `lineup-advice` Step 8 table + TE note |
+| Wk11 lesson 3: QB implied-total tiebreak (0-3) | **Watch** | **Not applied; revisit at the Wk13 post-game**: carry-forward in `post-game-check` (league-wide grading step) and `season-lessons.md` Rule 1 QB line |
 
 **Likely final status** to-do is now moot (he's benched). Check #3 (Sun ~8:45am PT, per the new rule) still covers Sunday kickoff times and inactives.
 

@@ -131,7 +131,9 @@ Chains `weekly-recap` and `challenge-tracker`.
      that went against ECR outside a window. The summary also prints a **QB/DEF/K** table (added 2026-10-24:
      starters compared across teams, plus average points by ECR tier). Update that section too, and say
      whether DEF rankings are still near a coin flip (~55%), kickers still look random, and close QBs
-     (gap under ~8) are still a coin flip, which would mean widening the QB window. Same check for RB
+     (gap under ~8) are still a coin flip, which would mean widening the QB window. **Wk13 post-game (2026 only):**
+     revisit the QB implied-total tiebreak (owner chose "watch" on 2026-11-26, Wk11 lesson 3; 0-3 for us through Wk11):
+     report our record on it since, plus league-wide QB pairs under ~8, and propose keep / drop / change. Same check for RB
      pairs with a gap of 4-8: **done 2026-11-17** (RB window widened to ~8; keep reporting whether gaps 9-15 stay well above 50%). And for WR
      pairs within ~20 spots: if still near 55% from Wk10, propose a WR window (~10-20) in Rule 1. And
      for TE pairs where neither TE is top 3: if still near 50% at every gap from Wk10, propose "TE

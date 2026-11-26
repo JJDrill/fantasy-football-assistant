@@ -491,7 +491,9 @@ no matchup grades, process vs. outcome, judge on points scored, read the trade m
 1. **Rule: evidence order by position, with the 2026 tie windows** (applies all-seasons rules 2-5; revised 2026-10-11 after the
    league-wide replay, `league-replay-wk1-4.md`; RB window added 2026-10-20; **RB, TE and QB revised 2026-11-17** after the Wk10
    post-game, user approved):
-   - **TE:** ECR + Vegas. **If neither TE is top 3, every call is a toss-up: decide on targets, then health tier. A top-3 TE starts.**
+   - **TE:** ECR + Vegas. **If neither TE is top 3, every call is a toss-up: decide on targets, then health tier. A top-3 TE starts. If both are top 3, ECR + Vegas decides (ECR-first).**
+     (Both-top-3 clause added 2026-11-26, Wk11 post-game lesson 2, user approved: a clarification of the default; Wk11 lock day had
+     Loveland TE1 vs. Likely TE3, league-wide n=1.)
      (League-wide Wks 1-10: neither top 3, the better-ranked TE won 16 of 34 (47%) at any gap; one of them top 3, 14 of 20 (70%).)
      *Was: targets break ties within ~5 ECR spots.*
    - **RB:** ECR + Vegas → usage, mainly to catch role changes (a teammate hurt, a depth-chart move, a snap jump like Gordon's)
@@ -502,6 +504,8 @@ no matchup grades, process vs. outcome, judge on points scored, read the trade m
      **later kickoff**. (Gap 11-25: 69%, so the window stays ~10.)
    - **QB:** ECR + Vegas. **Within ~8 spots it's a coin flip: break it on implied team total, then health tier.** (Wks 1-10: within a
      team, gap under 8, 15 of 30 (50%); across teams 53% at 1-3, 61% at 4-8.) Low stakes for us while Allen ranks QB1-5.
+     **Watch (owner decision 2026-11-26, Wk11 lesson 3): the implied-total tiebreak is 0-3 for us (Wk9 −2.6, Wk10 −12.08, Wk11 −10.8,
+     Allen over Mahomes each time). Not changed; revisit at the Wk13 post-game** with our record and the league-wide QB pairs.
    - **K/DEF:** ECR + Vegas → health tier. Kickers: see `methodology/rules.md` (interchangeable) and suggestion 6.
 2. **Rule: we're a playoff-scoring team; don't rebuild** (applies all-seasons rule 7; 2026-10-23). Through Wk6 we're 2-4 but **4th in
    average points (115.5)**, above the league median in 4 of 6 weeks, with losses by 2.5 and 1.5. Make changes that add points,

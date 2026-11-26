@@ -89,7 +89,7 @@ Gives start/sit recommendations for the user's team for a given week.
 
    | Position | 1st | 2nd | Then |
    |---|---|---|---|
-   | **TE** | ECR + Vegas; a **top-3 TE starts** | **If neither TE is top 3:** targets (any gap) | Health tier |
+   | **TE** | ECR + Vegas; a **top-3 TE starts**; **both top 3:** ECR + Vegas decides (ECR-first) | **If neither TE is top 3:** targets (any gap) | Health tier |
    | **RB** | ECR + Vegas (+ props when gathered) | **Within ~8 ECR spots:** usage (role changes first) | Health tier |
    | **WR** | ECR + Vegas (+ props when gathered) | Usage only for a clear role change | Health tier |
    | **W/R/T flex** | FLEX ECR (`half-point-ppr-flex.php`) | Within ~10 flex spots: **later kickoff** | Health tier |
@@ -105,7 +105,8 @@ Gives start/sit recommendations for the user's team for a given week.
         (Likely TE10 vs. Sadiq TE12 in Wk4: targets said Likely, who scored 10.1 to Sadiq's 0). A
         top-3 TE starts. Usage can't see a returning player, so don't let targets bench a top-3 TE. In Wk3, usage would have picked Juwan
         Johnson (TE13) over Brock Bowers (TE3), who had 0 recent targets after missing time.
-        Bowers scored more.
+        Bowers scored more. **If both TEs are top 3, ECR + Vegas decides (ECR-first)** (added 2026-11-26,
+        Wk11 post-game lesson 2, user approved; Wk11 lock day had Loveland TE1 vs. Likely TE3).
       - **WR:** follow ECR. Managers who overrode it league-wide were wrong 7 of 10 times
         (−28.6 pts), and every usage-vs.-ECR disagreement went ECR's way. Override only for a
         clear role change that ECR hasn't caught yet, and say so.
