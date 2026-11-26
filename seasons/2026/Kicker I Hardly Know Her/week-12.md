@@ -184,12 +184,55 @@ top-3 TE with the higher team total, so the swap stands either way.
 
 **Likely final status** to-do is now moot (he's benched). Check #3 (Sun ~8:45am PT, per the new rule) still covers Sunday kickoff times and inactives.
 
+## Pre-game check #3 (2026-11-26, Thu 3:01pm PT; `pre-game-check`, after the Thanksgiving early games)
+
+Scripts (one at a time): `get-matchup 12`, `get-alerts 12 1`, `fantasypros-ecr.js` (Wk12, **11/26, 47 experts**; K 40, DST 42). All worked. No pending
+claims or trades; no league transactions in the last day. Waiver priority 5; IR 0 of 2.
+
+**Loveland carted off (left knee), ruled out; −1.0 pt** (lost fumble on the opening drive, hurt blocking on the second series). Locked, so nothing to do
+for Wk12. Sources: [ESPN](https://www.espn.com/nfl/story/_/id/50605365/bears-colston-loveland-ruled-vs-lions-knee-injury),
+[Newsweek](https://www.newsweek.com/sports/nfl/bears-colston-loveland-carted-off-with-injury-vs-lions-on-thanksgiving-12771861). No severity or timetable
+yet (Total Pro Sports cites Dr. Chao reading it as an ankle roll-up; the team says knee). Post-game: grade the TE swap on process (ECR 11/26 TE3 > TE4, top-3
+rule) separately from the outcome (injury = luck; Likely's Sunday result is the counterfactual).
+
+**Played so far:** St. Brown 18.1, Burden 6.0, Loveland −1.0 (final); Pickens 4.1 (PHI-DAL in progress at 3pm). Brian: Odunze 23.7 (final).
+
+### Lineup (ECR 11/26): **confirmed, no changes** (all remaining moves are QB tonight, Sunday RB/K/DEF)
+
+| Slot | Starter | ECR 11/26 | Alternative | Decided by |
+|---|---|---|---|---|
+| QB | Allen (no tag) | **QB3** (Mahomes QB9) | Mahomes | QB window: 6 spots, inside ~8 → implied total BUF ~25 vs. KC ~22.5 → Allen. **Locks 5:20pm PT tonight** |
+| RB | Brown | RB11 | — | ECR |
+| RB | Gordon | RB21 | Judkins RB23 | 2-spot coin flip → usage: Gordon 71-72% snaps vs. Judkins 34-47% → Gordon |
+| WR/WR/TE/FLEX | St. Brown, Pickens, Loveland, Burden | — | — | Locked (played / playing) |
+| K | Shrader | K23 | free agents | Kickers interchangeable (rules 5b) |
+| DEF | Jaguars | DST2 | — | ECR |
+
+**Inactive starters:** none among unlocked starters (Allen, Brown, Gordon, Shrader, Jaguars: no tags). Allen: no 2026 injury report found by search; no Yahoo tag.
+Likely (BN) still Q.
+
+**Alerts (1 day):** Shrader dropping (12.7k, kicker churn, K23), Jaguars and Concepcion adding; opponent: Giants DEF adding 43k (Brian still has an empty DEF
+slot with the Giants on his bench), Croskey-Merritt / Rodriguez adding. Nothing affects our lineup.
+
+**Trades:** deadline passed. **Challenge:** Uncle Rico (top starting QB): Allen live tonight.
+
+### Open to-dos (check #3)
+
+| Item | Status |
+|---|---|
+| Sunday kickoff times / Sunday inactives | **Carried over → check #4 (Sun ~8:45am PT)** |
+| Loveland injury: IR eligibility + Wk13 TE plan | **Carried over → Wk13 check #1**: if Yahoo tags him O/IR, move him to IR (2 open slots); that frees a roster spot for the Shrader-bye kicker without dropping Tyson. Likely (Q) becomes the TE starter if healthy; scan TE free agents (Gesicki, Pitts) as cover |
+| Wk11 lesson 3 (QB implied-total tiebreak) | **Carried over → Wk13 post-game** |
+| `run-challenge.js` blank `inc` | **Carried over → before Wk15** |
+| Wk13 kicker (Shrader bye) | **Carried over → Wk13 check #1** |
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
 |---|---|---|---|---|
 | All 15 rostered players | No Yahoo tag | No 2026 practice reports found by search for the Thanksgiving games (Bears-Lions, Eagles-Cowboys, Chiefs-Bills) or GB-LAR | 2026-11-25 | Yahoo (`get-matchup 12`) |
 | George Pickens | No tag | Hamstring (soft tissue), missed Wk9; game 3 of 3 since → **Medium** (recently-returned bump, last game of it) | 2026-11-25 | Sleeper Wk11 (75% snaps, 10 targets) |
+| Colston Loveland | **Q (Yahoo); out of game** | Left knee (ankle per Dr. Chao), carted off Thu 11/26 vs. DET; no timetable → **High** for Wk13 | 2026-11-26 | [ESPN](https://www.espn.com/nfl/story/_/id/50605365/bears-colston-loveland-ruled-vs-lions-knee-injury) |
 | Isaiah Likely | **Q (Yahoo)** | Groin, LP Wed 11/25; coach "minor" → **Medium-High** | 2026-11-26 | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-11-25/isaiah-likely-groin-limited-to-begin-week-12), [Yahoo](https://sports.yahoo.com/nfl/articles/isaiah-likely-sees-limited-wednesday-214842859.html) |
 | Luther Burden III | No tag | Concussion Wk9, cleared 11/17; game 2 of 2 → **Medium** | 2026-11-25 | — |
 | Amon-Ra St. Brown | No tag | Rib (Q Wks 8-10), off the report in Wk11; game 2 of 2 → **Medium** | 2026-11-25 | — |
