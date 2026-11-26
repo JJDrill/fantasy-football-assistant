@@ -130,12 +130,56 @@ starts them. **His weaknesses:** empty DEF, BTJ (FLEX172) at FLEX, Warren (1.4 /
 | Sunday kickoff times | **Carried over → check #2** |
 | Wk13 kicker (Shrader bye) | **Carried over → Wk13 check #1** |
 
+## Pre-game check #2 (2026-11-26, Thu 8:46am PT; `pre-game-check`, lock day)
+
+Scripts (one at a time): `get-matchup 12`, `get-alerts 12 2`, `fantasypros-ecr.js` (Wk12, **11/26, 47 experts; FLEX 43**). All worked. No pending claims or
+trades; no new league moves since Wed 11:36am. Waiver priority 5; IR 0 of 2.
+
+**Corum (bench) scored 27.5 Wed night.** The Wed swap call (keep Gordon) is now locked in; grade it in the post-game (process: rules' usage tiebreak; outcome: −).
+
+### Lineup (ECR 11/26): **1 change recommended — Loveland in for Likely at TE, before 10:00am PT today**
+
+| Slot | Starter | Recommended | ECR 11/26 (FLEX) | Note |
+|---|---|---|---|---|
+| QB | Allen | Allen | QB2 (Mahomes QB9) | Unchanged |
+| RB | Brown | Brown | RB11 (17) | Unchanged |
+| RB | Gordon | Gordon | RB22 (37) | Judkins RB23 (41); Corum already played |
+| WR | St. Brown | St. Brown | WR4 | No tag |
+| WR | Pickens | Pickens | WR8 | No tag |
+| TE | **Likely (Q)** | **Loveland** | Loveland **TE3** (avg 3.20) / Likely TE4 (avg 3.31) | **Flip since Wed.** Rules 4 (TE: toss-up unless one is top 3) → Loveland. Rule 5 tiebreak also against Likely (Q, groin, LP Wed; NYG ~24 vs. CHI ~28.5). Loveland locks 10:00am PT; if we wait on Likely and he's ruled out Sunday, Loveland is already locked and the TE slot falls to a free agent. Same mistake as Wk11 (lock-day re-pull: Loveland over Likely) |
+| W/R/T | Burden | Burden | WR14 / FLEX32 | Gordon 37, Judkins 41, Concepcion 63 behind |
+| K | Shrader | Shrader | — | Kickers interchangeable |
+| DEF | Jaguars | Jaguars | — | Unchanged |
+
+**Likely (groin):** limited Wed (Giants report); Harbaugh called it "minor" and Likely said he'll be fine (Yahoo/NBC, Tier 2). Even if he plays, Loveland is the
+top-3 TE with the higher team total, so the swap stands either way.
+
+### Other items
+- **Inactive starters:** none. Only tag on our roster is Likely Q. No 2026 Thanksgiving practice reports found for St. Brown, Burden, Loveland, Pickens or Allen; no Yahoo tags.
+- **Alerts:** Shrader dropping (6k), Concepcion adding (2k): same churn as Wed. Opponent: Maye O, Addison D, Nix dropping; Giants DEF adding (Brian's empty DEF slot). Nothing new.
+- **Trades:** deadline passed. **Challenge:** Uncle Rico (top starting QB): Allen live, no lineup impact.
+
+### Open to-dos (check #2)
+
+| Item | Status |
+|---|---|
+| Corum swap decision | **Done (not made)**: Corum locked on the bench, 27.5 pts. Post-game grade |
+| Re-pull TE ECR Thu before 10am | **Done**: Loveland TE3 > Likely TE4 → swap recommended |
+| Practice reports for Thursday players | **Done**: no tags; no 2026 reports found by search |
+| Weather, Buffalo Thu night | **Dropped**: Allen and Mahomes share the game, can't change the call |
+| Sunday kickoff times | **Carried over → check #3 (Sun morning)** |
+| Likely final status (if kept) | **Carried over → check #3** (moot if swap made) |
+| Wk11 post-game: 3 proposed process updates | **Carried over → waiting on owner** |
+| `run-challenge.js` blank `inc` | **Carried over → before Wk15** |
+| Wk13 kicker (Shrader bye) | **Carried over → Wk13 check #1** |
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
 |---|---|---|---|---|
 | All 15 rostered players | No Yahoo tag | No 2026 practice reports found by search for the Thanksgiving games (Bears-Lions, Eagles-Cowboys, Chiefs-Bills) or GB-LAR | 2026-11-25 | Yahoo (`get-matchup 12`) |
 | George Pickens | No tag | Hamstring (soft tissue), missed Wk9; game 3 of 3 since → **Medium** (recently-returned bump, last game of it) | 2026-11-25 | Sleeper Wk11 (75% snaps, 10 targets) |
+| Isaiah Likely | **Q (Yahoo)** | Groin, LP Wed 11/25; coach "minor" → **Medium-High** | 2026-11-26 | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-11-25/isaiah-likely-groin-limited-to-begin-week-12), [Yahoo](https://sports.yahoo.com/nfl/articles/isaiah-likely-sees-limited-wednesday-214842859.html) |
 | Luther Burden III | No tag | Concussion Wk9, cleared 11/17; game 2 of 2 → **Medium** | 2026-11-25 | — |
 | Amon-Ra St. Brown | No tag | Rib (Q Wks 8-10), off the report in Wk11; game 2 of 2 → **Medium** | 2026-11-25 | — |
 
