@@ -226,6 +226,50 @@ slot with the Giants on his bench), Croskey-Merritt / Rodriguez adding. Nothing 
 | `run-challenge.js` blank `inc` | **Carried over → before Wk15** |
 | Wk13 kicker (Shrader bye) | **Carried over → Wk13 check #1** |
 
+## Pre-game check #4 (2026-11-29, Sun 6:27am PT; `pre-game-check`, final check before the Sunday 10:00am PT lock)
+
+Scripts (one at a time): `get-matchup 12`, `get-alerts 12 3`, `fantasypros-ecr.js` (Wk12, **11/29**: RB 37 experts, FLEX 34, K 41, DST 42), `get-free-agents RB`.
+All worked. No pending claims or trades; waiver priority 5; IR 0 of 2. **Ran before inactives (~8:30am PT)**, so inactives are not confirmed here (see below).
+
+**Scored so far:** St. Brown 18.1, Pickens 9.2, Burden 6.0, **Allen 5.54** (Mahomes 7.16 on BN), Loveland −1.0. Brian: Odunze 23.7, Nix 3.46; he still has an
+**empty DEF slot** (Giants on BN).
+
+### Lineup (ECR 11/29): **confirmed, no changes**
+
+| Slot | Starter | ECR 11/29 (FLEX) | Best alternative | Kickoff (PT) | Decided by |
+|---|---|---|---|---|---|
+| RB | Brown (no tag) | **RB11** (FLEX16) | — | 10:00am, NO at CIN | ECR |
+| RB | Gordon (no tag) | **RB22** (FLEX36) | Judkins RB24 (FLEX40, BN, SNF); best FA Braelon Allen RB33 | 10:00am, NYJ at MIA | 2-spot coin flip → usage tiebreak: Gordon 71-72% snaps vs. Judkins 34-47% → Gordon (same as checks #1-3) |
+| K | Shrader (no tag) | K21 | free agents | 10:00am, NYG at IND (dome) | Kickers interchangeable (rules 5b) |
+| DEF | Jaguars | **DST3** | — | **10:00am, TEN at JAX** (flexed from 1:05pm PT, NFL.com) | ECR; TEN ~17 implied |
+| QB/WR/TE/FLEX | Allen, St. Brown, Pickens, Loveland, Burden | — | — | played | Locked |
+
+**Bench:** Judkins RB24 / FLEX40 (SNF 5:20pm PT), Concepcion FLEX60 (SNF), Likely TE (Q) FLEX50 (can't play TE, Loveland is locked in the slot), Tyson FLEX71.
+
+**Inactive starters:** none found. No Yahoo tag on Brown, Gordon, Shrader or the Jaguars; searches found no 2026 injury report for either RB (results were all
+earlier seasons). **Fallback if a 10am starter is ruled inactive at ~8:30am PT:** Brown or Gordon out → start **Judkins** (plays SNF, so he's unlocked until
+5:20pm PT). Shrader out → add any free-agent kicker from a 1pm PT / SNF game.
+
+**Alerts (3 days):** Shrader dropping (1.9k, kicker churn, K21), Tyson dropping (0.7k, bench only). Opponent: Rodriguez Jr. adding 12.4k (JAX RB role,
+RB19; he's on Brian's bench), BTJ adding 3k (Brian's FLEX), Mason adding, Nix/Maye/Boston/Addison/Giants DEF dropping. League: Knights added Josh Cameron (JAX WR)
+and dropped Boswell; Queen added Shough and dropped Herbert (O). Nothing affects our lineup.
+
+**Trades:** deadline passed. **Challenge (Uncle Rico, top starting QB):** Allen scored 5.54, so he's very unlikely to win; no lineup impact.
+
+### Open to-dos (check #4)
+
+| Item | Status |
+|---|---|
+| Sunday kickoff times | **Done**: TEN-JAX flexed to 10:00am PT (NFL.com); NYJ-MIA, NO-CIN, NYG-IND in the 10:00am PT window; LV-CLE SNF 5:20pm PT |
+| Sunday inactives | **Carried over → owner, ~8:30am PT**: this check ran before inactives. Swap Judkins in if Brown or Gordon is inactive (rule above) |
+| Loveland injury: IR eligibility + Wk13 TE plan | **Carried over → Wk13 check #1**: Yahoo now tags him **D**, not O/IR, so he's **not IR-eligible yet** |
+| Wk11 lesson 3 (QB implied-total tiebreak) | **Carried over → Wk13 post-game**. Data point: Allen 5.54 vs. Mahomes 7.16 (implied-total tiebreak picked Allen; the gap was ~1.6 pts) |
+| `run-challenge.js` blank `inc` | **Carried over → before Wk15** |
+| Wk13 kicker (Shrader bye) | **Carried over → Wk13 check #1** |
+
+**Process note for the post-game:** the lock-day check ran at 6:27am PT, about 2 hours before inactives, not at the ~8:45am PT slot the new rule asks for. The ECR
+re-pull is done, but inactives aren't confirmed. Log it as a partial slip if no one checks at 8:30.
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
@@ -233,6 +277,9 @@ slot with the Giants on his bench), Croskey-Merritt / Rodriguez adding. Nothing 
 | All 15 rostered players | No Yahoo tag | No 2026 practice reports found by search for the Thanksgiving games (Bears-Lions, Eagles-Cowboys, Chiefs-Bills) or GB-LAR | 2026-11-25 | Yahoo (`get-matchup 12`) |
 | George Pickens | No tag | Hamstring (soft tissue), missed Wk9; game 3 of 3 since → **Medium** (recently-returned bump, last game of it) | 2026-11-25 | Sleeper Wk11 (75% snaps, 10 targets) |
 | Colston Loveland | **Q (Yahoo); out of game** | Left knee (ankle per Dr. Chao), carted off Thu 11/26 vs. DET; no timetable → **High** for Wk13 | 2026-11-26 | [ESPN](https://www.espn.com/nfl/story/_/id/50605365/bears-colston-loveland-ruled-vs-lions-knee-injury) |
+| Chase Brown | No tag | No 2026 Wk12 report found by search (results from earlier seasons) → **Low** | 2026-11-29 | Yahoo (`get-matchup 12`) |
+| Ollie Gordon II | No tag | No 2026 Wk12 report found by search → **Low** | 2026-11-29 | Yahoo (`get-matchup 12`) |
+| Colston Loveland | **D (Yahoo)**, was Q | Knee, carted off 11/26; not IR-eligible on a D tag | 2026-11-29 | Yahoo (`get-matchup 12`) |
 | Isaiah Likely | **Q (Yahoo)** | Groin, LP Wed 11/25; coach "minor" → **Medium-High** | 2026-11-26 | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-11-25/isaiah-likely-groin-limited-to-begin-week-12), [Yahoo](https://sports.yahoo.com/nfl/articles/isaiah-likely-sees-limited-wednesday-214842859.html) |
 | Luther Burden III | No tag | Concussion Wk9, cleared 11/17; game 2 of 2 → **Medium** | 2026-11-25 | — |
 | Amon-Ra St. Brown | No tag | Rib (Q Wks 8-10), off the report in Wk11; game 2 of 2 → **Medium** | 2026-11-25 | — |
@@ -240,4 +287,5 @@ slot with the Giants on his bench), Croskey-Merritt / Rodriguez adding. Nothing 
 Vegas: [Covers (Wk12 lines, table as of 11-24; article text gives different totals for GB-LAR 44.5, PHI-DAL 47.5, KC-BUF 50.5)](https://www.covers.com/nfl/week-12-odds-opening-lines-2026).
 Schedule: [NFL.com (Thanksgiving slate)](https://www.nfl.com/news/thanksgiving-2026-nfl-schedule-release), [ProFootballTalk (Week 12 windows)](https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/week-12-has-nine-different-windows),
 [FBSchedules (flexed games)](https://fbschedules.com/nfl-schedule-2026-raiders-browns-flexed-to-sunday-night-football-in-week-12/).
+Kickoffs: [NFL.com (Wk12 schedule change: TEN-JAX to 1pm ET)](https://www.nfl.com/news/week-12-schedule-change).
 Legal: [Fox6 (Jacobs off the exempt list, Oct 16)](https://www.fox6now.com/sports/packers-josh-jacobs-removed-commissioner-exempt).
