@@ -397,6 +397,31 @@ manager habits). No trades executed (deadline passed 11/21).
 | Wk12 lesson 2: RB coin flip, rising role (snaps +15 over 2 games) beats a steady higher share | **Watch** | **Not applied**: watch item in `season-lessons.md` Rule 1 RB line; log the snap trend for each RB coin flip, revisit with 3+ cases |
 | Wk12 lesson 1: QB implied-total tiebreak (0-4) | **Keep, decide at the Wk13 post-game** (reconfirmed) | **No change**: existing carry-forward in `post-game-check` and `season-lessons.md` Rule 1 QB line |
 
+### Post-game re-run #1 (2026-12-01, Tue ~2:20pm PT, after the owner refreshed the Yahoo sign-in)
+
+Scripts (one at a time): `get-matchup 12`, `get-scoreboard 12`, `run-challenge 12`, `get-alerts 13 7`, `grade-league-decisions 12`, `playoff-odds 12`.
+**Yahoo auth worked; every script ran.** **Nothing changed** compared with the first review:
+
+- **Final scores:** identical. Us 62.14, Brian 99.96, and all five league scores match (Knights 153.54-102.14 Gospel, Rayrays 136.50-127.92 Queen,
+  Brigid 102.72-72.64 Dusty, Russini 129.00-98.54 Maria). Every player on both rosters scores the same, starters and bench.
+- **Scorecard:** no deltas. Every "pts vs. alternative" value stands (Corum 27.5, Likely 3.5, Mahomes 7.16, Concepcion 8.8, McLaughlin 2).
+- **Uncle Rico:** same top 3 and same order. Prescott 26.54, Williams 25.30 (1.24 back), Stroud 24.54 (2.00 back); Allen 5.54, 9th. Still pre-correction.
+- **League grading:** `week-12-decisions.json` regenerated with identical content (same 112 pairs, 29 starters, matchup row; only the order and timestamp
+  changed), so the committed file was kept and `league-decisions.md` is unchanged.
+- **Playoff odds:** same inputs (4-8, 109.7 PF/game); a new simulation run gives 0.4% vs. 0.5%, which is simulation noise. Table left as is.
+- **Transactions:** none since the Sun 9:14am K swap (already logged).
+- **Owner decisions above:** unchanged.
+
+Yahoo usually posts stat corrections Thursday, so a Tuesday re-run finding none is expected.
+
+**For the Thu 12/3 8am PT re-run (after stat corrections), check:**
+- **Uncle Rico 1st vs. 2nd: 1.24 points.** A correction to Prescott (291 yds, 2 TD, 1 INT, 19 rush yds, 1 rush TD) or Williams (345 yds, 2 TD) could flip
+  the winner. 2nd vs. 3rd is 0.76 (Williams vs. Stroud). Update the shareable block if the order changes.
+- **Loveland −1.0** (lost fumble, 9% snaps): a fumble re-credit is the most likely change on our side. It can't flip a 37.82-point loss.
+- **Closest league game:** Rayrays over Queen by 8.58. A flip would change standings (Queen 6-6 at 47% odds) and the playoff-odds table.
+- If any score moves, re-run `grade-league-decisions 12` + `--summary` and `playoff-odds 12`, and update source accuracy and the waiver log for the
+  affected players (Gordon/Corum, Loveland/Likely, McLaughlin/Shrader).
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
