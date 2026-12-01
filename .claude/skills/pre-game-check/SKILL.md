@@ -58,6 +58,11 @@ either individually, use those skills directly instead.
      player already on IR). Check it against the player's actual injury/legal status,
      ECR and Vegas implied total before deciding whether it matters, and say so explicitly either
      way rather than letting the raw number imply concern.
+   - **Log the owner's own moves** (added 2026-12-01, Wk12 post-game lesson 3, owner approved; all seasons, process).
+     From `get-alerts.js` (`userTeamTransactions`) and the live roster/lineup in `get-matchup.js`, list any of our
+     transactions or lineup changes since the last check that the week file doesn't record, and add a one-line entry
+     (what, when, why if known). If the why isn't known, note "reason not given" rather than inferring one. (Wk12: the
+     owner's Sun 9:14am K swap wasn't logged, so the post-game had to guess its reason.)
    - **Don't ask what's worrying the user.** The checklist already covers every injury tag,
      bye and close call. They'll say so if something else matters.
 

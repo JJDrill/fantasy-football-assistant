@@ -518,6 +518,10 @@ no matchup grades, process vs. outcome, judge on points scored, read the trade m
    - **RB:** ECR + Vegas → usage, mainly to catch role changes (a teammate hurt, a depth-chart move, a snap jump like Gordon's)
      → health tier. **Within ~8 ECR spots it's a coin flip:** break it with usage/role change, then health tier (Wk6 Kamara vs. Miller).
      (Wks 1-10: gap 4-8, the favorite won 16 of 32 (50%); gap ≤3, 38%. *Was ~3.*)
+     **Watch (owner decision 2026-12-01, Wk12 post-game lesson 2): rising role vs. steady share.** Candidate wording, *not applied*: "In a
+     coin flip, a clear rising role (snap share up 15+ points over the last 2 games) beats a steady higher share." Gordon-vs-Corum coin
+     flips: Wk7 ✓, Wk8 ✗, Wk9 ✗ (✓ ex-TD), Wk12 ✗ (Corum 36% → 51% → 74%); n=1 for the trend case. Log the snap trend for each RB coin
+     flip and revisit with 3+ cases.
    - **WR:** ECR + Vegas. Override only for a clear role change ECR hasn't caught. (No window: within 20 spots the favorite still won 60%.)
    - **Flex:** FLEX ECR. Within ~10 flex spots it's a coin flip: compare everyone in the window, any position, then start the
      **later kickoff**. (Gap 11-25: 69%, so the window stays ~10.)
@@ -525,6 +529,7 @@ no matchup grades, process vs. outcome, judge on points scored, read the trade m
      team, gap under 8, 15 of 30 (50%); across teams 53% at 1-3, 61% at 4-8.) Low stakes for us while Allen ranks QB1-5.
      **Watch (owner decision 2026-11-26, Wk11 lesson 3): the implied-total tiebreak is 0-3 for us (Wk9 −2.6, Wk10 −12.08, Wk11 −10.8,
      Allen over Mahomes each time). Not changed; revisit at the Wk13 post-game** with our record and the league-wide QB pairs.
+     **Reconfirmed 2026-12-01 (Wk12 post-game lesson 1): now 0-4 (Wk12 −1.62); keep it, decide at the Wk13 post-game as planned.**
    - **K/DEF:** ECR + Vegas → health tier. Kickers: see `methodology/rules.md` (interchangeable) and suggestion 6.
 2. **Rule: we're a playoff-scoring team; don't rebuild** (applies all-seasons rule 7; 2026-10-23). Through Wk6 we're 2-4 but **4th in
    average points (115.5)**, above the league median in 4 of 6 weeks, with losses by 2.5 and 1.5. Make changes that add points,
@@ -676,7 +681,9 @@ after Corum played on Wednesday; on the 11/25 ranks we had, it was RB21 vs. RB22
 vs. 35, later-kickoff tiebreak) cost 21.5 in hindsight, also inside a window. Loveland (the right TE on lock-day ECR) left on his 2nd series: in-game injury. We scored
 **zero** rushing/receiving TDs; Brian's starters scored five (Taylor 2, Odunze 2, Mason 1), but ex-TD it's still 62.14 vs. 69.96. Brian left ~27.6 on his bench
 (empty DEF with the Giants' 7 on BN; BTJ 1.2 at FLEX over Rodriguez 21.8) and still won easily. **No "Wrong call" cells.** Process notes: check #4 ran at 6:27am PT,
-before inactives (partial slip of recurring mistake #5; no inactive starters, cost 0); the owner's 9:14am K swap wasn't logged in the week file.
+before inactives (partial slip of recurring mistake #5; no inactive starters, cost 0); the owner's 9:14am K swap wasn't logged in the week file (owner
+confirmed 2026-12-01: a planned cover for Shrader's Wk13 bye). **Owner decisions (2026-12-01):** log the owner's own moves, approved and applied
+(`pre-game-check` Step 3); RB rising-role tiebreak, watch (Rule 1 RB line); QB implied-total tiebreak, kept, decide at the Wk13 post-game.
 Ladder record now: High started 3 (unchanged); **Medium started 11, 6 below avg** (St. Brown above; Pickens, Burden below, all Full by snaps).
 
 **Recently returned** (column added 2026-10-08): "Yes (game N of 2/3)" when the `lineup-advice`
