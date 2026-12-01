@@ -14,6 +14,48 @@ FLEX ~10 from `season-lessons.md`; QB/WR/K/DEF windows are placeholders, since n
 **Caveats:** pairs aren't independent (one starter is compared with several bench players), the windows hold small samples, and the
 Sunday rankings can differ from what a manager saw when he set his lineup.
 
+## Weeks 1-12 (graded 2026-11-30): 1057 pairs
+
+| Group | ECR gap | Pairs | ECR favorite won | Excl. TDs | Calls against ECR | Points lost going against ECR |
+|---|---|---|---|---|---|---|
+| QB | ≤8 (coin-flip window) | 21 | 9 (43%) | 9 (43%) | 5 | 14.28 |
+| QB | >8 | 47 | 31 (66%) | 31 (66%) | 7 | 6.58 |
+| RB | ≤8 (coin-flip window) | 27 | 11 (41%) | 14 (52%) | 10 | 6.1 |
+| RB | >8 | 229 | 171 (75%) | 181 (79%) | 8 | 5.8 |
+| WR | ≤5 (coin-flip window) | 20 | 13 (65%) | 13 (65%) | 10 | 12.1 |
+| WR | >5 | 295 | 197 (67%) | 199 (67%) | 11 | 11.9 |
+| TE | ≤5 (coin-flip window) | 25 | 16 (64%) | 16 (64%) | 8 | 49.7 |
+| TE | >5 | 36 | 21 (58%) | 22 (61%) | 5 | −24.8 |
+| FLEX | ≤10 (coin-flip window) | 39 | 18 (46%) | 17 (44%) | 19 | 8.7 |
+| FLEX | >10 | 286 | 209 (73%) | 220 (77%) | 25 | 114.5 |
+| K | ≤3 | 4 | 2 | 2 | 1 | 4 |
+| K | >3 | 8 | 3 | 3 | 1 | −2 |
+| DEF | ≤3 | 1 | 1 | 1 | 1 | 11 |
+| DEF | >3 | 7 | 2 | 2 | 2 | −11 |
+
+FLEX, RB vs. WR: RB-favored 61 of 83 (73%), **8 of 19 within 25 spots**; WR-favored 33 of 59 (56%), **9 of 18 within 25 spots**.
+
+Watch-item splits (from `scouting/data/week-NN-decisions.json`, Wks 1-12; tied scores excluded): **RB gap 4-8:** 19 of 41 (46%; 49% ex-TD). **RB gap 9-15:**
+31 of 48 (65%; 67% ex-TD). **WR gap ≤20:** 99 of 163 (61%). **TE, neither in the top 3:** 22 of 40 (55%; 58% ex-TD); one of them top 3: 14 of 20 (70%); both top 3: 1 of 1.
+**FLEX gap 11-25:** 44 of 67 (66%; 70% ex-TD). **QB within a team, gap under 8:** 15 of 35 (43%).
+
+**What moved in Wk12 (112 new pairs):**
+1. **Inside the windows the favorite won 9 of 18 this week; cumulative 70 of 137 (51%). Outside: 62 of 93 (67%) this week; cumulative 634 of 908 (70%).**
+   The windows hold for a 12th week.
+2. **RB:** gap 4-8 still a coin flip (46%), gap 9-15 still well above it (65%, n=48). The ~8 window stays.
+3. **TE:** neither top 3 went 4 of 4 for the favorite this week, so the cumulative rose from 50% to **55%** (n=40). Still close to a coin flip; the rule holds.
+4. **WR within 20: 61%** (no WR window). **FLEX 11-25: 66%** (keep ~10). Close FLEX RB-vs-WR pairs are still a coin flip either way (8 of 19, 9 of 18).
+5. **QB:** within a team, gap under 8: **43%** (0 of 2 this week, one of them our Allen QB3 over Mahomes QB9, −1.62). Across teams 61%; tiers 21.9 / 18.0 / 14.5.
+   Close QBs remain a coin flip; the ~8 window is fine. The implied-total tiebreak review is due at the Wk13 post-game.
+6. **Our calls against ECR: one listed, Corum over Gordon at RB (+12.7 for the bench), but it's inside the window and rests on the 11/29 ranks,
+   published four days after Corum played.** On the 11/25 ranks we had at his Wednesday lock it was RB21 vs. RB22 (Corum ahead by one). Burden over Corum at
+   FLEX (FLEX32 vs. 35 on 11/25; the grader has FLEX36 vs. 30 on 11/29) cost 21.5, also inside the window. **None outside a window for the 7th week running.**
+   Caveat for Thanksgiving weeks: the grader scores every pair on the Sunday ranks, so Wed/Thu locks are judged on ranks the manager couldn't see.
+
+**QB/DEF/K across teams (Wks 1-12):** QB 330 of 540 (61%), DEF 293 of 482 (61%), K 248 of 495 (50%). By tier: QB 1-5 21.9, 6-12 18.0, 13+ 14.5;
+DEF 1-5 8.4, 6-12 5.4, 13+ 6.3; K 1-5 9.1, 6-12 9.5, 13+ 8.8. **DEF ~61%** (rankings help a little). **Kickers still random (50%, flat across tiers).**
+Our own K swap this week (McLaughlin K7 for Shrader K21) lost 2 to 14, which fits.
+
 ## Weeks 1-11 (graded 2026-11-24): 945 pairs
 
 | Group | ECR gap | Pairs | ECR favorite won | Excl. TDs | Calls against ECR | Points lost going against ECR |
@@ -296,7 +338,7 @@ By ECR gap between the two starters (better-ranked scored more):
 **Watch:** if DEF stays near 55% through ~Wk10, consider holding one solid defense instead of streaming, and test that in the waiver
 log (`waiver-log.md`).
 
-## Manager habits (Wks 1-11, refreshed 2026-11-24)
+## Manager habits (Wks 1-12, refreshed 2026-11-30)
 
 How often each manager started someone over a higher-ranked bench player (`--summary` prints this table each week). Each call
 is the swap ECR would have made, with a bench player counted once a week. Net effect is on that team's score: + means going against
@@ -304,16 +346,23 @@ ECR gained them points.
 
 | Team | Games | Calls against ECR | Paid off / cost | Net effect on their score |
 |---|---|---|---|---|
-| Smokin Base Brian | 11 | 14 | 7 / 7 | −2.0 |
-| Russini's Source | 11 | 12 | 6 / 5 | −12.1 |
-| THE Lil Unk Rayrays | 11 | 11 | 6 / 5 | −7.5 |
-| J's Pancakes (us) | 11 | 9 | 2 / 7 | −36.2 |
-| 4th Qtr Maria | 11 | 7 | 3 / 4 | −35.3 |
-| True & Living 12th Gospel | 11 | 6 | 3 / 3 | −0.8 |
-| Knights Who Say Ni | 11 | 5 | 1 / 3 | +0.7 |
-| Dusty Bottoms | 11 | 4 | 1 / 3 | −3.4 |
-| Man Coverage Brigid | 11 | 3 | 2 / 1 | −7.0 |
-| Queen of the Damned | 11 | 3 | 2 / 1 | +15.3 |
+| Smokin Base Brian | 12 | 16 | 8 / 8 | +5.9 |
+| Russini's Source | 12 | 13 | 6 / 6 | −21.98 |
+| THE Lil Unk Rayrays | 12 | 11 | 6 / 5 | −7.54 |
+| J's Pancakes (us) | 12 | 10 | 2 / 8 | −48.9 |
+| 4th Qtr Maria | 12 | 8 | 4 / 4 | −30.34 |
+| Knights Who Say Ni | 12 | 6 | 1 / 4 | −28.5 |
+| True & Living 12th Gospel | 12 | 6 | 3 / 3 | −0.76 |
+| Man Coverage Brigid | 12 | 4 | 2 / 2 | −9.12 |
+| Queen of the Damned | 12 | 4 | 3 / 1 | +29.3 |
+| Dusty Bottoms | 12 | 4 | 1 / 3 | −3.4 |
+
+**Wk12 changes:** us 1 call (−12.7: Corum, see note 6 above), Brian 2 (net +7.9: Taylor over Rodriguez paid off), Russini 1 (−9.9), Knights 1 (−29.2:
+DeVonta Smith's 37.5 on the bench), Maria 1 (+5.0), Brigid 1 (−2.1), Queen 1 (+14.0). Brian is now the only manager besides Queen with a positive net, and it's
+small. Still no sign anyone has skill at going against ECR.
+
+*Wks 1-11 version (2026-11-24):* Brian 14 / −2.0, Russini 12 / −12.1, Rayrays 11 / −7.5, us 9 / −36.2, Maria 7 / −35.3, Gospel 6 / −0.8, Knights 5 / +0.7,
+Dusty 4 / −3.4, Brigid 3 / −7.0, Queen 3 / +15.3.
 
 **Wk11 changes:** one call each for us (−6.4: Likely over Loveland), Brian (−6.4), Gospel (−2.4), Knights (−4.0), Dusty (+14.8) and Queen (+0.4).
 Brian's lucky early gains are now gone (+4.4 → −2.0). Still no sign anyone has skill at going against ECR.

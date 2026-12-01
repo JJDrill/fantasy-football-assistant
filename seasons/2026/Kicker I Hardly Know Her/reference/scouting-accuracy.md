@@ -24,15 +24,15 @@ Week 7 is partial: reports were written after TNF, so no prediction is logged wh
 | Type | Hits | Misses | Pushes | Rate |
 |---|---|---|---|---|
 | lineup | 5 | 2 | 1 | 71% |
-| score | 7 | 3 | 0 | 70% |
+| score | 7 | 4 | 0 | 64% |
 | luck | 2 | 1 | 0 | 67% |
 | injury | 4 | 3 | 0 | 57% |
-| weakness | 6 | 7 | 2 | 46% |
-| winner | 3 | 5 | 0 | 38% |
-| manager | 3 | 4 | 0 | 43% |
+| weakness | 6 | 8 | 2 | 43% |
+| winner | 3 | 6 | 0 | 33% |
+| manager | 4 | 4 | 0 | 50% |
 | strength | 2 | 3 | 0 | 40% |
 | trend | 1 | 2 | 0 | 33% |
-| **All (through Wk11)** | **33** | **30** | **3** | **52%** |
+| **All (through Wk12)** | **34** | **33** | **3** | **51%** |
 
 Wk8 alone: 5 hits, 3 misses, 1 push (63%). Biggest miss: "Chase under 15" (25.6). His low average was a slow start, not a trend: don't
 score a WR3 as a weakness off a season average.
@@ -44,6 +44,9 @@ because their QB change backfired and both RBs were held under 16.
 Wk11 alone: 3 hits, 3 misses (50%). Biggest miss: "we win" (forecast ~112 vs. ~98): season-average forecasts can't see a week where seven of our
 starters finish below average at once. Brian fixed his bye/IR holes for the first time (but left his DEF slot empty), so even the least active manager
 fixes glaring zeros late in the season: same lesson as Brigid's Wk10 K/DEF fix.
+Wk12 alone: 1 hit, 3 misses (25%). Biggest miss: "we win" (forecast 119.2 vs. 74.5): we scored 62.14 with zero TDs while Brian's starters scored five
+(Taylor 31.4 after 4.7 and 11.3). Two weeks running, season-average forecasts missed a collapse on our side; **winner** reads are now 3 of 9, so treat the
+forecast margin as a favorite's edge, not a lock. Brian left his DEF slot empty for a 2nd straight week, the first repeat of a "glaring zero" this season.
 Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is far too small to trust any type yet.
 
 ## Predictions
@@ -116,7 +119,7 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 11 | J's Pancakes vs. Brigid | winner | We win | L 72.76-95.64 | miss |
 | 11 | Smokin Base Brian | manager | Brian starts at least one player on bye or IR | Fixed them all (Nix at QB), but left his DEF slot empty | miss |
 | 11 | Smokin Base Brian | score | Brian scores under 80 | 53.1 | hit |
-| 12 | Smokin Base Brian | score | Brian scores under 85 (forecast 74.5 as set, empty DEF) | | |
-| 12 | Smokin Base Brian | manager | Brian's DEF slot is still empty at lock | | |
-| 12 | Smokin Base Brian | weakness | Jonathan Taylor scores under 12 | | |
-| 12 | J's Pancakes vs. Brian | winner | We win (forecast 119.2 vs. 74.5) | | |
+| 12 | Smokin Base Brian | score | Brian scores under 85 (forecast 74.5 as set, empty DEF) | 99.96 (off by 25.5; 69.96 ex-TD: five TDs) | miss |
+| 12 | Smokin Base Brian | manager | Brian's DEF slot is still empty at lock | Empty (Giants 7 on BN) | hit |
+| 12 | Smokin Base Brian | weakness | Jonathan Taylor scores under 12 | 31.4 (21 carries, 133 yds, 2 TD; 89% snaps) | miss |
+| 12 | J's Pancakes vs. Brian | winner | We win (forecast 119.2 vs. 74.5) | L 62.14-99.96 | miss |

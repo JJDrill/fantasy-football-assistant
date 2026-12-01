@@ -270,6 +270,121 @@ and dropped Boswell; Queen added Shough and dropped Herbert (O). Nothing affects
 **Process note for the post-game:** the lock-day check ran at 6:27am PT, about 2 hours before inactives, not at the ~8:45am PT slot the new rule asks for. The ECR
 re-pull is done, but inactives aren't confirmed. Log it as a partial slip if no one checks at 8:30.
 
+## Post-game review (2026-11-30, Mon ~9pm PT, `post-game-check`)
+
+Scripts (one at a time): `get-matchup 12`, `get-scoreboard 12`, `run-challenge 12`, `get-alerts 13 7`, `grade-league-decisions 12` + `--summary`,
+`playoff-odds 12`, `scout-league 12` (re-run); Sleeper Wk8-12 stats. All worked; nothing asked of the user. **MNF (CAR at TB) is final** in Sleeper's
+schedule ("complete"), and Yahoo's numbers match (McLaughlin 2). Points are pre-stat-correction.
+
+### Result: L 62.14-99.96 (now 4-8)
+
+A new season low, and against the league's lowest scorer. Nobody on our side broke 20 and **we scored zero rushing/receiving TDs**. Allen threw 2 INTs for
+81 yards (5.54), Chase Brown ran 12 times for 27 (3.5), and Loveland was carted off on his 2nd series after a lost fumble (−1.0). Meanwhile Corum ran 32
+times for 184 and a TD **on our bench** (27.5). Brian left his DEF slot empty again and started BTJ (1.2) at FLEX, and it didn't matter: Jonathan Taylor
+(31.4) and Rome Odunze (23.7) scored four TDs between them. Playoff odds: 3% → **0.5%**.
+
+**Recap:** J's Pancakes rolled into Thanksgiving week against the 2-9 Smokin Base Brian, a team that hadn't topped the league median all season and once
+again forgot to start a defense. And somehow it was the Pancakes who got carved. Josh Allen threw for 81 yards on Thursday night, Colston Loveland fumbled on
+the opening drive and got carted off one series later, and Blake Corum ran for 184 yards on Wednesday night while we watched from the bench. Brian, playing
+with 8 starters, still won by 37 behind Jonathan Taylor's two TDs. The cherry on top: the kicker we dropped Sunday morning (Shrader) kicked for 14 while
+his replacement made two extra points on Monday night. Happy Thanksgiving, Brian: you earned that one with 8 players.
+
+### Decision scorecard
+
+| Decision | What we knew then | Cell | Pts vs. alternative | Controllable? |
+|---|---|---|---|---|
+| Gordon over Corum at RB2 (Wed, before Corum's 5pm PT lock) | RB22 vs. RB21 (11/25), a 1-spot coin flip; tiebreak usage: Gordon 71-72% snaps vs. Corum 36-51%. Vegas leaned Corum (LAR ~23 vs. MIA ~18.5); Corum's role rising | Right call, bad luck | −12.7 (ex-TD −6.7) | Chance (Corum 32 carries, 74% snaps: a role jump no one forecast) |
+| Burden over Corum at FLEX (Wed) | FLEX32 vs. 35, inside ~10 → later kickoff (Burden Thu) | Right call, bad luck | −21.5 (ex-TD −15.5) | Chance |
+| Loveland in for Likely at TE (Thu re-pull; owner swapped before 10am) | 11/26 ECR: Loveland TE3 vs. Likely TE4 (Q, groin): "a top-3 TE starts" | Right call, bad luck | −4.5 | Chance (in-game knee injury, 9% snaps) |
+| Allen over Mahomes at QB | QB3 vs. QB9 (6 spots, inside ~8) → implied total BUF ~25 vs. KC ~22.5 | Right call, bad luck | −1.62 | Chance (same game; both flopped). Tiebreak now 0-4 |
+| Chase Brown at RB1 | RB10-11; next RB was Corum RB21 (outside the window) | Right call, bad luck | −24.0 vs. Corum (hindsight only) | Chance (12 carries for 27, 59% snaps) |
+| St. Brown / Pickens at WR | WR4 / WR8; both Medium tier, off the report | Right call, paid off (both; Pickens just) | +9.3 / +0.4 vs. Concepcion | Controllable |
+| Burden at FLEX over Judkins / Concepcion | FLEX32 vs. 43 / 63 (11/25), outside the window | Right call, bad luck | −1.6 / −2.8 | Chance |
+| Jaguars at DEF | DST2-3, TEN ~17 implied | Right call, bad luck | 4 (DEF avg 7.8); no bench DEF | Chance |
+| **K swap: McLaughlin added, Shrader dropped (owner, Sun 9:14am PT; not logged in this file)** | Kickers interchangeable; ECR K7 vs. K21; covers Shrader's Wk13 bye a week early without dropping Tyson | Right call, bad luck | −12 (2 vs. 14) | Chance |
+| No waiver claims; no trades (deadline passed) | Nothing beat our bench (check #1 scan) | Right call | 0 | — |
+| Check #4 at 6:27am PT, before inactives | The new rule (recurring mistake #5) asks for ~8:45am PT | Partial process slip, no cost (no inactive starters; the owner was active at 9:14am) | 0 | Controllable |
+
+**No "Wrong call" cells.** Every lineup call followed the rules on the information we had; the big misses were coin flips (Corum twice), an in-game injury,
+and kicker noise.
+
+### Controllable vs. chance
+
+- **Hindsight-best lineup from the roster: +32.92** (Corum for Brown +24.0, Likely for Loveland +4.5, Concepcion for Burden +2.8, Mahomes for Allen +1.62)
+  → 95.06, **still a 4.9-point loss**. Add Shrader's 14 (had we not swapped kickers) and it's a 7.1-point win, but that needed every coin flip, an injury and
+  the kicker to go the other way.
+- **Knowable gap: 0.** The grader flags one swap for us (Corum for Gordon, +12.7), but on the 11/29 ranks, published four days after Corum played; on the
+  11/25 ranks we had at his lock it was a 1-spot coin flip broken on the rules' tiebreak.
+- **Brian's mistakes:** ~27.6 left on his bench (empty DEF, Giants 7; BTJ 1.2 at FLEX over Rodriguez 21.8). They'd only have widened his win. His one
+  against-ECR call that paid off (Taylor over Rodriguez, +9.6) didn't decide it either.
+- **Smallest flip:** Corum for Brown (+24.0) + keep Shrader (+12) + Likely at TE (+4.5) = +40.5, a 2.7-point win. All three are chance (Corum-for-Brown is
+  an 11-spot ECR gap against the favorite; the TE swap lost to an injury; kickers are random).
+- **Luck in one line:** TDs went 5-0 to Brian (Taylor 2, Odunze 2, Mason 1). Ex-TD it's 62.14 vs. 69.96: still a loss, so **a production loss**, like Wk11.
+  Seven of nine starters finished below their position's league average again.
+
+### Lessons learned → proposed process updates
+
+No "Wrong call" cells, so no lesson is forced. Candidates from the running records:
+
+1. **QB implied-total tiebreak, now 0-4 for us** (Wk9 −2.6, Wk10 −12.08, Wk11 −10.8, Wk12 −1.62). League-wide, close QB pairs within a team: 15 of 35 (43%).
+   Already scheduled for the Wk13 post-game (owner chose "watch" 2026-11-26). **Recommendation: no change now; decide at the Wk13 post-game** as planned.
+2. **RB coin flips: usage *level* vs. a rising *role*.** Rule 1 (RB) says usage is there "mainly to catch role changes," but Wk12's tiebreak read Gordon's
+   steady 72% over Corum's climb (36% → 51%). Gordon-vs-Corum coin flips: Wk7 ✓, Wk8 ✗, Wk9 ✗ (✓ ex-TD), Wk12 ✗. Possible wording (`season-lessons.md`
+   Rule 1, RB line, append): *"In a coin flip, a clear rising role (snap share up 15+ points over the last 2 games) beats a steady higher share."* Scope: this
+   season. n=1 for the trend case. **Recommendation: watch** (log the snap trend for each RB coin flip and revisit with 3+ cases).
+3. **Log the owner's own moves.** The Sunday 9:14am K swap isn't in this file, so its reasoning had to be inferred. Proposed (`pre-game-check`, the step that reads
+   `get-alerts`; all seasons, process): *"List any of our transactions since the last check that the week file doesn't record, and add a one-line entry (what,
+   when, why if known)."* **Recommendation: change now** (cheap, keeps the decision log complete).
+4. **Lock-day check timing.** Check #4 ran at 6:27am PT, two hours before inactives, in the first week of the new rule (recurring mistake #5). Cost 0. **No change**;
+   if it slips again in Wk13, consider scheduling the check as a routine rather than a reminder.
+5. **Grader on holiday weeks (tooling).** `grade-league-decisions.js` grades Wed/Thu locks on the Sunday ranks. Affects a few pairs in Thanksgiving week only.
+   **No change** (caveat noted in `league-decisions.md`).
+
+**Running records, no change needed:** windows hold (inside 51%, outside 70%, Wks 1-12); RB 4-8 46% vs. 9-15 65%; TE neither top 3 55%; WR within 20 61%;
+FLEX 11-25 66%; close FLEX RB-vs-WR still coin flips; K 50% (random), DEF 61%. Health ladder: Medium now 11 starts, 6 below avg (all three Medium WRs Full by
+snaps this week). Source accuracy through Wk12: ECR 14-9, usage 7-11, final call 11-12.
+
+### Challenge: Uncle Rico (starting QB with the most fantasy points)
+
+| Place | Team | QB | Pts | Stat line | Gap to 1st |
+|---|---|---|---|---|---|
+| 1 | Knights Who Say Ni | Dak Prescott | 26.54 | 291 pass yds, 2 TD, 1 INT; 19 rush yds, 1 TD | — |
+| 2 | THE Lil Unk Rayrays | Caleb Williams | 25.30 | 345 pass yds, 2 TD | 1.24 |
+| 3 | 4th Qtr Maria | C.J. Stroud | 24.54 | 346 pass yds, 2 TD; 27 rush yds | 2.00 |
+| 9 | **J's Pancakes** | Josh Allen | 5.54 | 81 pass yds, 0 TD, 2 INT; 43 rush yds | 21.00 |
+
+Winner: **Knights Who Say Ni (Dak Prescott, 26.54)**, pre-stat-correction. We finished 9th of 10 (only Brian's Bo Nix, 3.46, was lower).
+
+**Shareable:**
+```
+🏈 Wk12 Uncle Rico: top starting QB
+🥇 Knights Who Say Ni: Dak Prescott, 26.54 (291 pass yds, 2 TD, 1 INT; 1 rush TD)
+🥈 THE Lil Unk Rayrays: Caleb Williams, 25.30 (345 pass yds, 2 TD), 1.24 back
+🥉 4th Qtr Maria: C.J. Stroud, 24.54 (346 pass yds, 2 TD), 2.00 back
+(Pre-stat-correction)
+```
+
+### Scouting accuracy
+
+Wk12: 1 hit, 3 misses (25%). Hit: Brian's DEF slot still empty at lock. Misses: Brian under 85 (99.96; 69.96 ex-TD), Taylor under 12 (31.4), we win.
+Biggest miss: **we win** (forecast 119.2 vs. 74.5). Winner reads are now 3 of 9. Season: 34-33-3 (51%).
+
+### Logs updated
+
+Source accuracy (3 close calls), injury-tier tracker (St. Brown, Pickens, Burden, Brown, Gordon, Loveland in-game), cross-week audit, re-scored games,
+playoff odds (0.5%), waiver log (McLaughlin; Since columns), scouting accuracy, `scouting/week-12.md` "How it played out", league-decisions (Wks 1-12,
+manager habits). No trades executed (deadline passed 11/21).
+
+### Hand-offs to pre-game
+
+- Wk13 vs. Russini's Source (9-3, 100% playoff odds).
+- Loveland: knee, Yahoo now tags him **O**; check IR eligibility (0 of 2 used) and the TE plan (Likely 79% snaps, 2 targets).
+- Corum: 74% snaps, 32 carries (Kyren 49%): re-rank the RBs fresh.
+- Chase Brown: 59% snaps two weeks running, 6.1 and 3.5: check his role.
+- Kicker: McLaughlin (TB) already covers Shrader's Wk13 bye; confirm TB plays Wk13.
+- QB implied-total tiebreak review due at the Wk13 post-game.
+- `run-challenge.js` blank-`inc` fix still due before Wk15 (Longest Pass).
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |

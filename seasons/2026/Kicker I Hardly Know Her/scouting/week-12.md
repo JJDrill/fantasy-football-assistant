@@ -52,6 +52,16 @@ Bench: Croskey-Merritt (RB29, 14.7 last week), Rodriguez (RB33), Boston (WR29, Q
 **Post-game grading:** (a) Brian scores under 85 (score; forecast 74.5 as set); (b) Brian's DEF slot is still empty at lock (manager); (c) Taylor scores
 under 12 (weakness); (d) we win (winner).
 
+### How it played out (2026-11-30, `post-game-check`)
+
+**Brian 99.96, we 62.14 (L by 37.82).** 1 hit, 3 misses.
+- **Hit:** DEF slot still empty at lock (Giants 7 on his bench), the 2nd week running.
+- **Miss (score, off by 25.5):** his starters scored five TDs (Taylor 2, Odunze 2, Mason 1); ex-TD he was 69.96, inside the forecast band. **Luck**, mostly.
+- **Miss (weakness: Taylor under 12):** Taylor had 21 carries on 89% of snaps (up from 68%) for 31.4. The read leaned on two bad weeks (11.3, 4.7) of an RB20
+  with a lead role: a **bad read**, same lesson as Wk8's "Chase under 15": don't score a starter's slump as a weakness off a short sample.
+- **Miss (winner):** our side collapsed (zero TDs, Allen 5.54, Brown 3.5, Loveland hurt on his 2nd series). Mostly **luck** on our side; the forecast can't see it.
+- His own leaks (empty DEF, BTJ 1.2 at FLEX over Rodriguez 21.8 / Croskey-Merritt 14.7) cost him ~27.6 and didn't matter.
+
 ## Other-team analysis: Russini's Source (our Wk13 opponent; 2026-11-25, Wed)
 
 **Season:** 8-3, 117.3 avg, 97.2% playoff odds. **What to expect in Wk13:** a top-heavy lineup: Gibbs (RB1, 25.9 avg), Irving (RB4), Daniels (QB5), Golden

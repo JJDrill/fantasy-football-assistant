@@ -323,6 +323,7 @@ swapped for his best-ranked such player (each bench player used once), for both 
 | 9 | Dusty | L by 10.7 | Corum for Kamara +5.4 (inside the RB window: a coin flip) | none | L by 5.3 (chance: no swap outside a window on either side) |
 | 10 | Rayrays | W by 93.8 | none | none | W by 93.8 (season high, 176.54) |
 | 11 | Brigid | L by 22.9 | Loveland for Likely +6.4 (TE1 vs. TE3 on lock-day ECR we never re-pulled; 0.4 ex-TD) | none | L by 16.5 (a roster/production loss: hindsight-best lineup still loses by 4.0) |
+| 12 | Brian | L by 37.8 | Corum for Gordon +12.7 (on the 11/29 ranks, published after Corum played Wed; on the 11/25 ranks we used, RB21 vs. RB22, a coin flip) | Rodriguez for Taylor −9.6; Croskey-Merritt for Mason +1.7 (plus an empty DEF slot, Giants 7 on BN, which the grader doesn't count) | L by 17.2 (L by ~29.9 without our post-lock-rank swap: a roster/production loss; we scored 0 TDs) |
 
 1. **Our own against-ECR calls cost one game outright: Wk4 (Sadiq over Likely).** Following ECR on our side alone would make us 3-3,
    not 2-4. Wk2 is closer than it looks: ECR's whole lineup still loses by 1.0, because Stevenson over Dowdle would have cost 2.3.
@@ -466,6 +467,24 @@ game behind Dusty and Maria (5-5) with five to play. Wk11 opponent Brigid (51.3%
 The two-game swing went the wrong way: 19.8% → 3%, and Brigid rose to 66.6%. We're two games behind four teams at 6-5 with four to play, so we'd need
 to win out and have most of them lose. Still 4th in points per game (114.0).
 
+**After Wk12** (`node yahoo/playoff-odds.js 12`, 2026-11-30; Wks 13-15 simulated):
+
+| Team | Record | PF/game | Proj. wins | Playoff odds |
+|---|---|---|---|---|
+| Knights | 10-2 | 136.0 | 12.0 | 100% |
+| Russini | 9-3 | 118.3 | 10.7 | 100% |
+| Brigid | 8-4 | 104.2 | 9.6 | 92.8% |
+| Queen | 6-6 | 112.3 | 7.6 | 47% |
+| Dusty | 6-6 | 111.1 | 7.5 | 34.2% |
+| Maria | 6-6 | 109.1 | 7.3 | 23.4% |
+| Rayrays | 5-7 | 101.1 | 6.5 | 2.2% |
+| **Us** | **4-8** | **109.7** | **5.3** | **0.5%** |
+| Gospel | 3-9 | 110.9 | 4.5 | 0% |
+| Brian | 3-9 | 80.7 | 4.0 | 0% |
+
+Losing to the league's lowest scorer took us from 3% to 0.5%: two games behind three 6-6 teams with three to play, so we'd need to win out (Russini, then
+Wks 14-15) and have Queen, Dusty and Maria all go 1-2 or worse, plus tiebreaks. Effectively out; the rest of the season is mostly about the weekly $10 challenges.
+
 ## Recurring mistakes (the part we can fix)
 
 1. **The TE blind spot: Likely never got re-ranked.** Targets by week: Likely 8 / 10 / 5 / 12;
@@ -593,6 +612,12 @@ the ladder isn't earning its place.
 | 11 | Amon-Ra St. Brown | WR | Not found (no Yahoo tag after Wed) | No designation | Rib (contact) | Yes (game 1 of 2) | Low | Medium | Medium | 79% vs. 87% (Wks 4, 5, 7) | Full (−8) | 12.2 (6.2 ex-TD) | 10.59 | Above avg (below ex-TD) |
 | 11 | George Pickens | WR | Not found (no tag) | No designation | Hamstring (soft tissue), missed Wk9 | Yes (game 2 of 3) | Low | Medium | Medium | **75% vs. ~88%** (Wks 6, 10) | Limited (no exit report found; 10 targets) | 20.3 (14.3 ex-TD) | 10.59 | Above avg |
 | 11 | Luther Burden III | WR | Cleared protocol 11/17; no tag | No designation | Concussion (Wk9) | Yes (game 1 of 2) | Low | Medium | Medium | 59% vs. 57% (Wks 8-9) | Full | 2.3 | 10.59 | Below avg (3 targets) |
+| 12 | Amon-Ra St. Brown | WR | No 2026 report found; no tag | No designation | Rib (contact) | Yes (game 2 of 2) | Low | Medium | Medium | 86% vs. 73% (Wks 9-11) | Full | 18.1 (no TD) | 10.87 | Above avg |
+| 12 | George Pickens | WR | No report found; no tag | No designation | Hamstring (soft tissue), missed Wk9 | Yes (game 3 of 3) | Low | Medium | Medium | 77% vs. 82% (Wks 10-11) | Full (−5) | 9.2 | 10.87 | Below avg (9 targets) |
+| 12 | Luther Burden III | WR | No report found; no tag | No designation | Concussion (Wk9) | Yes (game 2 of 2) | Low | Medium | Medium | 80% vs. 58% (Wks 9, 11) | Full | 6.0 | 10.87 | Below avg (7 targets, 3 catches) |
+| 12 | Chase Brown | RB | No report found; no tag | No designation | None | No | Low | Low | Low | 59% vs. 66% (Wks 10-11) | Full (−7) | 3.5 | 17.05 | Below avg (12 carries for 27) |
+| 12 | Ollie Gordon II | RB | No report found; no tag | No designation | None | No | Low | Low | Low | 84% vs. 72% (Wks 9-11) | Full | 14.8 | 17.05 | Below avg |
+| 12 | Colston Loveland | TE | No report; no tag at lock | No designation | None pre-game (knee, in-game) | No | — (not tiered: healthy at lock) | — | — | **9% vs. 90%** (Wks 9, 11) | **In-game** (carted off, 2nd series) | −1.0 | 8.40 | Below avg (doesn't count against the tier) |
 
 **Week 6 note (2026-10-20):** the one **High**-tier player, Kamara (Q, back; limited all week), was **benched** for Kendre Miller,
 so he isn't a starter row. He played 26% of snaps vs. 32% average over Wks 3-5 (not a 10+ drop, so Full by the snap test) and scored
@@ -643,6 +668,16 @@ TE1 vs. TE3, but no Saturday check ran and the Sunday 9:57am check had no time t
 no swaps against ECR. Seven of nine starters finished below their position average; ex-TD it's 60.8 vs. 77.6, so this was production, not TDs or lineup.
 **One "Wrong call" cell: the lock-day check slipped for the 3rd time (Wk7, Wk8, Wk11).** Proposed: schedule a Sunday ~8:45am PT check at check #1.
 Ladder record now: High started 3 (unchanged); Medium started 8 (4 below avg; Pickens Limited by snaps but above avg in Wk11).
+
+**Cross-week audit, Wk12 (L 62.14-99.96):** our new season low. Hindsight-best lineup from the roster: +32.92 (Corum for Brown +24.0, Likely for Loveland +4.5,
+Concepcion for Burden +2.8, Mahomes for Allen +1.62) → 95.06, **still a 4.9-point loss**. Keeping Shrader (14) instead of the Sunday-morning McLaughlin (2) add
+would have made that hindsight lineup a win by 7.1. **Knowable gap: 0.** The grader's one swap for us (Corum for Gordon, +12.7) uses the 11/29 ranks, which came out
+after Corum played on Wednesday; on the 11/25 ranks we had, it was RB21 vs. RB22, a coin flip broken on the rules' usage tiebreak. Burden over Corum at FLEX (FLEX32
+vs. 35, later-kickoff tiebreak) cost 21.5 in hindsight, also inside a window. Loveland (the right TE on lock-day ECR) left on his 2nd series: in-game injury. We scored
+**zero** rushing/receiving TDs; Brian's starters scored five (Taylor 2, Odunze 2, Mason 1), but ex-TD it's still 62.14 vs. 69.96. Brian left ~27.6 on his bench
+(empty DEF with the Giants' 7 on BN; BTJ 1.2 at FLEX over Rodriguez 21.8) and still won easily. **No "Wrong call" cells.** Process notes: check #4 ran at 6:27am PT,
+before inactives (partial slip of recurring mistake #5; no inactive starters, cost 0); the owner's 9:14am K swap wasn't logged in the week file.
+Ladder record now: High started 3 (unchanged); **Medium started 11, 6 below avg** (St. Brown above; Pickens, Burden below, all Full by snaps).
 
 **Recently returned** (column added 2026-10-08): "Yes (game N of 2/3)" when the `lineup-advice`
 bump applied, meaning within 2 games of the last Q/D/O or missed game, or 3 for soft tissue. Log

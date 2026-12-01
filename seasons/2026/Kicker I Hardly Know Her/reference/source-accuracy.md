@@ -45,9 +45,9 @@ Sources:
 | 10 | WR2 | Pickens (Q hamstring, Medium) | Concepcion | Concepcion (79-93% snaps Wks 7-9; Pickens 57-60% then inactive) | Pickens (WR18 vs. WR23-24) | — | — | Pickens | 38.0 | 10.2 | ✗ | ✓ | — | — | ✓ | 20.0 | 4.2 | ✗ | ✓ | ✓ |
 | 10 | Flex | Corum | Judkins (nearest, FLEX49) | — (even: Corum 31-36% / 11 carries, Judkins 34-39% / 11-15) | Corum (FLEX38 vs. 49; Kamara 75) | — | — | Corum | 19.4 | 14.6 | — | ✓ | — | — | ✓ | 13.4 | 8.6 | — | ✓ | ✓ |
 | 11 | TE | Likely | Loveland (claimed 11/18) | Likely (11/6 tgt Wks 9-10 vs. Loveland 6/9 Wks 8-9) | Likely (TE3 vs. TE4, 11/20; first test of the top-3 TE rule) | — | — | Likely (top-3 rule; lock-day re-pull skipped: 11/22 ECR had Loveland TE1, Likely TE3) | 4.0 | 10.4 | ✗ | ✗ | — | — | ✗ | 4.0 | 4.4 | ✗ | ✗ | ✗ |
-| 12 | RB2 | Gordon | Corum | Gordon (71-72% snaps, 11-20 carries vs. Corum 36-51%, 11-17; Corum's role rising) | Corum (RB21 vs. RB22, 11/25; Vegas LAR ~23 vs. MIA ~18.5) | — | — | Gordon (RB coin flip, usage tiebreak) | | | | | | | | | | | | |
-| 12 | TE | Likely | Loveland | — (even: 3 targets each in Wk11; Likely 11 in Wk10) | Likely (TE3 vs. TE4, 11/25) | — | — | Likely (top-3 rule; re-pull Thu before 10am) | | | | | | | | | | | | |
-| 12 | QB | Allen | Mahomes | — | Allen (QB2 vs. QB8; inside ~8 → implied BUF ~25 vs. KC ~22.5) | — | — | Allen (tests the implied-total tiebreak, Wk11 lesson 3) | | | | | | | | | | | | |
+| 12 | RB2 | Gordon | Corum | Gordon (71-72% snaps, 11-20 carries vs. Corum 36-51%, 11-17; Corum's role rising) | Corum (RB21 vs. RB22, 11/25; Vegas LAR ~23 vs. MIA ~18.5) | — | — | Gordon (RB coin flip, usage tiebreak) | 14.8 | 27.5 | ✗ | ✓ | — | — | ✗ | 14.8 | 21.5 | ✗ | ✓ | ✗ |
+| 12 | TE | Likely | Loveland | — (even: 3 targets each in Wk11; Likely 11 in Wk10) | Likely (TE3 vs. TE4, 11/25); **lock-day 11/26: Loveland TE3 vs. Likely TE4 (Q)** | — | — | **Loveland** (Thu re-pull flipped it; owner swapped before the 10am lock) | 3.5 | -1.0 | — | ✗ (11/26; 11/25 ✓) | — | — | ✗ | 3.5 | -1.0 | — | ✗ | ✗ |
+| 12 | QB | Allen | Mahomes | — | Allen (QB2 vs. QB8; inside ~8 → implied BUF ~25 vs. KC ~22.5) | — | — | Allen (tests the implied-total tiebreak, Wk11 lesson 3) | 5.54 | 7.16 | — | ✗ | — | — | ✗ | 5.54 | 7.16 | — | ✗ | ✗ |
 
 ## Running record
 
@@ -85,6 +85,15 @@ Through Wk11 (20 calls): ECR 13-7 (12-8 ex-TD), usage 7-10 (10-7 ex-TD), props 1
 TD set the size). On the 11/20 ECR the call followed the new top-3 rule, but the **lock-day ECR (11/22) had Loveland TE1**, and we never re-pulled it:
 graded **wrong call, cost us** for the skipped re-pull (process slip, Wk7/Wk8/Wk11), not for the rule. Not logged as a close call but worth noting: QB Allen
 (QB2) over Mahomes (QB4), a coin flip broken on implied total, lost by 10.8 (the tiebreak is 0-3 for us, Wks 9-11). No rule change from the sources themselves.
+
+Through Wk12 (23 calls): ECR 14-9 (13-10 ex-TD), usage 7-11 (10-8 ex-TD), props 1-0, final call 11-12 (14-9 ex-TD). **Wk12 scored (2026-11-30,
+`post-game-check`):** all three close calls lost, and none was a TD decision (the verdicts match both ways). **RB2 Gordon vs. Corum:** a 1-spot ECR gap broken on
+usage (Gordon's 71-72% snap level) over Corum's rising role; Corum got 32 carries on 74% of snaps (27.5, 21.5 ex-TD). ECR and Vegas were right, usage wrong:
+graded **right call, bad luck** (coin flip, rules' tiebreak). Note that the tiebreak read the *level* of usage, while Rule 1 says usage is mainly there to catch
+*role changes*, and Corum's was the role change (36% → 51% → 74%). One data point; watch. **TE:** the lock-day re-pull worked as designed (Loveland TE3 over
+Likely TE4, Q) and Loveland was carted off on his 2nd series (9% snaps, −1.0): in-game injury, **right call, bad luck**. **QB:** Allen QB3 over Mahomes QB9
+on implied total (BUF ~25 vs. KC ~22.5), 5.54 vs. 7.16: the tiebreak is now **0-4** for us (Wk9-12), but this week's gap was 1.6 and both QBs flopped. Revisit
+at the Wk13 post-game as planned.
 
 ## Notes
 
