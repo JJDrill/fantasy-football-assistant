@@ -180,6 +180,27 @@ usage looked complete, so it likely joins by name too). Worth a look before Wk15
 **To-do for the next check:** verify with `get-alerts.js` / `get-matchup.js` that Likely is in the TE slot, Corum is starting, and which DEF claim won
 (Bucs or Packers; Jaguars gone either way).
 
+### Setup verification (2026-12-01, Tue evening PT, before waivers ~1am PT Wed 12/2)
+
+Owner asked to "make sure everything is set up correctly." Scripts, one at a time: `get-matchup 13`, `get-alerts 13`. Both worked. **Every check passes; nothing
+to fix in Yahoo.**
+
+| Check | Result | Live data |
+|---|---|---|
+| TE: Likely starting, slot not empty; Loveland in IR | **OK** | TE = Likely (no tag); IR = Loveland (O) |
+| RB: Corum starting over Brown | **OK** | RB = Corum, Brown on BN. Thu 5:15pm PT lock is covered |
+| RB2 = Gordon (for now) | **OK** | RB = Gordon. Final Gordon-vs.-Brown call still at the Sun 12/6 8:43am PT check |
+| Claim 1: Buccaneers DEF, drop Jaguars | **OK** | `pending` order 1: add Tampa Bay, drop Jacksonville, processes Dec 2 |
+| Claim 2: Packers DEF, drop Jaguars | **OK** | `pending` order 2: add Green Bay, drop Jacksonville. Cancels if claim 1 wins |
+| No Pitts claim | **OK** | Only the two DEF claims are pending |
+| Other slots match check #1 | **OK** | QB Allen, WR St. Brown + Pickens, W/R/T Burden, K McLaughlin, DEF Jaguars (until the claim processes) |
+| No empty starting slot; no starter on bye or tagged O/IR/D | **OK** | All 9 starters filled, none tagged; no Wk13 byes (TB plays) |
+| IR eligibility (Error #845 risk) | **OK** | Loveland still tagged O (qualifies); IR 1 of 2 |
+| Roster room for the claims | **OK** | 14 active of 15 (one open BN); both claims are 1-for-1 swaps anyway |
+
+No owner moves since check #1 beyond the ones above (last transaction is still the 11/29 McLaughlin add). Waiver priority 5. **Next:** the Wed check confirms
+which DEF claim won and that the winner landed in the DEF slot (a claimed player can land on BN; if so, move him to DEF before Sun 10:00am PT kickoff).
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
