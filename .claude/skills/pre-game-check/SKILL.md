@@ -147,4 +147,5 @@ either individually, use those skills directly instead.
 
 6. **Commit every check** (added 2026-11-03). After the week file and any reference files are updated, commit them on the
    current branch with a message naming the week and check (e.g. `Wk9 check #3 (Sat): ...`), even when the check found no
-   changes ("no changes" is the record that the check happened). Commit only; don't push or open a PR unless asked.
+   changes ("no changes" is the record that the check happened). Then push the current branch (`git push`) (changed
+   2026-12-01: owner wants every check pushed). Don't open a PR unless asked.

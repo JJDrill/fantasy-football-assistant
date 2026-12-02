@@ -186,4 +186,5 @@ Chains `weekly-recap` and `challenge-tracker`.
      check before Wk7")
 
 11. **Commit the review** (added 2026-11-03), and again after applying any approved process updates. Commit on the current
-   branch with a message naming the week (e.g. `Wk9 post-game: ...`). Commit only; don't push or open a PR unless asked.
+   branch with a message naming the week (e.g. `Wk9 post-game: ...`). Then push the current branch (`git push`) (changed
+   2026-12-01: owner wants every check pushed). Don't open a PR unless asked.
