@@ -201,11 +201,65 @@ to fix in Yahoo.**
 No owner moves since check #1 beyond the ones above (last transaction is still the 11/29 McLaughlin add). Waiver priority 5. **Next:** the Wed check confirms
 which DEF claim won and that the winner landed in the DEF slot (a claimed player can land on BN; if so, move him to DEF before Sun 10:00am PT kickoff).
 
+### Pre-game check #2 (2026-12-02, Wed ~9:00am PT; after waivers processed 1:17am PT)
+
+Scripts, one at a time: `get-alerts 13 2`, `get-matchup 13`, `fantasypros-ecr.js` (**12/02, 14-16 experts**). All worked; nothing asked of the owner. Not the first
+check of the week, so byes, waivers, Yahoo suggestions, scouting, trade scan and the legal list are skipped (nothing changed that would reopen them).
+
+**Owner moves since the last check (logged per Step 3):**
+
+| When | Move | Why |
+|---|---|---|
+| Wed 12/2 1:17am PT | **Buccaneers DEF added (waiver, claim 1), Jaguars DEF dropped** | Owner's claim from check #1 (DST3 vs. DST17). Claim 2 (Packers) cancelled automatically: no pending claims remain |
+
+**Verification:**
+
+| Check | Result | Live data |
+|---|---|---|
+| Which DEF claim won | **Buccaneers (claim 1)** | `userTeamTransactions`: add Tampa Bay (Waiver), drop Jacksonville, Dec 2 1:17am. `pending` is empty, so the Packers claim is gone |
+| New DEF in the DEF slot | **NO: the Bucs landed on BN and the DEF slot is EMPTY** | `get-matchup 13`: DEF = (empty), BN = Buccaneers. **Owner must move the Bucs into DEF before Sun 12/6 10:00am PT** (LAC at TB). An empty DEF scores 0 |
+| Likely at TE | **OK** | TE = Likely, no tag |
+| Corum starting over Brown | **OK** | RB = Corum, RB = Gordon; Brown on BN. Thu 5:15pm PT lock covered |
+| No other empty/tagged starters | **OK** (except DEF above) | QB Allen, WR St. Brown + Pickens, W/R/T Burden, K McLaughlin; none tagged. Loveland (O) on IR, 1 of 2 |
+| Roster room | 14 active of 15 | One open BN spot remains for an emergency TE add |
+| Waiver priority | 7 (was 5) | Rolling list after the Bucs win |
+
+**ECR re-pull (12/02, more experts than 12/1):** essentially unchanged. Corum RB10 (FLEX18), Brown RB21 (FLEX40), Gordon RB23 (FLEX44), Judkins RB25; Likely TE3;
+Burden WR16 (FLEX34); St. Brown WR3, Pickens WR13; Allen QB1, Mahomes QB10; McLaughlin K7; Bucs DST3. **RB2 Gordon vs. Brown is still 2 spots apart: a coin flip,
+leaning Gordon on usage.** Final call stays at the Sunday 8:43am PT re-pull (start Brown only if he moves 3+ spots clear). Burden vs. Brown at FLEX: 6 back, still
+the ECR favorite Burden.
+
+**Injuries:** no Yahoo tags on any starter. Searches (Likely, Brown, Gordon, Corum) returned only earlier-season or 2025 items; Wednesday practice reports aren't out
+yet. Nothing to act on. Cache rows updated below.
+
+**Alerts (`get-alerts 13 2`):** Tyson dropping (10.1k drops): he's our WR30 bench WR with no tag; drop churn alone isn't a signal, and he isn't a starter. Hold.
+McLaughlin and Bucs now *adding* (27k, 127k): consistent with their ranks. 49ers DEF (Russini) adding. League: Knights added Steelers DEF and Milton (waivers),
+then dropped the Browns DEF and swapped Milton for Darnold; Queen added Worthy and Bryce Young; Rayrays added Braelon Allen for Jadarian Price. Nothing affects us.
+
+**Trades:** none pending; deadline passed.
+
+**Challenge:** "Come On!" (highest score in a loss). No lineup constraint; maximize points.
+
+**Open to-dos:**
+
+| Item | Status |
+|---|---|
+| Start Likely at TE | **Done** (verified `get-matchup`) |
+| Start Corum over Brown before Thu 5:15pm PT | **Done** (verified) |
+| DEF claims (Bucs 1, Packers 2, drop Jaguars) | **Done**: Bucs won, Jaguars dropped, Packers claim cancelled |
+| **Move the Bucs from BN into the DEF slot** | **New → owner, before Sun 12/6 10:00am PT** (do it now; no reason to wait) |
+| RB2 Gordon vs. Brown | **Carried over → Sun 12/6 8:43am PT lock-day check** |
+| Wk12 stat-correction re-run | **Carried over → Thu 12/3 8am PT** |
+| Practice reports + weather | **Carried over → lock-day check** |
+| QB implied-total tiebreak review | **Carried over → Wk13 post-game** |
+| `run-challenge.js` blank `inc`; `sleeper-stats.js` Yahoo-ID join | **Carried over → before Wk15** |
+| Lock-day check | **Still scheduled Sun 12/6 8:43am PT** (session-only reminder from check #1; if that session closed, it needs re-scheduling) |
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
 |---|---|---|---|---|
-| All rostered players except Loveland | No Yahoo tag | No 2026 Wk13 practice reports found by search (results were earlier seasons) | 2026-12-01 | Yahoo (`get-matchup 13`) |
+| All rostered players except Loveland | No Yahoo tag | No 2026 Wk13 practice reports found by search (results were earlier seasons); re-searched Likely, Brown, Gordon, Corum 12/2, same result | 2026-12-02 | Yahoo (`get-matchup 13`) |
 | Colston Loveland | **O (Yahoo), on our IR** | Knee, carted off 11/26; searches found no 2026 timetable | 2026-12-01 | Yahoo (`get-matchup 13`); [ESPN, 11/26](https://www.espn.com/nfl/story/_/id/50605365/bears-colston-loveland-ruled-vs-lions-knee-injury) |
 | Isaiah Likely | No tag (was Q, groin, Wk12) | Played 79% snaps in Wk12 (2 targets). Recently-returned bump, soft tissue: game 1 of 3 → **Medium** (play risk Low, limited risk Medium) | 2026-12-01 | Yahoo; Sleeper Wk12 |
 | Chase Brown | No tag | 59% snaps two weeks running; no 2026 explanation found (searches returned 2025 Perine news) → **Low** health, role flag | 2026-12-01 | Yahoo; Sleeper |
