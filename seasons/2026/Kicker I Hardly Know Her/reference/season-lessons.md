@@ -682,7 +682,7 @@ vs. 35, later-kickoff tiebreak) cost 21.5 in hindsight, also inside a window. Lo
 **zero** rushing/receiving TDs; Brian's starters scored five (Taylor 2, Odunze 2, Mason 1), but ex-TD it's still 62.14 vs. 69.96. Brian left ~27.6 on his bench
 (empty DEF with the Giants' 7 on BN; BTJ 1.2 at FLEX over Rodriguez 21.8) and still won easily. **No "Wrong call" cells.** Process notes: check #4 ran at 6:27am PT,
 before inactives (partial slip of recurring mistake #5; no inactive starters, cost 0); the owner's 9:14am K swap wasn't logged in the week file (owner
-confirmed 2026-12-01: a planned cover for Shrader's Wk13 bye). **Owner decisions (2026-12-01):** log the owner's own moves, approved and applied
+2026-12-01: swapped after seeing Shrader mass-dropped that morning; drop churn alone isn't a reason, so a process slip, harmless move). **Owner decisions (2026-12-01):** log the owner's own moves, approved and applied
 (`pre-game-check` Step 3); RB rising-role tiebreak, watch (Rule 1 RB line); QB implied-total tiebreak, kept, decide at the Wk13 post-game.
 Ladder record now: High started 3 (unchanged); **Medium started 11, 6 below avg** (St. Brown above; Pickens, Burden below, all Full by snaps).
 

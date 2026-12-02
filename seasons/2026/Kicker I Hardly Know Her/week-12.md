@@ -301,12 +301,12 @@ his replacement made two extra points on Monday night. Happy Thanksgiving, Brian
 | St. Brown / Pickens at WR | WR4 / WR8; both Medium tier, off the report | Right call, paid off (both; Pickens just) | +9.3 / +0.4 vs. Concepcion | Controllable |
 | Burden at FLEX over Judkins / Concepcion | FLEX32 vs. 43 / 63 (11/25), outside the window | Right call, bad luck | −1.6 / −2.8 | Chance |
 | Jaguars at DEF | DST2-3, TEN ~17 implied | Right call, bad luck | 4 (DEF avg 7.8); no bench DEF | Chance |
-| **K swap: McLaughlin added, Shrader dropped (owner, Sun 9:14am PT; planned cover for Shrader's Wk13 bye, owner confirmed 2026-12-01)** | Kickers interchangeable; ECR K7 vs. K21; covers Shrader's Wk13 bye a week early without dropping Tyson (the check #1 plan, done early) | Right call, bad luck | −12 (2 vs. 14) | Chance |
+| **K swap: McLaughlin added, Shrader dropped (owner, Sun 9:14am PT; reason, owner 2026-12-01: saw Shrader being dropped by many managers that morning)** | The only new input was Yahoo's mass-drop alert. Checks #2-#4 had already graded it as routine kicker churn (6k, 12.7k, 1.9k drops; K19-K23, IND ~17.5, no injury or role news), and `pre-game-check` says a mass drop alone isn't a reason to move without injury/role news. Kickers interchangeable; ECR K7 vs. K21; it also happened to cover Shrader's Wk13 bye without dropping Tyson | **Process slip (swapped on drop churn), harmless move, bad luck**: the reason wasn't valid, but the move itself was ECR-neutral to favorable, so not a Wrong call | −12 (2 vs. 14) | Controllable (the reason); the −12 is chance (kickers ~random) |
 | No waiver claims; no trades (deadline passed) | Nothing beat our bench (check #1 scan) | Right call | 0 | — |
 | Check #4 at 6:27am PT, before inactives | The new rule (recurring mistake #5) asks for ~8:45am PT | Partial process slip, no cost (no inactive starters; the owner was active at 9:14am) | 0 | Controllable |
 
 **No "Wrong call" cells.** Every lineup call followed the rules on the information we had; the big misses were coin flips (Corum twice), an in-game injury,
-and kicker noise.
+and kicker noise. One process slip on the roster side: the K swap reacted to Yahoo drop churn our checks had already called routine (its −12 is still noise).
 
 ### Controllable vs. chance
 
@@ -384,7 +384,7 @@ manager habits). No trades executed (deadline passed 11/21).
 - Loveland: knee, Yahoo now tags him **O**; check IR eligibility (0 of 2 used) and the TE plan (Likely 79% snaps, 2 targets).
 - Corum: 74% snaps, 32 carries (Kyren 49%): re-rank the RBs fresh.
 - Chase Brown: 59% snaps two weeks running, 6.1 and 3.5: check his role.
-- Kicker: McLaughlin (TB) already covers Shrader's Wk13 bye; confirm TB plays Wk13.
+- Kicker: McLaughlin (TB) is now our kicker, so Shrader's Wk13 bye is moot; confirm TB plays Wk13. A mass-drop alert alone isn't a reason to swap again.
 - QB implied-total tiebreak review due at the Wk13 post-game.
 - `run-challenge.js` blank-`inc` fix still due before Wk15 (Longest Pass).
 
@@ -392,7 +392,7 @@ manager habits). No trades executed (deadline passed 11/21).
 
 | Decision | Owner's answer | Status |
 |---|---|---|
-| K swap, Sun 11/29 9:14am PT: McLaughlin (TB) added, Shrader (IND) dropped | **Owner's move**: planned cover for Shrader's Wk13 bye (the check #1 plan, done a week early, without dropping Tyson) | **Logged** (scorecard row updated). Wk13 kicker hand-off is covered by McLaughlin; Wk13 pre-game only confirms TB plays Wk13 |
+| K swap, Sun 11/29 9:14am PT: McLaughlin (TB) added, Shrader (IND) dropped | **Owner's move** (corrected 2026-12-01): saw Shrader being dropped by many managers Sunday morning and swapped. Not mainly a Wk13 bye cover (an earlier entry said it was) | **Logged** (scorecard row: process slip, harmless move, bad luck; `waiver-log.md` row updated). Wk13 pre-game only confirms TB plays Wk13 |
 | Wk12 lesson 3: log the owner's own moves at each pre-game check | **Approved** | **Applied**: `pre-game-check` Step 3 ("Log the owner's own moves"); `season-lessons.md` Wk12 audit |
 | Wk12 lesson 2: RB coin flip, rising role (snaps +15 over 2 games) beats a steady higher share | **Watch** | **Not applied**: watch item in `season-lessons.md` Rule 1 RB line; log the snap trend for each RB coin flip, revisit with 3+ cases |
 | Wk12 lesson 1: QB implied-total tiebreak (0-4) | **Keep, decide at the Wk13 post-game** (reconfirmed) | **No change**: existing carry-forward in `post-game-check` and `season-lessons.md` Rule 1 QB line |
