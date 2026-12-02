@@ -167,6 +167,19 @@ D. Smith (WR6) on their bench.
 player we roster. Usage above was pulled by Sleeper id. If `scout-league`/`run-challenge` depend on the join for non-QBs, they may be missing data (scout-league's
 usage looked complete, so it likely joins by name too). Worth a look before Wk15.
 
+### Owner decisions (2026-12-01, after check #1)
+
+| Decision | Owner's answer | Status |
+|---|---|---|
+| Start Likely in the empty TE slot | **Yes**: the owner is doing it now | **Owner's move, not yet verified**: confirm at the next check |
+| Start Corum over Chase Brown (before Thu 12/3 5:15pm PT) | **Yes** | **Owner's move, not yet verified**: confirm at the next check |
+| RB2: Gordon vs. Brown | **Lean Gordon** | **Open → Sunday lock-day check** (12/6 8:43am PT) makes the final call after the ECR re-pull |
+| DEF claims: Buccaneers DEF (claim 1), Packers DEF (claim 2, fallback), both dropping Jaguars | **Yes**: the owner places both claims in Yahoo before waivers process ~1am PT Wed 12/2 | **Owner's move**: which claim won gets checked at the next check |
+| Pitts as a standing backup TE (claim 3) | **No** | **No claim**. Add a free-agent TE (Pitts, Parkinson, Barner) only if Likely gets tagged |
+
+**To-do for the next check:** verify with `get-alerts.js` / `get-matchup.js` that Likely is in the TE slot, Corum is starting, and which DEF claim won
+(Bucs or Packers; Jaguars gone either way).
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
