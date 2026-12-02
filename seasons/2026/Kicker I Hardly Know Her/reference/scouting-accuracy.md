@@ -123,3 +123,10 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 12 | Smokin Base Brian | manager | Brian's DEF slot is still empty at lock | Empty (Giants 7 on BN) | hit |
 | 12 | Smokin Base Brian | weakness | Jonathan Taylor scores under 12 | 31.4 (21 carries, 133 yds, 2 TD; 89% snaps) | miss |
 | 12 | J's Pancakes vs. Brian | winner | We win (forecast 119.2 vs. 74.5) | L 62.14-99.96 | miss |
+| 13 | Russini's Source | score | Russini scores 115-155 (forecast 135.6 as set) | | |
+| 13 | Russini's Source | manager | Russini starts Goff (QB6) over Daniels (QB3) at lock | | |
+| 13 | Russini's Source | strength | Gibbs scores 20+ | | |
+| 13 | Russini's Source | weakness | Kelce scores under 10 | | |
+| 13 | J's Pancakes vs. Russini | winner | Russini wins (forecast ~116 fixed vs. 135.6) | | |
+| 13 | Knights Who Say Ni | manager | Knights start Walker (RB6) at lock (on BN 12/1 behind E. Johnson RB28) | | |
+| 13 | Knights Who Say Ni | score | Knights score 120+ (forecast 118.2 as set) | | |
