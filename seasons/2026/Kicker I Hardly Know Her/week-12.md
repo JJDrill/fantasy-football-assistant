@@ -422,6 +422,11 @@ Yahoo usually posts stat corrections Thursday, so a Tuesday re-run finding none 
 - If any score moves, re-run `grade-league-decisions 12` + `--summary` and `playoff-odds 12`, and update source accuracy and the waiver log for the
   affected players (Gordon/Corum, Loveland/Likely, McLaughlin/Shrader).
 
+### Post-game re-run #2 (2026-12-03, Thu ~1:15pm PT, run from Wk13 check #3)
+
+`get-scoreboard 12` and `run-challenge 12`: **no score moved.** All five matchups and every player on our roster match re-run #1. **Uncle Rico stands: Knights (Prescott 26.54)** over
+Rayrays (Williams 25.30) and Maria (Stroud 24.54). Nothing to regrade.
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
