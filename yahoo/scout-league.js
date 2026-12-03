@@ -17,19 +17,11 @@ const { getStandings } = require('./pages/standings-page');
 const { getRoster } = require('./pages/roster-page');
 const { getPairings } = require('./pages/matchup-page');
 const { parseEcrHtml, normalizeName, PAGES } = require('./fantasypros-ecr');
-const { getWeekStats } = require('./sleeper-stats');
+const { getWeekStats, normalizeTeam } = require('./sleeper-stats');
 
 const USER_TEAM_ID = '2'; // J's Pancakes
 const CLOSE_GAME = 5; // points; a game decided by less than this counts as close
 const SLEEPER_PLAYERS_CACHE = path.join(__dirname, '.cache', 'sleeper-players.json');
-
-const TEAM_ALIASES = { JAC: 'JAX', WSH: 'WAS', LA: 'LAR', LVR: 'LV', OAK: 'LV' };
-
-function normalizeTeam(abbr) {
-  if (!abbr) return null;
-  const up = abbr.toUpperCase();
-  return TEAM_ALIASES[up] ?? up;
-}
 
 const round2 = (n) => Math.round(n * 100) / 100;
 

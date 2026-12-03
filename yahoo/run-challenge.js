@@ -3,7 +3,13 @@ const { launchContext } = require('./browser');
 const { getStandings } = require('./pages/standings-page');
 const { getRoster } = require('./pages/roster-page');
 const { getPairings } = require('./pages/matchup-page');
-const { getPlayersMap, getWeekStats, extractChallengeStats } = require('./sleeper-stats');
+const {
+  getPlayersMap,
+  getWeekRows,
+  indexStats,
+  createPlayerMatcher,
+  extractChallengeStats,
+} = require('./sleeper-stats');
 
 // This league's current NFL season. Hardcoded, matching this codebase's existing
 // convention of hardcoding league-specific constants (see LEAGUE_ID in
@@ -31,17 +37,17 @@ function buildMatchups(pairings) {
 // Every roster entry (starters and bench alike) gets enriched — unlike the prior
 // ESPN-based approach, this is a Map lookup already fetched once per run, not a
 // per-player network round-trip, so there's no cost reason to restrict this to specific
-// weeks/positions/pool anymore. Mutates `player` in place and returns it.
-function enrichWithSleeperStats(player, { playersMap, weekStats }) {
-  let statsRow;
-  if (player.position === 'DEF') {
-    statsRow = player.teamAbbreviation && weekStats.get(player.teamAbbreviation.toUpperCase());
-  } else if (player.yahooPlayerId) {
-    const mapped = playersMap.get(player.yahooPlayerId);
-    statsRow = mapped && weekStats.get(mapped.sleeperId);
-  }
-  if (statsRow) Object.assign(player, extractChallengeStats(statsRow, player.position));
-  return player;
+// weeks/positions/pool anymore. Mutates `player` in place. Returns null, or the reason its
+// stats are missing: a player left out silently could cost someone a challenge.
+function enrichWithSleeperStats(player, { matchPlayer, weekStats }) {
+  if (!player.playerName) return null;
+  const { sleeperId, reason } = matchPlayer(player);
+  if (!sleeperId) return reason;
+  const statsRow = weekStats.get(sleeperId);
+  // No row is normal for a bye, an inactive player or a game not yet played.
+  if (!statsRow) return player.points ? `Sleeper has no stat line for ${player.playerName} this week` : null;
+  Object.assign(player, extractChallengeStats(statsRow, player.position));
+  return null;
 }
 
 function toChallengePlayer(rosterEntry) {
@@ -87,11 +93,15 @@ async function main() {
     // look plausibly-but-wrongly absent for the whole week, not just one player. See
     // docs/superpowers/specs/2026-08-26-sleeper-stats-replacement-design.md's "Error
     // handling" section.
-    const playersMap = await getPlayersMap();
-    const weekStats = await getWeekStats(SEASON, weekNum);
+    const playersById = await getPlayersMap();
+    const weekRows = await getWeekRows(SEASON, weekNum);
+    const weekStats = indexStats(weekRows);
+    const matchPlayer = createPlayerMatcher(playersById, new Map(weekRows.map((row) => [row.player_id, row.team])));
+    const missingStats = [];
     for (const roster of rosters) {
       for (const player of roster.roster) {
-        enrichWithSleeperStats(player, { playersMap, weekStats });
+        const reason = enrichWithSleeperStats(player, { matchPlayer, weekStats });
+        if (reason) missingStats.push({ team_name: roster.teamName, name: player.playerName, reason });
       }
     }
 
@@ -107,7 +117,7 @@ async function main() {
     });
 
     console.log(
-      JSON.stringify({ week: weekNum, standings, teams, matchups: buildMatchups(pairings) }, null, 2)
+      JSON.stringify({ week: weekNum, missingStats, standings, teams, matchups: buildMatchups(pairings) }, null, 2)
     );
   } finally {
     await context.close();

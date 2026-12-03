@@ -80,41 +80,34 @@ test('toChallengePlayer handles an empty bench slot without throwing', () => {
   });
 });
 
-test('enrichWithSleeperStats merges QB stats via yahooPlayerId -> playersMap -> weekStats', () => {
-  const player = { position: 'QB', yahooPlayerId: '30977', playerName: 'Josh Allen' };
-  const playersMap = new Map([['30977', { sleeperId: '6789', position: 'QB', team: 'BUF' }]]);
-  const weekStats = new Map([['6789', { pass_int: 2, pass_inc: 10, pass_lng: 40 }]]);
+const matchTo = (sleeperId) => () => ({ sleeperId });
 
-  enrichWithSleeperStats(player, { playersMap, weekStats });
+test('enrichWithSleeperStats merges the matched player\'s stats and reports no problem', () => {
+  const player = { position: 'QB', playerName: 'Drake Maye', points: 21.26 };
+  const weekStats = new Map([['11564', { pass_int: 3, pass_inc: 17, pass_lng: 36 }]]);
 
-  assert.deepStrictEqual(player, {
-    position: 'QB', yahooPlayerId: '30977', playerName: 'Josh Allen',
-    int: 2, inc: 10, lng: 40,
-  });
+  assert.equal(enrichWithSleeperStats(player, { matchPlayer: matchTo('11564'), weekStats }), null);
+  assert.deepStrictEqual(player, { position: 'QB', playerName: 'Drake Maye', points: 21.26, int: 3, inc: 17, lng: 36 });
 });
 
-test('enrichWithSleeperStats merges DEF stats via uppercased teamAbbreviation', () => {
-  const player = { position: 'DEF', teamAbbreviation: 'Buf', playerName: 'Bills' };
-  const playersMap = new Map();
-  const weekStats = new Map([['BUF', { sack: 3 }]]);
-
-  enrichWithSleeperStats(player, { playersMap, weekStats });
-
-  assert.deepStrictEqual(player, { position: 'DEF', teamAbbreviation: 'Buf', playerName: 'Bills', sack: 3 });
+test('enrichWithSleeperStats reports an unmatched player and leaves the stats off', () => {
+  const player = { position: 'QB', playerName: 'Nobody', points: 10 };
+  const matchPlayer = () => ({ reason: 'not found' });
+  assert.equal(enrichWithSleeperStats(player, { matchPlayer, weekStats: new Map() }), 'not found');
+  assert.deepStrictEqual(player, { position: 'QB', playerName: 'Nobody', points: 10 });
 });
 
-test('enrichWithSleeperStats leaves the player unchanged when there is no match', () => {
-  const player = { position: 'QB', yahooPlayerId: '99999', playerName: 'Nobody' };
-  const playersMap = new Map();
-  const weekStats = new Map();
-
-  enrichWithSleeperStats(player, { playersMap, weekStats });
-
-  assert.deepStrictEqual(player, { position: 'QB', yahooPlayerId: '99999', playerName: 'Nobody' });
+test('enrichWithSleeperStats reports a missing stat line only for a player who scored', () => {
+  const run = (points) =>
+    enrichWithSleeperStats({ position: 'QB', playerName: 'X', points }, { matchPlayer: matchTo('1'), weekStats: new Map() });
+  assert.match(run(12.5), /no stat line/);
+  assert.equal(run(0), null);
+  assert.equal(run(null), null);
 });
 
-test('enrichWithSleeperStats leaves an empty roster slot unchanged (no yahooPlayerId, no teamAbbreviation)', () => {
+test('enrichWithSleeperStats leaves an empty roster slot unchanged', () => {
   const player = { position: null, playerName: null, selected_position: 'BN' };
-  enrichWithSleeperStats(player, { playersMap: new Map(), weekStats: new Map() });
+  const matchPlayer = () => assert.fail('should not try to match an empty slot');
+  assert.equal(enrichWithSleeperStats(player, { matchPlayer, weekStats: new Map() }), null);
   assert.deepStrictEqual(player, { position: null, playerName: null, selected_position: 'BN' });
 });

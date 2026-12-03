@@ -1,7 +1,7 @@
 // yahoo/sleeper-stats.test.js
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const { extractChallengeStats, isCacheFresh, buildYahooIdIndex } = require('./sleeper-stats');
+const { extractChallengeStats, isCacheFresh, createPlayerMatcher, normalizeTeam } = require('./sleeper-stats');
 
 test('extractChallengeStats maps a QB stat line (live-captured 2026-08-26, Dak Prescott Week 1 2025)', () => {
   // Real response from https://api.sleeper.com/stats/nfl/2025/1?season_type=regular&position=QB
@@ -54,15 +54,82 @@ test('isCacheFresh is true when the cache is within maxAgeMs', () => {
   assert.equal(isCacheFresh({ fetchedAt: 1000 }, 5000, () => 2000), true);
 });
 
-test('buildYahooIdIndex keys by yahoo_id (stringified) and skips players with none', () => {
-  // Shape matches a real https://api.sleeper.app/v1/players/nfl entry (live-captured
-  // 2026-08-26), trimmed to the fields this function actually reads.
-  const playersById = {
-    '6462': { player_id: '6462', position: 'TE', team: null, yahoo_id: 32262 },
-    '11255': { player_id: '11255', position: 'OL', team: null, yahoo_id: null },
+// Trimmed shape of a real https://api.sleeper.app/v1/players/nfl entry. Most have
+// yahoo_id: null (live, 2026-12-03: only 225 of 872 active QB/RB/WR/TE/K have one).
+function sleeperPlayer(player_id, full_name, position, team, yahoo_id = null) {
+  return { player_id, full_name, position, fantasy_positions: [position], team, yahoo_id };
+}
+
+function matcher(players, weekTeams) {
+  return createPlayerMatcher(Object.fromEntries(players.map((p) => [p.player_id, p])), weekTeams);
+}
+
+function yahooPlayer(playerName, position, teamAbbreviation, yahooPlayerId = '1') {
+  return { playerName, position, teamAbbreviation, yahooPlayerId };
+}
+
+test('matcher finds a player with no yahoo_id by name, position and team', () => {
+  const match = matcher([sleeperPlayer('11564', 'Drake Maye', 'QB', 'NE')]);
+  assert.deepEqual(match(yahooPlayer('Drake Maye', 'QB', 'NE')), { sleeperId: '11564' });
+});
+
+test('matcher ignores suffixes and punctuation, and uses team to separate father and son', () => {
+  const match = matcher([
+    sleeperPlayer('1', 'Marvin Harrison', 'WR', null),
+    sleeperPlayer('2', 'Marvin Harrison', 'WR', 'ARI'),
+  ]);
+  assert.deepEqual(match(yahooPlayer('Marvin Harrison Jr.', 'WR', 'Ari')), { sleeperId: '2' });
+});
+
+test('matcher separates players who share a name by position and team', () => {
+  const match = matcher([
+    sleeperPlayer('1', 'Josh Allen', 'QB', 'BUF'),
+    sleeperPlayer('2', 'Josh Allen', 'LB', 'BUF'),
+    sleeperPlayer('3', 'Josh Allen', 'QB', 'SEA'),
+  ]);
+  assert.deepEqual(match(yahooPlayer('Josh Allen', 'QB', 'Buf')), { sleeperId: '1' });
+});
+
+test('matcher follows a team change through that week\'s team', () => {
+  const players = [sleeperPlayer('1', 'Joe Moved', 'RB', 'DAL')];
+  assert.deepEqual(matcher(players, new Map([['1', 'DEN']]))(yahooPlayer('Joe Moved', 'RB', 'Den')), { sleeperId: '1' });
+});
+
+test('matcher follows a team change through a yahoo_id that agrees on name and position', () => {
+  const match = matcher([sleeperPlayer('6806', 'J.K. Dobbins', 'RB', null, 32725)]);
+  assert.deepEqual(match(yahooPlayer('J.K. Dobbins', 'RB', 'Den', '32725')), { sleeperId: '6806' });
+});
+
+test('matcher reports instead of guessing', () => {
+  const reported = (players, player) => {
+    const result = matcher(players)(player);
+    assert.equal(result.sleeperId, undefined);
+    assert.match(result.reason, /Sleeper/);
   };
-  const index = buildYahooIdIndex(playersById);
-  assert.deepEqual(index.get('32262'), { sleeperId: '6462', position: 'TE', team: null });
-  assert.equal(index.has('null'), false);
-  assert.equal(index.size, 1);
+  // Only a namesake on another team.
+  reported([sleeperPlayer('1', 'Mike Williams', 'WR', 'LAC')], yahooPlayer('Mike Williams', 'WR', 'NYJ'));
+  // Two candidates that can't be told apart.
+  reported(
+    [sleeperPlayer('1', 'Mike Williams', 'WR', 'NYJ'), sleeperPlayer('2', 'Mike Williams Jr.', 'WR', 'NYJ')],
+    yahooPlayer('Mike Williams', 'WR', 'NYJ')
+  );
+  // Sleeper says this player has a different Yahoo id.
+  reported([sleeperPlayer('1', 'Mike Williams', 'WR', 'NYJ', 999)], yahooPlayer('Mike Williams', 'WR', 'NYJ'));
+  // A yahoo_id on someone with another name (Sleeper has duplicate yahoo_ids).
+  reported([sleeperPlayer('1', 'Someone Else', 'WR', 'NYJ', 1)], yahooPlayer('Mike Williams', 'WR', 'NYJ'));
+  // No team on either side is not agreement.
+  reported([sleeperPlayer('1', 'Mike Williams', 'WR', null)], yahooPlayer('Mike Williams', 'WR', null));
+});
+
+test('matcher matches a team defense by team code, across both sites\' spellings', () => {
+  const match = matcher([{ player_id: 'JAX', position: 'DEF', team: 'JAX' }, { player_id: 'WAS', position: 'DEF', team: 'WAS' }]);
+  assert.deepEqual(match(yahooPlayer('Jaguars', 'DEF', 'Jax')), { sleeperId: 'JAX' });
+  assert.deepEqual(match(yahooPlayer('Commanders', 'DEF', 'Wsh')), { sleeperId: 'WAS' });
+  assert.equal(match(yahooPlayer('Nobody', 'DEF', 'XXX')).sleeperId, undefined);
+});
+
+test('normalizeTeam handles case, aliases and a missing team', () => {
+  assert.equal(normalizeTeam('Jac'), 'JAX');
+  assert.equal(normalizeTeam('Buf'), 'BUF');
+  assert.equal(normalizeTeam(null), null);
 });
