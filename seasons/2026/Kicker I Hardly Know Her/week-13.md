@@ -320,17 +320,58 @@ Sources: [Rams final report](https://www.therams.com/team/injury-report/), [Dolp
 [Action Network](https://www.actionnetwork.com/nfl/chiefs-vs-rams-player-props-for-patrick-mahomes-blake-corum-konata-mumpfield) and
 [Sports Betting Dime](https://www.sportsbettingdime.com/news/nfl/chiefs-vs-rams-touchdown-picks-player-props-bet-tnf/) (props).
 
+### Pre-game check #4 (2026-12-03, Thu ~3:05pm PT; re-check before KC at LAR, lock 5:15pm PT)
+
+Scripts, one at a time: `get-matchup 13`, `get-alerts 13 7`, `fantasypros-ecr.js` (**12/03, 23-31 experts**), `run-challenge 13`. All worked; nothing asked of the owner.
+First-check-only steps skipped. **Lineup is set for tonight: no changes.**
+
+**Owner moves since check #3:** **Buccaneers DEF moved from BN to DEF** (Thu afternoon; fills the empty slot, as the checks asked). No other lineup changes or transactions.
+
+| Check | Result |
+|---|---|
+| Bucs in the DEF slot | **OK**: DEF = Buccaneers (DST3). All 9 starting slots are filled and no starter is tagged |
+| Corum starting | **OK**: RB, no tag, not on the Rams' final report. RB10 (8-13; was RB9), FLEX16. Next-best RB is Brown, RB21 |
+| Mahomes | **OK**: BN, no designation. QB10 vs. Allen QB1 |
+| Tonight's game | Unchanged: KC −1.5, 43.5 (LAR ~21). Kyren Williams (toe) still has no designation. Tonight's inactives weren't out yet (due ~3:45pm PT) |
+
+**News since check #3:**
+
+- **Gordon (RB2): Q tag removed; full practice Thursday** (ankle, limited Wed). This eases the late-scratch worry from check #3, and Friday's report settles it. ECR unchanged
+  (Brown RB21 / FLEX38, Gordon RB22 / FLEX40, Burden FLEX39). Implied totals: CIN ~24.75, MIA ~10. RB2 and FLEX stay with Sunday's check.
+- **Concepcion (BN):** still Q, limited again Thursday (hamstring).
+- **Loveland (IR):** still O, no practice again Thursday. Hold.
+- **Bucs DEF's opponent:** Herbert (LAC QB, concussion) practiced in full Thursday. Already in the line (TB −6, 41.5 → LAC ~17.75); the Bucs stay DST3.
+- **Russini:** Golden (WR, starting) is Q (ankle, limited Wed and Thu). Kelce plays tonight, no designation.
+
+**Alerts:** same names as check #3 (Loveland dropping; Bucs, McLaughlin and 49ers DEF adding). Nothing to act on. **Trades and claims:** none pending; priority 7; IR 1 of 2.
+**Challenge:** "Come On!" (highest score in a loss): no lineup constraint.
+
+**Open to-dos:**
+
+| Item | Status |
+|---|---|
+| Move the Bucs from BN to DEF | **Done** (verified `get-matchup`) |
+| RB2 Gordon vs. Brown; FLEX | **Carried over → Sun 12/6 lock-day check**, using Friday's report |
+| Final practice reports; weather | **Carried over → Sun 12/6 lock-day check** |
+| Confirm Wk12 stat corrections (Uncle Rico) | **Carried over → Fri 12/4 or later** |
+| QB implied-total tiebreak review | **Carried over → Wk13 post-game** |
+| Wk15 Longest Pass: no tiebreak in the rules | **Carried over → owner, before Wk15** |
+| Lock-day check | **Sun 12/6 8:30am PT**, covered by FF's scheduled checks (replaces the session-only reminder) |
+
+Sources: [Rams](https://www.therams.com/team/injury-report/), [Dolphins](https://www.miamidolphins.com/team/injury-report/), [Browns](https://www.clevelandbrowns.com/team/injury-report/),
+[Bears](https://www.chicagobears.com/team/injury-report/), [Bucs](https://www.buccaneers.com/team/injury-report/) and [Saints](https://www.neworleanssaints.com/team/injury-report/) injury reports; ESPN scoreboard (lines).
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
 |---|---|---|---|---|
-| Allen, Mahomes, Judkins, Tyson, McLaughlin | No Yahoo tag | Mahomes: full practice all week, no designation → **Low** | 2026-12-03 13:15 PT | Yahoo; [Rams/Chiefs report](https://www.therams.com/team/injury-report/) |
-| Colston Loveland | **O (Yahoo), on our IR** | Knee; no practice Wed or Thu; coach expects him back this season | 2026-12-03 13:15 PT | [Bears report](https://www.chicagobears.com/team/injury-report/); ESPN |
-| Isaiah Likely | No tag (was Q, groin, Wk12) | Not on the Giants' Wed report. Recently-returned bump, soft tissue: game 1 of 3 → **Medium** (play risk Low, limited risk Medium) | 2026-12-03 13:15 PT | [Giants report](https://www.giants.com/team/injury-report/) |
-| Chase Brown | No tag | Not on the Bengals' Wed report → **Low** health, role flag (59% snaps twice; Perine 14 carries in Wk12) | 2026-12-03 13:15 PT | [Bengals report](https://www.bengals.com/team/injury-report/); ESPN |
-| Ollie Gordon II | **Q (new)** | Ankle, limited Wed → **Medium** (play risk Medium, limited risk Medium); re-tier on Friday's report | 2026-12-03 13:15 PT | [Dolphins report](https://www.miamidolphins.com/team/injury-report/) |
-| KC Concepcion | **Q (new)** | Hamstring, limited Wed → **High** until he practices in full (bench) | 2026-12-03 13:15 PT | [Browns report](https://www.clevelandbrowns.com/team/injury-report/) |
-| Blake Corum | No tag | Not on the Rams' final report → **Low** | 2026-12-03 13:15 PT | [Rams report](https://www.therams.com/team/injury-report/) |
+| Allen, Mahomes, Judkins, Tyson, McLaughlin | No Yahoo tag | Mahomes: full practice all week, no designation → **Low** | 2026-12-03 15:05 PT | Yahoo; [Rams/Chiefs report](https://www.therams.com/team/injury-report/) |
+| Colston Loveland | **O (Yahoo), on our IR** | Knee; no practice Wed or Thu; coach expects him back this season | 2026-12-03 15:05 PT | [Bears report](https://www.chicagobears.com/team/injury-report/); ESPN |
+| Isaiah Likely | No tag (was Q, groin, Wk12) | Not on the Giants' Wed or Thu report. Recently-returned bump, soft tissue: game 1 of 3 → **Medium** (play risk Low, limited risk Medium) | 2026-12-03 15:05 PT | [Giants report](https://www.giants.com/team/injury-report/) |
+| Chase Brown | No tag | Not on the Bengals' Wed or Thu report → **Low** health, role flag (59% snaps twice; Perine 14 carries in Wk12) | 2026-12-03 15:05 PT | [Bengals report](https://www.bengals.com/team/injury-report/); ESPN |
+| Ollie Gordon II | No tag (Q removed Thu) | Ankle: limited Wed, **full Thu** → **Low** if Friday's report has no designation | 2026-12-03 15:05 PT | [Dolphins report](https://www.miamidolphins.com/team/injury-report/) |
+| KC Concepcion | Q | Hamstring, limited Wed and Thu → **High** until he practices in full (bench) | 2026-12-03 15:05 PT | [Browns report](https://www.clevelandbrowns.com/team/injury-report/) |
+| Blake Corum | No tag | Not on the Rams' final report → **Low** | 2026-12-03 15:05 PT | [Rams report](https://www.therams.com/team/injury-report/) |
 | Burden / St. Brown / Pickens | No tag | Recently-returned bumps ended in Wk12 (Burden concussion 2 of 2; St. Brown rib 2 of 2; Pickens hamstring 3 of 3) → **Low** | 2026-12-01 | Yahoo |
 
 Vegas: [Covers (Wk13 lines as of 12-1)](https://www.covers.com/nfl/week-13-odds-opening-lines-2026). Kickoffs: [CBS Sports (Wk13 schedule, ET)](https://www.cbssports.com/nfl/schedule/2026/regular/13/).
