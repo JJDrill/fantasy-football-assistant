@@ -356,7 +356,8 @@ snaps this week). Source accuracy through Wk12: ECR 14-9, usage 7-11, final call
 | 3 | 4th Qtr Maria | C.J. Stroud | 24.54 | 346 pass yds, 2 TD; 27 rush yds | 2.00 |
 | 9 | **J's Pancakes** | Josh Allen | 5.54 | 81 pass yds, 0 TD, 2 INT; 43 rush yds | 21.00 |
 
-Winner: **Knights Who Say Ni (Dak Prescott, 26.54)**, pre-stat-correction. We finished 9th of 10 (only Brian's Bo Nix, 3.46, was lower).
+Winner: **Knights Who Say Ni (Dak Prescott, 26.54)**. Re-run Thu 12/3 ~1:30pm PT: unchanged, and Yahoo lists no Wk12 stat
+corrections, but it can still apply them through today, so this isn't confirmed final (see re-run #3). We finished 9th of 10 (only Brian's Bo Nix, 3.46, was lower).
 
 **Shareable:**
 ```
@@ -364,7 +365,7 @@ Winner: **Knights Who Say Ni (Dak Prescott, 26.54)**, pre-stat-correction. We fi
 🥇 Knights Who Say Ni: Dak Prescott, 26.54 (291 pass yds, 2 TD, 1 INT; 1 rush TD)
 🥈 THE Lil Unk Rayrays: Caleb Williams, 25.30 (345 pass yds, 2 TD), 1.24 back
 🥉 4th Qtr Maria: C.J. Stroud, 24.54 (346 pass yds, 2 TD), 2.00 back
-(Pre-stat-correction)
+(Pre-stat-correction: Yahoo listed none as of Thu 12/3)
 ```
 
 ### Scouting accuracy
@@ -386,7 +387,7 @@ manager habits). No trades executed (deadline passed 11/21).
 - Chase Brown: 59% snaps two weeks running, 6.1 and 3.5: check his role.
 - Kicker: McLaughlin (TB) is now our kicker, so Shrader's Wk13 bye is moot; confirm TB plays Wk13. A mass-drop alert alone isn't a reason to swap again.
 - QB implied-total tiebreak review due at the Wk13 post-game.
-- `run-challenge.js` blank-`inc` fix still due before Wk15 (Longest Pass).
+- `run-challenge.js` blank-`inc` fix still due before Wk15 (Longest Pass). **Done 12/3** (see `week-13.md`).
 
 ### Owner decisions (2026-12-01, after the post-game)
 
@@ -426,6 +427,14 @@ Yahoo usually posts stat corrections Thursday, so a Tuesday re-run finding none 
 
 `get-scoreboard 12` and `run-challenge 12`: **no score moved.** All five matchups and every player on our roster match re-run #1. **Uncle Rico stands: Knights (Prescott 26.54)** over
 Rayrays (Williams 25.30) and Maria (Stroud 24.54). Nothing to regrade.
+
+### Post-game re-run #3 (2026-12-03, Thu ~1:30pm PT): Uncle Rico and stat corrections
+
+`run-challenge 12` (fixed version): **the winner didn't change.** All 10 starting QBs: Prescott 26.54, Williams 25.30, Stroud 24.54, Burrow 19.14, Lawrence 16.42,
+Shough 14.22, Cousins 10.24, Daniels 8.10, Allen 5.54, Nix 3.46. The top three and our 9th place match the recorded scores.
+
+**Are corrections in? Not confirmed.** Yahoo's [Stat Corrections page](https://football.fantasysports.yahoo.com/f1/109715/statcorrections?week=12) lists none for Wk12 but says they
+may still be applied "by Thursday, Dec 3" (today). From Fri 12/4 the same page settles it: if it still lists none, the result is final.
 
 ## Injury/Availability Report (cached)
 

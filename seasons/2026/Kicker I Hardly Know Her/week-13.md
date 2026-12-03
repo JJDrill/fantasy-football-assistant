@@ -167,6 +167,10 @@ D. Smith (WR6) on their bench.
 player we roster. Usage above was pulled by Sleeper id. If `scout-league`/`run-challenge` depend on the join for non-QBs, they may be missing data (scout-league's
 usage looked complete, so it likely joins by name too). Worth a look before Wk15.
 
+**Fixed 2026-12-03:** that join was also why `run-challenge.js` left `int`, `inc` and `lng` blank. It now matches on name + position + team (or Yahoo ID), and lists anyone it can't
+match under `missingStats` instead of guessing. Our roster: 15 of 15 matched (was 4); league: 155 of 155 (was 52). Wk4, 6, 7 and 9 challenge results are unchanged.
+**Wk15 longest pass (`lng`) works:** all 129 QB games in Wks 9-12 match ESPN.
+
 ### Owner decisions (2026-12-01, after check #1)
 
 | Decision | Owner's answer | Status |
@@ -306,7 +310,9 @@ Barner were the others (availability not re-checked).
 | Practice reports | **Done for Wed**; final reports carried over → Sunday check |
 | Weather | **Carried over → Sunday check** (early forecast: rain for JAX at CHI, flurries for MIA at DEN) |
 | QB implied-total tiebreak review | **Carried over → Wk13 post-game** |
-| `run-challenge.js` blank `inc`; `sleeper-stats.js` Yahoo-ID join | **Carried over → before Wk15** |
+| `run-challenge.js` blank `inc`; `sleeper-stats.js` Yahoo-ID join | **Done 12/3** (see the tooling note under check #1) |
+| Confirm Wk12 stat corrections (Uncle Rico) | **New → Fri 12/4 or later**: check Yahoo's Stat Corrections page for Wk12 (link in `week-12.md` re-run #3) |
+| Wk15 Longest Pass: no tiebreak in the rules | **New → owner, before Wk15**: ask the commissioner how a tie is settled |
 | Lock-day check | **Sun 12/6 8:43am PT**: the reminder lives only in the check #1 session, not verified from here. Re-schedule it if that session is closed |
 
 Sources: [Rams final report](https://www.therams.com/team/injury-report/), [Dolphins report](https://www.miamidolphins.com/team/injury-report/),
