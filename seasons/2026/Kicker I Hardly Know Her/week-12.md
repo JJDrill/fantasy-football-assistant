@@ -356,8 +356,8 @@ snaps this week). Source accuracy through Wk12: ECR 14-9, usage 7-11, final call
 | 3 | 4th Qtr Maria | C.J. Stroud | 24.54 | 346 pass yds, 2 TD; 27 rush yds | 2.00 |
 | 9 | **J's Pancakes** | Josh Allen | 5.54 | 81 pass yds, 0 TD, 2 INT; 43 rush yds | 21.00 |
 
-Winner: **Knights Who Say Ni (Dak Prescott, 26.54)**. Re-run Thu 12/3 ~1:30pm PT: unchanged, and Yahoo lists no Wk12 stat
-corrections, but it can still apply them through today, so this isn't confirmed final (see re-run #3). We finished 9th of 10 (only Brian's Bo Nix, 3.46, was lower).
+Winner: **Knights Who Say Ni (Dak Prescott, 26.54)**. **Final** (confirmed Fri 12/4): Yahoo made no Wk12 stat corrections and
+the window closed Thu 12/3 (see re-run #4). We finished 9th of 10 (only Brian's Bo Nix, 3.46, was lower).
 
 **Shareable:**
 ```
@@ -365,7 +365,7 @@ corrections, but it can still apply them through today, so this isn't confirmed 
 🥇 Knights Who Say Ni: Dak Prescott, 26.54 (291 pass yds, 2 TD, 1 INT; 1 rush TD)
 🥈 THE Lil Unk Rayrays: Caleb Williams, 25.30 (345 pass yds, 2 TD), 1.24 back
 🥉 4th Qtr Maria: C.J. Stroud, 24.54 (346 pass yds, 2 TD), 2.00 back
-(Pre-stat-correction: Yahoo listed none as of Thu 12/3)
+(Final: no Yahoo stat corrections for Wk12)
 ```
 
 ### Scouting accuracy
@@ -435,6 +435,12 @@ Shough 14.22, Cousins 10.24, Daniels 8.10, Allen 5.54, Nix 3.46. The top three a
 
 **Are corrections in? Not confirmed.** Yahoo's [Stat Corrections page](https://football.fantasysports.yahoo.com/f1/109715/statcorrections?week=12) lists none for Wk12 but says they
 may still be applied "by Thursday, Dec 3" (today). From Fri 12/4 the same page settles it: if it still lists none, the result is final.
+
+### Post-game re-run #4 (2026-12-04, Fri ~9am PT): Uncle Rico is final
+
+- **Stat corrections:** Yahoo's [page](https://football.fantasysports.yahoo.com/f1/109715/statcorrections?week=12) lists none for Wk12, and its Thu 12/3 deadline has passed. The same page
+  does show a Wk10 correction (Raiders DEF), so an empty list means there were none.
+- **`run-challenge 12`:** all 10 starting QB scores match re-run #3. **Knights (Prescott 26.54) win**, then Rayrays (Williams 25.30) and Maria (Stroud 24.54); we're 9th (Allen 5.54).
 
 ## Injury/Availability Report (cached)
 
