@@ -428,6 +428,67 @@ Sources: [Dolphins final report](https://www.miamidolphins.com/news/injury-repor
 [Fantasy Footballers weather](https://www.thefantasyfootballers.com/analysis/nfl-week-13-weather-conditions-fantasy-football-6/), [nflweather.com Wk13](https://www.nflweather.com/week/2026/week-13),
 [FantasyAlarm weather](https://www.fantasyalarm.com/articles/nfl/nfl-weather/nfl-week-13-weather-report-fantasy-football-dfs-impact/199621).
 
+### Pre-game check #6 (2026-12-06, Sun ~8:30-8:50am PT; lock-day check, 10:00am PT locks)
+
+Scripts, one at a time: `get-matchup 13`, `get-alerts 13 1`, `fantasypros-ecr.js` (**12/06, 30 experts**; up from 19-20 last night), `run-challenge 13`. All worked; nothing asked of
+the owner. Started ~85 minutes before the 10am lock, so the full ECR re-pull ran (not a slip). **No changes: nothing has to change in Yahoo.**
+
+**Owner moves since check #5:** none (`userTeamTransactions` empty; lineup identical to check #5).
+
+**ECR re-pull (12/06, 30 experts), every slot's best alternative re-ranked:**
+
+| Slot | Starter | ECR | Best alternative (bench) | Verdict |
+|---|---|---|---|---|
+| QB | Allen | QB1 | Mahomes QB11 (already played, 15.2) | Keep |
+| RB | Corum | — | — | Locked (12.0 Thu) |
+| RB | Gordon | **RB22** / FLEX41 | Brown **RB21** / FLEX39; Judkins RB28 / FLEX52 | Keep Gordon (see below) |
+| WR | St. Brown | WR2 | — | Keep |
+| WR | Pickens | WR11 | Concepcion WR26, Tyson WR35 | Keep |
+| TE | Likely | TE3 | (none on roster; Loveland O on IR) | Keep (top-3 TE starts) |
+| FLEX | Burden | WR15 / **FLEX37** | Brown FLEX39, Gordon FLEX41 | Keep |
+| K | McLaughlin | K4 (up from K7) | — | Keep |
+| DEF | Buccaneers | DST3 | — | Keep |
+
+- **RB2 and FLEX together:** Brown and Gordon flipped back (RB21 vs. RB22, one spot), and Burden / Brown / Gordon sit at FLEX37 / 39 / 41, all inside the ~10-spot coin-flip window.
+  Two rules give the same answer. RB rule: within ~8 spots, usage breaks it, and Gordon's 84% Wk12 snap share beats Brown's 59%. FLEX rule: in a coin flip across all three, the
+  **later kickoff** starts, so Gordon (1:05pm) plays and Burden (FLEX ECR favorite) beats Brown for the 10am spot. Judkins (FLEX52) is 15 back, outside the window.
+- **Usage-vs.-Vegas disagreement stays logged** (MIA ~10.5 vs. CIN ~24.5) for the post-game. New: **Burrow is listed questionable** (CBS tracker); if he sits, CIN's total drops,
+  which only weakens the case for Brown.
+- **Burden weather flag stands:** JAX at CHI is still one of the slate's worst games (heavy rain, gusts 20-30+ mph). The 30-expert ranks still have him FLEX37, ahead of Brown. Flagged,
+  not acted on (no rule lets weather flip a FLEX coin flip). Brown for Burden stays a defensible owner call; both lock at 10am.
+- **Jaguars inactives:** Tuten, Parker Washington and Brenton Strange are out for JAX (Black and Teal). Nothing changes for Burden.
+
+**Inactives / status:** all eight starters left to play have no Yahoo tag (`get-matchup` 8:31am PT). The 10am inactive lists were not yet fully posted in search results at ~8:45am PT;
+none of the sources lists St. Brown, Burden, Likely or McLaughlin as out. ESPN reports **Concepcion will play** (bench). **Gordon's inactives come ~11:35am PT**, after every bench
+RB/WR locks at 10am. With no designation the risk is low; if he's a surprise inactive there's no bench swap.
+
+**Weather (carried over from check #5):** SF at NYG: sunny, ~50°F, ~9% rain, east wind ~9 mph. LAC at TB: ~82°F, ~0% rain, light wind. Both low impact; no change for Likely or McLaughlin.
+
+**Alerts (`get-alerts 13 1`):** Loveland dropping (2.8k drops): still O, on our IR, hold. Bucs DEF, McLaughlin and 49ers DEF (Russini) adding: streaming churn that matches their ranks.
+League: only the 12/5 moves already logged (Queen: Fields, Cameron; Dusty: Wilson for Antonio Williams). **Claims:** none pending; priority 7. **IR:** 1 of 2, Loveland still O, so
+no Error #845 risk. **Trades:** none pending; deadline passed.
+
+**Russini:** Golden still Q in Yahoo (their starting WR; Downs, Egbuka and Metcalf are on their bench). Kelce 4.9 Thursday.
+
+**Challenge:** "Come On!" (highest score in a loss). `run-challenge 13`: only Thursday points so far. No lineup constraint: maximize points.
+
+**Open to-dos:**
+
+| Item | Status |
+|---|---|
+| Lock-day check | **Done** (this check) |
+| Weather NYG and TB | **Done**: both dry, light wind |
+| Confirm inactives | **Done** for what's posted: no starter listed out. Gordon's list (~11:35am PT) can't be checked before the 10am bench locks |
+| QB implied-total tiebreak review | **Carried over → Wk13 post-game** |
+| Usage-vs.-Vegas test case (Gordon vs. Brown) | **Carried over → Wk13 post-game** (log in `reference/source-accuracy.md`) |
+| Wk15 Longest Pass: no tiebreak in the rules | **Carried over → owner, before Wk15** |
+
+Sources: [ESPN Wk13 inactives](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active),
+[CBS Sports Wk13 inactives tracker](https://www.cbssports.com/nfl/news/nfl-week-13-inactives-injury-tracker-latest-news-updates/live/),
+[Black and Teal: Jaguars inactives](https://blackandteal.com/jaguars-inactives-vs-bears-in-week-13-bhayshul-tuten-and-parker-washington-out),
+[DraftKings Network Wk13 weather](https://dknetwork.draftkings.com/2026/12/04/nfl-week-13-weather-forecast/), [CBS Sports Wk13 weather](https://www.cbssports.com/nfl/news/nfl-week-13-games-impacted-by-weather-snow-rain-updates/),
+[Yahoo Wk13 weather updates](https://sports.yahoo.com/nfl/articles/nfl-weather-updates-week-13-160802201.html).
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
@@ -439,6 +500,7 @@ Sources: [Dolphins final report](https://www.miamidolphins.com/news/injury-repor
 | Ollie Gordon II | No tag; **off the final report** | Ankle: limited Wed, full Thu and Fri, no game status → **Low** | 2026-12-05 Sat PT | [Dolphins final report](https://www.miamidolphins.com/news/injury-report-week-13-dolphins-at-broncos) |
 | KC Concepcion | No tag; **off the final report** | Hamstring, limited all week, no designation → **Medium** (bench) | 2026-12-05 Sat PT | [Yahoo](https://sports.yahoo.com/nfl/articles/kc-concepcion-cleared-week-13-201327551.html) |
 | Luther Burden III | No tag | Not on the Bears' final report (only Loveland out) → **Low** | 2026-12-05 Sat PT | Yahoo; NFL.com Wk13 statuses |
+| All Sunday/Monday starters (Allen, Gordon, St. Brown, Pickens, Likely, Burden, McLaughlin) | No Yahoo tag | Lock-day: none listed out in posted inactives (~8:45am PT); Gordon's list posts ~11:35am PT. KC Concepcion (BN) will play (ESPN) | 2026-12-06 08:45 PT | Yahoo; [ESPN inactives](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active) |
 | Blake Corum | No tag | Not on the Rams' final report → **Low** | 2026-12-03 15:05 PT | [Rams report](https://www.therams.com/team/injury-report/) |
 | Burden / St. Brown / Pickens | No tag | Recently-returned bumps ended in Wk12 (Burden concussion 2 of 2; St. Brown rib 2 of 2; Pickens hamstring 3 of 3) → **Low** | 2026-12-01 | Yahoo |
 
