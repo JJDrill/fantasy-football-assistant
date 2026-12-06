@@ -87,6 +87,11 @@ Chains `weekly-recap` and `challenge-tracker`.
        (Pre-stat-correction)
        ```
        Save it in the week file too, under "Challenge", as "Shareable".
+     - **Ties** (owner decision, 2026-12-05): start from `run-challenge.js`'s `challenge` output (`places`, `ranked`,
+       `shareable`). It ranks with shared places (two tied for 1st, then 3rd) and names no winner when 1st is tied.
+       Both versions must show the tie: every tied entry gets its own line, marked "TIE for 1st/2nd/3rd", and a tie for
+       1st adds the "⚠️ TIE: ask the commissioner" line. You may add stat-line detail to the generated block, but never
+       drop a tied entry or the tie marks. Only Week 6 has a tiebreak (team score), and the script applies it.
 
 8. **Update the tracking logs** (record outcomes; these don't make next-week decisions):
    - **Source accuracy:** for each close call logged in

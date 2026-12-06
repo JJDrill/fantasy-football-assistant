@@ -33,3 +33,7 @@ in `seasons/2026/Kicker I Hardly Know Her/reference/challenges.md`.
    corrections (per the league rules).
 6. If the week's rule mentions a tiebreak (only Week 6 currently specifies one — highest
    team fantasy score that week), apply it explicitly if a tie occurs, and say so.
+   **Every other tie** (owner decision, 2026-12-05): don't pick a winner. List every tied team
+   with its player and value and say "TIE: ask the commissioner". `run-challenge.js` does this
+   in its `challenge` output (`winner: null`, `tieForFirst: true`, shared ranks in `places`);
+   do the same by hand on the manual path.

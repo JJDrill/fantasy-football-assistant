@@ -111,3 +111,78 @@ test('enrichWithSleeperStats leaves an empty roster slot unchanged', () => {
   assert.equal(enrichWithSleeperStats(player, { matchPlayer, weekStats: new Map() }), null);
   assert.deepStrictEqual(player, { position: null, playerName: null, selected_position: 'BN' });
 });
+
+const { summarizeChallenge } = require('./run-challenge');
+const { CHALLENGES } = require('./challenge-config');
+
+const qbTeam = (team_name, name, lng) => ({
+  team_name,
+  players: [{ name, selected_position: 'QB', position: 'QB', lng }],
+});
+
+test('summarizeChallenge: a tie for 1st has no winner and the shareable block flags it', () => {
+  const teams = [qbTeam('Knights', 'Prescott', 64), qbTeam('Maria', 'Stafford', 64), qbTeam('Brian', 'Maye', 51)];
+  const summary = summarizeChallenge(CHALLENGES[15], { teams, matchups: [] });
+  assert.equal(summary.winner, null);
+  assert.equal(summary.tieForFirst, true);
+  assert.equal(summary.note, 'TIE: ask the commissioner');
+  assert.deepStrictEqual(summary.places.map((p) => [p.rank, p.team_name, p.player, p.value]), [
+    [1, 'Knights', 'Prescott', 64],
+    [1, 'Maria', 'Stafford', 64],
+    [3, 'Brian', 'Maye', 51],
+  ]);
+  assert.equal(
+    summary.shareable,
+    [
+      '🏈 Wk15 Longest Pass: longest pass by a starting QB',
+      '⚠️ TIE: ask the commissioner (no Wk15 tiebreak in the rules)',
+      '🥇 Knights: Prescott, 64 yds (TIE for 1st)',
+      '🥇 Maria: Stafford, 64 yds (TIE for 1st)',
+      '🥉 Brian: Maye, 51 yds, 13 back',
+      '(Pre-stat-correction)',
+    ].join('\n')
+  );
+});
+
+test('summarizeChallenge: a tie for 3rd lists both tied entries, 1st is the winner', () => {
+  const teams = [
+    qbTeam('Knights', 'Prescott', 70),
+    qbTeam('Maria', 'Stafford', 60),
+    qbTeam('Brian', 'Maye', 51),
+    qbTeam('Unk', 'Williams', 51),
+    qbTeam('Dusty', 'Love', 30),
+  ];
+  const summary = summarizeChallenge(CHALLENGES[15], { teams, matchups: [] });
+  assert.equal(summary.winner.player, 'Prescott');
+  assert.equal(summary.tieForFirst, false);
+  assert.equal(summary.ranked.length, 5);
+  assert.equal(
+    summary.shareable,
+    [
+      '🏈 Wk15 Longest Pass: longest pass by a starting QB',
+      '🥇 Knights: Prescott, 70 yds',
+      '🥈 Maria: Stafford, 60 yds, 10 back',
+      '🥉 Brian: Maye, 51 yds, 19 back (TIE for 3rd)',
+      '🥉 Unk: Williams, 51 yds, 19 back (TIE for 3rd)',
+      '(Pre-stat-correction)',
+    ].join('\n')
+  );
+});
+
+test('summarizeChallenge: no tie gives one winner and a plain top 3', () => {
+  const teams = [qbTeam('Knights', 'Prescott', 45), qbTeam('Maria', 'Stafford', 72), qbTeam('Brian', 'Maye', 58)];
+  const summary = summarizeChallenge(CHALLENGES[15], { teams, matchups: [] });
+  assert.equal(summary.winner.team_name, 'Maria');
+  assert.equal(summary.note, null);
+  assert.doesNotMatch(summary.shareable, /TIE/);
+  assert.match(summary.shareable, /🥉 Knights: Prescott, 45 yds, 27 back/);
+});
+
+test('summarizeChallenge: team-score challenges list the team with no player', () => {
+  const matchups = [
+    { teams: [{ team_name: 'A', score: 120 }, { team_name: 'B', score: 100 }] },
+    { teams: [{ team_name: 'C', score: 90 }, { team_name: 'D', score: 88 }] },
+  ];
+  const summary = summarizeChallenge(CHALLENGES[11], { teams: [], matchups });
+  assert.match(summary.shareable, /🥇 A, 20 pts\n🥈 C, 2 pts, 18 back/);
+});

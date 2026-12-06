@@ -144,3 +144,92 @@ test('week 13: highest-scoring team that still loses', () => {
   const winner = evaluateTeamScoreChallenge(config, matchups);
   assert.equal(winner.team_name, 'A'); // A lost 120-130, highest score among losers
 });
+
+// Ties (owner decision, 2026-12-05): no tiebreak in the rules -> show the tie, flag it for
+// the commissioner, never pick the first-seen entry. Ranks are shared: 1, 1, 3.
+const { rankChallenge, TIE_NOTE } = require('./evaluate-challenge');
+const { CHALLENGES } = require('./challenge-config');
+
+const qb = (team_name, name, lng, extra = {}) => ({
+  team_name,
+  players: [{ name, selected_position: 'QB', position: 'QB', lng, ...extra }],
+});
+
+test('week 15: a tie for 1st returns every tied QB and no single winner', () => {
+  const teams = [qb('A', 'Allen', 64), qb('B', 'Maye', 64), qb('C', 'Goff', 51)];
+  const result = evaluatePlayerStatChallenge(CHALLENGES[15], teams);
+  assert.equal(result.tie, true);
+  assert.equal(result.note, TIE_NOTE);
+  assert.deepEqual(result.entries.map((e) => [e.team_name, e.name, e.value]), [
+    ['A', 'Allen', 64],
+    ['B', 'Maye', 64],
+  ]);
+});
+
+test('week 15: places below a tie for 1st skip to 3rd', () => {
+  const teams = [qb('A', 'Allen', 64), qb('B', 'Maye', 64), qb('C', 'Goff', 51)];
+  const ranked = rankChallenge(CHALLENGES[15], { teams });
+  assert.deepEqual(ranked.map((r) => [r.name, r.rank, r.tied, r.gap]), [
+    ['Allen', 1, true, 0],
+    ['Maye', 1, true, 0],
+    ['Goff', 3, false, 13],
+  ]);
+});
+
+test('week 15: a tie for 2nd shares 2nd, the next place is 4th, 1st is a clean winner', () => {
+  const teams = [qb('A', 'Allen', 70), qb('B', 'Maye', 55), qb('C', 'Goff', 55), qb('D', 'Love', 40)];
+  const ranked = rankChallenge(CHALLENGES[15], { teams });
+  assert.deepEqual(ranked.map((r) => [r.name, r.rank, r.tied]), [
+    ['Allen', 1, false],
+    ['Maye', 2, true],
+    ['Goff', 2, true],
+    ['Love', 4, false],
+  ]);
+  assert.equal(evaluatePlayerStatChallenge(CHALLENGES[15], teams).name, 'Allen');
+});
+
+test('week 15: no tie ranks 1, 2, 3 with gaps to 1st', () => {
+  const teams = [qb('A', 'Allen', 48), qb('B', 'Maye', 66), qb('C', 'Goff', 57)];
+  const ranked = rankChallenge(CHALLENGES[15], { teams });
+  assert.deepEqual(ranked.map((r) => [r.name, r.rank, r.tied, r.gap]), [
+    ['Maye', 1, false, 0],
+    ['Goff', 2, false, 9],
+    ['Allen', 3, false, 18],
+  ]);
+  const winner = evaluatePlayerStatChallenge(CHALLENGES[15], teams);
+  assert.equal(winner.tie, undefined);
+  assert.equal(winner.name, 'Maye');
+});
+
+test('week 6: equal sacks settled by the team-score tiebreak are not a tie', () => {
+  const def = (team_name, name, sack, teamTotal) => ({
+    team_name,
+    teamTotal,
+    players: [{ name, selected_position: 'DEF', position: 'DEF', sack }],
+  });
+  const ranked = rankChallenge(CHALLENGES[6], { teams: [def('A', 'Steelers', 5, 84.5), def('B', 'Ravens', 5, 146.52)] });
+  assert.deepEqual(ranked.map((r) => [r.name, r.rank, r.tied, Boolean(r.decidedByTiebreak)]), [
+    ['Ravens', 1, false, false],
+    ['Steelers', 2, false, true],
+  ]);
+});
+
+test('week 7: TEs equally close to 69 (one over, one under) tie', () => {
+  const te = (team_name, name, yds) => ({
+    team_name,
+    players: [{ name, selected_position: 'TE', position: 'TE', 'rec yds': yds }],
+  });
+  const result = evaluatePlayerStatChallenge(CHALLENGES[7], [te('A', 'Over', 73), te('B', 'Under', 65)]);
+  assert.equal(result.tie, true);
+  assert.equal(result.entries.length, 2);
+});
+
+test('week 10: equal margins of defeat tie despite float noise', () => {
+  const matchups = [
+    { teams: [{ team_name: 'A', score: 100.3 }, { team_name: 'B', score: 100.1 }] }, // B lost by 0.2 (float: 0.19999…)
+    { teams: [{ team_name: 'C', score: 90.2 }, { team_name: 'D', score: 90 }] }, // D lost by 0.2
+  ];
+  const result = evaluateTeamScoreChallenge(CHALLENGES[10], matchups);
+  assert.equal(result.tie, true);
+  assert.deepEqual(result.entries.map((e) => e.team_name), ['B', 'D']);
+});

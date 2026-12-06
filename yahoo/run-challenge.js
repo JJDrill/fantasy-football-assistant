@@ -10,6 +10,8 @@ const {
   createPlayerMatcher,
   extractChallengeStats,
 } = require('./sleeper-stats');
+const { CHALLENGES } = require('./challenge-config');
+const { rankChallenge, TIE_NOTE } = require('./evaluate-challenge');
 
 // This league's current NFL season. Hardcoded, matching this codebase's existing
 // convention of hardcoding league-specific constants (see LEAGUE_ID in
@@ -53,6 +55,59 @@ function enrichWithSleeperStats(player, { matchPlayer, weekStats }) {
 function toChallengePlayer(rosterEntry) {
   const { playerName, selected_position, teamAbbreviation, opponent, yahooPlayerId, ...rest } = rosterEntry;
   return { name: playerName, selected_position, ...rest };
+}
+
+const MEDALS = { 1: '🥇', 2: '🥈', 3: '🥉' };
+const ORDINALS = { 1: '1st', 2: '2nd', 3: '3rd' };
+const fmt = (n) => String(Math.round(n * 100) / 100);
+
+// One line of the shareable block. A tied place says so on every tied line; the Week 6
+// tiebreak (the only one the rules give) says who it went against.
+function formatPlace(place, unit) {
+  const who = place.player ? `${place.team_name}: ${place.player}` : place.team_name;
+  let line = `${MEDALS[place.rank]} ${who}, ${fmt(place.value)} ${unit}`;
+  if (place.rank > 1 && place.gap > 0) line += `, ${fmt(place.gap)} back`;
+  if (place.tied) line += ` (TIE for ${ORDINALS[place.rank]})`;
+  if (place.decidedByTiebreak) line += ' (tied on the stat, lost the team-score tiebreak)';
+  return line;
+}
+
+// Plain-text top 3 for the league group chat (post-game-check's "Shareable" block). Every
+// entry ranked 3rd or better is listed, so a tie can make it longer than three lines.
+function formatShareable(summary, { footer = '(Pre-stat-correction)' } = {}) {
+  const lines = [`🏈 Wk${summary.week} ${summary.name}: ${summary.title}`];
+  if (summary.tieForFirst) lines.push(`⚠️ ${TIE_NOTE} (no Wk${summary.week} tiebreak in the rules)`);
+  if (summary.places.length === 0) lines.push('No eligible entries.');
+  for (const place of summary.places) lines.push(formatPlace(place, summary.unit));
+  if (footer) lines.push(footer);
+  return lines.join('\n');
+}
+
+// The week's challenge result from run-challenge's own data: the top 3 places with shared
+// ranks, and no winner when 1st is tied (owner decision, 2026-12-05: show ties and flag
+// them for the commissioner). Every eligible entry is in `ranked` for the full table.
+function summarizeChallenge(config, { teams, matchups }) {
+  const ranked = rankChallenge(config, { teams, matchups }).map((r) => {
+    const place = { rank: r.rank, tied: r.tied, team_name: r.team_name, player: r.name ?? null, value: r.value, gap: r.gap };
+    if (r.decidedByTiebreak) place.decidedByTiebreak = true;
+    return place;
+  });
+  const places = ranked.filter((p) => p.rank <= 3);
+  const first = ranked.filter((p) => p.rank === 1);
+  const tieForFirst = first.length > 1;
+  const summary = {
+    week: config.week,
+    name: config.name,
+    title: config.title,
+    unit: config.unit,
+    winner: first.length === 1 ? first[0] : null,
+    tieForFirst,
+    note: tieForFirst ? TIE_NOTE : null,
+    places,
+    ranked,
+  };
+  summary.shareable = formatShareable(summary);
+  return summary;
 }
 
 async function main() {
@@ -116,15 +171,23 @@ async function main() {
       };
     });
 
-    console.log(
-      JSON.stringify({ week: weekNum, missingStats, standings, teams, matchups: buildMatchups(pairings) }, null, 2)
-    );
+    const matchups = buildMatchups(pairings);
+    const config = CHALLENGES[weekNum];
+    const challenge = config ? summarizeChallenge(config, { teams, matchups }) : null;
+    console.log(JSON.stringify({ week: weekNum, challenge, missingStats, standings, teams, matchups }, null, 2));
   } finally {
     await context.close();
   }
 }
 
-module.exports = { attachMatchupResult, buildMatchups, toChallengePlayer, enrichWithSleeperStats };
+module.exports = {
+  attachMatchupResult,
+  buildMatchups,
+  toChallengePlayer,
+  enrichWithSleeperStats,
+  summarizeChallenge,
+  formatShareable,
+};
 
 if (require.main === module) {
   main().catch((err) => {
