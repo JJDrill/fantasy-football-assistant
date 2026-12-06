@@ -489,6 +489,23 @@ Sources: [ESPN Wk13 inactives](https://www.espn.com/fantasy/football/story/_/pag
 [DraftKings Network Wk13 weather](https://dknetwork.draftkings.com/2026/12/04/nfl-week-13-weather-forecast/), [CBS Sports Wk13 weather](https://www.cbssports.com/nfl/news/nfl-week-13-games-impacted-by-weather-snow-rain-updates/),
 [Yahoo Wk13 weather updates](https://sports.yahoo.com/nfl/articles/nfl-weather-updates-week-13-160802201.html).
 
+### Open-spot waiver look (2026-12-06, Sun ~9:40-9:50am PT; owner asked "since we have someone in IR, should we look into a quick waiver?")
+
+Scripts, one at a time: `get-free-agents TE`, `fantasypros-ecr.js` (**12/06, 36 experts**), `get-free-agents WR`. Lineup unchanged (check #6). **No changes made in Yahoo.**
+Loveland on IR (1 of 2) leaves 14 of 15 active, so the open bench spot costs no drop.
+
+**Recommendation: add AJ Barner (SEA TE, TE12 this week), a free agent now. No drop needed.** Bench only; Likely (TE3) stays the starter.
+
+- **Why a TE:** Likely is our only active TE, and Loveland (knee, no timetable) is out for a while. Barner is the best free-agent TE by ECR (TE12; next are Dulcich TE15,
+  Roush TE16, Higbee TE17). He's insurance if Likely gets hurt today or tags in Wk14, and a usable TE if we need one.
+- **Why not a WR for Pickens' Wk14 bye:** every free-agent WR ranks below our bench (Keenan Allen WR38, Tank Dell WR40, Tre' Harris WR41, Kupp WR44 vs. Concepcion WR25,
+  Tyson WR33). Wk14 cover stays Burden / Concepcion / Tyson.
+- **Deadline:** SEA plays DAL Monday night (**Mon 12/7, 5:15pm PT**). He's a free agent until that kickoff; after it he goes to waivers (~Wed). Adding now has no
+  downside (no drop; the acquisition cap isn't a constraint) and keeps another team from taking him first.
+- **Runner-up: Greg Dulcich (MIA TE, TE15)**, free agent; must be added before MIA at DEN **today 1:05pm PT**. Higbee and Parkinson (LAR) are on waivers (Dec 9);
+  Roush (CHI) locks at 10am.
+- **Later:** when Loveland comes off IR, activating him needs an open spot; Barner is the natural drop then.
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
