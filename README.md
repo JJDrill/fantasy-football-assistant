@@ -22,20 +22,29 @@ The official Yahoo Fantasy Sports API is **not available**. Access was requested
 Invoke these from Claude Code by describing what you want, or by name. Each one is defined
 in `.claude/skills/<name>/SKILL.md`.
 
+Listed roughly in the order of a league week.
+
 | Skill | What it does |
 |---|---|
-| `challenge-tracker` | Tells you who's winning (or won) a given week's $10 side-challenge, per the rules in `seasons/2026/Kicker I Hardly Know Her/reference/challenges.md`. |
+| `pre-game-check` | Gets you ready for the coming week: lineup set correctly, no inactive starters, trades accounted for, this week's challenge rule known. The first check of the week also covers byes, waiver targets, a trade scan and the legal watch list (players with arrests or possible suspensions). Run it several times a week (it commits after each check). |
 | `lineup-advice` | Start/sit recommendations for your roster for a given week. |
 | `waiver-targets` | Suggests free-agent pickups based on your roster needs. |
-| `trade-analyzer` | Evaluates a specific trade offer (your side vs. theirs). |
-| `weekly-recap` | Generates a flavorful, data-grounded recap/trash-talk writeup of your matchup. |
+| `trade-analyzer` | Evaluates a specific trade offer (your side vs. theirs) and logs it. |
+| `trade-finder` | Scans the whole league for trades worth proposing, instead of judging one offer. |
 | `team-scout` | Weekly scouting: a summary row for every team, plus full reports on this and next week's opponents and live trade partners (`node yahoo/scout-league.js <week>`). Separately, `node yahoo/grade-league-decisions.js <week>` grades every manager's start/sit calls to test our lineup rules (`reference/league-decisions.md`). |
+| `challenge-tracker` | Tells you who's winning (or won) a given week's $10 side-challenge, per the rules in `seasons/2026/Kicker I Hardly Know Her/reference/challenges.md`. |
+| `post-game-check` | Reviews a finished week: recap, challenge result, and a look at every decision we made, separating what we controlled from what was luck. |
+| `weekly-recap` | Generates a flavorful, data-grounded recap/trash-talk writeup of your matchup. |
 
 **Example prompts:**
-- "Who's winning this week's challenge?"
+- "Run the pre-game check for this week."
 - "Help me set my lineup for this week."
 - "Should I add anyone off waivers?"
 - "Is this trade fair: I give up X, get Y?"
+- "Find me some trades."
+- "Scout the league for this week."
+- "Who's winning this week's challenge?"
+- "Do the post-game review for last week."
 - "Write me a recap of this week's matchup."
 
 If a script can't get something (for example, the Yahoo session has expired), the skill
@@ -55,9 +64,8 @@ The skills get live data through Playwright browser automation:
      `login.js` can't finish. Copy a logged-in session from another checkout instead. Only
      these files are needed (the full profile is several GB of cache):
      `Local State` plus `Default/{Network,Preferences,Local Storage,Session Storage,Web Data}`.
-4. That's it — `challenge-tracker`, `lineup-advice`, `trade-analyzer`, `waiver-targets`,
-   and `weekly-recap` will now use `node yahoo/get-*.js` / `node yahoo/run-challenge.js`
-   automatically instead of asking you to paste screenshots.
+4. That's it. The skills now run the `node yahoo/*.js` scripts themselves (rosters, matchups,
+   free agents, challenge standings) instead of asking you to paste screenshots.
 
 **Note:** This setup is specific to the "Kicker? I Hardly Know Her" league (hardcoded league
 ID and URL in `yahoo/pages/base-page.js`). To use this for a different league, you'd need to
@@ -107,7 +115,7 @@ methodology/             Cross-season methodology (standing rules, source tierin
 seasons/2026/Kicker I Hardly Know Her/reference/
                          League rules, weekly challenge definitions, and other
                          2026/this-league-specific reference data
-.claude/skills/           The five skills listed above
+.claude/skills/           The skills listed above
 docs/superpowers/         Design spec and implementation plan for this project
 ```
 
