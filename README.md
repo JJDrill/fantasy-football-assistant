@@ -60,7 +60,10 @@ of a roster, matchup, or scoreboard from the Yahoo app).
    Fill in `YAHOO_CLIENT_ID` and `YAHOO_CLIENT_SECRET` from your app's details page. Leave
    `YAHOO_LEAGUE_KEY` blank for now.
 
-4. **Run the OAuth login** (one-time, opens a URL for you to approve in a browser):
+4. **Run the OAuth login** (one-time). It opens Yahoo's approval page in a Brave private
+   window (or prints the link with `--no-open`), with your email pre-filled if `YAHOO_USERNAME`
+   is set in `.env`. After you click **Agree**, the page doesn't change; Brave shows
+   "Failed to launch 'urn:?code=...'" instead. That's expected: paste the part after `code=`:
    ```bash
    node yahoo/setup-auth.js
    ```

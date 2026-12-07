@@ -8,13 +8,16 @@ const AUTHORIZE_URL = 'https://api.login.yahoo.com/oauth2/request_auth';
 const TOKEN_URL = 'https://api.login.yahoo.com/oauth2/get_token';
 const REDIRECT_URI = 'urn:ietf:wg:oauth:2.0:oob';
 
-function buildAuthorizeUrl(clientId) {
+// loginHint (optional) pre-fills the email on Yahoo's sign-in page, and Yahoo
+// passes it on to Google for "Sign in with Google" accounts.
+function buildAuthorizeUrl(clientId, { loginHint } = {}) {
   const params = new URLSearchParams({
     client_id: clientId,
     redirect_uri: REDIRECT_URI,
     response_type: 'code',
     language: 'en-us',
   });
+  if (loginHint) params.set('login_hint', loginHint);
   return `${AUTHORIZE_URL}?${params.toString()}`;
 }
 
