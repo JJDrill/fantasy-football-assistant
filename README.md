@@ -6,14 +6,16 @@ side-challenges.
 
 ## Status
 
-Yahoo's Fantasy Sports API access is pending approval (applied via
-[sports.yahoo.com/developer/access](https://sports.yahoo.com/developer/access/); first
-application got no reply, **resubmitted 2026-10-21**). Until approved, API calls return
-`RBAC: access denied` — check with `node yahoo/smoke-test-leagues.js`. Until
-that comes through, all five skills below work in a **manual mode** — they'll ask you to
-paste or screenshot whatever they need from the Yahoo app instead of fetching it
-automatically. Once API access is approved and OAuth is set up (see below), the same
-skills switch to using live data automatically — no changes needed on your end.
+Live data comes from **browser scraping**: Playwright scripts in `yahoo/` read the Yahoo
+Fantasy website using a saved, logged-in browser session (see
+[Setup](#setup-browser-scraping)). The skills call these scripts themselves; there's
+nothing to paste.
+
+The official Yahoo Fantasy Sports API is **not available**. Access was requested twice
+(the second time on 2026-10-21) and never approved, so API calls return
+`RBAC: access denied` even with a valid login. The OAuth code (`yahoo/auth.js`,
+`yahoo/client.js`, `setup-auth.js`) is kept in case that ever changes; see
+[Yahoo API (not available)](#yahoo-api-not-available).
 
 ## Skills
 
@@ -36,53 +38,23 @@ in `.claude/skills/<name>/SKILL.md`.
 - "Is this trade fair: I give up X, get Y?"
 - "Write me a recap of this week's matchup."
 
-In manual mode, just answer whatever the skill asks for (usually a screenshot or copy/paste
-of a roster, matchup, or scoreboard from the Yahoo app).
+If a script can't get something (for example, the Yahoo session has expired), the skill
+falls back to asking you for a screenshot or copy/paste from the Yahoo app.
 
-## Setup (for live data)
+## Setup (browser scraping)
 
-1. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-2. **Register a Yahoo Developer app** at [developer.yahoo.com/apps/create](https://developer.yahoo.com/apps/create/):
-   - Redirect URI: `urn:ietf:wg:oauth:2.0:oob` (Yahoo's app-creation form rejects the bare
-     string `oob`, even though Yahoo's own docs reference it — use the full URN instead)
-   - API Permissions: **Fantasy Sports**, Read access (only available after Yahoo approves
-     your [Fantasy Sports API access request](https://sports.yahoo.com/developer/access/) —
-     apply there first if you haven't)
-
-3. **Create your local `.env`:**
-   ```bash
-   cp .env.example .env
-   ```
-   Fill in `YAHOO_CLIENT_ID` and `YAHOO_CLIENT_SECRET` from your app's details page. Leave
-   `YAHOO_LEAGUE_KEY` blank for now.
-
-4. **Run the OAuth login** (one-time). It opens Yahoo's approval page in a Brave private
-   window (or prints the link with `--no-open`), with your email pre-filled if `YAHOO_USERNAME`
-   is set in `.env`. After you click **Agree**, the page doesn't change; Brave shows
-   "Failed to launch 'urn:?code=...'" instead. That's expected: paste the part after `code=`:
-   ```bash
-   node yahoo/setup-auth.js
-   ```
-
-5. **Discover your league key:**
-   ```bash
-   node yahoo/smoke-test-leagues.js
-   ```
-   Copy the `league_key` for "Kicker? I Hardly Know Her" into `.env` as `YAHOO_LEAGUE_KEY`.
-
-## Setup (browser scraping — works now, no API approval needed)
-
-While Yahoo's API access is pending, the skills can get live data via Playwright browser
-automation instead:
+The skills get live data through Playwright browser automation:
 
 1. `npm install` (installs `playwright` too)
 2. `npx playwright install chromium` (one-time, downloads the browser binary)
-3. `node yahoo/login.js` — opens a browser window, log into Yahoo once. Your session is
-   saved in `yahoo/.playwright-profile/` (gitignored) and reused by every script below.
+3. Log into Yahoo once. The session is saved in `yahoo/.playwright-profile/` (gitignored)
+   and reused by every script below.
+   - **Yahoo-password accounts:** `node yahoo/login.js` opens a browser window; sign in there.
+   - **"Sign in with Google" accounts (e.g. a Gmail address):** Google refuses sign-in from
+     browsers that Playwright controls ("This browser or app may not be secure"), so
+     `login.js` can't finish. Copy a logged-in session from another checkout instead. Only
+     these files are needed (the full profile is several GB of cache):
+     `Local State` plus `Default/{Network,Preferences,Local Storage,Session Storage,Web Data}`.
 4. That's it — `challenge-tracker`, `lineup-advice`, `trade-analyzer`, `waiver-targets`,
    and `weekly-recap` will now use `node yahoo/get-*.js` / `node yahoo/run-challenge.js`
    automatically instead of asking you to paste screenshots.
@@ -91,7 +63,40 @@ automation instead:
 ID and URL in `yahoo/pages/base-page.js`). To use this for a different league, you'd need to
 update the league constants in that file.
 
-If a script ever fails with `NOT_LOGGED_IN`, just run `node yahoo/login.js` again.
+If a script ever fails with `NOT_LOGGED_IN`, redo step 3.
+
+## Yahoo API (not available)
+
+Kept for reference. These steps only work once Yahoo approves Fantasy Sports API access for
+your account, which hasn't happened (see [Status](#status)).
+
+1. **Register a Yahoo Developer app** at [developer.yahoo.com/apps/create](https://developer.yahoo.com/apps/create/):
+   - Redirect URI: `urn:ietf:wg:oauth:2.0:oob` (Yahoo's app-creation form rejects the bare
+     string `oob`, even though Yahoo's own docs reference it — use the full URN instead)
+   - API Permissions: **Fantasy Sports**, Read access (only available after Yahoo approves
+     your [Fantasy Sports API access request](https://sports.yahoo.com/developer/access/) —
+     apply there first if you haven't)
+
+2. **Create your local `.env`:**
+   ```bash
+   cp .env.example .env
+   ```
+   Fill in `YAHOO_CLIENT_ID` and `YAHOO_CLIENT_SECRET` from your app's details page. Leave
+   `YAHOO_LEAGUE_KEY` blank for now.
+
+3. **Run the OAuth login** (one-time). It opens Yahoo's approval page in a Brave private
+   window (or prints the link with `--no-open`), with your email pre-filled if `YAHOO_USERNAME`
+   is set in `.env`. After you click **Agree**, the page doesn't change; Brave shows
+   "Failed to launch 'urn:?code=...'" instead. That's expected: paste the part after `code=`:
+   ```bash
+   node yahoo/setup-auth.js
+   ```
+
+4. **Discover your league key:**
+   ```bash
+   node yahoo/smoke-test-leagues.js
+   ```
+   Copy the `league_key` for "Kicker? I Hardly Know Her" into `.env` as `YAHOO_LEAGUE_KEY`.
 
 ## Project structure
 
