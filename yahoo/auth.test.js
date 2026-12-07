@@ -23,6 +23,12 @@ test('buildAuthorizeUrl includes client id, oob redirect, and code response type
   assert.equal(parsed.searchParams.get('response_type'), 'code');
 });
 
+test('buildAuthorizeUrl adds login_hint only when given', () => {
+  assert.equal(new URL(buildAuthorizeUrl('abc123')).searchParams.has('login_hint'), false);
+  const url = buildAuthorizeUrl('abc123', { loginHint: 'me@example.com' });
+  assert.equal(new URL(url).searchParams.get('login_hint'), 'me@example.com');
+});
+
 test('saveTokens then loadTokens round-trips and computes expires_at', () => {
   try {
     saveTokens({ access_token: 'a', refresh_token: 'r', expires_in: 3600 }, TEST_TOKEN_PATH);
