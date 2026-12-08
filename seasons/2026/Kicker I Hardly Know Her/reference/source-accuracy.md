@@ -48,16 +48,20 @@ Sources:
 | 12 | RB2 | Gordon | Corum | Gordon (71-72% snaps, 11-20 carries vs. Corum 36-51%, 11-17; Corum's role rising) | Corum (RB21 vs. RB22, 11/25; Vegas LAR ~23 vs. MIA ~18.5) | — | — | Gordon (RB coin flip, usage tiebreak) | 14.8 | 27.5 | ✗ | ✓ | — | — | ✗ | 14.8 | 21.5 | ✗ | ✓ | ✗ |
 | 12 | TE | Likely | Loveland | — (even: 3 targets each in Wk11; Likely 11 in Wk10) | Likely (TE3 vs. TE4, 11/25); **lock-day 11/26: Loveland TE3 vs. Likely TE4 (Q)** | — | — | **Loveland** (Thu re-pull flipped it; owner swapped before the 10am lock) | 3.5 | -1.0 | — | ✗ (11/26; 11/25 ✓) | — | — | ✗ | 3.5 | -1.0 | — | ✗ | ✗ |
 | 12 | QB | Allen | Mahomes | — | Allen (QB2 vs. QB8; inside ~8 → implied BUF ~25 vs. KC ~22.5) | — | — | Allen (tests the implied-total tiebreak, Wk11 lesson 3) | 5.54 | 7.16 | — | ✗ | — | — | ✗ | 5.54 | 7.16 | — | ✗ | ✗ |
+| 13 | RB2 | Gordon | Chase Brown | Gordon (71 → 72 → 84% snaps, 16 carries + 7 tgt Wk12 vs. Brown 73 → 59 → 59%) | Brown (RB21 vs. RB22, 12/06 30 experts; flipped back and forth all week). **Vegas: Brown** (CIN ~24.5 vs. MIA ~10.5) | — | — | Gordon (RB coin flip, usage tiebreak; logged as the usage-vs.-Vegas test case) | 4.6 | 8.3 | ✗ | ✓ | — | — | ✗ | 4.6 | 8.3 | ✗ | ✓ | ✗ |
+| 13 | Flex | Burden | Chase Brown | — (not compared: Burden 80% snaps / 7 tgt Wk12; Brown 59%) | Burden (FLEX37 vs. 39, 12/06) | — | — | Burden (ECR favorite in a coin flip, same kickoff; Chicago rain/wind flagged, not acted on) | 6.0 | 8.3 | — | ✗ | — | — | ✗ | 6.0 | 8.3 | — | ✗ | ✗ |
 
 ## Running record
 
 | Source | Correct | Wrong | Hit rate | Ex-TD correct | Ex-TD wrong | Ex-TD hit rate |
 |---|---|---|---|---|---|---|
-| Usage | 7 | 10 | 41% | 10 | 7 | 59% |
-| ECR | 13 | 7 | 65% | 12 | 8 | 60% |
+| Usage | 7 | 12 | 37% | 10 | 9 | 53% |
+| ECR | 15 | 10 | 60% | 14 | 11 | 56% |
 | Props | 1 | 0 | 100% | 1 | 0 | 100% |
 | Matchup | 0 | 0 | — | — | — | — |
-| Final call | 11 | 9 | 55% | 14 | 6 | 70% |
+| Final call | 11 | 14 | 44% | 14 | 11 | 56% |
+
+*Through Wk13 (25 calls), updated 2026-12-08. The table was last updated through Wk11; the Wk12 numbers are in the text below.*
 
 Through Wk6 (6 calls), **with TDs removed, usage and ECR are dead even at 3-3.** The whole difference from the raw record is one
 call: Kamara's receiving TD in Wk6, which flips it from usage to ECR. Too few calls to separate them yet; ECR-first stays the rule.
@@ -94,6 +98,14 @@ graded **right call, bad luck** (coin flip, rules' tiebreak). Note that the tieb
 Likely TE4, Q) and Loveland was carted off on his 2nd series (9% snaps, −1.0): in-game injury, **right call, bad luck**. **QB:** Allen QB3 over Mahomes QB9
 on implied total (BUF ~25 vs. KC ~22.5), 5.54 vs. 7.16: the tiebreak is now **0-4** for us (Wk9-12), but this week's gap was 1.6 and both QBs flopped. Revisit
 at the Wk13 post-game as planned.
+
+Through Wk13 (25 calls): ECR 15-10 (14-11 ex-TD), usage 7-12 (10-9 ex-TD), props 1-0, final call 11-14 (14-11 ex-TD). **Wk13 scored (2026-12-08,
+`post-game-check`):** both close calls lost, by small amounts, with no TDs involved (same verdict both ways). **RB2 Gordon vs. Brown (usage vs. Vegas):** 4.6 vs. 8.3.
+Gordon re-hurt his ankle in the 1st quarter, came back, and played only 34% of snaps (7 carries); Brown played 64% (4 carries, 5 targets). ECR (by one spot) and Vegas
+were right, usage wrong: **right call, bad luck** (1-spot coin flip, rules' tiebreak; partly an in-game injury). **Usage vs. Vegas in RB coin flips, when they disagreed: Vegas
+2-0** (Wk12 Corum, implied gap ~4.5; Wk13 Brown, gap ~14), usage 0-2. n=2; watch (see `week-13.md` lesson 2). Neither RB was the best option: Judkins (bench, RB28) scored
+9.4. **FLEX Burden vs. Brown:** 6.0 vs. 8.3, a 2-spot coin flip that followed the ECR favorite; Burden's snaps fell to 52% in Chicago's rain and wind. **Right call, bad luck.**
+No QB call this week (Allen QB1 vs. Mahomes QB10-11, outside the window; Allen +7.48), so the implied-total tiebreak stays 0-4.
 
 ## Notes
 

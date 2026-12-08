@@ -506,6 +506,144 @@ Loveland on IR (1 of 2) leaves 14 of 15 active, so the open bench spot costs no 
   Roush (CHI) locks at 10am.
 - **Later:** when Loveland comes off IR, activating him needs an open spot; Barner is the natural drop then.
 
+## Post-game review (2026-12-08, Tue ~8:30-10am PT, `post-game-check`)
+
+Scripts (one at a time): `get-matchup 13`, `get-scoreboard 13`, `run-challenge 13`, `get-alerts 14 7`, `grade-league-decisions 13` + `--summary`, `playoff-odds 13`,
+`scout-league 13` (re-run); Sleeper Wk10-13 stats. All worked; nothing asked of the owner. MNF (DAL at SEA) is final. Points are pre-stat-correction. The scheduled
+Tuesday 7am run didn't fire (Orca was updating), so the owner started this one at 8:30am PT.
+
+### Result: L 93.38-116.32 (now 4-9; eliminated)
+
+Russini's RBs did what the scouting said they would: Gibbs 21.0 and Irving 19.3 (30 carries). Golden, Q all week, added 22.6 at WR. On our side only Allen (22.68) and
+Likely (15.2, 11 targets, a TD) showed up. Gordon re-hurt his ankle in the 1st quarter and finished with 7 carries on 34% of snaps (4.6). Pickens caught 3 balls for 23 on
+Monday night (3.8), and Burden got 6.0 in the Chicago rain. Meanwhile the bench outscored three starters: Barner (added Sunday morning) caught two TDs on MNF for 16.1,
+and Concepcion scored 15.9. Playoff odds 0.5% → **0%**: three games behind the 7-6 teams with two to play.
+
+**Recap:** The Pancakes went to the 10-3 juggernaut needing a miracle, and got 22 from Josh Allen and one Isaiah Likely TD. That was the whole miracle. Ollie Gordon
+turned his ankle on the first drive in Denver, George Pickens spent Monday night watching Seattle's corners, and the bench, as is tradition, went off: AJ Barner,
+a Sunday-morning pickup, scored two TDs on Monday night that counted for exactly nothing. Russini's backfield (Gibbs and Irving) ran for 40 points and Matthew Golden,
+questionable all week, put up 22.6 just to make the point. The silver lining: 93.38 is the 2nd-best losing score of the week, which in "Come On!" week is worth
+exactly $0 behind Brian's 107.42. Congrats on the 10th win, Russini; save some for the playoffs.
+
+### Owner moves this week (from `get-alerts 14 7` and the checks)
+
+| When | Move | Logged |
+|---|---|---|
+| Tue 12/1 evening | Loveland (O) TE → IR (1 of 2) | Check #1 |
+| Wed 12/2 1:17am PT | Buccaneers DEF claimed (claim 1), Jaguars dropped; Packers claim auto-cancelled | Check #2; `waiver-log.md` |
+| Thu 12/3 afternoon | Bucs moved BN → DEF (the claim had landed on BN with DEF empty) | Check #4 |
+| **Sun 12/6 9:42am PT** | **AJ Barner (SEA TE) added, free agent, into the IR-opened bench spot; no drop** | Confirmed in `get-alerts` (`userTeamTransactions`: add, Free Agent, Dec 6 9:42am); `waiver-log.md` |
+| Sun 12/6 (by 10am) | **Kept Burden at FLEX over Brown** despite the Chicago rain/wind flag | Check #6 left it as the owner's call; owner kept the ECR favorite |
+| — | **No commissioner question about a Wk15 (Longest Pass) tie** | Owner decision: `run-challenge.js` now shows every tied entry and flags "TIE: ask the commissioner", so the question is asked only if a tie actually happens |
+
+### Decision scorecard
+
+| Decision | What we knew then | Cell | Pts vs. alternative | Controllable? |
+|---|---|---|---|---|
+| Corum at RB1 over Brown (moved in before Thu 5:15pm PT) | RB9-10 vs. RB21, outside the ~8 window; 74% snaps / 32 carries Wk12 | Right call, paid off | +3.7 vs. Brown; +2.6 vs. Judkins | Controllable |
+| **Gordon over Brown at RB2 (usage vs. Vegas)** | 30-expert lock-day ECR RB22 vs. RB21 (flipped back and forth all week), a coin flip → usage tiebreak: Gordon 71 → 72 → 84% snaps vs. Brown 73 → 59 → 59%. Vegas favored Brown hard (CIN ~24.5 vs. MIA ~10.5). Gordon off the final report (ankle, full Thu/Fri) | Right call, bad luck | −3.7 (no TDs either side) | Chance (coin flip; Gordon re-hurt the ankle in Q1 and played 34%). But see lesson 2: Vegas is now 2-0 over usage in these spots |
+| **Burden at FLEX over Brown (kept despite rain/wind)** | FLEX37 vs. 39 (Gordon 41), all inside ~10; same 10am kickoff; ECR favorite; heavy rain, gusts 20-30 mph flagged; no rule lets weather flip a coin flip | Right call, bad luck | −2.3 | Chance (Burden 52% snaps vs. 80% in Wk12) |
+| Likely at TE (filled the empty slot Tue) | TE3; a top-3 TE starts; Medium tier (groin, game 1 of 3) | Right call, paid off | +15.2 vs. an empty slot; −0.9 vs. Barner (2 TDs; Likely +5.1 ex-TD) | Controllable |
+| Allen over Mahomes | QB1 vs. QB10-11, outside the window | Right call, paid off | +7.48 | Controllable |
+| St. Brown / Pickens at WR over Concepcion | WR2 / WR11 vs. WR26, outside any window; Concepcion Q (hamstring) midweek, cleared Fri | Right call, bad luck (Pickens); St. Brown a wash ex-TD | Pickens −12.1 (−6.1 ex-TD); St. Brown −6.8 (−0.8 ex-TD) | Chance |
+| Bucs DEF claim (drop Jaguars), Packers as fallback | DST3 vs. DST17; LAC ~16.5 vs. CHI ~25.5 against the Jaguars | Right call, paid off | +8 vs. the Jaguars (2); −2 vs. the Packers fallback (12) | Controllable (the −2 is chance) |
+| Bucs landed on BN with DEF empty (Wed-Thu) | Check #2 caught it, owner moved them Thu, 3 days before lock | Process caught it | 0 | Controllable |
+| Barner add (Sun 9:42am, open spot, no drop) | TE12, best free-agent TE; Likely our only active TE; no drop cost | Right call, paid off | Bench (16.1, two TDs on 2 targets); runner-up Dulcich scored 3.0 | Controllable |
+| No TE claim at check #1 (kept the spot open for an emergency) | Free agents could be added instantly from Wed if Likely got tagged | Right call (no cost) | 0 | — |
+| McLaughlin at K | K4-K8; kickers interchangeable | Right call, paid off | 10 (K avg 8.5) | Chance |
+| Lock-day check at ~8:30am PT with a 30-expert re-pull | Recurring mistake #5 fix | Process followed | 0 | Controllable |
+
+**No "Wrong call" cells.** Every lineup call followed the rules on what we knew; the misses were two coin flips (−3.7, −2.3), an in-game ankle tweak and bench players
+outside every window scoring TDs.
+
+### Controllable vs. chance
+
+- **Hindsight-best lineup from the roster: +27.0** → 120.38, a **4.1-point win**: Concepcion for Pickens +12.1, Likely to FLEX for Burden +9.2 with Barner at TE +0.9,
+  Judkins for Gordon +4.8.
+- **Knowable gap: 0.** The grader's only swap for us is Brown for Gordon (+3.7), a 1-spot RB coin flip. Concepcion (WR26 vs. WR11) and Barner (TE12; two TDs on 2 targets)
+  were outside every window.
+- **Russini's mistakes:** none against ECR. He left ~17 on his bench (Downs 12.6, Etienne 12.9, Kincaid 12.1 over Collins 3.0 and Kelce 4.9), all in ECR's order.
+- **Smallest flip (we needed +22.95):** Concepcion for Pickens (+12.1) plus Likely to FLEX with Barner at TE (+10.1) is 0.75 short. Add Judkins or Brown for Gordon
+  (+4.8 / +3.7) and it wins. Every piece is chance or against ECR outside a window; the only in-window piece is the Gordon flip (+3.7).
+- **Luck in one line:** TDs went 3-1 to Russini (Gibbs, Irving, Golden vs. Likely). Ex-TD it's 87.38 vs. 98.32, still a loss, so **a production loss** (4th in five weeks).
+  If both teams had followed ECR: L by 19.24.
+
+### Graded carry-overs
+
+**1. QB implied-total tiebreak (decision due at this review; owner chose "watch" 2026-11-26, reconfirmed 2026-12-01).**
+- **Our record:** 0-4 (Wk9 −2.6, Wk10 −12.08, Wk11 −10.8, Wk12 −1.62). **Since Wk11: Wk12 −1.62; Wk13 no call** (Allen QB1 vs. Mahomes QB10-11, outside the window; Allen +7.48).
+- **The key detail:** in all four calls the higher implied total pointed at **Allen, who was also the ECR favorite** (QB1-3 vs. Mahomes QB4-9). The tiebreak never overrode
+  ECR, so the 0-4 is "the ECR favorite lost a QB coin flip four times," not evidence against implied totals.
+- **League-wide:** QB pairs within a team, gap under 8: **18 of 39 (46%)** for the ECR favorite (gap ≤8: 25 of 49, 51%); 3 of 4 this week. Close QBs are a coin flip. The
+  grader has no Vegas data, so the tiebreak itself can't be tested league-wide.
+- **Verdict:** whatever breaks a close QB call is noise at these sample sizes; the tiebreak isn't costing us anything ECR wouldn't. See lesson 1.
+
+**2. Gordon vs. Brown, usage vs. Vegas.** Vegas won: Brown 8.3 (64% snaps, 4 carries, 5 targets) vs. Gordon 4.6 (34% snaps after the Q1 ankle tweak). ECR by one spot and
+Vegas were right, usage wrong. **It's the 2nd RB coin flip in a row where usage and Vegas disagreed and Vegas won** (Wk12 Corum, implied gap ~4.5, −12.7; Wk13 Brown,
+gap ~14, −3.7). Graded **right call, bad luck** (the rule says usage breaks RB coin flips; Gordon's in-game injury drove most of it), so it can't change a rule by
+itself. Both cases together are a watch item (lesson 2). Neither RB was the best option: Judkins (RB28, bench) scored 9.4. Logged in `reference/source-accuracy.md`.
+
+### Lessons learned → proposed process updates
+
+No "Wrong call" cells, so no lesson is forced. From the carry-overs and the running records:
+
+1. **QB implied-total tiebreak: keep it as written and close the review.** Evidence above (0-4, all four times agreeing with ECR; league close QBs 46%, n=39). Dropping it
+   or replacing it with "health tier, then later kickoff" would have changed none of our four calls. Scope: this season (Rule 1, QB line). Proposed wording change only to the
+   watch note: *"Reviewed at the Wk13 post-game (2026-12-08): kept. 0-4 for us, but in every case the implied total and ECR picked the same QB, so it was the ECR favorite
+   losing coin flips (league-wide close QBs 46%). Revisit only if it ever picks against ECR."* **Recommendation: change now (wording only: close the watch item, keep the rule).**
+   Tooling for next season (all seasons, not urgent): store each week's implied totals with the grader's pairs so the tiebreak can be tested league-wide.
+2. **RB coin flips: a big implied-total gap before usage.** Usage vs. Vegas, when they disagreed in an RB coin flip: Vegas 2-0 (Wk12, Wk13), usage 0-2 (−16.4 combined).
+   Candidate wording for `season-lessons.md` Rule 1, RB line: *"In a coin flip, if the two RBs' implied team totals differ by ~7+ points, start the higher-total RB; otherwise
+   use usage/role change, then health tier."* Scope: this season. n=2, Wk13 confounded by Gordon's in-game ankle, and Wk12's gap (~4.5) wouldn't have met the 7-point bar.
+   **Recommendation: watch** (log the implied totals for every RB coin flip in Wks 14-15; decide at the season-end review).
+3. **Weather in a FLEX coin flip (Burden in the Chicago rain).** n=1, −2.3; Burden's snaps fell to 52%. One "right call, bad luck" can't change a rule.
+   **Recommendation: no change** (keep flagging weather as an owner's call).
+4. **A claimed player can land on BN.** The Bucs claim landed on BN with the DEF slot empty; check #2 caught it 3 days before lock. **No change**: the check-after-claims
+   step worked as designed.
+
+**Running records, no change needed:** windows hold (inside 52%, outside 70%, Wks 1-13); RB 4-8 47% vs. 9-15 65%; TE neither top 3 56%; WR within 20 60% (no WR
+window); FLEX 11-25 63% (keep ~10); close FLEX RB-vs-WR still coin flips (10 of 24, 9 of 20), and suggestion 7 is already dropped; K 50% (random, already
+promoted), DEF 59%. Health ladder: Medium now 12 starts, 6 below avg (Likely above this week). Source accuracy through Wk13: ECR 15-10, usage 7-12, final call 11-14.
+
+### Challenge: "Come On!" (highest-scoring team that still loses)
+
+| Place | Team | Losing score | Lost to | Gap to 1st |
+|---|---|---|---|---|
+| 1 | Smokin Base Brian | 107.42 | Dusty Bottoms (125.68) | — |
+| 2 | **J's Pancakes** | 93.38 | Russini's Source (116.32) | 14.04 |
+| 3 | True & Living 12th Gospel | 86.24 | Queen of the Damned (106.72) | 21.18 |
+
+Winner: **Smokin Base Brian (107.42)**, pre-stat-correction. No tie. **We finished 2nd**, 14.04 back. To win it we'd have needed 107.43-116.31 and still lose.
+
+**Shareable:**
+```
+🏈 Wk13 Come On!: highest-scoring losing team
+🥇 Smokin Base Brian, 107.42 pts (lost to Dusty Bottoms, 125.68)
+🥈 J's Pancakes, 93.38 pts (lost to Russini's Source, 116.32), 14.04 back
+🥉 True & Living 12th Gospel, 86.24 pts (lost to Queen of the Damned, 106.72), 21.18 back
+(Pre-stat-correction)
+```
+
+### Scouting accuracy
+
+Wk13: **6 hits, 1 miss (86%)**, the best week yet. Russini 5 for 5 (score 116.32 inside 115-155, Goff started, Gibbs 21.0, Kelce 4.9, Russini won). Knights: Walker
+started (hit); **Knights 120+ missed** (83.28, their season low). By type this week: score 1-1, manager 2-0, strength 1-0, weakness 1-0, winner 1-0. Season: 40-34-3 (54%).
+
+### Logs updated
+
+Source accuracy (2 close calls; running record table brought up to Wk13), injury-tier tracker (Corum, Gordon in-game, Likely, Burden, St. Brown, Pickens), cross-week audit,
+re-scored games, playoff odds (0%), waiver log (Bucs DEF, Barner; Since columns for Concepcion, Judkins, Tyson, Loveland, McLaughlin, Jaguars), scouting accuracy,
+`scouting/week-13.md` "How it played out", league-decisions (Wks 1-13, manager habits). No trades executed (deadline passed 11/21).
+
+### Hand-offs to pre-game
+
+- Wk14 vs. Knights (11-2; 83.28 this week, their season low).
+- Pickens' Wk14 bye (DAL): cover from Concepcion (88% snaps, 15.9), Burden, Tyson.
+- Gordon: Q tag after the in-game ankle tweak; check practice and re-rank the RBs (Judkins 63% snaps / 12 carries, Brown 64%).
+- Loveland (O, IR 1 of 2): if he's activated, Barner is the planned drop.
+- For RB coin flips in Wks 14-15, log both teams' implied totals next to the usage tiebreak (lesson 2 watch item).
+- Wk15 Longest Pass tie: owner chose not to ask the commissioner in advance; `run-challenge.js` flags a tie if one happens.
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |

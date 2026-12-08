@@ -324,6 +324,7 @@ swapped for his best-ranked such player (each bench player used once), for both 
 | 10 | Rayrays | W by 93.8 | none | none | W by 93.8 (season high, 176.54) |
 | 11 | Brigid | L by 22.9 | Loveland for Likely +6.4 (TE1 vs. TE3 on lock-day ECR we never re-pulled; 0.4 ex-TD) | none | L by 16.5 (a roster/production loss: hindsight-best lineup still loses by 4.0) |
 | 12 | Brian | L by 37.8 | Corum for Gordon +12.7 (on the 11/29 ranks, published after Corum played Wed; on the 11/25 ranks we used, RB21 vs. RB22, a coin flip) | Rodriguez for Taylor −9.6; Croskey-Merritt for Mason +1.7 (plus an empty DEF slot, Giants 7 on BN, which the grader doesn't count) | L by 17.2 (L by ~29.9 without our post-lock-rank swap: a roster/production loss; we scored 0 TDs) |
+| 13 | Russini | L by 22.9 | Brown for Gordon +3.7 (RB21 vs. RB22 on the 30-expert lock-day ranks: a 1-spot coin flip broken on usage; Gordon hurt his ankle in Q1, 34% snaps) | none | L by 19.2 (a roster/production loss: hindsight-best lineup wins by 4.1, but only with Concepcion over Pickens and Barner/Likely over Burden, all against ECR; ex-TD still L 87.4-98.3) |
 
 1. **Our own against-ECR calls cost one game outright: Wk4 (Sadiq over Likely).** Following ECR on our side alone would make us 3-3,
    not 2-4. Wk2 is closer than it looks: ECR's whole lineup still loses by 1.0, because Stevenson over Dowdle would have cost 2.3.
@@ -485,6 +486,23 @@ to win out and have most of them lose. Still 4th in points per game (114.0).
 Losing to the league's lowest scorer took us from 3% to 0.5%: two games behind three 6-6 teams with three to play, so we'd need to win out (Russini, then
 Wks 14-15) and have Queen, Dusty and Maria all go 1-2 or worse, plus tiebreaks. Effectively out; the rest of the season is mostly about the weekly $10 challenges.
 
+**After Wk13** (`node yahoo/playoff-odds.js 13`, 2026-12-08; Wks 14-15 simulated):
+
+| Team | Record | PF/game | Proj. wins | Playoff odds |
+|---|---|---|---|---|
+| Knights | 11-2 | 131.9 | 12.3 | 100% |
+| Russini | 10-3 | 118.1 | 11.1 | 100% |
+| Brigid | 8-5 | 102.2 | 9.1 | 80.4% |
+| Queen | 7-6 | 111.8 | 8.1 | 60.5% |
+| Dusty | 7-6 | 112.2 | 7.8 | 51.1% |
+| Maria | 6-7 | 107.0 | 7.0 | 5.9% |
+| Rayrays | 6-7 | 102.4 | 7.0 | 2.1% |
+| **Us** | **4-9** | **108.4** | **4.9** | **0%** |
+| Gospel | 3-10 | 109.0 | 4.0 | 0% |
+| Brian | 3-10 | 82.8 | 3.8 | 0% |
+
+The loss to Russini ends it: 4-9 with two to play, three games behind Queen and Dusty (7-6). **Out.** Wks 14-15 are for the $10 challenges.
+
 ## Recurring mistakes (the part we can fix)
 
 1. **The TE blind spot: Likely never got re-ranked.** Targets by week: Likely 8 / 10 / 5 / 12;
@@ -623,6 +641,12 @@ the ladder isn't earning its place.
 | 12 | Chase Brown | RB | No report found; no tag | No designation | None | No | Low | Low | Low | 59% vs. 66% (Wks 10-11) | Full (−7) | 3.5 | 17.05 | Below avg (12 carries for 27) |
 | 12 | Ollie Gordon II | RB | No report found; no tag | No designation | None | No | Low | Low | Low | 84% vs. 72% (Wks 9-11) | Full | 14.8 | 17.05 | Below avg |
 | 12 | Colston Loveland | TE | No report; no tag at lock | No designation | None pre-game (knee, in-game) | No | — (not tiered: healthy at lock) | — | — | **9% vs. 90%** (Wks 9, 11) | **In-game** (carted off, 2nd series) | −1.0 | 8.40 | Below avg (doesn't count against the tier) |
+| 13 | Blake Corum | RB | Not on the Rams' report | No designation | None | No | Low | Low | Low | 83% vs. 63% (Wks 10, 12) | Full | 12.0 (no TD) | 11.51 | Above avg (just) |
+| 13 | Ollie Gordon II | RB | Limited Wed, full Thu/Fri | Off the final report (Q Wed-Thu) | Ankle | No | Low | Low | Low | **34% vs. 76%** (Wks 10-12) | **In-game** (re-hurt the ankle in Q1, came back; 7 carries) | 4.6 | 11.51 | Below avg (counts only weakly: the drop followed an in-game tweak) |
+| 13 | Isaiah Likely | TE | Off the Wed/Thu reports | No designation | Groin (soft tissue, Q in Wk12) | Yes (game 1 of 3) | Low | Medium | Medium | 79% vs. 81% (Wks 10-12) | Full | 15.2 (9.2 ex-TD) | 7.49 | Above avg (also ex-TD) |
+| 13 | Luther Burden III | WR | Not on the Bears' report | No designation | None (rain, gusts 20-30 mph) | No | Low | Low | Low | **52% vs. 70%** (Wks 11-12) | Limited (no injury found; weather game) | 6.0 | 12.17 | Below avg (6 targets, 5 catches) |
+| 13 | Amon-Ra St. Brown | WR | No tag | No designation | Rib (earlier) | No (bump ended Wk12) | Low | Low | Low | 86% vs. 77% (Wks 10-12) | Full | 9.1 | 12.17 | Below avg |
+| 13 | George Pickens | WR | No tag | No designation | Hamstring (earlier) | No (bump ended Wk12) | Low | Low | Low | 73% vs. 80% (Wks 10-12) | Full (−7) | 3.8 | 12.17 | Below avg (5 targets) |
 
 **Week 6 note (2026-10-20):** the one **High**-tier player, Kamara (Q, back; limited all week), was **benched** for Kendre Miller,
 so he isn't a starter row. He played 26% of snaps vs. 32% average over Wks 3-5 (not a 10+ drop, so Full by the snap test) and scored
@@ -685,6 +709,15 @@ before inactives (partial slip of recurring mistake #5; no inactive starters, co
 2026-12-01: swapped after seeing Shrader mass-dropped that morning; drop churn alone isn't a reason, so a process slip, harmless move). **Owner decisions (2026-12-01):** log the owner's own moves, approved and applied
 (`pre-game-check` Step 3); RB rising-role tiebreak, watch (Rule 1 RB line); QB implied-total tiebreak, kept, decide at the Wk13 post-game.
 Ladder record now: High started 3 (unchanged); **Medium started 11, 6 below avg** (St. Brown above; Pickens, Burden below, all Full by snaps).
+
+**Cross-week audit, Wk13 (L 93.38-116.32; 4-9, eliminated):** hindsight-best lineup from the roster: **+27.0** (Concepcion for Pickens +12.1, Likely to FLEX for Burden
++9.2 with Barner at TE +0.9, Judkins for Gordon +4.8) → 120.38, a 4.1-point win. **Knowable gap: 0.** The grader's one swap for us (Brown for Gordon, +3.7) is a 1-spot RB coin
+flip (RB21 vs. RB22, 30 experts) broken on the usage tiebreak; Burden over Brown at FLEX (FLEX37 vs. 39) was the ECR favorite in a coin flip; Concepcion (WR26 vs. Pickens WR11)
+and Barner (TE12, two MNF TDs; added Sun 9:42am) were outside every window. Russini made no swaps against ECR. TDs went 3-1 to Russini (Gibbs, Irving, Golden vs. Likely);
+ex-TD it's 87.38 vs. 98.32, still a loss, so **a production loss** for the 4th week in five. Gordon re-hurt his ankle in Q1, came back, and played 34% of snaps. **No "Wrong
+call" cells.** Notes: the usage-vs.-Vegas RB case went to Vegas again (Wk12 and Wk13: Vegas 2-0, usage 0-2; watch); the Bucs claim landed on BN with the DEF slot empty, and
+check #2 caught it 3 days before lock (cost 0). Ladder record now: High started 3 (unchanged); **Medium started 12, 6 below avg** (Likely above). Low starters this week: 5,
+4 below avg (Gordon in-game; Burden Limited by snaps in the rain).
 
 **Recently returned** (column added 2026-10-08): "Yes (game N of 2/3)" when the `lineup-advice`
 bump applied, meaning within 2 games of the last Q/D/O or missed game, or 3 for soft tissue. Log

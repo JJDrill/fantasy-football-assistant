@@ -14,6 +14,45 @@ FLEX ~10 from `season-lessons.md`; QB/WR/K/DEF windows are placeholders, since n
 **Caveats:** pairs aren't independent (one starter is compared with several bench players), the windows hold small samples, and the
 Sunday rankings can differ from what a manager saw when he set his lineup.
 
+## Weeks 1-13 (graded 2026-12-08): 1163 pairs
+
+| Group | ECR gap | Pairs | ECR favorite won | Excl. TDs | Calls against ECR | Points lost going against ECR |
+|---|---|---|---|---|---|---|
+| QB | ≤8 (coin-flip window) | 26 | 12 (46%) | 12 (46%) | 6 | 27.8 |
+| QB | >8 | 50 | 34 (68%) | 34 (68%) | 7 | 6.58 |
+| RB | ≤8 (coin-flip window) | 32 | 14 (44%) | 17 (53%) | 12 | 14.3 |
+| RB | >8 | 242 | 181 (75%) | 191 (79%) | 8 | 5.8 |
+| WR | ≤5 (coin-flip window) | 22 | 13 (59%) | 14 (64%) | 11 | 9.7 |
+| WR | >5 | 331 | 224 (68%) | 226 (68%) | 14 | 16.9 |
+| TE | ≤5 (coin-flip window) | 28 | 18 (64%) | 18 (64%) | 9 | 54.7 |
+| TE | >5 | 38 | 22 (58%) | 24 (63%) | 5 | −24.8 |
+| FLEX | ≤10 (coin-flip window) | 43 | 20 (47%) | 20 (47%) | 20 | 16.2 |
+| FLEX | >10 | 316 | 227 (72%) | 240 (76%) | 26 | 123.2 |
+| K | ≤3 | 5 | 3 | 3 | 1 | 4 |
+| K | >3 | 9 | 3 | 3 | 1 | −2 |
+| DEF | ≤3 | 1 | 1 | 1 | 1 | 11 |
+| DEF | >3 | 8 | 2 | 2 | 2 | −11 |
+
+FLEX, RB vs. WR: RB-favored 70 of 97 (72%), **10 of 24 within 25 spots**; WR-favored 33 of 62 (53%), **9 of 20 within 25 spots**.
+
+Watch-item splits (from `scouting/data/week-NN-decisions.json`, Wks 1-13; tied scores excluded): **RB gap 4-8:** 21 of 45 (47%). **RB gap 9-15:** 33 of 51 (65%).
+**WR gap ≤20:** 108 of 179 (60%). **TE, neither in the top 3:** 24 of 43 (56%); one of them top 3: 15 of 22 (68%). **FLEX gap 11-25:** 48 of 76 (63%).
+**QB within a team, gap under 8:** 18 of 39 (46%); gap ≤8: 25 of 49 (51%).
+
+**What moved in Wk13 (106 new pairs):**
+1. **Inside the windows the favorite won 11 of 20 this week; cumulative 81 of 157 (52%). Outside: 59 of 86 (69%) this week; cumulative 693 of 994 (70%).**
+   The windows hold for a 13th week.
+2. **RB:** gap 4-8 still a coin flip (47%), gap 9-15 still well above it (65%, n=51). The ~8 window stays.
+3. **TE:** neither top 3 at **56%** (n=43). Still close to a coin flip; the rule holds.
+4. **WR within 20: 60%** (no WR window). **FLEX 11-25: 63%** (keep ~10). Close FLEX RB-vs-WR pairs are still coin flips either way (10 of 24, 9 of 20).
+5. **QB (the Wk13 implied-total review):** within a team, gap under 8: **46%** (3 of 4 this week). Across teams 61%; tiers 21.9 / 17.8 / 14.8. Close QBs remain a coin
+   flip; the ~8 window is fine. The pairs carry no Vegas data, so the league can't test the implied-total tiebreak itself (see `week-13.md` lesson 1).
+6. **Our calls against ECR: one listed, Brown over Gordon at RB (+3.7 for the bench), a 1-spot coin flip on the 30-expert lock-day ranks, broken on usage.**
+   Burden over Brown at FLEX followed ECR (FLEX37 vs. 39). **None outside a window for the 8th week running.**
+
+**QB/DEF/K across teams (Wks 1-13):** QB 355 of 584 (61%), DEF 311 of 523 (59%), K 268 of 536 (50%). By tier: QB 1-5 21.9, 6-12 17.8, 13+ 14.8;
+DEF 1-5 8.3, 6-12 5.7, 13+ 6.2; K 1-5 9.2, 6-12 9.1, 13+ 9.0. **DEF ~59%** (rankings help a little). **Kickers still random (50%, flat across tiers).**
+
 ## Weeks 1-12 (graded 2026-11-30): 1057 pairs
 
 | Group | ECR gap | Pairs | ECR favorite won | Excl. TDs | Calls against ECR | Points lost going against ECR |
@@ -338,7 +377,7 @@ By ECR gap between the two starters (better-ranked scored more):
 **Watch:** if DEF stays near 55% through ~Wk10, consider holding one solid defense instead of streaming, and test that in the waiver
 log (`waiver-log.md`).
 
-## Manager habits (Wks 1-12, refreshed 2026-11-30)
+## Manager habits (Wks 1-13, refreshed 2026-12-08)
 
 How often each manager started someone over a higher-ranked bench player (`--summary` prints this table each week). Each call
 is the swap ECR would have made, with a bench player counted once a week. Net effect is on that team's score: + means going against
@@ -346,16 +385,23 @@ ECR gained them points.
 
 | Team | Games | Calls against ECR | Paid off / cost | Net effect on their score |
 |---|---|---|---|---|
-| Smokin Base Brian | 12 | 16 | 8 / 8 | +5.9 |
-| Russini's Source | 12 | 13 | 6 / 6 | −21.98 |
-| THE Lil Unk Rayrays | 12 | 11 | 6 / 5 | −7.54 |
-| J's Pancakes (us) | 12 | 10 | 2 / 8 | −48.9 |
-| 4th Qtr Maria | 12 | 8 | 4 / 4 | −30.34 |
-| Knights Who Say Ni | 12 | 6 | 1 / 4 | −28.5 |
-| True & Living 12th Gospel | 12 | 6 | 3 / 3 | −0.76 |
-| Man Coverage Brigid | 12 | 4 | 2 / 2 | −9.12 |
-| Queen of the Damned | 12 | 4 | 3 / 1 | +29.3 |
-| Dusty Bottoms | 12 | 4 | 1 / 3 | −3.4 |
+| Smokin Base Brian | 13 | 17 | 8 / 9 | +4.2 |
+| Russini's Source | 13 | 13 | 6 / 6 | −21.98 |
+| THE Lil Unk Rayrays | 13 | 11 | 6 / 5 | −7.54 |
+| J's Pancakes (us) | 13 | 11 | 2 / 9 | −52.6 |
+| 4th Qtr Maria | 13 | 9 | 4 / 5 | −37.84 |
+| Knights Who Say Ni | 13 | 8 | 1 / 6 | −40.3 |
+| True & Living 12th Gospel | 13 | 7 | 3 / 4 | −14.28 |
+| Man Coverage Brigid | 13 | 5 | 2 / 3 | −13.62 |
+| Queen of the Damned | 13 | 4 | 3 / 1 | +29.3 |
+| Dusty Bottoms | 13 | 4 | 1 / 3 | −3.4 |
+
+**Wk13 changes:** us 1 call (−3.7: Gordon over Brown, a 1-spot coin flip), Knights 2 (−11.8: Rice over D. Smith, LaPorta over Hockenson), Gospel 1 (−13.5: Burrow over Love),
+Maria 1 (−7.5: Jones over Barkley), Brigid 1 (−4.5: Perine over Singletary), Brian 1 (−1.7: Boston over Addison). Russini, Rayrays, Queen and Dusty made none. Every call this week lost points; still no sign anyone has skill
+at going against ECR. Ours are all coin flips: 2 paid off, 9 cost, 8 straight weeks with none outside a window.
+
+*Wks 1-12 version (2026-11-30):* Brian 16 / +5.9, Russini 13 / −22.0, Rayrays 11 / −7.5, us 10 / −48.9, Maria 8 / −30.3, Knights 6 / −28.5, Gospel 6 / −0.8,
+Brigid 4 / −9.1, Queen 4 / +29.3, Dusty 4 / −3.4.
 
 **Wk12 changes:** us 1 call (−12.7: Corum, see note 6 above), Brian 2 (net +7.9: Taylor over Rodriguez paid off), Russini 1 (−9.9), Knights 1 (−29.2:
 DeVonta Smith's 37.5 on the bench), Maria 1 (+5.0), Brigid 1 (−2.1), Queen 1 (+14.0). Brian is now the only manager besides Queen with a positive net, and it's

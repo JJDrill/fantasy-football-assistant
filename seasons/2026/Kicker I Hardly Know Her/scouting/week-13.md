@@ -65,6 +65,13 @@ the same game as our McLaughlin (and the Bucs DEF if our claim wins). A loss doe
 4. *weakness:* Kelce scores under 10.
 5. *winner:* Russini wins.
 
+### How it played out (2026-12-08, post-game)
+
+**5 for 5.** Russini 116.32 (score band hit at the bottom edge; 98.3 ex-TD), Goff started over Daniels (Q, 0.4 on BN), Gibbs 21.0, Kelce 4.9, Russini won by 22.94.
+His strengths did the work (Gibbs 21.0, Irving 19.3 on 30 carries) and so did a weakness we called right but didn't count on: **Golden (WR10, Q all week) scored 22.6**,
+so the "WRs are only WR10-12" read was half right (Collins 3.0). He left ~17 on his bench (Downs 12.6, Etienne 12.9, Kincaid 12.1 over Collins and Kelce), all against
+ECR's order, so his lineup was correct. No bad reads; the forecast gap (~116 vs. 135.6) was about right once our side came in at 93.
+
 ## Other-team analysis: Knights Who Say Ni (our Wk14 opponent; 2026-12-01, Tue)
 
 **Season:** 10-2, 1631.9 PF (136.0 avg, the league's best), above the median 11 of 12 weeks; last three 166.62, 146.4, 153.54. Clinched.
@@ -75,3 +82,8 @@ the same game as our McLaughlin (and the Bucs DEF if our claim wins). A loss doe
 **Post-game grading:**
 1. *manager:* Knights start Walker (RB6) at lock (he's on the bench tonight).
 2. *score:* Knights score 120+ in Wk13 (forecast 118.2 as set).
+
+### How it played out (2026-12-08, post-game)
+
+**1 hit, 1 miss.** Walker started (17.5): hit. Knights scored **83.28, their season low**, and beat Maria by 1.36: miss. A bad read only in the floor: they started Darnold
+(QB7, 6.28) over Prescott (QB8, 9.82; ECR's order, a coin flip), Higgins scored 0 and LaPorta 3.8, while D. Smith (14.0) and Hockenson (8.8) sat. That's luck plus one coin-flip QB call, not a trend.

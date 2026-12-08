@@ -24,15 +24,15 @@ Week 7 is partial: reports were written after TNF, so no prediction is logged wh
 | Type | Hits | Misses | Pushes | Rate |
 |---|---|---|---|---|
 | lineup | 5 | 2 | 1 | 71% |
-| score | 7 | 4 | 0 | 64% |
+| score | 8 | 5 | 0 | 62% |
 | luck | 2 | 1 | 0 | 67% |
 | injury | 4 | 3 | 0 | 57% |
-| weakness | 6 | 8 | 2 | 43% |
-| winner | 3 | 6 | 0 | 33% |
-| manager | 4 | 4 | 0 | 50% |
-| strength | 2 | 3 | 0 | 40% |
+| weakness | 7 | 8 | 2 | 47% |
+| winner | 4 | 6 | 0 | 40% |
+| manager | 6 | 4 | 0 | 60% |
+| strength | 3 | 3 | 0 | 50% |
 | trend | 1 | 2 | 0 | 33% |
-| **All (through Wk12)** | **34** | **33** | **3** | **51%** |
+| **All (through Wk13)** | **40** | **34** | **3** | **54%** |
 
 Wk8 alone: 5 hits, 3 misses, 1 push (63%). Biggest miss: "Chase under 15" (25.6). His low average was a slow start, not a trend: don't
 score a WR3 as a weakness off a season average.
@@ -47,6 +47,8 @@ fixes glaring zeros late in the season: same lesson as Brigid's Wk10 K/DEF fix.
 Wk12 alone: 1 hit, 3 misses (25%). Biggest miss: "we win" (forecast 119.2 vs. 74.5): we scored 62.14 with zero TDs while Brian's starters scored five
 (Taylor 31.4 after 4.7 and 11.3). Two weeks running, season-average forecasts missed a collapse on our side; **winner** reads are now 3 of 9, so treat the
 forecast margin as a favorite's edge, not a lock. Brian left his DEF slot empty for a 2nd straight week, the first repeat of a "glaring zero" this season.
+Wk13 alone: 6 hits, 1 miss (86%), the best week yet. Biggest miss: "Knights score 120+" (83.28, their season low; previous low 111.7): they started Darnold (QB7) over
+Prescott (QB8) and Higgins scored 0. A team's season average (136) says little about one week; the score band (±15) is the right width, the 120+ floor wasn't.
 Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is far too small to trust any type yet.
 
 ## Predictions
@@ -123,10 +125,10 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 12 | Smokin Base Brian | manager | Brian's DEF slot is still empty at lock | Empty (Giants 7 on BN) | hit |
 | 12 | Smokin Base Brian | weakness | Jonathan Taylor scores under 12 | 31.4 (21 carries, 133 yds, 2 TD; 89% snaps) | miss |
 | 12 | J's Pancakes vs. Brian | winner | We win (forecast 119.2 vs. 74.5) | L 62.14-99.96 | miss |
-| 13 | Russini's Source | score | Russini scores 115-155 (forecast 135.6 as set) | | |
-| 13 | Russini's Source | manager | Russini starts Goff (QB6) over Daniels (QB3) at lock | | |
-| 13 | Russini's Source | strength | Gibbs scores 20+ | | |
-| 13 | Russini's Source | weakness | Kelce scores under 10 | | |
-| 13 | J's Pancakes vs. Russini | winner | Russini wins (forecast ~116 fixed vs. 135.6) | | |
-| 13 | Knights Who Say Ni | manager | Knights start Walker (RB6) at lock (on BN 12/1 behind E. Johnson RB28) | | |
-| 13 | Knights Who Say Ni | score | Knights score 120+ (forecast 118.2 as set) | | |
+| 13 | Russini's Source | score | Russini scores 115-155 (forecast 135.6 as set) | 116.32 (98.3 ex-TD; Collins 3, Kelce 4.9) | hit (just) |
+| 13 | Russini's Source | manager | Russini starts Goff (QB6) over Daniels (QB3) at lock | Goff started (15.32); Daniels Q on BN (0.4) | hit |
+| 13 | Russini's Source | strength | Gibbs scores 20+ | 21.0 (17 carries for 34, 91 rec yds, 1 TD; 59% snaps) | hit (15.0 ex-TD) |
+| 13 | Russini's Source | weakness | Kelce scores under 10 | 4.9 (3 catches, 14 yds) | hit |
+| 13 | J's Pancakes vs. Russini | winner | Russini wins (forecast ~116 fixed vs. 135.6) | W 116.32-93.38 | hit |
+| 13 | Knights Who Say Ni | manager | Knights start Walker (RB6) at lock (on BN 12/1 behind E. Johnson RB28) | Walker started (17.5); E. Johnson on BN (4.5) | hit |
+| 13 | Knights Who Say Ni | score | Knights score 120+ (forecast 118.2 as set) | 83.28 (Darnold 6.28 at QB over Prescott; Higgins 0; LaPorta 3.8) | miss |
