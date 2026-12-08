@@ -601,6 +601,13 @@ No "Wrong call" cells, so no lesson is forced. From the carry-overs and the runn
 4. **A claimed player can land on BN.** The Bucs claim landed on BN with the DEF slot empty; check #2 caught it 3 days before lock. **No change**: the check-after-claims
    step worked as designed.
 
+**Owner decisions (2026-12-08, after the post-game):**
+
+| Proposal | Owner's answer | Applied |
+|---|---|---|
+| Lesson 1: QB implied-total tiebreak | **Keep the rule; end the watch** | `season-lessons.md` Rule 1 QB line: lesson 1's wording added, watch closed, plus the next-season tooling note (save implied totals with the grader's pairs). `post-game-check` Wk13 reminder marked done |
+| Lesson 2: usage vs. Vegas in close RB calls | **Watch** | `season-lessons.md` Rule 1 RB line: watch entry with the candidate wording (not applied). Log both teams' implied totals for every close RB call in Wks 14-15; decide at the season-end review. `post-game-check` reminder added for Wks 14-15 |
+
 **Running records, no change needed:** windows hold (inside 52%, outside 70%, Wks 1-13); RB 4-8 47% vs. 9-15 65%; TE neither top 3 56%; WR within 20 60% (no WR
 window); FLEX 11-25 63% (keep ~10); close FLEX RB-vs-WR still coin flips (10 of 24, 9 of 20), and suggestion 7 is already dropped; K 50% (random, already
 promoted), DEF 59%. Health ladder: Medium now 12 starts, 6 below avg (Likely above this week). Source accuracy through Wk13: ECR 15-10, usage 7-12, final call 11-14.

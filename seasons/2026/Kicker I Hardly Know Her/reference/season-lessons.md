@@ -540,6 +540,11 @@ no matchup grades, process vs. outcome, judge on points scored, read the trade m
      coin flip, a clear rising role (snap share up 15+ points over the last 2 games) beats a steady higher share." Gordon-vs-Corum coin
      flips: Wk7 ✓, Wk8 ✗, Wk9 ✗ (✓ ex-TD), Wk12 ✗ (Corum 36% → 51% → 74%); n=1 for the trend case. Log the snap trend for each RB coin
      flip and revisit with 3+ cases.
+     **Watch (owner decision 2026-12-08, Wk13 post-game lesson 2): a big implied-total gap before usage.** Candidate wording, *not applied*:
+     "In a coin flip, if the two RBs' implied team totals differ by ~7+ points, start the higher-total RB; otherwise use usage/role change,
+     then health tier." Usage vs. Vegas when they disagreed in an RB coin flip: Vegas 2-0 (Wk12 Corum, gap ~4.5, −12.7; Wk13 Brown, gap ~14,
+     −3.7; Wk13 confounded by Gordon's in-game ankle). **Log both teams' implied totals next to the usage tiebreak for every close RB call in
+     Wks 14-15, and decide at the season-end review.**
    - **WR:** ECR + Vegas. Override only for a clear role change ECR hasn't caught. (No window: within 20 spots the favorite still won 60%.)
    - **Flex:** FLEX ECR. Within ~10 flex spots it's a coin flip: compare everyone in the window, any position, then start the
      **later kickoff**. (Gap 11-25: 69%, so the window stays ~10.)
@@ -548,6 +553,10 @@ no matchup grades, process vs. outcome, judge on points scored, read the trade m
      **Watch (owner decision 2026-11-26, Wk11 lesson 3): the implied-total tiebreak is 0-3 for us (Wk9 −2.6, Wk10 −12.08, Wk11 −10.8,
      Allen over Mahomes each time). Not changed; revisit at the Wk13 post-game** with our record and the league-wide QB pairs.
      **Reconfirmed 2026-12-01 (Wk12 post-game lesson 1): now 0-4 (Wk12 −1.62); keep it, decide at the Wk13 post-game as planned.**
+     **Reviewed at the Wk13 post-game (2026-12-08): kept; watch closed (owner decision 2026-12-08).** 0-4 for us, but in every case the implied
+     total and ECR picked the same QB, so it was the ECR favorite losing coin flips (league-wide close QBs 46%, n=39). Revisit only if it ever
+     picks against ECR. **Next season (tooling, all seasons):** save each week's implied totals with the grader's pairs
+     (`grade-league-decisions.js`) so the tiebreak can be tested league-wide.
    - **K/DEF:** ECR + Vegas → health tier. Kickers: see `methodology/rules.md` (interchangeable) and suggestion 6.
 2. **Rule: we're a playoff-scoring team; don't rebuild** (applies all-seasons rule 7; 2026-10-23). Through Wk6 we're 2-4 but **4th in
    average points (115.5)**, above the league median in 4 of 6 weeks, with losses by 2.5 and 1.5. Make changes that add points,

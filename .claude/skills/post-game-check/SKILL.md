@@ -138,7 +138,11 @@ Chains `weekly-recap` and `challenge-tracker`.
      whether DEF rankings are still near a coin flip (~55%), kickers still look random, and close QBs
      (gap under ~8) are still a coin flip, which would mean widening the QB window. **Wk13 post-game (2026 only):**
      revisit the QB implied-total tiebreak (owner chose "watch" on 2026-11-26, Wk11 lesson 3; 0-3 for us through Wk11):
-     report our record on it since, plus league-wide QB pairs under ~8, and propose keep / drop / change. Same check for RB
+     report our record on it since, plus league-wide QB pairs under ~8, and propose keep / drop / change. **Done 2026-12-08:
+     kept, watch closed** (owner decision). **Wks 14-15 (2026 only): usage vs. Vegas in close RB calls** (owner chose "watch"
+     2026-12-08, Wk13 lesson 2): for every RB coin flip, grade the call and record both teams' implied totals and which side
+     usage and Vegas favored in `reference/source-accuracy.md`; bring the running record (Vegas 2-0 through Wk13) to the
+     **season-end review**, which decides the candidate rule in `season-lessons.md` Rule 1 (RB line). Same check for RB
      pairs with a gap of 4-8: **done 2026-11-17** (RB window widened to ~8; keep reporting whether gaps 9-15 stay well above 50%). And for WR
      pairs within ~20 spots: if still near 55% from Wk10, propose a WR window (~10-20) in Rule 1. And
      for TE pairs where neither TE is top 3: if still near 50% at every gap from Wk10, propose "TE
