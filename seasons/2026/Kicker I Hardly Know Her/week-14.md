@@ -168,13 +168,37 @@ starts Perine and Coker over Breece Hall, outside the windows.
 | Wk13 hand-off: Loveland activation → drop Barner | **No action**: Loveland still O on IR (MCL sprain, week-to-week since 11/27; no December update found). TE37 this week; he wouldn't start over Likely even if back |
 | Wk13 hand-off: log implied totals on close RB calls | **Done** for this check (above); **carried over → Sunday check** for the final call |
 | Wk13 hand-off: Wk15 Longest Pass tie | **Done** (owner decision 12/5; `run-challenge.js` flags ties) |
-| Lineup: Concepcion for Pickens, Judkins for Gordon | **Carried over → owner, before Sun 12/13 10:00am PT** (do it now) |
-| Browns DEF claim (fallback Jaguars), drop Tyson | **Carried over → owner, before ~1am PT Wed 12/9** (optional) |
+| Lineup: Concepcion for Pickens, Judkins for Gordon | **Done 12/8** (owner; verified, see below) |
+| Browns DEF claim (fallback Jaguars), drop Tyson | **Placed 12/8** (owner; verified, see below). Result after ~1am PT Wed 12/9 **carried over → next check** (if the Browns win, start them at DEF over the Bucs) |
 | Concepcion vs. Brown (last FLEX spot) | **Carried over → Sunday lock-day check** (practice reports + ECR re-pull) |
 | Wk13 "Come On!" result (Brian 107.42, us 2nd by 14.04) is pre-stat-correction | **Carried over → after Yahoo's Thu 12/10 stat corrections** (a 14-point gap won't flip) |
 | Weather (BUF at GB SNF; ATL at CLE; TB at BAL; NYG at SEA; CHI at MIA) and player props | **Carried over → Sunday check** (forecasts and props too early) |
 | QB implied-total tiebreak; usage-vs.-Vegas RB watch (Wk13 post-game lessons 1-2) | **Owner answered 12/8**: recorded in `week-13.md` owner decisions |
 | Lock-day check | **To schedule: Sun 12/13 ~8:45am PT** (after the 10am inactives, 75 minutes before the 10am kickoffs). No Thursday check needed (none of ours plays MIN at NE). This worker session can't hold a reminder, so the coordinator/owner needs to start it |
+
+## Owner moves verified (2026-12-08, Tue ~9:00am PT)
+
+Owner: "done, made the swaps and placed both claims." Re-pulled `get-matchup 14`, then `get-alerts 14` (one at a time; the first `get-matchup` try timed out on
+page load and the retry worked). **Everything matches check #1. Nothing to fix.**
+
+| When | Move | Why |
+|---|---|---|
+| Tue 12/8 (before ~9:00am PT) | Pickens (DAL bye) WR → BN; Concepcion BN → WR | Bye cover (check #1, Moves 1) |
+| Tue 12/8 (before ~9:00am PT) | Gordon (Q, RB39) RB → BN; Judkins BN → RB | ECR, 17 spots (check #1, Moves 1) |
+| Tue 12/8 (before ~9:00am PT) | Waiver claim 1: add Browns DEF, drop Tyson (processes Dec 9) | Vegas break of a DST5/DST6 near-tie (check #1, Moves 2) |
+| Tue 12/8 (before ~9:00am PT) | Waiver claim 2: add Jaguars DEF, drop Tyson (processes Dec 9) | Fallback; Yahoo cancels it if claim 1 wins |
+
+| Check | Result |
+|---|---|
+| Pickens (bye) on BN, Concepcion at WR | **OK** |
+| Gordon (Q) on BN, Judkins at RB | **OK** |
+| Other starters: Allen QB, Corum RB, St. Brown WR, Likely TE, Burden W/R/T, McLaughlin K, Bucs DEF | **OK**. Brown on BN, as check #1 set it; Concepcion vs. Brown for the last WR/FLEX spot is still the Sunday call |
+| No empty starting slot; no starter on bye or tagged O/IR/D | **OK**: all 9 starters have a Wk14 opponent and no injury tag (Gordon's Q is on BN) |
+| Claims: 1 = Browns DEF / drop Tyson, 2 = Jaguars DEF / drop Tyson | **OK**: `userTeamNotes.pending` shows exactly that order, both processing Dec 9. Waiver priority 7 |
+| No IR-slotted player whose tag no longer qualifies (Error #845) | **OK**: IR 1 of 2, Loveland, still tagged O |
+
+Note: we dropped the Jaguars on 12/2 (waiver swap for the Bucs). Yahoo accepted claim 2 anyway, so the drop re-add lock (Error #245) isn't blocking it.
+**Next:** after ~1am PT Wed 12/9, check which claim won; if the Browns, start them at DEF over the Bucs (deadline Sun 12/13 10:00am PT). Lock-day check Sun ~8:45am PT.
 
 ## Injury/Availability Report (cached)
 
