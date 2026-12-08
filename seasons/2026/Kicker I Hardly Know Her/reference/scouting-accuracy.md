@@ -132,3 +132,10 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 13 | J's Pancakes vs. Russini | winner | Russini wins (forecast ~116 fixed vs. 135.6) | W 116.32-93.38 | hit |
 | 13 | Knights Who Say Ni | manager | Knights start Walker (RB6) at lock (on BN 12/1 behind E. Johnson RB28) | Walker started (17.5); E. Johnson on BN (4.5) | hit |
 | 13 | Knights Who Say Ni | score | Knights score 120+ (forecast 118.2 as set) | 83.28 (Darnold 6.28 at QB over Prescott; Higgins 0; LaPorta 3.8) | miss |
+| 14 | Knights Who Say Ni | score | Knights score 115+ (forecast 132.5 as set) | | |
+| 14 | Knights Who Say Ni | strength | Hubbard + Walker + McCaffrey score 50+ combined | | |
+| 14 | Knights Who Say Ni | weakness | Darnold scores under 16 (QB18, 13.9 avg) if he starts | | |
+| 14 | Knights Who Say Ni | manager | Knights start Darnold at QB (no streaming QB added) | | |
+| 14 | J's Pancakes vs. Knights | winner | Knights win (forecast 132.5 vs. ~110.9 fixed) | | |
+| 14 | True & Living 12th Gospel | manager | Gospel starts a TE other than McBride (bye) by lock | | |
+| 14 | True & Living 12th Gospel | score | Gospel scores under 110 vs. Maria (forecast 98.5 as set) | | |

@@ -1,0 +1,191 @@
+# Week 14 — vs. Knights Who Say Ni (11-2)
+
+## Pre-game check #1 (2026-12-08, Tue ~11am-12:30pm PT; `pre-game-check`, first check of the week)
+
+Scripts (one at a time): `get-matchup 14`, `get-alerts 14 2`, `fantasypros-ecr.js` (Wk14, **12/08, 14-17 experts**: early-week ranks; roster list and full lists),
+`get-free-agents` (WR, RB, TE, DEF, K, QB), `get-matchup 15` (Wk15 byes), `get-yahoo-suggestions`, `scout-league 14`, `run-challenge 14`,
+`grade-league-decisions --summary`. **All worked; nothing asked of the owner.** Usage from `scout-league` (Sleeper, through Wk13). Vegas from Covers (Kalshi-priced
+lines, page updated 12/8 7:06am ET; early lines, they'll move); kickoffs from CBS Sports. **No pending claims or trades; waiver priority 7; IR 1 of 2 (Loveland, O).**
+Every free agent is on waivers until **Wed 12/9** (RJ Harvey until Thu 12/10); claims process overnight Tue → Wed (recent weeks ~1:06-1:22am PT). Trade deadline
+passed Fri 11/21. **We're eliminated (4-9): playing to win the week and for the $10 challenge.**
+
+### Owner moves since the last check (logged per Step 3)
+
+| When | Move | Why |
+|---|---|---|
+| Sun 12/6 9:42am PT | AJ Barner (SEA TE) added, free agent, no drop | Already logged in `week-13.md` (open-spot waiver look) |
+
+Nothing since. **Roster is full: 15 active + Loveland on IR (1 of 2).** Any add now needs a drop.
+
+### Kickoffs (PT) and Vegas
+
+| Kickoff | Game | Spread / total | Implied | Ours |
+|---|---|---|---|---|
+| Thu 12/10 5:15pm | MIN at NE | MIN −5.5, 39.5 | — | none (Knights' Hockenson, BN) |
+| Sun 10:00am | ATL at CLE | CLE −4.5, 36.5 | **CLE ~20.5**, ATL ~16 | Judkins, Concepcion |
+| Sun 10:00am | TEN at DET (dome) | DET −9.5, 54.5 | **DET ~32** | St. Brown |
+| Sun 10:00am | CHI at MIA | CHI −16.5, 43.5 | **CHI ~30**, **MIA ~13.5** | Burden, Gordon, Loveland (IR) |
+| Sun 10:00am | KC at CIN | KC −2.5, 47.5 | KC ~25, **CIN ~22.5** | Brown, Mahomes |
+| Sun 10:00am | TB at BAL | BAL −2.5, 43.5 | **TB ~20.5**, BAL ~23 | McLaughlin, Bucs DEF |
+| Sun 10:00am | NO at CAR | CAR −6.5, 45.5 | **NO ~19.5** | Tyson |
+| Sun 1:25pm | LAR at SF | SF −6.5, 46.5 | **LAR ~20** | Corum |
+| Sun 1:25pm | NYG at SEA | SEA −7.5, 40.5 | **NYG ~16.5**, SEA ~24 | Likely, Barner |
+| Sun 5:20pm (SNF) | BUF at GB | BUF −2.5, 49.5 | **BUF ~26** | Allen |
+| Mon 5:15pm | PIT at JAX | JAX −6.5 (or −7.5), 40.5 | — | none (Knights' Steelers DEF, Warren) |
+| Bye | DAL, ARI | — | — | **Pickens** |
+
+Covers flagged its own page as possibly stale (its injury notes describe Sunday results); re-check lines at the Sunday check.
+
+### Lineup (ECR 12/08): **2 changes needed now, 1 call to settle Sunday**
+
+| Slot | Yahoo has | Recommended | ECR (FLEX) | Vegas implied | Decided by |
+|---|---|---|---|---|---|
+| QB | Allen | Allen | QB1 (1-3) | BUF ~26 (SNF at GB) | ECR. Mahomes QB6 (KC ~25) is inside the ~8 window; the implied-total tiebreak also says Allen (26 vs. 25). Agrees with ECR again |
+| RB | **Gordon (Q)** | **Judkins** (in for Gordon) | RB22 (FLEX43) | CLE ~20.5 | ECR: Gordon RB39 (Q, range 21-40), **17 spots behind Judkins**, outside the ~8 window. Judkins vs. Brown (RB27, 5 back) is a coin flip broken by usage: Judkins 12 and 12 carries (42% → 63% snaps) vs. Brown 12 and 4 (59% → 64%). Both start anyway (below) |
+| RB | Corum | Corum | RB12 (FLEX16) | LAR ~20 | ECR, 10+ spots clear of the rest |
+| WR | St. Brown | St. Brown | WR2 (FLEX8) | DET ~32 (dome) | ECR |
+| WR | **Pickens (bye)** | **Concepcion** (in for Pickens) | WR22 (FLEX50) | CLE ~20.5 | **Bye.** WR2 goes to Burden (WR20) or Concepcion (WR22); both start, see FLEX |
+| TE | Likely | Likely | TE3 (FLEX48) | NYG ~16.5 | A top-3 TE starts. Barner TE18 |
+| W/R/T | Burden | Burden | WR20 / FLEX44 | CHI ~30 | FLEX ECR: Burden 44, then the last spot is **Concepcion (FLEX50) vs. Brown (FLEX57)**, 7 apart, a coin flip (below) |
+| K | McLaughlin | McLaughlin | K8 | TB ~20.5 | Kickers interchangeable. Free agents Shrader K6, Santos K7: no swap |
+| DEF | Buccaneers | Buccaneers (or **Browns if the claim wins**, see Moves) | DST6 | BAL ~23 against | ECR + Vegas: Browns DST5 vs. ATL ~16 |
+
+**The last FLEX spot, Concepcion vs. Brown (settle at the Sunday re-pull).** FLEX 50 vs. 57, inside ~10. Every bench player inside ~10 FLEX spots of the
+last starter: Concepcion, Brown (Judkins 43 and Burden 44 start; Tyson 78 and Gordon 85 are outside). Same 10:00am kickoff, so the later-kickoff rule doesn't
+split them. **Health tier decides:** Concepcion's hamstring (Q midweek in Wk13, cleared Fri) gives him the soft-tissue recently-returned bump, game 2 of 3 →
+**Medium**; Brown is **Low**. So: **if Concepcion is on the Browns practice report with the hamstring this week, Brown takes the spot; if he practices
+fully and isn't listed, Concepcion starts as the FLEX ECR favorite.** Concepcion goes in now (Yahoo's sit/start tab says the same), so the lineup is legal either way.
+Vegas leans Brown slightly (CIN ~22.5 vs. CLE ~20.5). Usage: Concepcion 88% snaps / 3 targets / 15.9 in Wk13; Brown 64% / 4 carries + 5 targets / 8.3.
+
+**RB re-rank (hand-off):** Corum RB12 > Judkins RB22 > Brown RB27 > **Gordon RB39**. Gordon's range (21-40) says some experts assume he plays and some don't;
+the Dolphins' first report is Wed. **Logged for the usage-vs.-Vegas watch:** Gordon vs. Brown is outside the ~8 window now (12 spots), but if Gordon practices
+fully and ECR pulls him inside ~8 of Brown/Judkins, it becomes a coin flip with **MIA ~13.5 vs. CIN ~22.5 (gap 9) / CLE ~20.5 (gap 7)**. The rule as written
+(usage) is muddied by Gordon's 34%-snap injury game; the watch-item candidate (start the higher total when the gap is ~7+) would say Brown/Judkins. Record
+whatever is decided Sunday in `reference/source-accuracy.md`.
+
+**Bench ranked:** Brown RB27 / FLEX57 (coin flip with Concepcion, above). Gordon RB39 / FLEX85 (Q ankle, MIA ~13.5, lowest implied total of our slate).
+Tyson WR39 / FLEX78 (58% snaps, 2 targets Wk13). Mahomes QB6 (backup; KC ~25). Barner TE18 (backup TE; plays in the same game as Likely). Loveland on IR.
+
+### Usage (Sleeper via `scout-league`, Wks 11-13: snaps / carries / targets / half-PPR pts)
+
+| Player | Wk11 | Wk12 | Wk13 |
+|---|---|---|---|
+| Corum | bye | 74% / 32 / 3 / 27.5 | 83% / 19 / 2 / 12.0 |
+| Judkins | bye | 42% / 12 / 2 / 7.6 | **63% / 12 / 3 / 9.4** |
+| Brown | 59% / 6 / 8 / 6.1 | 59% / 12 / 2 / 3.5 | 64% / 4 / 5 / 8.3 |
+| Gordon | 72% / 11 / 3 / 7.7 | 84% / 16 / 7 / 14.8 | 34% / 7 / 2 / 4.6 (ankle, Q1) |
+| St. Brown | 79% / 0 / 6 / 12.2 | 86% / 0 / 10 / 18.1 | 86% / 0 / 9 / 9.1 |
+| Burden | 59% / 0 / 3 / 2.3 | 80% / 0 / 7 / 6.0 | 52% / 0 / 6 / 6.0 |
+| Concepcion | bye | 84% / 0 / 8 / 8.8 | **88% / 0 / 3 / 15.9** |
+| Tyson | 50% / 0 / 2 / 1.5 | 82% / 0 / 7 / 5.3 | 58% / 0 / 2 / 4.8 |
+| Likely | 76% / 0 / 3 / 4.0 | 79% / 0 / 2 / 3.5 | 79% / 0 / 11 / 15.2 |
+| Barner | — | 100% / 0 / 6 / 3.6 | 90% / 0 / 2 / 16.1 |
+
+**Role changes:** Judkins' snaps rose to 63% (from 42-47%). Corum stayed the LAR lead back (83%). Brown flat at 59-64% for three weeks. Burden fell to 52% in the
+Chicago rain game. No change big enough to override ECR anywhere.
+
+### Moves (decisions for the owner)
+
+1. **In Yahoo now (deadline Sun 12/13, 10:00am PT, when Judkins, Concepcion and Gordon all lock):**
+   - **Pickens (bye) → bench; Concepcion → WR.**
+   - **Gordon (Q, RB39) → bench; Judkins → RB.**
+2. **Optional waiver claim, before processing overnight Tue → Wed (~1am PT Wed 12/9):**
+   - **Claim 1: Browns DEF (DST5, vs. ATL ~16), drop Tyson (WR39 / FLEX78).** DST ECR is a near-tie (Browns 5, Bucs 6), and Vegas breaks it: the Bucs face BAL
+     ~23, the Browns face ATL ~16, 7 implied points fewer. Tyson is our 5th WR once Pickens returns, outside every window, and is being dropped league-wide
+     (2.6k). **Keep the Bucs** for Wk15 (vs. NO at home). If it wins, start the Browns at DEF Sunday.
+   - **Claim 2 (fallback): Jaguars DEF (DST7, vs. PIT ~17, Monday night), drop Tyson.** Yahoo cancels it if claim 1 wins.
+   - Small edge (DEF is noisy: our DEF grades 59%), so it's the owner's call; the cost is Tyson, who has no role on this roster. We're at priority 7 on a
+     rolling list. Either DEF left unclaimed is an instant free-agent add from Wednesday morning.
+3. **No other adds.** Best free-agent FLEX is Keenan Allen (WR30 / FLEX64), behind Brown (57); Schultz (TE13) beats Barner (TE18) but neither starts over Likely;
+   kickers are interchangeable; Milton (QB13) doesn't beat Mahomes (QB6).
+
+### Byes and cover plan
+
+- **Wk14: Pickens (DAL).** Covered from the roster: Concepcion (or Brown, Sunday's call) and Burden. No add needed.
+- **Wk15: none** (`get-matchup 15`: every player we roster plays). Wk15 opponent: **True & Living 12th Gospel (3-10)**.
+
+### Waiver scan (`waiver-targets`; every free agent is on waivers until Wed 12/9)
+
+| Free agent | ECR (FLEX) | Verdict |
+|---|---|---|
+| **Browns DEF** | **DST5** (vs. ATL ~16) | **Claim 1** (optional), drop Tyson |
+| Jaguars DEF / Raiders DEF | DST7 (vs. PIT ~17, MNF) / DST10 | Jaguars = claim 2; Raiders pass |
+| Keenan Allen (SF WR) / Pat Bryant (DEN WR) | WR30 / FLEX64; WR34 / FLEX70 | Pass: behind Brown (57); would only be bench depth |
+| RJ Harvey (DEN RB, Knights dropped 12/8) | RB29 / FLEX66 | Pass: behind Brown (RB27); on waivers until Thu 12/10 |
+| Dalton Schultz (HOU TE) | TE13 | Pass: Likely TE3 starts; Barner (TE18) is a fine backup |
+| Shrader K6, Santos K7 | — | Pass: McLaughlin K8; kickers interchangeable |
+| QB: Milton (QB13), Richardson (QB14) | — | Pass: Mahomes (QB6) is the backup |
+
+Acquisition cap: 60 a season; ~12 adds logged since Wk7, not a constraint.
+
+### Yahoo add/drop suggestions
+
+| Yahoo suggests | ECR | Verdict |
+|---|---|---|
+| Add Tre Tucker (LV WR), drop AJ Barner | Tucker WR44 / FLEX90; Barner TE18 | **Disagree.** Tucker wouldn't crack our bench order (Tyson FLEX78 is already outside every window), and Barner is our only backup TE while Loveland is on IR |
+| Sit/start tab: "KC Concepcion Jr.", "George Pickens" (names only) | Concepcion WR22; Pickens bye | **Agree**: start Concepcion, sit Pickens (bye) |
+
+### Trades
+
+**Deadline passed Fri 11/21.** No pending trades (`get-alerts`), nothing in the league's transactions. `trade-finder` and `get-all-rosters` skipped (no trade can
+be made); every `trades.md` entry was closed out 11/25, so nothing to update.
+
+### Alerts (`get-alerts 14 2`)
+
+- **Bucs DEF dropping (6.0k):** post-week streaming churn; they're DST6 at BAL. Not a reason by itself; the Browns claim is about the Vegas gap, not the drops.
+- **Tyson dropping (2.6k):** matches his WR39 rank; he's the proposed drop.
+- **Barner dropping (2.3k) and adding (1.4k):** churn after his 2-TD MNF; TE18 this week. Keep as the backup TE.
+- **Concepcion adding (579):** matches his 15.9 last week and WR22 rank.
+- Opponent: **Darnold dropping (18.6k)** (Knights' starting QB, QB18, Prescott on bye); Emmett Johnson dropping (2.3k); Bates adding.
+- League: Knights dropped RJ Harvey 12/8; Brian added Waller, dropped Deebo Samuel (Q) 12/6.
+
+### Challenge: "Closest to 21" (Wk14)
+
+Rule: **"Any starter closest to 21 fantasy points without going over."** No lineup constraint: maximize points (a starter landing 19-21 is luck, not a plan).
+`run-challenge 14` ran (pre-game: no entries yet). Result at the Wk14 post-game.
+
+### Scouting (`team-scout`, `scouting/week-14.md`)
+
+Knights forecast **132.5** as set; ours **101.6 as set** (Pickens bye, Gordon), **~110.9 with Concepcion and Judkins in**. **Their strengths:** three top-5 RBs
+(Hubbard RB2, Walker RB3, McCaffrey RB5 at FLEX), D. Smith WR6. **Their weaknesses:** QB Darnold (QB18, 13.9 avg) with Prescott on bye; Nabers WR17 (3.7 last
+week, NYG ~16.5). **League-wide:** Dusty (Aubrey) and Gospel (McBride, no backup TE) have bye-week starters; Brian benches Jonathan Taylor (RB8) again; Brigid
+starts Perine and Coker over Breece Hall, outside the windows.
+
+### Legal watch list (refreshed 12/8)
+
+- **Jacobs (Dusty):** no Tier 1 report of an NFL ruling. An undated AtoZ piece calls the decision "drawn-out"; a Profootballnetwork snippet claims a decision
+  with no details (Tier 2, Unverified). Unchanged.
+- **Pickens (ours):** nothing new; on bye this week. Stays Unverified.
+- No new off-field flags.
+
+### Open to-dos
+
+| Item | Status |
+|---|---|
+| Wk13 hand-off: vs. Knights | **Done**: scouted (132.5 vs. ~110.9 fixed) |
+| Wk13 hand-off: Pickens' bye, cover from Concepcion / Burden / Tyson or a free agent | **Done**: Concepcion in at WR now (Brown is the Sunday alternative); no free agent beats the bench |
+| Wk13 hand-off: Gordon Q, re-rank the RBs | **Done**: Corum RB12 > Judkins RB22 > Brown RB27 > Gordon RB39; Gordon to the bench. Practice reports **carried over → Wed-Fri / Sunday check** |
+| Wk13 hand-off: Loveland activation → drop Barner | **No action**: Loveland still O on IR (MCL sprain, week-to-week since 11/27; no December update found). TE37 this week; he wouldn't start over Likely even if back |
+| Wk13 hand-off: log implied totals on close RB calls | **Done** for this check (above); **carried over → Sunday check** for the final call |
+| Wk13 hand-off: Wk15 Longest Pass tie | **Done** (owner decision 12/5; `run-challenge.js` flags ties) |
+| Lineup: Concepcion for Pickens, Judkins for Gordon | **Carried over → owner, before Sun 12/13 10:00am PT** (do it now) |
+| Browns DEF claim (fallback Jaguars), drop Tyson | **Carried over → owner, before ~1am PT Wed 12/9** (optional) |
+| Concepcion vs. Brown (last FLEX spot) | **Carried over → Sunday lock-day check** (practice reports + ECR re-pull) |
+| Wk13 "Come On!" result (Brian 107.42, us 2nd by 14.04) is pre-stat-correction | **Carried over → after Yahoo's Thu 12/10 stat corrections** (a 14-point gap won't flip) |
+| Weather (BUF at GB SNF; ATL at CLE; TB at BAL; NYG at SEA; CHI at MIA) and player props | **Carried over → Sunday check** (forecasts and props too early) |
+| QB implied-total tiebreak; usage-vs.-Vegas RB watch (Wk13 post-game lessons 1-2) | **Owner answered 12/8**: recorded in `week-13.md` owner decisions |
+| Lock-day check | **To schedule: Sun 12/13 ~8:45am PT** (after the 10am inactives, 75 minutes before the 10am kickoffs). No Thursday check needed (none of ours plays MIN at NE). This worker session can't hold a reminder, so the coordinator/owner needs to start it |
+
+## Injury/Availability Report (cached)
+
+| Player | Status | Note | Checked | Source |
+|---|---|---|---|---|
+| Ollie Gordon II | **Q (Yahoo)** | Re-hurt his left ankle in Wk13 Q1 (34% snaps). No Wk14 practice report yet (first is Wed). Re-aggravated in-game → **High** until he practices | 2026-12-08 12:00 PT | Yahoo; [RotoBaller (Wk13 in-game)](https://www.rotoballer.com/player-news/ollie-gordon-ii-ankle-questionable-to-return/2014418) |
+| Colston Loveland | **O (Yahoo), on our IR** | MCL sprain (left knee), week-to-week since 11/27; second opinion reported; return this season not ruled out. No December update found | 2026-12-08 12:00 PT | [Chicago Sun-Times](https://chicago.suntimes.com/bears/2026/11/27/bears-colston-loveland-knee-injury-update-lions-cole-kmet-ben-johnson-tight-end); [Bears](https://www.chicagobears.com/news/colston-loveland-week-to-week-with-knee-injury) |
+| KC Concepcion | No tag | Hamstring (Q midweek Wk13, cleared Fri; played 88%). Soft-tissue bump, game 2 of 3 → **Medium** unless he's off this week's report | 2026-12-08 12:00 PT | Yahoo; `week-13.md` cache |
+| Isaiah Likely | No tag | Groin bump, game 2 of 3 → **Medium** (top-3 TE starts regardless) | 2026-12-08 12:00 PT | Yahoo; `week-13.md` cache |
+| Allen, Corum, Judkins, Brown, St. Brown, Burden, Tyson, Mahomes, Barner, McLaughlin | No Yahoo tag | No new injury news → **Low** | 2026-12-08 12:00 PT | Yahoo (`get-matchup 14`) |
+| George Pickens | No tag | DAL bye | 2026-12-08 | CBS Sports schedule |
+
+Vegas: [Covers (Wk14 lines, updated 12/8)](https://www.covers.com/nfl/week-14-odds-opening-lines-2026). Kickoffs: [CBS Sports (Wk14 schedule, ET)](https://www.cbssports.com/nfl/schedule/2026/regular/14/).
+Legal: [AtoZ Sports (Jacobs, undated)](https://atozsports.com/nfl/green-bay-packers-news/josh-jacobs-nfl-decision-limbo/); Pickens: [EssentiallySports (2026 taunting fines)](https://www.essentiallysports.com/nfl-active-news-dallas-cowboys-nfl-punishes-george-pickens-for-second-consecutive-week-over-identical-violation/).
