@@ -200,16 +200,83 @@ page load and the retry worked). **Everything matches check #1. Nothing to fix.*
 Note: we dropped the Jaguars on 12/2 (waiver swap for the Bucs). Yahoo accepted claim 2 anyway, so the drop re-add lock (Error #245) isn't blocking it.
 **Next:** after ~1am PT Wed 12/9, check which claim won; if the Browns, start them at DEF over the Bucs (deadline Sun 12/13 10:00am PT). Lock-day check Sun ~8:45am PT.
 
+## Pre-game check #2 (2026-12-09, Wed ~9am PT; scheduled re-check after waivers)
+
+Scripts (one at a time): `get-alerts 14 2`, `get-matchup 14`, `fantasypros-ecr.js` (Wk14, **12/09, 9-12 experts**). **All worked; nothing asked of the owner.**
+First-check-only items (byes, waivers, Yahoo suggestions, scouting, trades, legal list) skipped: nothing changed that needs them.
+**No pending claims or trades; waiver priority 8; IR 1 of 2 (Loveland, still O).**
+
+### Owner moves since the last check (logged per Step 3)
+
+| When | Move | Why |
+|---|---|---|
+| Wed 12/9 1:12am PT (waivers) | **Claim 1 won: Browns DEF added, Tyson dropped.** Claim 2 (Jaguars) cancelled by Yahoo | Check #1, Moves 2 (Vegas break of a DST near-tie) |
+
+No lineup changes since 12/8. **Browns are on BN; the Bucs still start at DEF.**
+
+### Lineup (ECR 12/09): **1 change needed**
+
+| Slot | Yahoo has | Recommended | ECR 12/09 (FLEX) | Change since 12/08 |
+|---|---|---|---|---|
+| QB | Allen | Allen | QB1 | same; Mahomes QB6 |
+| RB | Corum | Corum | RB11 (FLEX15) | RB12 → 11 |
+| RB | Judkins | Judkins | RB22 (FLEX41) | same |
+| WR | St. Brown | St. Brown | WR2 (FLEX6) | same |
+| WR | Concepcion | Concepcion (Sunday call vs. Brown stands) | WR22 (FLEX49) | same |
+| TE | Likely | Likely | TE3 (FLEX51) | same |
+| W/R/T | Burden | Burden | WR19 (FLEX43) | WR20 → 19 |
+| K | McLaughlin | McLaughlin | K8 | same |
+| DEF | **Buccaneers** | **Browns** (in for the Bucs) | **Browns DST5** vs. Bucs **DST7** | Bucs DST6 → 7; Browns vs. ATL ~16, Bucs at BAL ~23 |
+
+**Move (owner):** Bucs → BN, Browns → DEF, before **Sun 12/13 10:00am PT** (both teams play at 10am). Keep the Bucs for Wk15 (vs. NO), as planned.
+
+**Gordon moved up: RB39 → RB29 (FLEX 85 → 61)**, with a wide range (RB23-35, FLEX std 11.9): experts are splitting on whether his ankle lets him play. Effects:
+- **RB slot, Judkins vs. Gordon:** 7 positional spots apart, now just inside the ~8 window. Every tiebreak says Judkins: health (Gordon **High** until he
+  practices), usage (Judkins 63% snaps Wk13; Gordon 34% in his injury game), Vegas (CLE ~20.5 vs. MIA ~13.5, gap 7). **Judkins stays.** Logged for the
+  usage-vs.-Vegas watch: usage and Vegas agree here, so it doesn't test the rule.
+- **Last FLEX spot:** Gordon (FLEX61) is 12 behind Concepcion (49), outside ~10; Brown (57) is still the only alternative. No change to the Sunday call.
+- Re-check at Sunday's re-pull once the Dolphins' practice reports are out.
+
+### Injuries / practice reports
+
+**No Wk14 practice reports yet** (Wednesday reports post in the afternoon). Gordon (Q, ankle) and Concepcion (hamstring, untagged) have no Wk14 news; searches
+returned only Wk13 and 2025 items. All 9 starters: no Yahoo tag, all have a Wk14 opponent. → Carried over to the Sunday check.
+
+### Alerts (`get-alerts 14 2`)
+
+- **Browns adding (261.5k):** the waiver-day rush on the DST5 streamer; ours now.
+- **Bucs DEF dropping (28.5k) and McLaughlin dropping (8.8k):** streaming churn after waivers; both still rank DST7 / K8 with no injury news. Not a concern.
+- **Barner adding (43.6k):** follow-up to his 2-TD MNF; TE17 this week. Backup TE, no change.
+- **Concepcion adding (17.7k):** matches WR22. Good sign, no concern.
+- Opponent (Knights): **added Lions DEF on waivers, dropped Hockenson**; Darnold dropping (30.2k), still their only QB with Prescott on bye; Bates adding.
+- League: Gospel added Eagles DEF (dropped Texans DEF) and Tre Tucker; Dusty added Matt Gay (dropped Gesicki) and Pat Bryant (dropped M. Wilson, IR).
+  **Jaguars DEF (DST6) went unclaimed** and is a free agent, not needed (Browns DST5 start, Bucs kept for Wk15).
+
+### Open to-dos
+
+| Item | Status |
+|---|---|
+| Browns DEF claim (fallback Jaguars), drop Tyson | **Done**: claim 1 won Wed 1:12am PT |
+| Start the Browns at DEF over the Bucs | **Open → owner** (deadline Sun 12/13 10:00am PT) |
+| Concepcion vs. Brown (last FLEX spot) | **Carried over → Sunday lock-day check** (practice reports + ECR re-pull) |
+| Gordon practice reports; Judkins vs. Gordon (now 7 RB spots) | **Carried over → Sunday check** |
+| Log implied totals on close RB calls (Wk13 hand-off) | **Done** for this check (above); **carried over → Sunday** |
+| Wk13 "Come On!" result pre-stat-correction | **Carried over → after Yahoo's Thu 12/10 stat corrections** |
+| Weather and player props | **Carried over → Sunday check** |
+| Lock-day check Sun 12/13 ~8:45am PT | **Still to schedule** (coordinator/owner; this worker can't hold a reminder) |
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
 |---|---|---|---|---|
-| Ollie Gordon II | **Q (Yahoo)** | Re-hurt his left ankle in Wk13 Q1 (34% snaps). No Wk14 practice report yet (first is Wed). Re-aggravated in-game → **High** until he practices | 2026-12-08 12:00 PT | Yahoo; [RotoBaller (Wk13 in-game)](https://www.rotoballer.com/player-news/ollie-gordon-ii-ankle-questionable-to-return/2014418) |
+| Ollie Gordon II | **Q (Yahoo)** | Re-hurt his left ankle in Wk13 Q1 (34% snaps). No Wk14 practice report yet as of Wed 9am PT (first report posts Wed afternoon). ECR up to RB29 (range 23-35). Re-aggravated in-game → **High** until he practices | 2026-12-09 09:15 PT | Yahoo; [RotoBaller (Wk13 in-game)](https://www.rotoballer.com/player-news/ollie-gordon-ii-ankle-questionable-to-return/2014418) |
 | Colston Loveland | **O (Yahoo), on our IR** | MCL sprain (left knee), week-to-week since 11/27; second opinion reported; return this season not ruled out. No December update found | 2026-12-08 12:00 PT | [Chicago Sun-Times](https://chicago.suntimes.com/bears/2026/11/27/bears-colston-loveland-knee-injury-update-lions-cole-kmet-ben-johnson-tight-end); [Bears](https://www.chicagobears.com/news/colston-loveland-week-to-week-with-knee-injury) |
-| KC Concepcion | No tag | Hamstring (Q midweek Wk13, cleared Fri; played 88%). Soft-tissue bump, game 2 of 3 → **Medium** unless he's off this week's report | 2026-12-08 12:00 PT | Yahoo; `week-13.md` cache |
+| KC Concepcion | No tag | Hamstring (Q midweek Wk13, cleared Fri; played 88%). No Wk14 report yet as of Wed 9am PT. Soft-tissue bump, game 2 of 3 → **Medium** unless he's off this week's report | 2026-12-09 09:15 PT | Yahoo; `week-13.md` cache |
 | Isaiah Likely | No tag | Groin bump, game 2 of 3 → **Medium** (top-3 TE starts regardless) | 2026-12-08 12:00 PT | Yahoo; `week-13.md` cache |
 | Allen, Corum, Judkins, Brown, St. Brown, Burden, Tyson, Mahomes, Barner, McLaughlin | No Yahoo tag | No new injury news → **Low** | 2026-12-08 12:00 PT | Yahoo (`get-matchup 14`) |
 | George Pickens | No tag | DAL bye | 2026-12-08 | CBS Sports schedule |
+| Browns DEF | — | Added 12/9 off waivers; vs. ATL ~16 | 2026-12-09 09:15 PT | `get-alerts 14` |
 
 Vegas: [Covers (Wk14 lines, updated 12/8)](https://www.covers.com/nfl/week-14-odds-opening-lines-2026). Kickoffs: [CBS Sports (Wk14 schedule, ET)](https://www.cbssports.com/nfl/schedule/2026/regular/14/).
 Legal: [AtoZ Sports (Jacobs, undated)](https://atozsports.com/nfl/green-bay-packers-news/josh-jacobs-nfl-decision-limbo/); Pickens: [EssentiallySports (2026 taunting fines)](https://www.essentiallysports.com/nfl-active-news-dallas-cowboys-nfl-punishes-george-pickens-for-second-consecutive-week-over-identical-violation/).
+Wk14 practice reports (checked 12/9, none posted yet): [Browns injury report (Wk14)](https://www.clevelandbrowns.com/team/injury-report/week/14); Gordon search returned only Wk13/2025 items ([CBS Sports](https://www.cbssports.com/fantasy/football/news/dolphins-ollie-gordon-viewed-as-day-to-day)).
