@@ -285,15 +285,92 @@ Browns, so this is probably the first Wk14 Browns practice report (posted Wed af
 Concepcion's Q triggers the check #1 rule (on the report with the hamstring → Brown takes the last FLEX spot). Judkins' Q reopens Judkins vs. Gordon/Brown at RB.
 Settle both with the Thu-Fri practice reports, Friday game statuses and the Sunday ECR re-pull, before Sun 12/13 10:00am PT.
 
+## Pre-game check #3 (2026-12-10, Thu ~3:05-3:40pm PT; re-check before TNF)
+
+Scripts (one at a time): `get-alerts 14 2`, `get-matchup 14`, `fantasypros-ecr.js` (Wk14, **12/10, 22-26 experts**), `get-free-agents RB`, `get-free-agents WR`,
+`fantasypros-ecr.js FLEX` (free agents), `run-challenge 13`. **All worked; nothing asked of the owner.** TNF is MIN at NE: **none of ours plays** (Knights' only
+link was Hockenson, dropped 12/9), so nothing locks tonight. **No pending claims or trades; waiver priority 8; IR 1 of 2 (Loveland, still O).**
+
+### Owner moves since the last check (logged per Step 3)
+
+None. The lineup matches the 12/9 ~5:15pm verification (Browns at DEF, Bucs BN). No transactions of ours since the Browns claim (Wed 1:12am PT).
+
+### What changed: Judkins concussion, Concepcion on the report, Gordon DNP x2
+
+- **Judkins: concussion protocol** (symptoms reported Mon 12/7), **DNP Wed and Thu**. Monken hasn't ruled him out but he hasn't cleared; Friday is the next
+  checkpoint. **ECR crashed RB22 → RB50** (range 21-96, std 16.9; FLEX 41 → 105). Health **High**. Yahoo tag Q.
+- **Concepcion: limited Wed and Thu (hamstring)**, on the report as check #1 anticipated. Reports say he's expected to play. ECR WR22 → **WR24 / FLEX56**.
+  Health **Medium** (soft-tissue, on the report, limited both days). Yahoo tag Q.
+- **Gordon: DNP Wed and Thu (ankle)**; must practice Friday to avoid being ruled out. ECR RB29 → **RB40 / FLEX77** (range 25-95). Health **High**.
+- **Brown up: RB27 → RB25 / FLEX50** (range 23-32, tight). Health Low.
+- Others: Allen QB1, Corum RB10 / FLEX14, St. Brown WR2 / FLEX5, Burden WR19 → **WR17 / FLEX37**, Likely TE3 / FLEX55, McLaughlin K8, **Browns DST4**, Bucs DST7,
+  Mahomes QB5, Barner TE15 / FLEX109.
+
+### Lineup (ECR 12/10): **1 change needed, 1 optional add**
+
+| Slot | Yahoo has | Recommended | ECR 12/10 (FLEX) | Decided by |
+|---|---|---|---|---|
+| QB | Allen | Allen | QB1 | ECR (Mahomes QB5) |
+| RB | Corum | Corum | RB10 (14) | ECR |
+| RB | **Judkins (Q, concussion)** | **Brown** (in for Judkins) | RB25 (50) vs. Judkins RB50 (105) | ECR: 25 RB spots, far outside the window. Health agrees (Judkins High). Same 10am Sunday kickoff, so no late-swap reason to keep him in |
+| WR | St. Brown | St. Brown | WR2 (5) | ECR |
+| WR | Concepcion | Concepcion, **or Burden here with Marks at FLEX if the add is made** | WR24 (56) | See optional add |
+| TE | Likely | Likely | TE3 (55) | ECR |
+| W/R/T | Burden | Burden (or Marks, see below) | WR17 (37) | ECR |
+| K | McLaughlin | McLaughlin | K8 | Kickers interchangeable |
+| DEF | Browns | Browns | DST4 | ECR (Bucs DST7 BN for Wk15) |
+
+**Check #1's Concepcion-vs.-Brown rule is now moot:** Brown starts at RB regardless (Judkins), and Concepcion's only roster competition is Gordon (FLEX77, DNP)
+and Judkins (FLEX105). Concepcion stays the last starter from the roster.
+
+**Optional add (owner's call): Woody Marks (HOU RB, free agent, instant add), drop Gordon.** Marks is **FLEX48** (RB, range 26-84) at WAS: the lead back since
+David Montgomery went to IR (RotoBaller, Roto Street Journal; FantasyPros' own player note is lower, RB34 / ~8.1 pts, and Washington is a tough draw). He's 8
+FLEX spots ahead of Concepcion (56), inside the ~10 window, so it's a coin flip that ECR and health both break toward Marks (Concepcion Medium, limited twice;
+Marks no injury). With Marks: **RB Corum, Brown; WR St. Brown, Burden; W/R/T Marks; Concepcion to BN.** Drop **Gordon**: DNP twice, FLEX77, outside every
+window, and our RB4-5 for Wk15 behind Corum, Brown and Judkins (if cleared). Cost: Yahoo's drop re-add lock (he can't be reclaimed until he clears waivers),
+acceptable for an RB we wouldn't start. Don't drop Judkins (concussions often clear within a week; he's a Wk15 option). HOU at WAS kickoff and implied total
+**not verified this check**; confirm at Sunday's re-pull. Other free agents checked: Dylan Sampson (CLE, Judkins' backup) FLEX75, RJ Harvey FLEX64,
+Keenan Allen FLEX69, Justice Hill FLEX78: none beats Concepcion.
+
+**Contingency if Concepcion is ruled out (Fri status):** start Marks (if added) or Barner at W/R/T (TE15, 1:25pm kickoff) and move Burden to WR. Without the
+Marks add, a free agent (Harvey FLEX64, Keenan Allen FLEX69) for Gordon is the fallback.
+
+### Alerts (`get-alerts 14 2`)
+
+- **Browns DEF adding (37.7k):** ours, DST4. Fine.
+- **Bucs DEF dropping (11.8k), McLaughlin dropping (4.1k):** streaming churn; Bucs BN for Wk15, McLaughlin K8 with no injury news. Not a concern.
+- **Barner adding (7.5k) / dropping (3.7k):** churn; backup TE.
+- Opponent (Knights): Darnold dropping (12.8k), Emmett Johnson dropping (7.2k), Bates adding. Yahoo now tags **Nabers Q and D. Smith Q**, both Knights starters.
+- League: Brigid added the Jaguars DEF (free agent), dropped the Bengals DEF, 12/10 12:02pm. Nothing else new.
+
+### Challenge
+
+Wk14 "Closest to 21": no lineup constraint (unchanged). **Wk13 "Come On!" after Thursday:** `run-challenge 13` at ~3:30pm PT shows the same numbers (Brian
+107.42, us 93.38, 14.04 back). Script output still labels it pre-stat-correction; no score moved. **Brian wins**, as recorded.
+
+### Open to-dos
+
+| Item | Status |
+|---|---|
+| Concepcion vs. Brown (last FLEX spot) | **Dropped (moot)**: Brown replaces Judkins at RB; Concepcion stays unless the Marks add is made |
+| Judkins vs. Gordon/Brown at RB (Judkins Q) | **Settled now**: Brown in for Judkins (owner move, before Sun 10am PT) |
+| Gordon practice reports | **Carried over → Sunday check** (Fri status). Proposed drop for Marks either way |
+| Log implied totals on close RB calls | **Done** for this check: Brown (CIN ~22.5) vs. Judkins (CLE ~20.5), usage, Vegas and ECR all agree; not a test of the rule. **Carried over → Sunday** |
+| Wk13 "Come On!" after stat corrections | **Done**: unchanged Thu ~3:30pm PT; Brian wins |
+| Weather and player props | **Carried over → Sunday check** |
+| Lock-day check Sun 12/13 ~8:45am PT | **Still to schedule** (coordinator/owner; this worker can't hold a reminder) |
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
 |---|---|---|---|---|
-| Ollie Gordon II | **Q (Yahoo)** | Re-hurt his left ankle in Wk13 Q1 (34% snaps). No Wk14 practice report yet as of Wed 9am PT (first report posts Wed afternoon). ECR up to RB29 (range 23-35). Re-aggravated in-game → **High** until he practices | 2026-12-09 09:15 PT | Yahoo; [RotoBaller (Wk13 in-game)](https://www.rotoballer.com/player-news/ollie-gordon-ii-ankle-questionable-to-return/2014418) |
+| Ollie Gordon II | **Q (Yahoo)** | Left ankle (re-hurt Wk13 Q1). **DNP Wed 12/9 and Thu 12/10**; Hafley: day-to-day; must practice Fri to avoid being ruled out. ECR RB40 (range 25-95) → **High** | 2026-12-10 15:20 PT | Yahoo; [NBC Sports (Thu DNP)](https://www.nbcsports.com/fantasy/football/player-news/2026-12-10/ollie-gordon-ankle-misses-another-practice); [RotoWire (Wed DNP)](https://www.rotowire.com/football/headlines/ollie-gordon-injury-not-practicing-wednesday-652226) |
 | Colston Loveland | **O (Yahoo), on our IR** | MCL sprain (left knee), week-to-week since 11/27; second opinion reported; return this season not ruled out. No December update found | 2026-12-08 12:00 PT | [Chicago Sun-Times](https://chicago.suntimes.com/bears/2026/11/27/bears-colston-loveland-knee-injury-update-lions-cole-kmet-ben-johnson-tight-end); [Bears](https://www.chicagobears.com/news/colston-loveland-week-to-week-with-knee-injury) |
-| KC Concepcion | No tag | Hamstring (Q midweek Wk13, cleared Fri; played 88%). No Wk14 report yet as of Wed 9am PT. Soft-tissue bump, game 2 of 3 → **Medium** unless he's off this week's report | 2026-12-09 09:15 PT | Yahoo; `week-13.md` cache |
+| KC Concepcion | **Q (Yahoo)** | Hamstring: **limited Wed 12/9 and Thu 12/10**; reports say not at real risk of missing Wk14. On the report → **Medium** | 2026-12-10 15:20 PT | Yahoo; [NBC Sports (Thu limited)](https://www.nbcsports.com/fantasy/football/player-news/2026-12-10/kc-concepcion-hamstring-limited-again-in-wk-14); [CBS Sports (Wed limited)](https://www.cbssports.com/fantasy/football/news/browns-kc-concepcion-limited-wednesday/) |
+| Quinshon Judkins | **Q (Yahoo)** | **Concussion protocol** (symptoms Mon 12/7); **DNP Wed and Thu**; not ruled out, not cleared; Fri is the next checkpoint. ECR RB50 (range 21-96) → **High** | 2026-12-10 15:20 PT | Yahoo; [NBC Sports (Thu DNP)](https://www.nbcsports.com/fantasy/football/player-news/2026-12-10/quinshon-judkins-concussion-misses-practice); [BrownsZone](https://www.brownszone.com/2026/12/10/notes-quinshon-judkins-in-concussion-protocol-misses-practice/) |
+| Woody Marks (free agent) | No tag | HOU lead back with Montgomery on IR; no injury → **Low** | 2026-12-10 15:30 PT | [RotoBaller](https://www.rotoballer.com/player-news/woody-marks-now-alone-in-texans-backfield/2016741); [Roto Street Journal](https://www.rotostreetjournal.com/2026/12/06/week-14-fantasy-football-rankings-and-tiers-2026/) |
 | Isaiah Likely | No tag | Groin bump, game 2 of 3 → **Medium** (top-3 TE starts regardless) | 2026-12-08 12:00 PT | Yahoo; `week-13.md` cache |
-| Allen, Corum, Judkins, Brown, St. Brown, Burden, Tyson, Mahomes, Barner, McLaughlin | No Yahoo tag | No new injury news → **Low** | 2026-12-08 12:00 PT | Yahoo (`get-matchup 14`) |
+| Allen, Corum, Brown, St. Brown, Burden, Mahomes, Barner, McLaughlin | No Yahoo tag | No new injury news → **Low** | 2026-12-10 15:10 PT | Yahoo (`get-matchup 14`) |
 | George Pickens | No tag | DAL bye | 2026-12-08 | CBS Sports schedule |
 | Browns DEF | — | Added 12/9 off waivers; vs. ATL ~16 | 2026-12-09 09:15 PT | `get-alerts 14` |
 
