@@ -257,13 +257,33 @@ returned only Wk13 and 2025 items. All 9 starters: no Yahoo tag, all have a Wk14
 | Item | Status |
 |---|---|
 | Browns DEF claim (fallback Jaguars), drop Tyson | **Done**: claim 1 won Wed 1:12am PT |
-| Start the Browns at DEF over the Bucs | **Open → owner** (deadline Sun 12/13 10:00am PT) |
+| Start the Browns at DEF over the Bucs | **Done** by owner 12/9 (verified ~5:15pm PT) |
 | Concepcion vs. Brown (last FLEX spot) | **Carried over → Sunday lock-day check** (practice reports + ECR re-pull) |
 | Gordon practice reports; Judkins vs. Gordon (now 7 RB spots) | **Carried over → Sunday check** |
 | Log implied totals on close RB calls (Wk13 hand-off) | **Done** for this check (above); **carried over → Sunday** |
 | Wk13 "Come On!" result pre-stat-correction | **Carried over → after Yahoo's Thu 12/10 stat corrections** |
 | Weather and player props | **Carried over → Sunday check** |
 | Lock-day check Sun 12/13 ~8:45am PT | **Still to schedule** (coordinator/owner; this worker can't hold a reminder) |
+
+## Owner DEF swap verified (2026-12-09, Wed ~5:15pm PT)
+
+Owner asked to check the DEF swap. Re-pulled `get-matchup 14` (one Yahoo script). **The swap is done right. Nothing to fix.**
+
+| When | Move | Why |
+|---|---|---|
+| Wed 12/9 (between ~9am and ~5:15pm PT) | Bucs DEF DEF → BN; Browns DEF BN → DEF | DST5 vs. DST7, Vegas ATL ~16 (check #2, 1 change needed) |
+
+| Check | Result |
+|---|---|
+| Browns DEF at DEF; Bucs DEF on BN (kept for Wk15 vs. NO) | **OK** |
+| Other starters unchanged since 12/8: Allen QB; Corum, Judkins RB; St. Brown, Concepcion WR; Likely TE; Burden W/R/T; McLaughlin K | **OK** |
+| Pickens, Gordon, Brown on BN | **OK** (also on BN: Mahomes, Barner; IR: Loveland, still O) |
+| No empty starting slot; no starter on bye or tagged O/IR/D | **OK**: all 9 starters have a Wk14 opponent |
+
+**New since check #2: Judkins and Concepcion both now tagged Q on Yahoo** (no tag at 9am PT). Q is not O/IR/D, so the lineup is still legal. Both are
+Browns, so this is probably the first Wk14 Browns practice report (posted Wed afternoon). Reasons not looked up in this check. **For the Sunday lock-day check:**
+Concepcion's Q triggers the check #1 rule (on the report with the hamstring → Brown takes the last FLEX spot). Judkins' Q reopens Judkins vs. Gordon/Brown at RB.
+Settle both with the Thu-Fri practice reports, Friday game statuses and the Sunday ECR re-pull, before Sun 12/13 10:00am PT.
 
 ## Injury/Availability Report (cached)
 
