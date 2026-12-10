@@ -2,7 +2,8 @@
 //
 // One-time OAuth login. Opens Yahoo's approval page in a Brave private window
 // (a plain window, no automation, so "Sign in with Google" works), with your
-// email pre-filled from YAHOO_USERNAME. Pass --no-open to just print the link.
+// email pre-filled from YAHOO_USERNAME. The link is always printed too; pass
+// --no-open to skip launching Brave.
 require('dotenv').config();
 const fs = require('fs');
 const path = require('path');
@@ -36,10 +37,11 @@ async function main() {
   const url = buildAuthorizeUrl(clientId, { loginHint: process.env.YAHOO_USERNAME });
   if (!process.argv.includes('--no-open') && openInBravePrivateWindow(url)) {
     console.log('1. Opened Yahoo\'s approval page in a Brave private window. Sign in there.');
+    console.log('   If it didn\'t open (or you want another browser), use this URL:\n');
   } else {
     console.log('1. Open this URL in your browser and log in to Yahoo:\n');
-    console.log(url);
   }
+  console.log(url);
   console.log('\n2. Click "Agree". The page will NOT change. Instead Brave shows an error like:');
   console.log('     Failed to launch \'urn:?code=abc123...\' because the scheme does not have a');
   console.log('     registered handler.');
