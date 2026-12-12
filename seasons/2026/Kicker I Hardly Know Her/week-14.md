@@ -421,6 +421,37 @@ not a start/sit test this week since both play.
 | Log implied totals on close RB calls | **Done**: HOU ~24.0, CIN ~22.5 |
 | Lock-day check Sun 12/13 ~8:45am PT | **Still to schedule** (coordinator/owner): confirm inactives (Marks, or Concepcion if Marks isn't added) |
 
+## Owner Marks add verified (2026-12-12, Sat afternoon PT; owner: "done, added Marks. please check.")
+
+`get-matchup 14` then `get-alerts 14`, one at a time.
+
+### Owner moves (logged)
+
+- **Added Woody Marks** (HOU RB, free agent), Yahoo stamp Dec 12 3:48 pm. **Dropped Ollie Gordon II** (D) to waivers, stamp 3:49 pm.
+  Both posted as separate add and drop entries; nothing pending (`pending: []`). IR 2 of 2 (Judkins O, Loveland O).
+- **Lineup:** Marks to W/R/T and Burden to WR, as recommended. But **St. Brown went to BN and Concepcion stayed at WR**: the
+  wrong WR was benched. Check #4 called for St. Brown (WR2 / FLEX5, DET ~32 in a dome) and Burden at WR, with Concepcion to BN.
+
+### Checks
+
+| Check | Result |
+|---|---|
+| Marks on the roster, Gordon gone (not pending) | **OK** |
+| Starters QB Allen; RB Corum, Brown; WR St. Brown, Burden; W/R/T Marks; TE Likely; K McLaughlin; DEF Browns | **WRONG**: WR is Concepcion + Burden; St. Brown is on BN. Everything else matches |
+| Bench has Concepcion, Pickens, Bucs DEF; Judkins and Loveland on IR | **WRONG** only for Concepcion (starting, not on BN). Pickens, Bucs DEF on BN; Judkins and Loveland on IR: OK |
+| No empty starting slot; no starter on bye or tagged O/IR/D | **OK** (no tags on any starter; the empty BN/IR rows are Yahoo placeholders) |
+
+**Fix (owner), before Sun 12/13 10:00am PT** (TEN at DET and ATL at CLE both kick off at 10am, so both players lock then):
+move **St. Brown from BN to WR** and **Concepcion from WR to BN**. No add/drop needed.
+
+### Open to-dos
+
+| Item | Status |
+|---|---|
+| Add Marks, drop Gordon, Marks at FLEX | **Done** (owner, verified 12/12) |
+| St. Brown to WR, Concepcion to BN | **New → owner, before Sun 10am PT** |
+| Lock-day check Sun 12/13 ~8:45am PT | **Still to schedule** (coordinator/owner): confirm the St. Brown fix and inactives (Marks, St. Brown) |
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
