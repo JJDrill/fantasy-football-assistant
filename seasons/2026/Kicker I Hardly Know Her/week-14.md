@@ -474,6 +474,77 @@ Source: `node yahoo/get-matchup.js 14` only (no news or ECR re-pull).
 | St. Brown to WR, Concepcion to BN | **Done** (owner, verified 12/12) |
 | Lock-day check Sun 12/13 ~8:45am PT | **Still to schedule** (coordinator/owner): inactives for Marks and St. Brown |
 
+## Pre-game check #5, lock day (2026-12-13, Sun ~8:35am PT; 10:00am PT lock)
+
+Scripts (one at a time): `get-matchup 14`, `get-alerts 14 2`, `fantasypros-ecr.js` (Wk14, **updated 12/13, 20-40 experts**: FLEX, RB, WR, TE, QB, K, DST
+for every roster player), `get-free-agents RB`, `fantasypros-ecr.js FLEX` (top RB free agents). **All worked; nothing asked of the owner.** No pending
+claims or trades; waiver priority 8; IR 2/2 (Judkins O, Loveland O). Started ~85 minutes before lock, so a full check with the ECR re-pull (no slip).
+
+### Owner moves since the last check
+
+- None. The last owner transactions are still the Marks add (12/12 3:48pm) and Gordon drop (3:49pm); the lineup is the one verified Sat 12/12.
+- League (last 2 days): True & Living 12th Gospel dropped Montgomery (IR) and Dowdle (Q), added Higbee and Sampson (12/11). No trades.
+
+### Lineup (ECR 12/13): **confirmed, no changes**
+
+| Slot | Yahoo has | Tag | ECR 12/13 pos (FLEX) | Best alternative | Verdict |
+|---|---|---|---|---|---|
+| QB | Allen (at GB, 5:20pm PT) | none | QB1 | Mahomes QB4 | OK |
+| RB | Corum (at SF, 1:25pm PT) | none | RB9 (13) | none | OK |
+| RB | Brown (vs. KC, 10am PT) | none | RB25 (50) | Concepcion FLEX64; best RB FA Vaki FLEX63 | OK |
+| WR | St. Brown (vs. TEN, 10am PT) | none | WR2 (5) | none | OK |
+| WR | Burden (at MIA, 10am PT) | none | WR18 (38) | Concepcion WR29 (64) | OK |
+| TE | Likely (at SEA, 1:25pm PT) | none | TE6 (58) | Barner TE13 (102) | OK |
+| W/R/T | Marks (at WAS, 10am PT) | none | RB21 (40) | Concepcion FLEX64 | OK |
+| K | McLaughlin (at BAL, 10am PT) | none | K9 | none on roster | OK |
+| DEF | Browns (vs. ATL, 10am PT) | none | DST4 | Bucs DST8 | OK |
+
+Every starter ranks above its bench or free-agent alternative by well over the ~10-spot window. Free-agent RBs: Vaki (DET) FLEX63 with a wide range (15-136,
+likely Gibbs news), Harvey 66, J. Hill 78, Estime 89; none beat Brown (50) or Marks (40). Gordon (dropped) is now FLEX294.
+
+### Lock-day news (sources below)
+
+- **No starter on any injury report or inactive report found.** No Yahoo tag on any starter. Sunday searches turned up nothing on Allen, Corum, Brown,
+  St. Brown, Burden, Likely, Marks, McLaughlin.
+- **Jahmyr Gibbs (DET) reportedly inactive** (ankle) vs. TEN: not ours; if anything it pushes more volume toward St. Brown. Not a lineup change.
+- **D'Andre Swift (CHI) reportedly unlikely to play** at MIA: Burden's teammate; no change for Burden.
+- **Judkins ruled out** (concussion), already on IR. Marks leads the HOU backfield (Montgomery IR, season-ending foot); no Marks entry on the HOU report.
+- Ravens' Hendrickson out (not relevant to McLaughlin's kicking).
+- Official inactives for the 10am PT games post ~8:30am PT; the reports above are from 12/12-12/13 and none name our starters.
+
+### Alerts (`get-alerts` trend flags, last 2 days)
+
+- Bucs DEF (ours, BN): 7,711 drops. Streaming churn after their weeks with us; on BN, DST8, no concern.
+- Browns DEF (ours): +15,102 adds, matches its DST4 rank.
+- Marks (ours): +5,444 adds, matches the Montgomery IR news. Barner (ours, BN): mixed adds/drops, normal TE churn.
+- Opponent: Emmett Johnson (KC, BN) 10,898 drops, Darnold 7,166 drops, Bates adds. Nothing about our players' health.
+
+### Weather
+
+Saturday's forecasts stand (rain at CIN and CLE, not a sit reason). FOX Weather: an El Niño storm hits the eastern half of the country Sunday into Monday.
+No game-level change found for our games. Not a reason to change anyone; it slightly favours the Browns DEF.
+
+### Challenge
+
+Wk14 "Closest to 21": any starter closest to 21 points without going over. No lineup constraint.
+
+### Open to-dos
+
+| Item | Status |
+|---|---|
+| Lock-day check Sun 12/13 | **Done** (this check, ~8:35am PT) |
+| Inactives for Marks and St. Brown | **Done**: neither named on any inactive/injury report; no Yahoo tag |
+| Weather and player props | **Done** (weather); props **dropped** (no prop source pulled on lock day; ECR and Vegas agree on every slot) |
+| Log implied totals on close RB calls | **Done** earlier (HOU ~24.0, CIN ~22.5); no close call left |
+| Wk15 planning (Pickens back from bye, Judkins/Gordon) | **Carried over → Wk15 check #1** |
+
+Sources: [Yahoo Sports (Wk14 live: Gibbs, Swift out)](https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-14-schedule-inactives-highlights-stats-where-to-watch-140341940.html);
+[NFL.com (Sunday injuries to monitor)](https://www.nfl.com/news/week-14-injuries-sunday-pregame-2026-nfl-season);
+[Yahoo Sports (Gibbs inactive)](https://sports.yahoo.com/nfl/breaking-news/article/jahmyr-gibbs-reportedly-unlikely-to-play-vs-titans-in-week-14-due-to-ankle-injury-141430185.html);
+[Fantasy Footballers (Marks expanded role)](https://www.thefantasyfootballers.com/news/652243/woody-marks-on-track-to-see-expanded-role/);
+[TeamRankings (HOU at WAS injuries)](https://www.teamrankings.com/nfl/matchup/texans-commanders-week-14-2026/injuries);
+[FOX Weather (Wk14 storm)](https://www.foxweather.com/lifestyle/stormiest-nfl-season-last-27-years-2026-super-el-nino).
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
@@ -484,7 +555,7 @@ Source: `node yahoo/get-matchup.js 14` only (no news or ECR re-pull).
 | Quinshon Judkins | **O (Yahoo, 12/12), on our IR** | Out per Yahoo 12/12. Earlier: **Concussion protocol** (symptoms Mon 12/7); **DNP Wed and Thu**; not ruled out, not cleared; Fri is the next checkpoint. ECR RB50 (range 21-96) → **High** | 2026-12-10 15:20 PT | Yahoo; [NBC Sports (Thu DNP)](https://www.nbcsports.com/fantasy/football/player-news/2026-12-10/quinshon-judkins-concussion-misses-practice); [BrownsZone](https://www.brownszone.com/2026/12/10/notes-quinshon-judkins-in-concussion-protocol-misses-practice/) |
 | Woody Marks (free agent) | No tag | HOU lead back with Montgomery on IR; no injury → **Low** | 2026-12-10 15:30 PT | [RotoBaller](https://www.rotoballer.com/player-news/woody-marks-now-alone-in-texans-backfield/2016741); [Roto Street Journal](https://www.rotostreetjournal.com/2026/12/06/week-14-fantasy-football-rankings-and-tiers-2026/) |
 | Isaiah Likely | No tag | Groin bump, game 2 of 3 → **Medium** (top-3 TE starts regardless) | 2026-12-08 12:00 PT | Yahoo; `week-13.md` cache |
-| Allen, Corum, Brown, St. Brown, Burden, Mahomes, Barner, McLaughlin | No Yahoo tag | No new injury news → **Low** | 2026-12-10 15:10 PT | Yahoo (`get-matchup 14`) |
+| Allen, Corum, Brown, St. Brown, Burden, Marks, Likely, McLaughlin, Mahomes, Barner, Concepcion | No Yahoo tag | Lock day: no starter on any Sunday injury/inactive report found → **Low** | 2026-12-13 08:35 PT | Yahoo (`get-matchup 14`); [Yahoo Sports Wk14 live](https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-14-schedule-inactives-highlights-stats-where-to-watch-140341940.html) |
 | George Pickens | No tag | DAL bye | 2026-12-08 | CBS Sports schedule |
 | Browns DEF | — | Added 12/9 off waivers; vs. ATL ~16 | 2026-12-09 09:15 PT | `get-alerts 14` |
 
