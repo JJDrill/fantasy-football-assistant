@@ -452,6 +452,28 @@ move **St. Brown from BN to WR** and **Concepcion from WR to BN**. No add/drop n
 | St. Brown to WR, Concepcion to BN | **New → owner, before Sun 10am PT** |
 | Lock-day check Sun 12/13 ~8:45am PT | **Still to schedule** (coordinator/owner): confirm the St. Brown fix and inactives (Marks, St. Brown) |
 
+## St. Brown/Concepcion swap verified (2026-12-12, Sat PT; owner: moved St. Brown to WR, benched Concepcion)
+
+Source: `node yahoo/get-matchup.js 14` only (no news or ECR re-pull).
+
+### Checks
+
+| Check | Result |
+|---|---|
+| Starters: Allen QB; Corum, Chase Brown RB; St. Brown, Burden WR; Marks W/R/T; Likely TE; McLaughlin K; Browns DEF | **OK** |
+| Bench: Concepcion, Pickens, Bucs DEF (also Mahomes, Barner) | **OK** |
+| IR: Judkins (O), Loveland (O) | **OK** |
+| No empty starting slot; no starter on bye or tagged O/IR/D | **OK** (no tag on any starter; every starter has a Wk14 opponent; Pickens, DAL bye, is on BN; empty BN/IR rows are Yahoo placeholders) |
+
+**Fix:** none. Lineup is set for Sun 12/13 10:00am PT lock.
+
+### Open to-dos
+
+| Item | Status |
+|---|---|
+| St. Brown to WR, Concepcion to BN | **Done** (owner, verified 12/12) |
+| Lock-day check Sun 12/13 ~8:45am PT | **Still to schedule** (coordinator/owner): inactives for Marks and St. Brown |
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
