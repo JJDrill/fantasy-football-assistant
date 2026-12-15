@@ -71,6 +71,13 @@ They're 11-2 and their manager habit is to follow ECR (8 calls against it all se
 | manager | Knights start Darnold at QB (no streaming QB added) |
 | winner | Knights beat us (132.5 vs. ~110.9 fixed) |
 
+### How it played out (2026-12-14, post-game; MNF live, no starter of either team in it)
+
+**2 hits, 3 misses.** We won 133.14-112.36. Hits: the three RBs scored 59.6 (Hubbard 38.5 with 3 TDs did most of it; Walker 9, McCaffrey 12.1), and they started Darnold.
+Misses: 115+ (112.36), Darnold under 16 (29.36, five TD passes vs. NYG), and the winner. **Bad read or luck:** the score and winner misses are mostly D. Smith (WR6) catching
+0 of 4 targets on 76% of snaps plus Allen's 36.14, single-game variance, not a misread of the roster. Darnold's 5-TD day is luck; his weakness read (QB18, 13.9 avg) was
+reasonable. Their manager followed ECR except Lions over Steelers at DEF (−1, Steelers live on MNF), as predicted.
+
 ## Other-team analysis: True & Living 12th Gospel (our Wk15 opponent; 2026-12-08, Tue, short)
 
 **Season:** 3-10, 108.97 avg (more than us), **0-3 in close games** (lost by 1.76, 4.36, 1.6), 6 weeks above the median. Luck read: very unlucky; they score
@@ -88,5 +95,10 @@ matters to us only for that.
 |---|---|
 | manager | Gospel starts a TE other than McBride (bye) by lock |
 | score | Gospel scores under 110 vs. Maria (forecast 98.5 as set) |
+
+### How it played out (2026-12-14, post-game)
+
+**2 hits.** Gospel added Higbee (12/11) and started him for McBride's bye (5.2), and scored 101.98 (beat Maria 96.96). Cook (25.2) and Sampson (13.1, added 12/11) carried
+them; Burrow 14.68 started over Love (29.28 on BN), which followed ECR (the grader lists no Gospel call against it). Now 4-10.
 
 Sources: [Covers Wk14 lines](https://www.covers.com/nfl/week-14-odds-opening-lines-2026), [CBS Sports Wk14 schedule](https://www.cbssports.com/nfl/schedule/2026/regular/14/).

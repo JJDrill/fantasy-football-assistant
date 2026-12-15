@@ -50,18 +50,19 @@ Sources:
 | 12 | QB | Allen | Mahomes | — | Allen (QB2 vs. QB8; inside ~8 → implied BUF ~25 vs. KC ~22.5) | — | — | Allen (tests the implied-total tiebreak, Wk11 lesson 3) | 5.54 | 7.16 | — | ✗ | — | — | ✗ | 5.54 | 7.16 | — | ✗ | ✗ |
 | 13 | RB2 | Gordon | Chase Brown | Gordon (71 → 72 → 84% snaps, 16 carries + 7 tgt Wk12 vs. Brown 73 → 59 → 59%) | Brown (RB21 vs. RB22, 12/06 30 experts; flipped back and forth all week). **Vegas: Brown** (CIN ~24.5 vs. MIA ~10.5) | — | — | Gordon (RB coin flip, usage tiebreak; logged as the usage-vs.-Vegas test case) | 4.6 | 8.3 | ✗ | ✓ | — | — | ✗ | 4.6 | 8.3 | ✗ | ✓ | ✗ |
 | 13 | Flex | Burden | Chase Brown | — (not compared: Burden 80% snaps / 7 tgt Wk12; Brown 59%) | Burden (FLEX37 vs. 39, 12/06) | — | — | Burden (ECR favorite in a coin flip, same kickoff; Chicago rain/wind flagged, not acted on) | 6.0 | 8.3 | — | ✗ | — | — | ✗ | 6.0 | 8.3 | — | ✗ | ✗ |
+| 14 | Flex | Marks (FA add 12/12) | Concepcion | — (not comparable: Marks new lead role, 44-53% snaps / 7-10 carries Wks 12-13; Concepcion 84-88% snaps, 3-8 tgt) | Marks (FLEX48 vs. 56 Thu, inside ~10; FLEX41 vs. 62 Sat, FLEX40 vs. 64 lock day, outside). **Vegas: Marks** (HOU ~24.0 vs. CLE ~20.5) | — | — | Marks (ECR; health tiebreak too: Concepcion Medium, limited Wed/Thu) | 7.0 | 12.4 | — | ✗ | — | — | ✗ | 7.0 | 12.4 | — | ✗ | ✗ |
 
 ## Running record
 
 | Source | Correct | Wrong | Hit rate | Ex-TD correct | Ex-TD wrong | Ex-TD hit rate |
 |---|---|---|---|---|---|---|
 | Usage | 7 | 12 | 37% | 10 | 9 | 53% |
-| ECR | 15 | 10 | 60% | 14 | 11 | 56% |
+| ECR | 15 | 11 | 58% | 14 | 12 | 54% |
 | Props | 1 | 0 | 100% | 1 | 0 | 100% |
 | Matchup | 0 | 0 | — | — | — | — |
-| Final call | 11 | 14 | 44% | 14 | 11 | 56% |
+| Final call | 11 | 15 | 42% | 14 | 12 | 54% |
 
-*Through Wk13 (25 calls), updated 2026-12-08. The table was last updated through Wk11; the Wk12 numbers are in the text below.*
+*Through Wk14 (26 calls), updated 2026-12-14 (MNF still live; none of these players in it).*
 
 Through Wk6 (6 calls), **with TDs removed, usage and ECR are dead even at 3-3.** The whole difference from the raw record is one
 call: Kamara's receiving TD in Wk6, which flips it from usage to ECR. Too few calls to separate them yet; ECR-first stays the rule.
@@ -106,6 +107,14 @@ were right, usage wrong: **right call, bad luck** (1-spot coin flip, rules' tieb
 2-0** (Wk12 Corum, implied gap ~4.5; Wk13 Brown, gap ~14), usage 0-2. n=2; watch (see `week-13.md` lesson 2). Neither RB was the best option: Judkins (bench, RB28) scored
 9.4. **FLEX Burden vs. Brown:** 6.0 vs. 8.3, a 2-spot coin flip that followed the ECR favorite; Burden's snaps fell to 52% in Chicago's rain and wind. **Right call, bad luck.**
 No QB call this week (Allen QB1 vs. Mahomes QB10-11, outside the window; Allen +7.48), so the implied-total tiebreak stays 0-4.
+
+Through Wk14 (26 calls): ECR 15-11 (14-12 ex-TD), usage 7-12 (10-9 ex-TD), props 1-0, final call 11-15 (14-12 ex-TD). **Wk14 scored (2026-12-14,
+`post-game-check`, provisional only in that MNF was live; no player here in it):** one close call. **FLEX Marks vs. Concepcion:** a coin flip on Thursday's ranks (8 FLEX
+spots) that widened to 21-24 spots by Saturday and lock day, so ECR decided it; Vegas (HOU ~24.0 vs. CLE ~20.5) and the health tier (Concepcion Medium) agreed. Marks got 13
+carries for 40 on 50% of snaps (7.0); Concepcion, limited all week, played 67% of snaps (down from 86%) and caught 9 of 10 for 79 (12.4). No TDs either side. **Right call,
+bad luck** (−5.4, outside the window at lock). **Usage vs. Vegas in RB coin flips: no test case in Wk14** (Judkins vs. Gordon: both agreed on Judkins, then neither played;
+Marks and Brown both started). Record stays Vegas 2-0. For the record, the lower-implied-total RB (Brown, CIN ~22.5, 19.0) beat Marks (HOU ~24.0, 7.0), but that wasn't a
+start/sit call.
 
 ## Notes
 

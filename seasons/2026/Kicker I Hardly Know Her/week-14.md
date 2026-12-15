@@ -545,6 +545,139 @@ Sources: [Yahoo Sports (Wk14 live: Gibbs, Swift out)](https://sports.yahoo.com/n
 [TeamRankings (HOU at WAS injuries)](https://www.teamrankings.com/nfl/matchup/texans-commanders-week-14-2026/injuries);
 [FOX Weather (Wk14 storm)](https://www.foxweather.com/lifestyle/stormiest-nfl-season-last-27-years-2026-super-el-nino).
 
+## Post-game review (2026-12-14, Mon ~7:15-8:30pm PT, `post-game-check`; run early at the owner's request, not Tue 7am)
+
+**⚠️ PROVISIONAL: Monday night (PIT at JAX) is still live** (3rd quarter, JAX 17-9, at ~7:15pm PT per ESPN). **No starter on our team or the Knights' plays in it**;
+the Knights have two **bench** players in it (Warren 5.4, Steelers DEF 3), so the result can't change. League-wide, Brigid's Lawrence (QB, 3.04) and Jaguars DEF (7) are live
+starters, so the challenge, the league-wide grading (Knights' Steelers-vs-Lions pair, Brigid's DEF) and the scouting rows touching Brigid are provisional. All points are
+pre-stat-correction.
+
+Scripts (one at a time): `get-matchup 14`, `get-scoreboard 14`, `run-challenge 14`, `get-alerts 15 7`, `grade-league-decisions 14` + `--summary`, `scout-league 14` (re-run),
+`playoff-odds 14`; Sleeper Wk11-14 stats; ESPN scoreboard for MNF status. All worked; nothing asked of the owner.
+
+### Result: W 133.14-112.36 (now 5-9; eliminated)
+
+Josh Allen (36.14: 4 TD passes, a rushing TD) out-dueled Darnold (29.36, five TD passes, three of them against Likely's Giants) and every one of our starters except Marks
+and McLaughlin cleared double digits. Brown, who only started because Judkins went into concussion protocol, ran 17 times for 80 and a TD (19.0) on 82% of snaps. Chuba Hubbard
+did all he could for the Knights (38.5, 174 yards, 3 TDs), but DeVonta Smith caught 0 of 4 targets and Walker, Higgins and LaPorta combined for 19.4. Biggest score we've put up
+since Wk10; it hands the 11-2 leaders their 3rd loss.
+
+**Recap:** The Pancakes have nothing left to play for and played like it, in the good way. Josh Allen threw four, ran one in, and made Sam Darnold's five-TD afternoon look like a
+warm-up act. Chase Brown, promoted off the bench when Quinshon Judkins' concussion protocol ran out of days, went for 19 in the Cincinnati rain, and Amon-Ra St. Brown, who on
+Saturday was briefly benched by his own manager, caught 10 balls for 20.2: exactly the kind of number that wins "Closest to 21" (well, ties it). The Knights got a 38.5-point
+Chuba Hubbard masterpiece and a goose egg from DeVonta Smith, which is the fantasy equivalent of bringing a bazooka and forgetting the shells. 11-3 is still the best record in
+the league, Knights; enjoy the bye-week-free playoffs. We'll be over here at 5-9, spoiling things.
+
+### Owner moves this week (from `get-alerts 15 7` and the checks)
+
+| When | Move | Logged |
+|---|---|---|
+| Tue 12/8 | Pickens (bye) → BN, Concepcion → WR; Gordon (Q) → BN, Judkins → RB | Check #1, verified 12/8 |
+| Wed 12/9 1:12am PT | Browns DEF claimed (claim 1), Tyson dropped; Jaguars fallback cancelled | Check #2; `waiver-log.md` |
+| Wed 12/9 | Browns BN → DEF, Bucs → BN (kept for Wk15 vs. NO) | Verified 12/9 |
+| Thu 12/10-Sat 12/12 | Judkins (concussion, O) → IR; Brown → RB | Check #4 |
+| Sat 12/12 3:48/3:49pm PT | **Woody Marks added (free agent), Gordon (D) dropped**; Marks → W/R/T, Burden → WR | Verified 12/12; `waiver-log.md` |
+| Sat 12/12 | St. Brown accidentally to BN with Concepcion left at WR; fixed the same day (St. Brown → WR, Concepcion → BN) after the verification flagged it | Verified 12/12 |
+
+### Decision scorecard
+
+| Decision | What we knew then | Cell | Pts vs. alternative | Controllable? |
+|---|---|---|---|---|
+| Allen over Mahomes | QB1 vs. QB4 (inside ~8); implied BUF ~26 vs. KC ~25 agreed with ECR | Right call, paid off | **+20.22** (36.14 vs. 15.92) | Controllable (coin flip by rank; the tiebreak agreed with ECR) |
+| Judkins → IR/BN, Brown at RB (Thu) | Judkins concussion protocol, DNP Wed/Thu, RB22 → RB50, High tier; Brown RB25, Low | Right call, paid off | **+19.0** vs. Judkins (O, 0); +6.6 vs. Concepcion (12.4) | Controllable |
+| Gordon → BN (Tue), then dropped for Marks (Sat) | Gordon Q → D, DNP all week, RB39 → FLEX152 | Right call, paid off | +7.0 (Gordon inactive, 0) | Controllable |
+| **Marks add, Marks at FLEX, Concepcion to BN** | Marks FLEX41 vs. Concepcion FLEX62 (12/12; 40 vs. 64 on lock day), outside the ~10 window; HOU ~24.0 vs. CLE ~20.5; Concepcion limited all week (Medium) | Right call, bad luck | **−5.4** (Marks 7.0: 13 carries for 40, 50% snaps; Concepcion 12.4, no TDs either side) | Chance (outside the window; ECR and Vegas both said Marks) |
+| **Browns DEF claim (drop Tyson), Browns started over Bucs** | DST5 vs. DST6 at claim (a near-tie), Vegas broke it: ATL ~16 vs. BAL ~23; lock day DST4 vs. DST8 | Right call, bad luck | **−5** vs. the Bucs (12 on BN); Tyson scored 10.1 (4.1 ex-TD) elsewhere | Chance (DEF rankings ~60% league-wide) |
+| St. Brown and Burden at WR over Concepcion | WR2 / WR18 vs. WR29 | Right call, paid off | +7.8 / +0.7 | Controllable |
+| Likely at TE over Barner | TE5-6 vs. TE13; Medium tier (groin, game 2 of 3) | Right call, paid off | +14.6 | Controllable |
+| Corum at RB | RB9 (FLEX13), no alternative inside any window | Right call, bad luck (tiny) | −0.8 vs. Concepcion | Chance (32% snaps, Kyren Williams 71%; 11 carries for 93) |
+| McLaughlin at K | K9; kickers interchangeable; no alternative rostered | Right call (noise) | 3 (K avg 8.4) | Chance |
+| Owner's St. Brown-to-BN slip (Sat) | Verification after the Marks add flagged it; fixed the same day | Process caught it | 0 (would have cost 7.8) | Controllable |
+| No other adds (Keenan Allen, Harvey, Vaki, Schultz) | All behind the roster at every check | Right call | Harvey 11.6, Vaki 5.4, K. Allen 4.4: none would have started | — |
+| Lock-day check Sun 8:35am PT with a 20-40-expert re-pull | Recurring mistake #5 fix | Process followed | 0 | Controllable |
+
+**No "Wrong call" cells.** The two losing calls (Marks over Concepcion −5.4, Browns over Bucs −5) were outside every window or a DEF near-tie broken by Vegas, both chance.
+
+### Controllable vs. chance
+
+- **Hindsight-best lineup from the roster: +10.4** → 143.54: Concepcion for Marks at FLEX (+5.4), Bucs for Browns at DEF (+5).
+- **Knowable gap: 0.** The grader finds no swaps against ECR for us (`--summary`: "Our swaps: none"); both hindsight swaps were against lock-day ECR outside the windows.
+- **Knights' mistakes:** one against ECR, Lions (4) over Steelers (3 so far, live on MNF) at DEF, +1 for them so far. Their best hindsight swap was Nabers (10.1, BN) for D. Smith (0 on 4 targets,
+  76% snaps), +10.1, also against ECR (WR17 vs. WR6). Even with every bench swap they lose by ~10. The result didn't hinge on them.
+- **What would have flipped it (they needed +20.79):** Hubbard's three TDs were already in. Mostly TD luck in reverse: we scored 5 rushing/receiving TDs (Allen, Brown, St. Brown,
+  Burden, Likely) to their 3 (Hubbard). **Ex-TD it's 103.14 vs. 94.36, still a win**, so a production win, not a TD win. Their QB edge went the other way from the forecast:
+  Darnold (QB18) scored 29.36, and Allen still out-scored him by 6.78. If both teams had followed ECR: W by 21.78.
+
+### Graded carry-overs
+
+**Usage vs. Vegas in close RB calls (Wk13 lesson 2 watch, Wks 14-15).** No test case this week:
+- Judkins vs. Gordon (RB22 vs. RB29 on 12/9, 7 apart): usage and Vegas agreed (Judkins; CLE ~20.5 vs. MIA ~13.5). Then neither played (Judkins O, Gordon D/inactive). Push.
+- Brown vs. Judkins (Thu): 25 spots apart after the concussion, outside the window. Not a coin flip.
+- Marks vs. Brown (HOU ~24.0 vs. CIN ~22.5): both started. Not a start/sit call (Brown 19.0 vs. Marks 7.0, for the record: the lower implied total won).
+- **Running record unchanged: Vegas 2-0** (Wk12, Wk13). One week (Wk15) left before the season-end review.
+
+### Lessons learned → proposed process updates
+
+No "Wrong call" cells, so no lesson is forced. From the running records:
+
+1. **Usage-vs.-Vegas RB watch: keep it open through Wk15, decide at the season-end review (no change).** Wk14 produced no case (above). Scope: this season (Rule 1, RB line).
+   **Recommendation: no change.**
+2. **Health ladder: Medium looks like "expect a reduced game".** Concepcion (Medium: hamstring, limited Wed/Thu) was benched and played **67% of snaps vs. 86% over Wks 12-13**
+   (Limited by the snap test), scoring 12.4. Likely (Medium) played full snaps and finished above average. Medium starters: 13, 6 below average. That's the same read as the Wk9
+   note; nothing new to change. **Recommendation: no change** (bring it to the season-end review).
+3. **Owner lineup slips are caught by the verification step** (St. Brown to BN Sat, fixed in hours). The check-after-every-owner-move habit worked. **No change.**
+
+**Running records, no change needed (Wks 1-14):** inside the windows the favorite won 87 of 168 (52%), outside 773 of 1090 (71%). RB 4-8 47% (n=45) vs. 9-15 66% (n=56): keep ~8.
+TE neither top 3 58% (n=45): rule holds. WR within 20 62% (no WR window). FLEX 11-25 63% (keep ~10). Close QBs (gap under 8) 45%. DEF 60%, K 49% (random, already promoted).
+Source accuracy through Wk14: ECR 15-11, usage 7-12, final call 11-15.
+
+### Challenge: "Closest to 21" (any starter closest to 21 without going over)
+
+**⚠️ TIE for 1st: ask the commissioner** (no Wk14 tiebreak in the rules; owner decision 2026-12-05: show ties, don't pick a winner). Provisional: Brigid's Lawrence (3.04) and
+Jaguars DEF (7) are still live on MNF; either would need to land between 20.21 and 21.0 to take it outright (Lawrence needs ~17.2 more in about a quarter and a half: unlikely).
+Pre-stat-correction.
+
+| Place | Team | Player | Points | Stat line | Gap to 1st |
+|---|---|---|---|---|---|
+| 1 (TIE) | Queen of the Damned | Carnell Tate (WR, TEN) | 20.2 | 6 rec, 112 yds, 1 TD | — |
+| 1 (TIE) | **J's Pancakes** | **Amon-Ra St. Brown** (WR, DET) | 20.2 | 10 rec, 92 yds, 1 TD | — |
+| 3 | Russini's Source | Travis Kelce (TE, KC) | 19.5 | 7 rec, 100 yds, 1 TD | 0.7 |
+
+Our next-best entry: Brown 19.0 (5th, 1.2 back). Hubbard (38.5), Allen (36.14) and Smith-Njigba (38.6) went over.
+
+**Shareable:**
+```
+🏈 Wk14 Closest to 21: starter closest to 21 pts without going over
+⚠️ TIE: ask the commissioner (no Wk14 tiebreak in the rules)
+🥇 Queen of the Damned: Carnell Tate, 20.2 pts (6 rec, 112 yds, 1 TD) (TIE for 1st)
+🥇 J's Pancakes: Amon-Ra St. Brown, 20.2 pts (10 rec, 92 yds, 1 TD) (TIE for 1st)
+🥉 Russini's Source: Travis Kelce, 19.5 pts (7 rec, 100 yds, 1 TD), 0.7 back
+(Pre-stat-correction; MNF still live at posting)
+```
+
+### Scouting accuracy
+
+Wk14: **4 hits, 3 misses (57%).** Hits: Knights' RBs 50+ (59.6), Knights start Darnold, Gospel starts a TE other than McBride (Higbee), Gospel under 110 (101.98). Misses: Knights
+115+ (112.36), Darnold under 16 (29.36, five TD passes), Knights win. **Biggest miss: "Darnold under 16"**: a QB18 against the Giants threw five TDs; a single-game TD burst, luck
+more than a bad read. Season: 44-37-3 (54%).
+
+### Logs updated
+
+Source accuracy (1 close call: Marks vs. Concepcion; running record through Wk14), injury-tier tracker (Likely, Brown, Marks, Corum, St. Brown, Burden; notes on benched Concepcion
+and Judkins), cross-week audit, re-scored games, playoff odds (0%), waiver log (Browns DEF, Marks; Since columns), scouting accuracy + `scouting/week-14.md` "How it played out",
+league-decisions (Wks 1-14, manager habits). No trades executed (deadline passed 11/21).
+
+### Hand-offs to pre-game (Wk15)
+
+- Wk15 vs. **True & Living 12th Gospel** (4-10; 101.98 this week; 0-3 in close games).
+- **Pickens back from the DAL bye**: re-rank WRs (St. Brown, Pickens, Burden, Concepcion 67% snaps / 10 targets) and FLEX (Marks 50% snaps, 13 carries).
+- **Judkins** (concussion, on IR): check whether he clears protocol; if activated, someone has to be dropped (IR 2 of 2).
+- **Bucs DEF vs. NO** (kept for this; 12 on BN in Wk14) vs. Browns DEF: compare DST ECR and Vegas.
+- **Corum's snaps fell to 32%** (Kyren Williams 71%) despite 11 carries for 93; cause not found. Check for an injury or role change before ranking him.
+- Mahomes now tagged Q (backup only). Loveland still O on IR.
+- Wk15 Longest Pass: ties get flagged by `run-challenge.js`. **Wk14 tie: ask the commissioner** (owner).
+- Usage-vs.-Vegas RB watch: log implied totals for any RB coin flip (last week of the watch).
+
 ## Injury/Availability Report (cached)
 
 | Player | Status | Note | Checked | Source |
