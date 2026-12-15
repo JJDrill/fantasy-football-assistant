@@ -144,8 +144,35 @@ either individually, use those skills directly instead.
      suggestions with a verdict on each, top trade
      candidate (with its verdict) or "nothing worth pursuing", legal watch-list changes, and the `team-scout`
      summary (opponent's top strengths and weaknesses, league-wide findings)
+   - Report: the absolute path of this check's HTML report (Step 6)
 
-6. **Commit every check** (added 2026-11-03). After the week file and any reference files are updated, commit them on the
+6. **HTML report, every check** (added 2026-12-14, owner approved). After the week file has this check's section, turn the same
+   facts into a self-contained page, one per check. The markdown week file stays the source of record: copy from it, don't re-derive.
+   - Write the spec to `seasons/2026/Kicker I Hardly Know Her/scouting/data/week-NN-pregame-N.json` (N = the check number; format at the
+     top of `yahoo/render-report.js`), then run
+     `node yahoo/render-report.js <spec.json> "seasons/2026/Kicker I Hardly Know Her/week-NN-pregame-N.html"`. The renderer does the
+     styling (same look as the post-game report: inline CSS, no scripts or external fonts, phone layout, light/dark); don't hand-write HTML.
+     Short verification passes (e.g. "owner moves verified") don't get a report unless the owner asks.
+   - **Sections, in order:**
+     1. **Banner, go/no-go:** `good` "GO: lineup set, nothing to change" or `bad` "NO-GO: N changes needed in Yahoo"; the detail
+        lists each change the owner must make and the deadline in PT (e.g. "before Sun 12/13 10:00am PT"). `warn` notices for
+        anything time-sensitive (waiver deadline, Thursday lock, a starter's game-time decision).
+     2. **Lineup by slot:** table with slot, player, ECR (positional and FLEX), opponent and kickoff (PT), Yahoo tag/status,
+        recommended action; row tone `bad` for a change needed, `warn` for a close call or a tagged starter, `good` otherwise.
+     3. **Close calls:** for each, the options, ECR gap vs. the window, implied totals for both teams, usage, health tier, and
+        the reasoning for the pick (from `lineup-advice`).
+     4. **Opponent scouting:** forecast for both teams (`bars` us vs. them by slot is welcome), their strengths and weaknesses
+        (first check of the week; later checks: "unchanged since check #1" plus any new tag on their starters).
+     5. **Waivers and claims:** recommended adds/drops and claims with claim order and processing deadline (PT), pending claims
+        from `get-alerts.js`, and Yahoo's suggestions with verdicts (first check).
+     6. **Injuries and weather:** every tagged or on-report player (ours and the opponent's starters), with source and when
+        checked; weather notes for our games.
+     7. **Challenge:** this week's rule and whether it changes anything.
+     8. **Next check:** when it runs (PT) and what it will look at (practice reports, inactives, ECR re-pull, claim results).
+   - **Open it** for the owner: on Windows, PowerShell `Start-Process "<absolute path to the .html>"` (macOS `open`, Linux
+     `xdg-open`). Skip silently if no desktop session is available (e.g. a headless worker), and give the path in the checklist.
+
+7. **Commit every check** (added 2026-11-03). After the week file and any reference files are updated, commit them on the
    current branch with a message naming the week and check (e.g. `Wk9 check #3 (Sat): ...`), even when the check found no
-   changes ("no changes" is the record that the check happened). Then push the current branch (`git push`) (changed
-   2026-12-01: owner wants every check pushed). Don't open a PR unless asked.
+   changes ("no changes" is the record that the check happened), including that check's HTML report and spec. Then push the
+   current branch (`git push`) (changed 2026-12-01: owner wants every check pushed). Don't open a PR unless asked.
