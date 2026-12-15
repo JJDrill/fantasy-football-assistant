@@ -193,7 +193,25 @@ Chains `weekly-recap` and `challenge-tracker`.
    - **Scouting accuracy:** this week's hit rate, by type, and the biggest miss
    - **Hand-offs to pre-game:** one line each, no analysis (e.g. "Burden's snaps dropped,
      check before Wk7")
+   - **Report:** the absolute path of the HTML report (Step 11)
 
-11. **Commit the review** (added 2026-11-03), and again after applying any approved process updates. Commit on the current
-   branch with a message naming the week (e.g. `Wk9 post-game: ...`). Then push the current branch (`git push`) (changed
-   2026-12-01: owner wants every check pushed). Don't open a PR unless asked.
+11. **HTML report** (added 2026-12-14, owner approved). After the week file's `## Post-game review` is written, turn the same facts
+   into a polished, self-contained page. The markdown week file stays the source of record: copy numbers from it, don't re-derive them.
+   - Write the spec to `seasons/2026/Kicker I Hardly Know Her/scouting/data/week-NN-report.json` (format at the top of
+     `yahoo/render-report.js`), then run `node yahoo/render-report.js <spec.json> "seasons/2026/Kicker I Hardly Know Her/week-NN-report.html"`.
+     The renderer does the styling (inline CSS, no scripts or external fonts, phone layout, light/dark via `prefers-color-scheme`);
+     don't hand-write HTML.
+   - **Sections, in order:** banner = result (`good` for a win, `bad` for a loss; headline "W 133.14-112.36", detail = record and
+     opponent); a `warn` notice if anything was provisional (MNF live, pre-stat-correction); **Lineups**: a `bars` block of points by
+     slot, us (`a`) vs. the opponent (`b`), player names in `aNote`/`bNote`, then a table of both starting lineups with points;
+     **Decision scorecard**: table (decision, cell, pts vs. alternative, controllable/chance), row tone `good` = Right call, paid off,
+     `warn` = Right call, bad luck, `bad` = either Wrong call; **Best possible lineup**: stats (actual, hindsight-best, gap, knowable
+     gap) and the swaps as a list; **Challenge**: the top-3 table with our row, and the shareable block as `code`; **Scouting
+     accuracy**: hit rate and biggest miss; **Proposed process changes**: each as a yes/no question with the recommendation ("None
+     this week" is fine); **Hand-offs to next week**: list.
+   - **Open it** for the owner: on Windows, PowerShell `Start-Process "<absolute path to week-NN-report.html>"` (macOS `open`,
+     Linux `xdg-open`). Skip silently if no desktop session is available (e.g. a headless worker), and give the path in the summary.
+
+12. **Commit the review** (added 2026-11-03), and again after applying any approved process updates. Commit on the current
+   branch with a message naming the week (e.g. `Wk9 post-game: ...`), including the HTML report and its spec. Then push the current
+   branch (`git push`) (changed 2026-12-01: owner wants every check pushed). Don't open a PR unless asked.
