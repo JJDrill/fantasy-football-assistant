@@ -1,0 +1,478 @@
+{
+  "title": "Week 14 post-game review",
+  "subtitle": "Kicker? I Hardly Know Her · J's Pancakes vs. Knights Who Say Ni · reviewed Mon 12/14 ~7:15-8:30pm PT",
+  "banner": {
+    "tone": "good",
+    "headline": "W 133.14-112.36",
+    "detail": "Now **5-9** (eliminated). Knights fall to 11-3. Best score since Wk10."
+  },
+  "notices": [
+    {
+      "tone": "warn",
+      "text": "**Provisional:** Monday night (PIT at JAX) was in the 3rd quarter at review time. No starter on our team or the Knights' plays in it (their bench Warren and Steelers DEF do), so the result can't change. The challenge is provisional too: Brigid's Lawrence and Jaguars DEF are live. All points pre-stat-correction."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Lineups: points by slot",
+      "blocks": [
+        {
+          "type": "bars",
+          "legend": [
+            "J's Pancakes (133.14)",
+            "Knights Who Say Ni (112.36)"
+          ],
+          "rows": [
+            {
+              "label": "QB",
+              "a": 36.14,
+              "b": 29.36,
+              "aNote": "Allen",
+              "bNote": "Darnold"
+            },
+            {
+              "label": "RB",
+              "a": 11.6,
+              "b": 9,
+              "aNote": "Corum",
+              "bNote": "Walker"
+            },
+            {
+              "label": "RB",
+              "a": 19,
+              "b": 38.5,
+              "aNote": "Brown",
+              "bNote": "Hubbard"
+            },
+            {
+              "label": "WR",
+              "a": 13.1,
+              "b": 0,
+              "aNote": "Burden",
+              "bNote": "Smith"
+            },
+            {
+              "label": "WR",
+              "a": 20.2,
+              "b": 6.1,
+              "aNote": "St. Brown",
+              "bNote": "Higgins"
+            },
+            {
+              "label": "TE",
+              "a": 16.1,
+              "b": 4.3,
+              "aNote": "Likely",
+              "bNote": "LaPorta"
+            },
+            {
+              "label": "FLEX",
+              "a": 7,
+              "b": 12.1,
+              "aNote": "Marks",
+              "bNote": "McCaffrey"
+            },
+            {
+              "label": "K",
+              "a": 3,
+              "b": 9,
+              "aNote": "McLaughlin",
+              "bNote": "Bates"
+            },
+            {
+              "label": "DEF",
+              "a": 7,
+              "b": 4,
+              "aNote": "Browns",
+              "bNote": "Lions"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Slot",
+            "Us",
+            "Pts",
+            "Knights",
+            "Pts"
+          ],
+          "rows": [
+            {
+              "tone": "good",
+              "cells": [
+                "QB",
+                "Josh Allen",
+                "36.14",
+                "Sam Darnold",
+                "29.36"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "RB",
+                "Blake Corum",
+                "11.6",
+                "Kenneth Walker III",
+                "9"
+              ]
+            },
+            {
+              "tone": "bad",
+              "cells": [
+                "RB",
+                "Chase Brown",
+                "19",
+                "Chuba Hubbard",
+                "38.5"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "WR",
+                "Luther Burden III",
+                "13.1",
+                "DeVonta Smith",
+                "0"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "WR",
+                "Amon-Ra St. Brown",
+                "20.2",
+                "Tee Higgins",
+                "6.1"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "TE",
+                "Isaiah Likely",
+                "16.1",
+                "Sam LaPorta",
+                "4.3"
+              ]
+            },
+            {
+              "tone": "bad",
+              "cells": [
+                "W/R/T",
+                "Woody Marks",
+                "7",
+                "Christian McCaffrey",
+                "12.1"
+              ]
+            },
+            {
+              "tone": "bad",
+              "cells": [
+                "K",
+                "Chase McLaughlin",
+                "3",
+                "Jake Bates",
+                "9"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "DEF",
+                "Browns",
+                "7",
+                "Lions",
+                "4"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Bench (us): Concepcion 12.4, Mahomes 15.92, Bucs DEF 12, Barner 1.5, Pickens (bye). IR: Judkins (O), Loveland (O). Ex-TD it's **103.14 vs. 94.36**: a production win, not a TD win (TDs 5-3 to us)."
+        }
+      ]
+    },
+    {
+      "heading": "Decision scorecard",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Decision",
+            "Cell",
+            "Pts vs. alternative",
+            "Controllable?"
+          ],
+          "rows": [
+            {
+              "tone": "good",
+              "cells": [
+                "Allen over Mahomes (QB1 vs. QB4; implied BUF ~26 vs. KC ~25)",
+                "Right call, paid off",
+                "+20.22",
+                "Controllable"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "Judkins (concussion, RB50) to IR, Brown at RB",
+                "Right call, paid off",
+                "+19.0 vs. Judkins (O)",
+                "Controllable"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "Gordon (D, inactive) benched, then dropped for Marks",
+                "Right call, paid off",
+                "+7.0",
+                "Controllable"
+              ]
+            },
+            {
+              "tone": "warn",
+              "cells": [
+                "Marks add, Marks at FLEX over Concepcion (FLEX40 vs. 64 at lock; HOU ~24 vs. CLE ~20.5)",
+                "Right call, bad luck",
+                "−5.4",
+                "Chance"
+              ]
+            },
+            {
+              "tone": "warn",
+              "cells": [
+                "Browns DEF claim (drop Tyson), started over Bucs (DST4 vs. DST8 at lock)",
+                "Right call, bad luck",
+                "−5 (Bucs 12 on BN)",
+                "Chance"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "St. Brown and Burden at WR over Concepcion (WR2 / WR18 vs. WR29)",
+                "Right call, paid off",
+                "+7.8 / +0.7",
+                "Controllable"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "Likely at TE over Barner (TE5-6 vs. TE13)",
+                "Right call, paid off",
+                "+14.6",
+                "Controllable"
+              ]
+            },
+            {
+              "tone": "warn",
+              "cells": [
+                "Corum at RB (RB9; 32% snaps, Kyren 71%)",
+                "Right call, bad luck",
+                "−0.8 vs. Concepcion",
+                "Chance"
+              ]
+            },
+            {
+              "tone": "info",
+              "cells": [
+                "McLaughlin at K (kickers interchangeable)",
+                "Right call (noise)",
+                "3 (K avg 8.4)",
+                "Chance"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "Owner's Sat St. Brown-to-BN slip caught by the verification, fixed same day",
+                "Process caught it",
+                "0 (would have cost 7.8)",
+                "Controllable"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "Lock-day check Sun 8:35am PT with a fresh ECR re-pull",
+                "Process followed",
+                "0",
+                "Controllable"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**No \"Wrong call\" cells.** Both losing calls were outside every window at lock (ECR, Vegas and the health tier all agreed) or a DEF near-tie broken by Vegas."
+        }
+      ]
+    },
+    {
+      "heading": "Best possible lineup and the gap",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Actual",
+              "value": "133.14"
+            },
+            {
+              "label": "Hindsight-best",
+              "value": "143.54"
+            },
+            {
+              "label": "Gap",
+              "value": "+10.4",
+              "tone": "warn"
+            },
+            {
+              "label": "Knowable gap",
+              "value": "0",
+              "tone": "good"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Concepcion for Marks at FLEX: +5.4 (against lock-day ECR, FLEX64 vs. 40)",
+            "Bucs for Browns at DEF: +5 (against lock-day ECR, DST8 vs. DST4)",
+            "Knights: Nabers (10.1, BN) for D. Smith (0 on 4 targets) +10.1, against ECR. Even with every bench swap they lose by ~10. If both teams followed ECR: W by 21.78."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Challenge: Closest to 21",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Rule: any starter closest to 21 points without going over. **TIE for 1st: ask the commissioner** (no Wk14 tiebreak)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Place",
+            "Team",
+            "Player",
+            "Pts",
+            "Stat line",
+            "Gap"
+          ],
+          "rows": [
+            {
+              "tone": "warn",
+              "cells": [
+                "1 (TIE)",
+                "Queen of the Damned",
+                "Carnell Tate",
+                "20.2",
+                "6 rec, 112 yds, 1 TD",
+                "—"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "1 (TIE)",
+                "**J's Pancakes**",
+                "**Amon-Ra St. Brown**",
+                "20.2",
+                "10 rec, 92 yds, 1 TD",
+                "—"
+              ]
+            },
+            [
+              "3",
+              "Russini's Source",
+              "Travis Kelce",
+              "19.5",
+              "7 rec, 100 yds, 1 TD",
+              "0.7"
+            ],
+            [
+              "5",
+              "J's Pancakes (next best)",
+              "Chase Brown",
+              "19.0",
+              "17 car, 80 yds, 1 TD",
+              "1.2"
+            ]
+          ]
+        },
+        {
+          "type": "code",
+          "text": "🏈 Wk14 Closest to 21: starter closest to 21 pts without going over\n⚠️ TIE: ask the commissioner (no Wk14 tiebreak in the rules)\n🥇 Queen of the Damned: Carnell Tate, 20.2 pts (6 rec, 112 yds, 1 TD) (TIE for 1st)\n🥇 J's Pancakes: Amon-Ra St. Brown, 20.2 pts (10 rec, 92 yds, 1 TD) (TIE for 1st)\n🥉 Russini's Source: Travis Kelce, 19.5 pts (7 rec, 100 yds, 1 TD), 0.7 back\n(Pre-stat-correction; MNF still live at posting)"
+        }
+      ]
+    },
+    {
+      "heading": "Scouting accuracy",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Wk14",
+              "value": "4-3 (57%)"
+            },
+            {
+              "label": "Season",
+              "value": "44-37-3 (54%)"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Hits: Knights' RBs 50+ (59.6), Knights start Darnold, Gospel starts a non-McBride TE (Higbee), Gospel under 110 (101.98)",
+            "Misses: Knights 115+ (112.36), Knights win, **Darnold under 16 (29.36, five TD passes vs. NYG): biggest miss, mostly luck**"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Proposed process changes",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "None this week (no \"Wrong call\" cells). One confirmation question:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Keep the usage-vs.-Vegas RB watch open through Wk15 and decide it at the season-end review? **Recommendation: yes** (Wk14 had no test case; record stays Vegas 2-0)."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Hand-offs to Week 15",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Opponent: **True & Living 12th Gospel** (4-10; 101.98 this week; 0-3 in close games)",
+            "**Pickens back from the DAL bye**: re-rank WR/FLEX (St. Brown, Pickens, Burden, Concepcion, Marks)",
+            "**Judkins** (concussion, IR): check protocol; activation needs a drop (IR 2 of 2)",
+            "**Bucs DEF vs. NO** (kept for this) vs. Browns: compare DST ECR and Vegas",
+            "**Corum's snaps fell to 32%** (Kyren Williams 71%): check for injury or role change",
+            "Mahomes now Q (backup only); Loveland still O on IR",
+            "Wk15 Longest Pass: `run-challenge.js` flags ties; **ask the commissioner about the Wk14 tie**",
+            "Log implied totals for any RB coin flip (last week of the usage-vs.-Vegas watch)"
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": "Source of record: seasons/2026/Kicker I Hardly Know Her/week-14.md (## Post-game review). Generated 2026-12-14 by post-game-check with yahoo/render-report.js."
+}
