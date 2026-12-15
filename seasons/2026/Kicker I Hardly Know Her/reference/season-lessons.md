@@ -562,7 +562,8 @@ no matchup grades, process vs. outcome, judge on points scored, read the trade m
      "In a coin flip, if the two RBs' implied team totals differ by ~7+ points, start the higher-total RB; otherwise use usage/role change,
      then health tier." Usage vs. Vegas when they disagreed in an RB coin flip: Vegas 2-0 (Wk12 Corum, gap ~4.5, −12.7; Wk13 Brown, gap ~14,
      −3.7; Wk13 confounded by Gordon's in-game ankle). **Log both teams' implied totals next to the usage tiebreak for every close RB call in
-     Wks 14-15, and decide at the season-end review.**
+     Wks 14-15, and decide at the season-end review.** *Wk14 (owner decision 2026-12-14): no test case (record still Vegas 2-0); the
+     watch stays open through Wk15 and is decided at the season-end review.*
    - **WR:** ECR + Vegas. Override only for a clear role change ECR hasn't caught. (No window: within 20 spots the favorite still won 60%.)
    - **Flex:** FLEX ECR. Within ~10 flex spots it's a coin flip: compare everyone in the window, any position, then start the
      **later kickoff**. (Gap 11-25: 69%, so the window stays ~10.)

@@ -631,9 +631,16 @@ No "Wrong call" cells, so no lesson is forced. From the running records:
 TE neither top 3 58% (n=45): rule holds. WR within 20 62% (no WR window). FLEX 11-25 63% (keep ~10). Close QBs (gap under 8) 45%. DEF 60%, K 49% (random, already promoted).
 Source accuracy through Wk14: ECR 15-11, usage 7-12, final call 11-15.
 
+**Owner decisions (2026-12-14, after the post-game):**
+
+| Proposal | Owner's answer | Applied |
+|---|---|---|
+| Lesson 1: usage-vs.-Vegas RB watch | **Keep it open through Wk15; decide at the season-end review** | `season-lessons.md` Rule 1 RB line: watch entry notes the Wk14 confirmation (no Wk14 case, Vegas 2-0) |
+| Closest to 21 tie for 1st (St. Brown and Queen's Carnell Tate, 20.2) | **Stays a tie; the owner won't ask the commissioner** | Challenge section, shareable, `challenges.md` and the HTML report (regenerated) updated; removed from the Wk15 hand-offs |
+
 ### Challenge: "Closest to 21" (any starter closest to 21 without going over)
 
-**⚠️ TIE for 1st: ask the commissioner** (no Wk14 tiebreak in the rules; owner decision 2026-12-05: show ties, don't pick a winner). Provisional: Brigid's Lawrence (3.04) and
+**⚠️ TIE for 1st, and it stays a tie** (no Wk14 tiebreak in the rules; owner decision 2026-12-05: show ties, don't pick a winner; owner decision 2026-12-14: not asking the commissioner). Provisional: Brigid's Lawrence (3.04) and
 Jaguars DEF (7) are still live on MNF; either would need to land between 20.21 and 21.0 to take it outright (Lawrence needs ~17.2 more in about a quarter and a half: unlikely).
 Pre-stat-correction.
 
@@ -648,7 +655,7 @@ Our next-best entry: Brown 19.0 (5th, 1.2 back). Hubbard (38.5), Allen (36.14) a
 **Shareable:**
 ```
 🏈 Wk14 Closest to 21: starter closest to 21 pts without going over
-⚠️ TIE: ask the commissioner (no Wk14 tiebreak in the rules)
+⚠️ TIE for 1st (no Wk14 tiebreak in the rules)
 🥇 Queen of the Damned: Carnell Tate, 20.2 pts (6 rec, 112 yds, 1 TD) (TIE for 1st)
 🥇 J's Pancakes: Amon-Ra St. Brown, 20.2 pts (10 rec, 92 yds, 1 TD) (TIE for 1st)
 🥉 Russini's Source: Travis Kelce, 19.5 pts (7 rec, 100 yds, 1 TD), 0.7 back
@@ -675,7 +682,7 @@ league-decisions (Wks 1-14, manager habits). No trades executed (deadline passed
 - **Bucs DEF vs. NO** (kept for this; 12 on BN in Wk14) vs. Browns DEF: compare DST ECR and Vegas.
 - **Corum's snaps fell to 32%** (Kyren Williams 71%) despite 11 carries for 93; cause not found. Check for an injury or role change before ranking him.
 - Mahomes now tagged Q (backup only). Loveland still O on IR.
-- Wk15 Longest Pass: ties get flagged by `run-challenge.js`. **Wk14 tie: ask the commissioner** (owner).
+- Wk15 Longest Pass: ties get flagged by `run-challenge.js`.
 - Usage-vs.-Vegas RB watch: log implied totals for any RB coin flip (last week of the watch).
 
 ## Injury/Availability Report (cached)

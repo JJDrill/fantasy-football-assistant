@@ -356,7 +356,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Rule: any starter closest to 21 points without going over. **TIE for 1st: ask the commissioner** (no Wk14 tiebreak)."
+          "text": "Rule: any starter closest to 21 points without going over. **TIE for 1st, and it stays a tie** (no Wk14 tiebreak; owner decision 2026-12-14: not asking the commissioner)."
         },
         {
           "type": "table",
@@ -411,7 +411,7 @@
         },
         {
           "type": "code",
-          "text": "🏈 Wk14 Closest to 21: starter closest to 21 pts without going over\n⚠️ TIE: ask the commissioner (no Wk14 tiebreak in the rules)\n🥇 Queen of the Damned: Carnell Tate, 20.2 pts (6 rec, 112 yds, 1 TD) (TIE for 1st)\n🥇 J's Pancakes: Amon-Ra St. Brown, 20.2 pts (10 rec, 92 yds, 1 TD) (TIE for 1st)\n🥉 Russini's Source: Travis Kelce, 19.5 pts (7 rec, 100 yds, 1 TD), 0.7 back\n(Pre-stat-correction; MNF still live at posting)"
+          "text": "🏈 Wk14 Closest to 21: starter closest to 21 pts without going over\n⚠️ TIE for 1st (no Wk14 tiebreak in the rules)\n🥇 Queen of the Damned: Carnell Tate, 20.2 pts (6 rec, 112 yds, 1 TD) (TIE for 1st)\n🥇 J's Pancakes: Amon-Ra St. Brown, 20.2 pts (10 rec, 92 yds, 1 TD) (TIE for 1st)\n🥉 Russini's Source: Travis Kelce, 19.5 pts (7 rec, 100 yds, 1 TD), 0.7 back\n(Pre-stat-correction; MNF still live at posting)"
         }
       ]
     },
@@ -445,12 +445,12 @@
       "blocks": [
         {
           "type": "text",
-          "text": "None this week (no \"Wrong call\" cells). One confirmation question:"
+          "text": "None this week (no \"Wrong call\" cells). Owner decision (2026-12-14):"
         },
         {
           "type": "list",
           "items": [
-            "Keep the usage-vs.-Vegas RB watch open through Wk15 and decide it at the season-end review? **Recommendation: yes** (Wk14 had no test case; record stays Vegas 2-0)."
+            "Usage-vs.-Vegas RB watch: **kept open through Wk15, decided at the season-end review** (Wk14 had no test case; record stays Vegas 2-0)."
           ]
         }
       ]
@@ -467,7 +467,7 @@
             "**Bucs DEF vs. NO** (kept for this) vs. Browns: compare DST ECR and Vegas",
             "**Corum's snaps fell to 32%** (Kyren Williams 71%): check for injury or role change",
             "Mahomes now Q (backup only); Loveland still O on IR",
-            "Wk15 Longest Pass: `run-challenge.js` flags ties; **ask the commissioner about the Wk14 tie**",
+            "Wk15 Longest Pass: `run-challenge.js` flags ties",
             "Log implied totals for any RB coin flip (last week of the usage-vs.-Vegas watch)"
           ]
         }

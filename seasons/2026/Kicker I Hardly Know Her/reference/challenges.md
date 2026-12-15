@@ -33,6 +33,9 @@ names no winner when 1st is tied, and marks it "TIE: ask the commissioner". Plac
 share ranks the usual way (two tied for 1st, then 3rd), and ties for 2nd or 3rd are shown the
 same way. This matches how the Wk3 (kicker) and Wk9 (incompletions) ties were already recorded.
 
+**Week 14 (Closest to 21):** St. Brown (ours) and Queen of the Damned's Carnell Tate tied for 1st at 20.2.
+Owner decision (2026-12-14): it stays a tie; the owner will not ask the commissioner.
+
 ## Resolved: superflex / IDP mismatch (flagged 2026-08-18, fixed 2026-08-26)
 
 Earlier versions of this pack referenced a "starter or superflex" QB in Weeks 4, 9, and 15,
