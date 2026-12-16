@@ -445,12 +445,12 @@
       "blocks": [
         {
           "type": "text",
-          "text": "No \"Wrong call\" cells. One proposal from the final re-run (below), plus the owner decision of 2026-12-14:"
+          "text": "No \"Wrong call\" cells. Owner decisions of 2026-12-14 and 2026-12-15:"
         },
         {
           "type": "list",
           "items": [
-            "**Yes/no: when a post-game runs before MNF ends, flag every team with a starter still playing** (not just the ones noticed), mark those scouting rows, challenge entries and grader pairs provisional, and re-run once final. The first Wk14 run missed Gospel’s Meyers and Maria’s Little and graded “Gospel under 110” a hit; it finished 110.18. **Recommendation: yes, change now** (`post-game-check` Step 2, all seasons)."
+            "**Approved 2026-12-15: when a post-game runs before MNF ends, flag every team with a starter still playing** (not just the ones noticed), mark those scouting rows, challenge entries and grader pairs provisional, and re-run once final. The first Wk14 run missed Gospel’s Meyers and Maria’s Little and graded “Gospel under 110” a hit; it finished 110.18. **Applied:** `post-game-check` Step 2, all seasons."
           ]
         },
         {

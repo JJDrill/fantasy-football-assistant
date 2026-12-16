@@ -26,6 +26,13 @@ Chains `weekly-recap` and `challenge-tracker`.
    - `yahoo/get-alerts.js <next week> 7` (our adds/drops/trades during the week, with timestamps)
    - Sleeper weekly stats (`yahoo/sleeper-stats.js` → `getWeekStats`) for snaps, carries
      and targets
+   - **Any game still live (usually MNF)?** (owner decision 2026-12-15, all seasons; Wk14's first run missed Gospel's Meyers
+     and Maria's Little and graded "Gospel under 110" a hit, but it finished 110.18) Sweep the **whole league**, not just the
+     teams you happen to notice: from `scout-league.js <week>` (every team's starters with `team`/`opponent`), list every
+     starter on **every** team whose NFL team is in a live game, DEF and K included. Mark everything those points touch as
+     **provisional**: each affected scouting row, challenge entry and `grade-league-decisions` pair, plus our matchup if
+     either side has one. Name the teams and players in the week file's provisional notice. **Re-run the review once the
+     game is final**, settle every provisional mark, and note which ones changed.
 
 3. **Ask only for what live data couldn't get, in ONE message, before any analysis.**
    - No box score: ask for both teams' starters and bench points and the final score.

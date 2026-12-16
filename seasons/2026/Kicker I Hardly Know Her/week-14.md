@@ -649,6 +649,7 @@ Source accuracy through Wk14: ECR 15-11, usage 7-12, final call 11-15.
 |---|---|---|
 | Lesson 1: usage-vs.-Vegas RB watch | **Keep it open through Wk15; decide at the season-end review** | `season-lessons.md` Rule 1 RB line: watch entry notes the Wk14 confirmation (no Wk14 case, Vegas 2-0) |
 | Closest to 21 tie for 1st (St. Brown and Queen's Carnell Tate, 20.2) | **Stays a tie; the owner won't ask the commissioner** | Challenge section, shareable, `challenges.md` and the HTML report (regenerated) updated; removed from the Wk15 hand-offs |
+| Lesson 4 (2026-12-15): flag every team with a starter still playing | **Yes, change now (all seasons)** | `post-game-check` Step 2: league-wide live-game sweep from `scout-league.js` (starters' NFL team), mark affected scouting rows, challenge entries and grader pairs provisional, re-run once final |
 
 ### Challenge: "Closest to 21" (any starter closest to 21 without going over)
 
