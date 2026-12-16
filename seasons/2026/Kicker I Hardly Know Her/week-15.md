@@ -244,7 +244,7 @@ Unchanged: **Longest Pass** (starting QB with the longest single pass; ties show
 | Item | Status |
 |---|---|
 | Optional Hockenson claim | **Dropped**: claimed by 4th Qtr Maria overnight |
-| Optional Chiefs DEF add (new) | **Owner's call**; recommended, small edge; before Sun 12/20 kickoff |
+| Optional Chiefs DEF add (new) | **Done, verified 2026-12-16** (owner added Chiefs 9:50am PT, dropped Browns, started Chiefs over Bucs); see `## Owner DEF move verified` |
 | Saturday check (~3:30pm PT Sat 12/19), before Burden locks | **Carried over** (scheduled for the owner/coordinator to trigger): Concepcion's Wed-Fri report, ECR re-pull, FLEX call |
 | Lock-day check (~8:45am PT Sun 12/20) | **Carried over**: inactives, ECR re-pull, kickoff times, weather |
 | Corum role (Rams report) and Judkins protocol | **Carried over** → Saturday check (Wed reports post this afternoon) |
@@ -262,6 +262,23 @@ Sources: [Fantasy Footballers (Concepcion cleared Wk14)](https://www.thefantasyf
 [FOX Sports (NE at KC, Dec 21)](https://www.foxsports.com/nfl/week-15-new-england-patriots-vs-kansas-city-chiefs-dec-21-2026-game-boxscore-11113);
 [SI opening odds Wk15 (KC −10.5, 39.5)](https://www.si.com/betting/nfl-week-15-opening-odds-for-every-game-bills-favored-vs-bears-49ers-vikings-and-chiefs-favored-in-primetime-2026);
 [Cleveland19 (Judkins, 12/9)](https://www.cleveland19.com/2026/12/09/judkins-concussion-protocol-status-uncertain-sunday/).
+
+## Owner DEF move verified (2026-12-16, Wed ~10am PT)
+
+The owner made the optional check #2 DEF move. `get-matchup 15` then `get-alerts 15 2` (one at a time, shared Playwright profile). **All in. GO as set.**
+
+| Check | Result | Detail |
+|---|---|---|
+| Chiefs DEF on roster, starting at DEF | **OK** | DEF: **Chiefs** (vs. NE, MNF Mon 12/21 5:15pm PT), no tag |
+| Browns DEF gone | **OK** | Add/drop Dec 16 9:50am PT: Chiefs added (Free Agent), Browns dropped (To Waivers). Not on the roster |
+| Bucs DEF on the bench | **OK** | Buccaneers on **BN** |
+| No pending or failed add/drop | **OK** | `pending: []`; the 9:50am add/drop is processed (only our transaction since 12/12) |
+| Other starters unchanged | **OK** | QB Allen, RB Corum / Brown, WR St. Brown / Pickens, TE Likely, W/R/T Concepcion, K McLaughlin; all 9 slots filled |
+| No starter on bye or tagged O/IR/D/Q | **OK** | Every starter has a Wk15 opponent and no tag. Bench tags: Mahomes Q, Judkins Q. IR 1 of 2 (Loveland O) |
+
+**Owner decision (2026-12-16):** keep **Concepcion at W/R/T over Burden** unless his hamstring shows on Cleveland's Wed-Fri report (or he gets a Yahoo tag). The Saturday
+check (~3:30pm PT Sat 12/19) looks for that; if it shows, Burden goes in **before Sat 12/19 5:20pm PT**. Note the Chiefs now start on MNF, so the DEF slot stays
+swappable (to the Bucs) until the Bucs' Sunday kickoff.
 
 ## Injury/Availability Report (cached)
 
