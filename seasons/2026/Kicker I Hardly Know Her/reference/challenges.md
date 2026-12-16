@@ -35,6 +35,7 @@ same way. This matches how the Wk3 (kicker) and Wk9 (incompletions) ties were al
 
 **Week 14 (Closest to 21):** St. Brown (ours) and Queen of the Damned's Carnell Tate tied for 1st at 20.2.
 Owner decision (2026-12-14): it stays a tie; the owner will not ask the commissioner.
+Re-check 2026-12-15 (owner saw St. Brown at 20.5 on Yahoo): live Yahoo scrape and Sleeper both still show 20.2 (10 rec, 92 yds, 1 TD); still a tie, MNF final. Stat corrections finalize Thu 2026-12-17.
 
 ## Resolved: superflex / IDP mismatch (flagged 2026-08-18, fixed 2026-08-26)
 

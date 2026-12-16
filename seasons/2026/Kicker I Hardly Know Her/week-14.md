@@ -644,6 +644,8 @@ Source accuracy through Wk14: ECR 15-11, usage 7-12, final call 11-15.
 Jaguars DEF (7) are still live on MNF; either would need to land between 20.21 and 21.0 to take it outright (Lawrence needs ~17.2 more in about a quarter and a half: unlikely).
 Pre-stat-correction.
 
+**Re-check 2026-12-15 (owner reported Yahoo showing St. Brown at 20.5): unchanged, still a tie at 20.2.** `run-challenge.js 14` scraped live Yahoo roster pages: St. Brown 20.2, and our Yahoo matchup total is still 133.14 (it would read 133.44 at 20.5). Sleeper's half-PPR stat feed agrees: 10 rec, 92 yds, 1 TD, no rushing or return stats, so 5 + 9.2 + 6 = 20.2. No stat correction shows yet. The 20.5 was not reproducible (possibly a different Yahoo view or a cached projection). MNF is final: Lawrence 8.2 and Jaguars DEF 9, so neither took it. Official stat corrections finalize Thursday (2026-12-17), so it can still move.
+
 | Place | Team | Player | Points | Stat line | Gap to 1st |
 |---|---|---|---|---|---|
 | 1 (TIE) | Queen of the Damned | Carnell Tate (WR, TEN) | 20.2 | 6 rec, 112 yds, 1 TD | — |
