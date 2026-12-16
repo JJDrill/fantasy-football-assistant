@@ -94,8 +94,13 @@ your account, which hasn't happened (see [Status](#status)).
 
 3. **Run the OAuth login** (one-time). It opens Yahoo's approval page in a Brave private
    window (or prints the link with `--no-open`), with your email pre-filled if `YAHOO_USERNAME`
-   is set in `.env`. After you click **Agree**, the page doesn't change; Brave shows
-   "Failed to launch 'urn:?code=...'" instead. That's expected: paste the part after `code=`:
+   is set in `.env`. Before signing in, press F12, open the **Network** tab and tick
+   **Preserve log**. After you sign in (and click **Agree**, if Yahoo asks; it skips that page
+   for an app you've approved before), the page doesn't change and the console only says
+   "Failed to launch 'urn:'". The browser hides the code there. Filter the Network tab on
+   `authorize`, click the `oauth2/authorize` request (status 302), and read the **Location**
+   response header: `urn:ietf:wg:oauth:2.0:oob?code=...`. Paste the part after `code=`
+   (it expires in a few minutes):
    ```bash
    node yahoo/setup-auth.js
    ```

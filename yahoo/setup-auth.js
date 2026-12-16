@@ -42,10 +42,16 @@ async function main() {
     console.log('1. Open this URL in your browser and log in to Yahoo:\n');
   }
   console.log(url);
-  console.log('\n2. Click "Agree". The page will NOT change. Instead Brave shows an error like:');
-  console.log('     Failed to launch \'urn:?code=abc123...\' because the scheme does not have a');
-  console.log('     registered handler.');
-  console.log('   That is expected: the code is the part after "code=" (it expires in a few minutes).');
+  console.log('\n   BEFORE signing in: press F12, open the Network tab, and tick "Preserve log".');
+  console.log('\n2. Sign in (finish any email/verification step) and click "Agree" if Yahoo asks.');
+  console.log('   Yahoo may skip "Agree" if you approved this app before. The page will NOT change;');
+  console.log('   the console just says Failed to launch \'urn:\'. That is expected, but the code is');
+  console.log('   not shown there. To find it:');
+  console.log('     - type "authorize" in the Network filter box');
+  console.log('     - click the oauth2/authorize request (status 302)');
+  console.log('     - under Headers > Response Headers, find "Location":');
+  console.log('         urn:ietf:wg:oauth:2.0:oob?code=abc123...');
+  console.log('   The code is the part after "code=" (it expires in a few minutes).');
 
   const rl = readline.createInterface({ input: process.stdin, output: process.stdout });
   rl.question('\n3. Paste that code here and press Enter: ', async (code) => {
