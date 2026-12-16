@@ -179,12 +179,96 @@ Sources: [FOX Sports Wk15 odds](https://www.foxsports.com/stories/nfl/2026-27-nf
 **No fix needed.** Only open lineup item: the **Saturday ~3:30pm PT check**. If Concepcion is on Cleveland's Wed-Fri report with the hamstring (or tagged Q), swap Burden into
 W/R/T **before Sat 12/19 5:20pm PT** (Burden's CHI-BUF kickoff locks him).
 
+## Pre-game check #2 (2026-12-16, Wed 9:00am PT; scheduled Wed check)
+
+Scripts (one at a time): `get-matchup 15`, `get-alerts 15 7`, `get-free-agents DEF`; `fantasypros-ecr.js` (Wk15, **12/16, 11-13 experts**; roster list, FLEX and full
+DST). **All worked; nothing asked of the owner.** First-check items (scouting, trade-finder, legal watch list, Yahoo suggestions, byes) ran yesterday in check #1 and
+nothing that feeds them changed, so they're not repeated. Waivers cleared overnight, so the free-agent defenses were re-checked. **No pending claims or trades; waiver
+priority 7; IR 1 of 2 (Loveland O).** Wed practice reports aren't out yet (they post ~1-2pm PT).
+
+### Owner moves since the last check (logged per Step 3)
+
+None. No transactions since the 12/12 Marks add / Gordon drop; the lineup is exactly the verified state from 12/15 (below).
+
+### Waivers overnight (league)
+
+- **4th Qtr Maria claimed T.J. Hockenson** (dropped Kyle Pitts, now on waivers). Our optional Hockenson claim is moot (we'd skipped it).
+- **Knights claimed the Packers DEF** (dropped Lions DEF). Dusty added Sean Tucker (TB RB), dropped Matt Gay, 7:32am today.
+- Nothing from Gospel. Their bench: Meyers, Higbee, Love, Germie Bernard, Tre Tucker, Bass.
+
+### Kickoff correction
+
+**NE at KC is Monday Night Football, Mon 12/21 5:15pm PT** (check #1 listed it as Sunday). Sources: FOX Sports game page (Dec 21), SI's Mahomes/MNF odds piece, Chiefs
+prime-time schedule listings. Only Mahomes (BN) is ours there, unless the DEF swap below is made.
+
+### Lineup (ECR 12/16, 11-13 experts): **GO as set; 1 optional improvement**
+
+| Slot | Yahoo has | ECR (range) | FLEX ECR | Verdict |
+|---|---|---|---|---|
+| QB | Allen | QB1 (1-2) | — | Keep. Mahomes QB7 (Q) is the backup |
+| RB | Corum | RB6 (5-8) | 7 | Keep (up from RB7) |
+| RB | Brown | RB15 (13-18) | 25 | Keep. Marks RB35, Judkins RB39 (Q) outside the ~8 window |
+| WR | St. Brown | WR7 (5-8) | 17 | Keep |
+| WR | Pickens | WR15 (14-18) | 37 | Keep. Burden WR24 is 9 back |
+| TE | Likely | TE4 (3-4) | 49 | Keep. Barner TE19 |
+| W/R/T | Concepcion | WR26 (23-28) | **52** | Keep for now. **Burden FLEX 50**: still a coin flip (2 spots, inside ~10). Rule 1: later kickoff → Concepcion (Sun) over Burden (Sat). Marks 81, Judkins 84, Barner 116 outside the window |
+| K | McLaughlin | K10 (6-14) | — | Keep (kickers interchangeable) |
+| DEF | Buccaneers | **DST5** (3-8), vs. NO ~18.5 | — | **Optional: Chiefs DEF (free agent) is DST4 (3-7) vs. NE ~14.5** (below) |
+
+**Optional DEF move: add Chiefs DEF, drop Browns DEF, start Chiefs over Bucs.** The K/DEF row is ECR + Vegas, and both lean Chiefs: DST4 vs. DST5 (1 spot, inside the
+~3 window check #1 used) and the opponent's implied total is ~4 points lower (NE ~14.5 at KC −10.5 / 39.5 vs. NO ~18.5 at TB −6.5 / 43.5). The Chiefs also play last
+(MNF), which keeps the swap open longest. Cost is nothing that matters: Browns DEF (DST8) is already benched and has no use to an eliminated team, and the Yahoo re-add lock
+(Error #245) doesn't matter for a streamed DEF. **The edge is small** (one rank spot; the experts already price in the matchup), so this is a recommendation, not a
+must. Free agents now (waivers cleared): Chiefs DST4, Commanders DST9, Jets DST11; Seahawks DST1, Broncos DST2, Packers DST3 are rostered. Deadline: before the Bucs' Sunday
+kickoff (likely 10:00am PT Sun 12/20) if Chiefs start; simplest to do it now.
+
+Burden vs. Concepcion is unchanged from check #1: Concepcion holds W/R/T unless he's on Cleveland's Wed-Fri report with the hamstring or tagged Q, in which case Burden goes in
+**before Sat 12/19 5:20pm PT**.
+
+### Injuries (fresh searches 12/16 9am PT; Wed reports not out yet)
+
+- **Concepcion (W/R/T):** no Wk15 report found yet. Wk14: limited Wed/Thu (hamstring), full Fri, no designation, 9 catches. No Yahoo tag. **Health tier Medium** (soft-tissue
+  recently-returned bump, 3 games). Saturday check decides.
+- **Corum:** no Wk15 role/injury news found; RB6 now. Still watching the Rams report.
+- **Judkins (BN, Q):** nothing newer than the 12/9 protocol story. Bench only.
+- **Mahomes (BN, Q):** SI: hamstring knock in Wk14, expected to have no limitations for MNF. Bench only.
+- **Gospel's Douglas (W/R/T, Q):** quad, day-to-day (Hafley, Mon). Gospel may need to swap him for Meyers; Douglas plays Sunday so they have time.
+- Every other starter (both teams): no Yahoo tag, no news.
+
+### Challenge
+
+Unchanged: **Longest Pass** (starting QB with the longest single pass; ties shown and flagged for the commissioner). Allen starts; nothing changes the lineup.
+
+### Open to-dos
+
+| Item | Status |
+|---|---|
+| Optional Hockenson claim | **Dropped**: claimed by 4th Qtr Maria overnight |
+| Optional Chiefs DEF add (new) | **Owner's call**; recommended, small edge; before Sun 12/20 kickoff |
+| Saturday check (~3:30pm PT Sat 12/19), before Burden locks | **Carried over** (scheduled for the owner/coordinator to trigger): Concepcion's Wed-Fri report, ECR re-pull, FLEX call |
+| Lock-day check (~8:45am PT Sun 12/20) | **Carried over**: inactives, ECR re-pull, kickoff times, weather |
+| Corum role (Rams report) and Judkins protocol | **Carried over** → Saturday check (Wed reports post this afternoon) |
+
+### Next check
+
+**Saturday 12/19 ~3:30pm PT** (before the 5:20pm PT CHI-BUF lock), then **Sunday 12/20 ~8:45am PT**.
+
+Report: `seasons/2026/Kicker I Hardly Know Her/week-15-pregame-2.html`.
+
+Sources: [Fantasy Footballers (Concepcion cleared Wk14)](https://www.thefantasyfootballers.com/news/652643/kc-concepcion-cleared-to-play-sunday/);
+[Fantasy Footballers (Concepcion 9 catches Wk14)](https://www.thefantasyfootballers.com/news/653064/kc-concepcion-career-high-nine-catches-in-week-14-win/);
+[Fantasy Footballers (Douglas day-to-day)](https://www.thefantasyfootballers.com/news/653218/caleb-douglas-deemed-day-to-day-heading-into-week-15/);
+[SI (Mahomes, MNF odds)](https://www.si.com/betting/patrick-mahomes-injury-update-doesn-t-shift-patriots-vs-chiefs-odds-for-monday-night-in-nfl-week-15);
+[FOX Sports (NE at KC, Dec 21)](https://www.foxsports.com/nfl/week-15-new-england-patriots-vs-kansas-city-chiefs-dec-21-2026-game-boxscore-11113);
+[SI opening odds Wk15 (KC −10.5, 39.5)](https://www.si.com/betting/nfl-week-15-opening-odds-for-every-game-bills-favored-vs-bears-49ers-vikings-and-chiefs-favored-in-primetime-2026);
+[Cleveland19 (Judkins, 12/9)](https://www.cleveland19.com/2026/12/09/judkins-concussion-protocol-status-uncertain-sunday/).
+
 ## Injury/Availability Report (cached)
 
 | Player(s) | Yahoo tag | Finding | Checked | Source |
 |---|---|---|---|---|
-| Quinshon Judkins (IR) | Q | Concussion protocol since Wk13; ruled out Wk14; no Wk15 practice report yet (first report Wed). Must move IR → BN (Q can't hold IR) | 2026-12-15 PT | Yahoo (`get-matchup 15`); [Cleveland19](https://www.cleveland19.com/2026/12/09/judkins-concussion-protocol-status-uncertain-sunday/) |
-| Patrick Mahomes (BN) | Q | No Wk15 injury news found (search returned only 2024-25 injuries); backup only | 2026-12-15 PT | Yahoo (`get-matchup 15`) |
+| Quinshon Judkins (BN) | Q | Moved IR → BN 12/15. Nothing newer than the 12/9 protocol story; Wed report not out at 9am PT. Bench only | 2026-12-16 9am PT | Yahoo (`get-matchup 15`); [Cleveland19](https://www.cleveland19.com/2026/12/09/judkins-concussion-protocol-status-uncertain-sunday/) |
+| Patrick Mahomes (BN) | Q | Hamstring knock in Wk14; expected no limitations for MNF (Mon 12/21). Backup only | 2026-12-16 9am PT | [SI](https://www.si.com/betting/patrick-mahomes-injury-update-doesn-t-shift-patriots-vs-chiefs-odds-for-monday-night-in-nfl-week-15) |
 | Colston Loveland (IR) | O | Unchanged; stays on IR | 2026-12-15 PT | Yahoo |
-| Allen, Corum, Brown, St. Brown, Pickens, Likely, Concepcion, Burden, Marks, Barner, McLaughlin | No tag | No Wk15 report yet; Concepcion (hamstring in Wk14) and Corum (snaps) to re-check Saturday | 2026-12-15 PT | Yahoo (`get-matchup 15`) |
-| Gospel: Caleb Douglas (W/R/T) | Q | Starting for Gospel with a Q tag | 2026-12-15 PT | Yahoo (`get-matchup 15`) |
+| Allen, Corum, Brown, St. Brown, Pickens, Likely, Concepcion, Burden, Marks, Barner, McLaughlin | No tag | No Wk15 report yet (Wed reports post ~1-2pm PT). Concepcion: Wk14 hamstring, limited Wed/Thu, full Fri, played; tier Medium (soft-tissue bump). Corum: no role news | 2026-12-16 9am PT | Yahoo (`get-matchup 15`); [Fantasy Footballers](https://www.thefantasyfootballers.com/news/652643/kc-concepcion-cleared-to-play-sunday/) |
+| Gospel: Caleb Douglas (W/R/T) | Q | Quad, day-to-day (Hafley, Mon 12/14) | 2026-12-16 9am PT | [Fantasy Footballers](https://www.thefantasyfootballers.com/news/653218/caleb-douglas-deemed-day-to-day-heading-into-week-15/) |

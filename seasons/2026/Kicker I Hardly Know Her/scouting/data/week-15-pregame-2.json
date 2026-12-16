@@ -1,0 +1,67 @@
+{
+  "title": "Week 15 pre-game check #2",
+  "subtitle": "Kicker? I Hardly Know Her · J's Pancakes (5-9) vs. True & Living 12th Gospel (4-10) · Wed 12/16 9:00am PT",
+  "banner": {
+    "tone": "good",
+    "headline": "GO: lineup set as verified 12/15; 1 optional improvement",
+    "detail": "Optional: **add Chiefs DEF (free agent), drop Browns DEF, start Chiefs over Bucs** (DST4 vs. DST5; NE ~14.5 implied vs. NO ~18.5). Small edge; before Sun 12/20 kickoff, simplest now."
+  },
+  "notices": [
+    { "tone": "warn", "text": "**Saturday lock:** Allen and Burden play CHI at BUF, **Sat 12/19 5:20pm PT**. If Concepcion shows up on Cleveland's Wed-Fri report with the hamstring (or tagged Q), Burden goes into W/R/T before then." },
+    { "tone": "info", "text": "**Correction:** NE at KC is **Monday Night Football, Mon 12/21 5:15pm PT** (check #1 had it Sunday)." },
+    { "tone": "info", "text": "Waivers cleared overnight: 4th Qtr Maria claimed Hockenson; Knights claimed the Packers DEF. No pending claims for us; waiver priority 7." }
+  ],
+  "sections": [
+    { "heading": "Lineup by slot (ECR 12/16, 11-13 experts)", "blocks": [
+      { "type": "table", "columns": ["Slot", "Player", "ECR (FLEX)", "Game (PT)", "Tag", "Action"], "rows": [
+        { "tone": "good", "cells": ["QB", "Josh Allen", "QB1", "vs. CHI, Sat 5:20pm (BUF ~28.75)", "—", "Keep"] },
+        { "tone": "good", "cells": ["RB", "Blake Corum", "RB6 (7)", "vs. DAL, Sun (LAR ~28)", "—", "Keep"] },
+        { "tone": "good", "cells": ["RB", "Chase Brown", "RB15 (25)", "at CAR, Sun (CIN ~28.75)", "—", "Keep"] },
+        { "tone": "good", "cells": ["WR", "Amon-Ra St. Brown", "WR7 (17)", "at MIN, Sun (DET ~21.25)", "—", "Keep"] },
+        { "tone": "good", "cells": ["WR", "George Pickens", "WR15 (37)", "at LAR, Sun (DAL ~23.5)", "—", "Keep"] },
+        { "tone": "good", "cells": ["TE", "Isaiah Likely", "TE4 (49)", "vs. CLE, Sun (NYG ~21.4)", "—", "Keep"] },
+        { "tone": "warn", "cells": ["W/R/T", "KC Concepcion Jr.", "WR26 (52)", "at NYG, Sun (CLE ~18.6)", "— (hamstring Wk14)", "Keep; coin flip with Burden (50), Saturday check decides"] },
+        { "tone": "good", "cells": ["K", "Chase McLaughlin", "K10", "vs. NO, Sun", "—", "Keep"] },
+        { "tone": "warn", "cells": ["DEF", "Buccaneers", "DST5", "vs. NO, Sun (NO ~18.5)", "—", "Optional: Chiefs DST4 (vs. NE ~14.5, MNF)"] }
+      ] },
+      { "type": "text", "text": "Bench: Burden WR24 / FLEX50, Marks RB35 / FLEX81, Judkins RB39 (Q), Mahomes QB7 (Q), Barner TE19, Browns DST8. IR: Loveland (O)." }
+    ] },
+    { "heading": "Close calls", "blocks": [
+      { "type": "list", "items": [
+        "**W/R/T, Concepcion (FLEX 52) vs. Burden (FLEX 50):** 2 spots, inside the ~10 window, so Rule 1 says later kickoff: Concepcion (Sun) over Burden (Sat 5:20pm PT). Vegas leans Burden (CHI ~26.25 vs. CLE ~18.6); Concepcion is health tier Medium (soft-tissue bump). If he's on the Wed-Fri report or tagged Q, Burden starts.",
+        "**DEF, Bucs (DST5, vs. NO ~18.5) vs. free-agent Chiefs (DST4, vs. NE ~14.5):** ECR and Vegas both lean Chiefs, and they play last (MNF). Costs only the benched Browns DEF. Small edge; recommended but optional."
+      ] }
+    ] },
+    { "heading": "Opponent scouting", "blocks": [
+      { "type": "text", "text": "Unchanged since check #1: forecast **us ~115.9 vs. Gospel 108.1**. Gospel is top-heavy (Burrow, Cook, Watson, McBride) with weak spots at WR2/FLEX (Mitchell, Douglas), K (Smack over Bass) and the Eagles DEF vs. SEA. New: **Douglas (Q) has a quad injury, day-to-day**; Meyers is on their bench. No Gospel moves overnight." }
+    ] },
+    { "heading": "Waivers and claims", "blocks": [
+      { "type": "list", "items": [
+        "Pending claims: none. Waiver priority 7. Roster 15/15, so any add needs a drop.",
+        "**Optional: add Chiefs DEF, drop Browns DEF** (above).",
+        "Hockenson: claimed by 4th Qtr Maria overnight; our optional claim is moot.",
+        "Other free-agent DEFs: Commanders DST9, Jets DST11 (pass)."
+      ] }
+    ] },
+    { "heading": "Injuries and weather", "blocks": [
+      { "type": "table", "columns": ["Player", "Tag", "Finding", "Checked"], "rows": [
+        { "tone": "warn", "cells": ["Concepcion (W/R/T)", "—", "Wk14 hamstring: limited Wed/Thu, full Fri, played (9 catches). No Wk15 report yet (Fantasy Footballers)", "12/16 9am PT"] },
+        { "tone": "good", "cells": ["Corum (RB)", "—", "No role or injury news; RB6", "12/16 9am PT"] },
+        { "tone": "info", "cells": ["Judkins (BN)", "Q", "Nothing after the 12/9 protocol report (Cleveland19); bench only", "12/16 9am PT"] },
+        { "tone": "info", "cells": ["Mahomes (BN)", "Q", "Wk14 hamstring knock; expected no limits for MNF (SI)", "12/16 9am PT"] },
+        { "tone": "warn", "cells": ["Gospel: Douglas (W/R/T)", "Q", "Quad, day-to-day (Fantasy Footballers)", "12/16 9am PT"] }
+      ] },
+      { "type": "text", "text": "Wednesday practice reports post ~1-2pm PT. Weather is checked on lock day." }
+    ] },
+    { "heading": "Challenge", "blocks": [
+      { "type": "text", "text": "**Longest Pass** (starting QB with the longest single pass; ties flagged for the commissioner). Allen starts; no lineup change." }
+    ] },
+    { "heading": "Next check", "blocks": [
+      { "type": "list", "items": [
+        "**Sat 12/19 ~3:30pm PT**, before the 5:20pm PT CHI-BUF lock: Cleveland's Wed-Fri reports (Concepcion, Judkins), Rams report (Corum), ECR re-pull, settle Concepcion vs. Burden.",
+        "**Sun 12/20 ~8:45am PT**: inactives, ECR re-pull, kickoff times, weather."
+      ] }
+    ] }
+  ],
+  "footer": "Generated 2026-12-16 from week-15.md, pre-game check #2."
+}
