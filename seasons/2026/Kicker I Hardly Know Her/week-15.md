@@ -13,7 +13,7 @@ Tue → Wed (~1:00-1:30am PT). Trade deadline passed Fri 11/21. **We're eliminat
 None. `get-alerts 15 7` shows only moves already logged in `week-14.md` (Browns DEF claim 12/9, Marks add / Gordon drop 12/12). The lineup is as the owner left it for Wk14.
 
 **Owner update (2026-12-15, after check #1):** the owner said they **will make all 4 check #1 moves** in Yahoo: Judkins IR → BN,
-Pickens over Burden, Concepcion at FLEX over Marks, Bucs DEF over Browns. Not yet verified in Yahoo (no Yahoo scripts run); the Saturday check confirms them.
+Pickens over Burden, Concepcion at FLEX over Marks, Bucs DEF over Browns. **Verified in Yahoo the same evening:** see `## Owner moves verified (2026-12-15)` below.
 
 ### ⚠️ Judkins is in an IR slot with a **Q** tag: every add is blocked until he moves to BN
 
@@ -143,7 +143,7 @@ McBride (TE2) and four weak spots: **Mitchell (WR45) and Douglas (Q, WR41) start
 | Item | Status |
 |---|---|
 | Wk15 planning (Pickens back, Judkins/Gordon) carried from `week-14.md` | **Done** (this check). Gordon was dropped 12/12 |
-| Lineup changes (Judkins → BN; Pickens, Concepcion, Bucs in; Burden, Marks, Browns out) | **Owner said they'll make them (2026-12-15)**; verify at the Saturday check, in Yahoo by Sat 12/19 5:20pm PT |
+| Lineup changes (Judkins → BN; Pickens, Concepcion, Bucs in; Burden, Marks, Browns out) | **Done, verified 2026-12-15** (`get-matchup 15`, `get-alerts 15`); see `## Owner moves verified` |
 | Optional Hockenson claim | **Owner's call**, before ~1am PT Wed 12/16 (needs Judkins → BN first); we'd skip it |
 | Saturday check (~3:30pm PT Sat 12/19), before Burden locks | **Scheduled for the owner/coordinator to trigger**: Concepcion's status, ECR re-pull, FLEX call |
 | Lock-day check (~8:45am PT Sun 12/20) | **Scheduled for the owner/coordinator to trigger**: inactives, ECR re-pull, kickoff times, weather |
@@ -161,6 +161,23 @@ Sources: [FOX Sports Wk15 odds](https://www.foxsports.com/stories/nfl/2026-27-nf
 [Cleveland19 (Judkins protocol, 12/9)](https://www.cleveland19.com/2026/12/09/judkins-concussion-protocol-status-uncertain-sunday/);
 [Fantasy Footballers (Judkins won't play Wk14)](https://www.thefantasyfootballers.com/news/652605/quinshon-judkins-wont-play-sunday/);
 [ESPN (Rams RB split)](https://africa.espn.com/nfl/story/_/id/47278231/los-angeles-rams-powered-one-two-punch-rb-duo-kyren-williams-blake-corum).
+
+## Owner moves verified (2026-12-15, Tue evening PT)
+
+`get-matchup 15` then `get-alerts 15` (one at a time). **All 4 check #1 moves are in. GO as of tonight**; the Saturday check still settles Concepcion vs. Burden.
+
+| Check | Result | Detail |
+|---|---|---|
+| Judkins off IR; IR slots legal (Error #845) | **OK** | Judkins (Q) is on **BN**. IR now 1 of 2: Loveland (**O**, qualifies). The other IR row and the "(Empty)" BN rows are placeholders |
+| Pickens at WR over Burden | **OK** | WR: St. Brown, **Pickens**; Burden on BN |
+| Concepcion at W/R/T over Marks | **OK** | W/R/T: **Concepcion** (no tag); Marks on BN |
+| Bucs DEF over Browns | **OK** | DEF: **Buccaneers** (vs. NO); Browns on BN |
+| Other starters match check #1 | **OK** | QB Allen, RB Corum / Brown, TE Likely, K McLaughlin; all 9 slots filled |
+| No starter on bye or tagged O/IR/D | **OK** | Every starter has a Wk15 opponent; no starter carries any tag. Bench tags: Mahomes Q, Judkins Q (bench only) |
+| No unintended claims or drops | **OK** | `pending: []`; our last transactions are the 12/12 Marks add / Gordon drop. No Hockenson claim (optional; we'd skip it), so Barner stays |
+
+**No fix needed.** Only open lineup item: the **Saturday ~3:30pm PT check**. If Concepcion is on Cleveland's Wed-Fri report with the hamstring (or tagged Q), swap Burden into
+W/R/T **before Sat 12/19 5:20pm PT** (Burden's CHI-BUF kickoff locks him).
 
 ## Injury/Availability Report (cached)
 
