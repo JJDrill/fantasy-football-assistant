@@ -96,9 +96,10 @@ matters to us only for that.
 | manager | Gospel starts a TE other than McBride (bye) by lock |
 | score | Gospel scores under 110 vs. Maria (forecast 98.5 as set) |
 
-### How it played out (2026-12-14, post-game)
+### How it played out (2026-12-14, post-game; re-graded final 2026-12-15)
 
-**2 hits.** Gospel added Higbee (12/11) and started him for McBride's bye (5.2), and scored 101.98 (beat Maria 96.96). Cook (25.2) and Sampson (13.1, added 12/11) carried
+**1 hit, 1 miss.** Gospel added Higbee (12/11) and started him for McBride's bye (5.2) (hit). They scored **110.18** (beat Maria 100.96): 101.98 at the first
+run, then Jakobi Meyers (JAX) scored 19.3 on Monday night, so "under 110" missed by 0.18 (luck on the margin, but the first run should have flagged Gospel as live). Cook (25.2) and Sampson (13.1, added 12/11) carried
 them; Burrow 14.68 started over Love (29.28 on BN), which followed ECR (the grader lists no Gospel call against it). Now 4-10.
 
 Sources: [Covers Wk14 lines](https://www.covers.com/nfl/week-14-odds-opening-lines-2026), [CBS Sports Wk14 schedule](https://www.cbssports.com/nfl/schedule/2026/regular/14/).

@@ -14,7 +14,7 @@ FLEX ~10 from `season-lessons.md`; QB/WR/K/DEF windows are placeholders, since n
 **Caveats:** pairs aren't independent (one starter is compared with several bench players), the windows hold small samples, and the
 Sunday rankings can differ from what a manager saw when he set his lineup.
 
-## Weeks 1-14 (graded 2026-12-14, provisional: MNF PIT at JAX was live): 1270 pairs
+## Weeks 1-14 (graded 2026-12-14, re-graded final 2026-12-15 after MNF): 1270 pairs
 
 | Group | ECR gap | Pairs | ECR favorite won | Excl. TDs | Calls against ECR | Points lost going against ECR |
 |---|---|---|---|---|---|---|
@@ -23,14 +23,14 @@ Sunday rankings can differ from what a manager saw when he set his lineup.
 | RB | ≤8 (coin-flip window) | 32 | 14 (44%) | 17 (53%) | 12 | 14.3 |
 | RB | >8 | 262 | 199 (76%) | 205 (78%) | 10 | 24.4 |
 | WR | ≤5 (coin-flip window) | 23 | 14 (61%) | 15 (65%) | 12 | 15.5 |
-| WR | >5 | 370 | 255 (69%) | 257 (69%) | 14 | 16.9 |
+| WR | >5 | 370 | 256 (69%) | 258 (70%) | 14 | 16.9 |
 | TE | ≤5 (coin-flip window) | 28 | 18 (64%) | 18 (64%) | 9 | 54.7 |
 | TE | >5 | 42 | 26 (62%) | 27 (64%) | 5 | −24.8 |
 | FLEX | ≤10 (coin-flip window) | 47 | 23 (49%) | 23 (49%) | 21 | 10.3 |
 | FLEX | >10 | 343 | 250 (73%) | 262 (76%) | 26 | 123.2 |
 | K | ≤3 | 5 | 3 | 3 | 1 | 4 |
-| K | >3 | 11 | 4 | 4 | 2 | 8 |
-| DEF | ≤3 | 2 | 1 | 1 | 2 | 10 |
+| K | >3 | 11 | 4 | 4 | 2 | 4 |
+| DEF | ≤3 | 1 | 1 | 1 | 1 | 11 |
 | DEF | >3 | 10 | 3 | 3 | 2 | −11 |
 
 FLEX, RB vs. WR: RB-favored 77 of 106 (73%), **13 of 28 within 25 spots**; WR-favored 38 of 67 (57%), **10 of 21 within 25 spots**.
@@ -40,7 +40,7 @@ Watch-item splits (from `scouting/data/week-NN-decisions.json`, Wks 1-14; tied s
 **QB within a team, gap under 8:** 19 of 42 (45%); gap ≤8: 27 of 54 (50%).
 
 **What moved in Wk14 (107 new pairs):**
-1. **Inside the windows the favorite won 6 of 11 this week; cumulative 87 of 168 (52%). Outside: 80 of 96 (83%) this week, the best week yet; cumulative 773 of 1090 (71%).**
+1. **Inside the windows the favorite won 6 of 10 this week; cumulative 87 of 167 (52%). Outside: 81 of 96 (84%) this week, the best week yet; cumulative 774 of 1090 (71%).** (Final after MNF: the Knights' Steelers-vs-Lions DEF pair ended 4-4, a tie, so it drops out.)
    The windows hold for a 14th week.
 2. **RB:** no gap 4-8 pairs this week; 9-15 went 4 of 5 (cumulative 66%). The ~8 window stays.
 3. **TE:** neither top 3, 2 of 2 this week (cumulative 58%). Still close to a coin flip; the rule holds.
@@ -49,7 +49,7 @@ Watch-item splits (from `scouting/data/week-NN-decisions.json`, Wks 1-14; tied s
 6. **Our calls against ECR: none** (every starter was the ECR favorite at lock). **None outside a window for the 9th week running.** Our two losing calls (Marks over Concepcion −5.4,
    Browns over Bucs −5) both followed ECR.
 
-**QB/DEF/K across teams (Wks 1-14):** QB 384 of 629 (61%), DEF 339 of 566 (60%), K 287 of 580 (49%). By tier: QB 1-5 22.1, 6-12 17.7, 13+ 14.7;
+**QB/DEF/K across teams (Wks 1-14, final):** QB 385 of 629 (61%), DEF 339 of 567 (60%), K 286 of 580 (49%). By tier: QB 1-5 22.1, 6-12 17.7, 13+ 14.7;
 DEF 1-5 8.3, 6-12 5.6, 13+ 6.1; K 1-5 9.0, 6-12 9.2, 13+ 9.0. **DEF ~60%** (rankings help a little). **Kickers still random (49%, flat across tiers).**
 
 ## Weeks 1-13 (graded 2026-12-08): 1163 pairs
@@ -415,7 +415,7 @@ By ECR gap between the two starters (better-ranked scored more):
 **Watch:** if DEF stays near 55% through ~Wk10, consider holding one solid defense instead of streaming, and test that in the waiver
 log (`waiver-log.md`).
 
-## Manager habits (Wks 1-14, refreshed 2026-12-14)
+## Manager habits (Wks 1-14, refreshed 2026-12-14, final 2026-12-15)
 
 How often each manager started someone over a higher-ranked bench player (`--summary` prints this table each week). Each call
 is the swap ECR would have made, with a bench player counted once a week. Net effect is on that team's score: + means going against
@@ -427,15 +427,15 @@ ECR gained them points.
 | Russini's Source | 14 | 13 | 6 / 6 | −21.98 |
 | THE Lil Unk Rayrays | 14 | 11 | 6 / 5 | −7.54 |
 | J's Pancakes (us) | 14 | 11 | 2 / 9 | −52.6 |
-| 4th Qtr Maria | 14 | 10 | 4 / 6 | −47.84 |
-| Knights Who Say Ni | 14 | 9 | 2 / 6 | −39.3 |
+| 4th Qtr Maria | 14 | 10 | 4 / 6 | −43.84 |
+| Knights Who Say Ni | 14 | 9 | 1 / 6 | −40.3 |
 | True & Living 12th Gospel | 14 | 7 | 3 / 4 | −14.28 |
 | Man Coverage Brigid | 14 | 6 | 3 / 3 | −7.72 |
 | Queen of the Damned | 14 | 4 | 3 / 1 | +29.3 |
 | Dusty Bottoms | 14 | 4 | 1 / 3 | −3.4 |
 
-**Wk14 changes (provisional: MNF live):** Brian 2 calls (−16.8: Jonathan Taylor, 21.5 on BN, behind Mason and Croskey-Merritt, counted once; Boston over Addison), Maria 1 (−10: Little
-over Fairbairn at K), Brigid 1 (+5.9: Coker over G. Wilson), Knights 1 (+1 so far: Lions over Steelers, Steelers live). Us, Russini, Rayrays, Gospel, Queen and Dusty made none.
+**Wk14 changes (final after MNF, 2026-12-15):** Brian 2 calls (−16.8: Jonathan Taylor, 21.5 on BN, behind Mason and Croskey-Merritt, counted once; Boston over Addison), Maria 1 (−6: Little
+over Fairbairn at K; Little finished 9 on MNF), Brigid 1 (+5.9: Coker over G. Wilson), Knights 1 (0: Lions over Steelers, both 4). Us, Russini, Rayrays, Gospel, Queen and Dusty made none.
 Brian's net turned negative (+4.2 → −12.6); still no sign anyone has skill at going against ECR.
 
 *Wks 1-13 version (2026-12-08):* Brian 17 / +4.2, Russini 13 / −22.0, Rayrays 11 / −7.5, us 11 / −52.6, Maria 9 / −37.8, Knights 8 / −40.3, Gospel 7 / −14.3,

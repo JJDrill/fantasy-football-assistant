@@ -24,7 +24,7 @@ Week 7 is partial: reports were written after TNF, so no prediction is logged wh
 | Type | Hits | Misses | Pushes | Rate |
 |---|---|---|---|---|
 | lineup | 5 | 2 | 1 | 71% |
-| score | 9 | 6 | 0 | 60% |
+| score | 8 | 7 | 0 | 53% |
 | luck | 2 | 1 | 0 | 67% |
 | injury | 4 | 3 | 0 | 57% |
 | weakness | 7 | 9 | 2 | 44% |
@@ -32,7 +32,7 @@ Week 7 is partial: reports were written after TNF, so no prediction is logged wh
 | manager | 8 | 4 | 0 | 67% |
 | strength | 4 | 3 | 0 | 57% |
 | trend | 1 | 2 | 0 | 33% |
-| **All (through Wk14)** | **44** | **37** | **3** | **54%** |
+| **All (through Wk14)** | **43** | **38** | **3** | **53%** |
 
 Wk8 alone: 5 hits, 3 misses, 1 push (63%). Biggest miss: "Chase under 15" (25.6). His low average was a slow start, not a trend: don't
 score a WR3 as a weakness off a season average.
@@ -49,7 +49,7 @@ Wk12 alone: 1 hit, 3 misses (25%). Biggest miss: "we win" (forecast 119.2 vs. 74
 forecast margin as a favorite's edge, not a lock. Brian left his DEF slot empty for a 2nd straight week, the first repeat of a "glaring zero" this season.
 Wk13 alone: 6 hits, 1 miss (86%), the best week yet. Biggest miss: "Knights score 120+" (83.28, their season low; previous low 111.7): they started Darnold (QB7) over
 Prescott (QB8) and Higgins scored 0. A team's season average (136) says little about one week; the score band (±15) is the right width, the 120+ floor wasn't.
-Wk14 alone: 4 hits, 3 misses (57%). Biggest miss: "Darnold under 16" (29.36: five TD passes against the Giants). A QB18's season average can't see a TD burst; luck more
+Wk14 alone (final, re-graded 2026-12-15): 3 hits, 4 misses (43%); "Gospel under 110" flipped to a miss by 0.18 on Meyers' MNF game. Biggest miss: "Darnold under 16" (29.36: five TD passes against the Giants). A QB18's season average can't see a TD burst; luck more
 than a bad read, but **weakness** reads are now 7-9, the weakest type with 16+ graded. "Knights win" missed for the 2nd time against a scored favorite (our Wk11-12 misses went the
 other way): winner reads 4-7, so keep treating the forecast margin as a lean.
 Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is far too small to trust any type yet.
@@ -141,4 +141,4 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 14 | Knights Who Say Ni | manager | Knights start Darnold at QB (no streaming QB added) | Darnold started; no QB added | hit |
 | 14 | J's Pancakes vs. Knights | winner | Knights win (forecast 132.5 vs. ~110.9 fixed) | W 133.14-112.36 (us) | miss |
 | 14 | True & Living 12th Gospel | manager | Gospel starts a TE other than McBride (bye) by lock | Higbee (added 12/11), 5.2 | hit |
-| 14 | True & Living 12th Gospel | score | Gospel scores under 110 vs. Maria (forecast 98.5 as set) | 101.98 (beat Maria 96.96) | hit |
+| 14 | True & Living 12th Gospel | score | Gospel scores under 110 vs. Maria (forecast 98.5 as set) | 110.18 final (beat Maria 100.96); 101.98 before MNF, then Meyers (JAX) scored 19.3 Monday night | miss (re-graded 2026-12-15; the first run graded it while Meyers was live) |

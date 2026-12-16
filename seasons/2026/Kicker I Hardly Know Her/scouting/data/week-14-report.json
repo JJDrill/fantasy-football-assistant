@@ -1,6 +1,6 @@
 {
   "title": "Week 14 post-game review",
-  "subtitle": "Kicker? I Hardly Know Her · J's Pancakes vs. Knights Who Say Ni · reviewed Mon 12/14 ~7:15-8:30pm PT",
+  "subtitle": "Kicker? I Hardly Know Her · J's Pancakes vs. Knights Who Say Ni · reviewed Mon 12/14, re-run final Tue 12/15 after MNF",
   "banner": {
     "tone": "good",
     "headline": "W 133.14-112.36",
@@ -9,7 +9,7 @@
   "notices": [
     {
       "tone": "warn",
-      "text": "**Provisional:** Monday night (PIT at JAX) was in the 3rd quarter at review time. No starter on our team or the Knights' plays in it (their bench Warren and Steelers DEF do), so the result can't change. The challenge is provisional too: Brigid's Lawrence and Jaguars DEF are live. All points pre-stat-correction."
+      "text": "**Final after MNF** (re-run Tue 12/15). Our result, scorecard and margins are unchanged: no starter of ours or the Knights’ played Monday. MNF changed other games: Gospel finished 110.18 (Meyers 19.3), so the scouting read “Gospel under 110” flipped to a miss; the Knights’ Steelers DEF tied their Lions at 4. All points pre-stat-correction (corrections finalize Thu 12/17)."
     }
   ],
   "sections": [
@@ -346,7 +346,7 @@
           "items": [
             "Concepcion for Marks at FLEX: +5.4 (against lock-day ECR, FLEX64 vs. 40)",
             "Bucs for Browns at DEF: +5 (against lock-day ECR, DST8 vs. DST4)",
-            "Knights: Nabers (10.1, BN) for D. Smith (0 on 4 targets) +10.1, against ECR. Even with every bench swap they lose by ~10. If both teams followed ECR: W by 21.78."
+            "Knights: Nabers (10.1, BN) for D. Smith (0 on 4 targets) +10.1, against ECR. Even with every bench swap they lose by ~10. If both teams followed ECR: W by 20.78 (final)."
           ]
         }
       ]
@@ -400,7 +400,7 @@
               "0.7"
             ],
             [
-              "5",
+              "6",
               "J's Pancakes (next best)",
               "Chase Brown",
               "19.0",
@@ -411,7 +411,7 @@
         },
         {
           "type": "code",
-          "text": "🏈 Wk14 Closest to 21: starter closest to 21 pts without going over\n⚠️ TIE for 1st (no Wk14 tiebreak in the rules)\n🥇 Queen of the Damned: Carnell Tate, 20.2 pts (6 rec, 112 yds, 1 TD) (TIE for 1st)\n🥇 J's Pancakes: Amon-Ra St. Brown, 20.2 pts (10 rec, 92 yds, 1 TD) (TIE for 1st)\n🥉 Russini's Source: Travis Kelce, 19.5 pts (7 rec, 100 yds, 1 TD), 0.7 back\n(Pre-stat-correction; MNF still live at posting)"
+          "text": "🏈 Wk14 Closest to 21: starter closest to 21 pts without going over\n⚠️ TIE for 1st (no Wk14 tiebreak in the rules)\n🥇 Queen of the Damned: Carnell Tate, 20.2 pts (6 rec, 112 yds, 1 TD) (TIE for 1st)\n🥇 J's Pancakes: Amon-Ra St. Brown, 20.2 pts (10 rec, 92 yds, 1 TD) (TIE for 1st)\n🥉 Russini's Source: Travis Kelce, 19.5 pts (7 rec, 100 yds, 1 TD), 0.7 back\n(Final after MNF; pre-stat-correction)"
         }
       ]
     },
@@ -423,19 +423,19 @@
           "items": [
             {
               "label": "Wk14",
-              "value": "4-3 (57%)"
+              "value": "3-4 (43%)"
             },
             {
               "label": "Season",
-              "value": "44-37-3 (54%)"
+              "value": "43-38-3 (53%)"
             }
           ]
         },
         {
           "type": "list",
           "items": [
-            "Hits: Knights' RBs 50+ (59.6), Knights start Darnold, Gospel starts a non-McBride TE (Higbee), Gospel under 110 (101.98)",
-            "Misses: Knights 115+ (112.36), Knights win, **Darnold under 16 (29.36, five TD passes vs. NYG): biggest miss, mostly luck**"
+            "Hits: Knights' RBs 50+ (59.6), Knights start Darnold, Gospel starts a non-McBride TE (Higbee)",
+            "Misses: Knights 115+ (112.36), Knights win, Gospel under 110 (110.18 final: Meyers 19.3 on MNF; graded a hit at the provisional run), **Darnold under 16 (29.36, five TD passes vs. NYG): biggest miss, mostly luck**"
           ]
         }
       ]
@@ -445,7 +445,13 @@
       "blocks": [
         {
           "type": "text",
-          "text": "None this week (no \"Wrong call\" cells). Owner decision (2026-12-14):"
+          "text": "No \"Wrong call\" cells. One proposal from the final re-run (below), plus the owner decision of 2026-12-14:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Yes/no: when a post-game runs before MNF ends, flag every team with a starter still playing** (not just the ones noticed), mark those scouting rows, challenge entries and grader pairs provisional, and re-run once final. The first Wk14 run missed Gospel’s Meyers and Maria’s Little and graded “Gospel under 110” a hit; it finished 110.18. **Recommendation: yes, change now** (`post-game-check` Step 2, all seasons)."
+          ]
         },
         {
           "type": "list",
@@ -461,7 +467,7 @@
         {
           "type": "list",
           "items": [
-            "Opponent: **True & Living 12th Gospel** (4-10; 101.98 this week; 0-3 in close games)",
+            "Opponent: **True & Living 12th Gospel** (4-10; 110.18 this week; 0-3 in close games)",
             "**Pickens back from the DAL bye**: re-rank WR/FLEX (St. Brown, Pickens, Burden, Concepcion, Marks)",
             "**Judkins** (concussion, IR): check protocol; activation needs a drop (IR 2 of 2)",
             "**Bucs DEF vs. NO** (kept for this) vs. Browns: compare DST ECR and Vegas",
@@ -474,5 +480,5 @@
       ]
     }
   ],
-  "footer": "Source of record: seasons/2026/Kicker I Hardly Know Her/week-14.md (## Post-game review). Generated 2026-12-14 by post-game-check with yahoo/render-report.js."
+  "footer": "Source of record: seasons/2026/Kicker I Hardly Know Her/week-14.md (## Post-game review). Generated 2026-12-14, re-run final 2026-12-15, by post-game-check with yahoo/render-report.js."
 }

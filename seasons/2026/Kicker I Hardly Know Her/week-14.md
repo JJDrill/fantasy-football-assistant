@@ -545,9 +545,16 @@ Sources: [Yahoo Sports (Wk14 live: Gibbs, Swift out)](https://sports.yahoo.com/n
 [TeamRankings (HOU at WAS injuries)](https://www.teamrankings.com/nfl/matchup/texans-commanders-week-14-2026/injuries);
 [FOX Weather (Wk14 storm)](https://www.foxweather.com/lifestyle/stormiest-nfl-season-last-27-years-2026-super-el-nino).
 
-## Post-game review (2026-12-14, Mon ~7:15-8:30pm PT, `post-game-check`; run early at the owner's request, not Tue 7am)
+## Post-game review (2026-12-14, Mon ~7:15-8:30pm PT, `post-game-check`; run early at the owner's request, not Tue 7am; **re-run final 2026-12-15, Tue PT**)
 
-**⚠️ PROVISIONAL: Monday night (PIT at JAX) is still live** (3rd quarter, JAX 17-9, at ~7:15pm PT per ESPN). **No starter on our team or the Knights' plays in it**;
+**✅ FINAL (re-run 2026-12-15 after MNF, PIT at JAX).** Scripts re-run one at a time: `get-matchup 14`, `get-scoreboard 14`, `run-challenge 14`, `scout-league 14`,
+`grade-league-decisions 14` + `--summary`, `playoff-odds 14`. **Our result, scorecard, margins and logs for our own calls are unchanged** (no starter of ours or the Knights' was in it).
+What MNF changed: Brigid 137.4 (Lawrence 8.2, Jaguars DEF 9; still beat Queen 117.88), **Gospel 110.18** (Jakobi Meyers, JAX, 19.3; was 101.98) over **Maria 100.96** (Cam Little, JAX K, 9;
+was 96.96). The Knights' Steelers DEF finished 4, tying their starting Lions (4). Consequences: scouting "Gospel under 110" flips to a **miss** (Wk14 now 3-4); the
+Knights' DEF call is worth 0, so "if both followed ECR" is W by 20.78; the challenge stays a **tie** (re-check below). The original provisional run follows, with the
+affected lines corrected. All points pre-stat-correction (corrections finalize Thu 12/17).
+
+*Original provisional notice (2026-12-14):* **⚠️ PROVISIONAL: Monday night (PIT at JAX) is still live** (3rd quarter, JAX 17-9, at ~7:15pm PT per ESPN). **No starter on our team or the Knights' plays in it**;
 the Knights have two **bench** players in it (Warren 5.4, Steelers DEF 3), so the result can't change. League-wide, Brigid's Lawrence (QB, 3.04) and Jaguars DEF (7) are live
 starters, so the challenge, the league-wide grading (Knights' Steelers-vs-Lions pair, Brigid's DEF) and the scouting rows touching Brigid are provisional. All points are
 pre-stat-correction.
@@ -602,11 +609,11 @@ the league, Knights; enjoy the bye-week-free playoffs. We'll be over here at 5-9
 
 - **Hindsight-best lineup from the roster: +10.4** → 143.54: Concepcion for Marks at FLEX (+5.4), Bucs for Browns at DEF (+5).
 - **Knowable gap: 0.** The grader finds no swaps against ECR for us (`--summary`: "Our swaps: none"); both hindsight swaps were against lock-day ECR outside the windows.
-- **Knights' mistakes:** one against ECR, Lions (4) over Steelers (3 so far, live on MNF) at DEF, +1 for them so far. Their best hindsight swap was Nabers (10.1, BN) for D. Smith (0 on 4 targets,
+- **Knights' mistakes:** one against ECR, Lions (4) over Steelers (4, final) at DEF, worth 0. Their best hindsight swap was Nabers (10.1, BN) for D. Smith (0 on 4 targets,
   76% snaps), +10.1, also against ECR (WR17 vs. WR6). Even with every bench swap they lose by ~10. The result didn't hinge on them.
 - **What would have flipped it (they needed +20.79):** Hubbard's three TDs were already in. Mostly TD luck in reverse: we scored 5 rushing/receiving TDs (Allen, Brown, St. Brown,
   Burden, Likely) to their 3 (Hubbard). **Ex-TD it's 103.14 vs. 94.36, still a win**, so a production win, not a TD win. Their QB edge went the other way from the forecast:
-  Darnold (QB18) scored 29.36, and Allen still out-scored him by 6.78. If both teams had followed ECR: W by 21.78.
+  Darnold (QB18) scored 29.36, and Allen still out-scored him by 6.78. If both teams had followed ECR: W by 20.78 (final).
 
 ### Graded carry-overs
 
@@ -626,8 +633,13 @@ No "Wrong call" cells, so no lesson is forced. From the running records:
    (Limited by the snap test), scoring 12.4. Likely (Medium) played full snaps and finished above average. Medium starters: 13, 6 below average. That's the same read as the Wk9
    note; nothing new to change. **Recommendation: no change** (bring it to the season-end review).
 3. **Owner lineup slips are caught by the verification step** (St. Brown to BN Sat, fixed in hours). The check-after-every-owner-move habit worked. **No change.**
+4. **(Added at the final re-run, 2026-12-15) A provisional post-game must flag every team with a starter still playing, not just the teams it noticed.** The first run
+   flagged Brigid (Lawrence, Jaguars DEF) as live but missed Gospel's Meyers (JAX) and Maria's Little (JAX K), so it graded "Gospel under 110" a hit at 101.98; it finished
+   110.18, a miss. Evidence: 1 row in 1 week (the first time a post-game has run before MNF ended). Proposed wording, `post-game-check` Step 2: *"If any game is still live,
+   list every starter league-wide on the teams playing in it (from `run-challenge.js` starters by NFL team), mark each affected scouting row, challenge entry and grader pair
+   provisional, and re-run the review once the game is final."* Scope: all seasons (a skill step, not a lineup rule). **Recommendation: change now** (cheap, and it prevents a wrong grade).
 
-**Running records, no change needed (Wks 1-14):** inside the windows the favorite won 87 of 168 (52%), outside 773 of 1090 (71%). RB 4-8 47% (n=45) vs. 9-15 66% (n=56): keep ~8.
+**Running records, no change needed (Wks 1-14):** inside the windows the favorite won 87 of 167 (52%), outside 774 of 1090 (71%) (final). RB 4-8 47% (n=45) vs. 9-15 66% (n=56): keep ~8.
 TE neither top 3 58% (n=45): rule holds. WR within 20 62% (no WR window). FLEX 11-25 63% (keep ~10). Close QBs (gap under 8) 45%. DEF 60%, K 49% (random, already promoted).
 Source accuracy through Wk14: ECR 15-11, usage 7-12, final call 11-15.
 
@@ -640,9 +652,7 @@ Source accuracy through Wk14: ECR 15-11, usage 7-12, final call 11-15.
 
 ### Challenge: "Closest to 21" (any starter closest to 21 without going over)
 
-**⚠️ TIE for 1st, and it stays a tie** (no Wk14 tiebreak in the rules; owner decision 2026-12-05: show ties, don't pick a winner; owner decision 2026-12-14: not asking the commissioner). Provisional: Brigid's Lawrence (3.04) and
-Jaguars DEF (7) are still live on MNF; either would need to land between 20.21 and 21.0 to take it outright (Lawrence needs ~17.2 more in about a quarter and a half: unlikely).
-Pre-stat-correction.
+**⚠️ TIE for 1st, and it stays a tie** (no Wk14 tiebreak in the rules; owner decision 2026-12-05: show ties, don't pick a winner; owner decision 2026-12-14: not asking the commissioner). Final after MNF: Brigid's Lawrence finished 8.2 and the Jaguars DEF 9; Gospel's Meyers (JAX, MNF) 19.3 is now 5th. Pre-stat-correction.
 
 **Re-check 2026-12-15 (owner reported Yahoo showing St. Brown at 20.5): unchanged, still a tie at 20.2.** `run-challenge.js 14` scraped live Yahoo roster pages: St. Brown 20.2, and our Yahoo matchup total is still 133.14 (it would read 133.44 at 20.5). Sleeper's half-PPR stat feed agrees: 10 rec, 92 yds, 1 TD, no rushing or return stats, so 5 + 9.2 + 6 = 20.2. No stat correction shows yet. The 20.5 was not reproducible (possibly a different Yahoo view or a cached projection). MNF is final: Lawrence 8.2 and Jaguars DEF 9, so neither took it. Official stat corrections finalize Thursday (2026-12-17), so it can still move.
 
@@ -652,7 +662,7 @@ Pre-stat-correction.
 | 1 (TIE) | **J's Pancakes** | **Amon-Ra St. Brown** (WR, DET) | 20.2 | 10 rec, 92 yds, 1 TD | — |
 | 3 | Russini's Source | Travis Kelce (TE, KC) | 19.5 | 7 rec, 100 yds, 1 TD | 0.7 |
 
-Our next-best entry: Brown 19.0 (5th, 1.2 back). Hubbard (38.5), Allen (36.14) and Smith-Njigba (38.6) went over.
+Final top 10 nearest: Tate 20.2 and St. Brown 20.2 (tie), Kelce 19.5, Purdy (Queen) 19.48, Meyers (Gospel) 19.3, Brown (us) 19.0. Our next-best entry: Brown 19.0 (6th, 1.2 back). Hubbard (38.5), Allen (36.14) and Smith-Njigba (38.6) went over.
 
 **Shareable:**
 ```
@@ -661,14 +671,14 @@ Our next-best entry: Brown 19.0 (5th, 1.2 back). Hubbard (38.5), Allen (36.14) a
 🥇 Queen of the Damned: Carnell Tate, 20.2 pts (6 rec, 112 yds, 1 TD) (TIE for 1st)
 🥇 J's Pancakes: Amon-Ra St. Brown, 20.2 pts (10 rec, 92 yds, 1 TD) (TIE for 1st)
 🥉 Russini's Source: Travis Kelce, 19.5 pts (7 rec, 100 yds, 1 TD), 0.7 back
-(Pre-stat-correction; MNF still live at posting)
+(Final after MNF; pre-stat-correction)
 ```
 
 ### Scouting accuracy
 
-Wk14: **4 hits, 3 misses (57%).** Hits: Knights' RBs 50+ (59.6), Knights start Darnold, Gospel starts a TE other than McBride (Higbee), Gospel under 110 (101.98). Misses: Knights
-115+ (112.36), Darnold under 16 (29.36, five TD passes), Knights win. **Biggest miss: "Darnold under 16"**: a QB18 against the Giants threw five TDs; a single-game TD burst, luck
-more than a bad read. Season: 44-37-3 (54%).
+Wk14 (final, re-graded 2026-12-15): **3 hits, 4 misses (43%).** Hits: Knights' RBs 50+ (59.6), Knights start Darnold, Gospel starts a TE other than McBride (Higbee). Misses: Knights
+115+ (112.36), Darnold under 16 (29.36, five TD passes), Knights win, **Gospel under 110 (110.18 final; 101.98 at the provisional run, then Meyers scored 19.3 on MNF)**. **Biggest miss: "Darnold under 16"**: a QB18 against the Giants threw five TDs; a single-game TD burst, luck
+more than a bad read. Season: 43-38-3 (53%).
 
 ### Logs updated
 
@@ -678,7 +688,7 @@ league-decisions (Wks 1-14, manager habits). No trades executed (deadline passed
 
 ### Hand-offs to pre-game (Wk15)
 
-- Wk15 vs. **True & Living 12th Gospel** (4-10; 101.98 this week; 0-3 in close games).
+- Wk15 vs. **True & Living 12th Gospel** (4-10; 110.18 this week, final; 0-3 in close games).
 - **Pickens back from the DAL bye**: re-rank WRs (St. Brown, Pickens, Burden, Concepcion 67% snaps / 10 targets) and FLEX (Marks 50% snaps, 13 carries).
 - **Judkins** (concussion, on IR): check whether he clears protocol; if activated, someone has to be dropped (IR 2 of 2).
 - **Bucs DEF vs. NO** (kept for this; 12 on BN in Wk14) vs. Browns DEF: compare DST ECR and Vegas.
