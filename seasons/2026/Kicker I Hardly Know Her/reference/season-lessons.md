@@ -535,6 +535,11 @@ We beat the Knights (their 3rd loss) and are still out. Three 7-7 teams (Queen, 
    scratch, but not against "active but limited or bad," because the player locks at kickoff.
 5. **The lock-day check slips (Wk7, Wk8, Wk11): lineups confirmed on 2-day-old ECR.** (Added 2026-11-26, Wk11 post-game
    lesson 1, user approved. Fix: `pre-game-check` now schedules the lock-day check at the end of check #1.)
+6. **A provisional post-game flagged only the teams it noticed (Wk14).** The first Wk14 run (before MNF ended) flagged Brigid's
+   Lawrence and Jaguars DEF but missed Gospel's Meyers and Maria's Little (JAX K), so "Gospel under 110" was graded a hit at 101.98; it
+   finished 110.18, a miss. (Added 2026-12-15, Wk14 post-game lesson 4, owner approved, all seasons. Fix: `post-game-check` Step 2 sweeps
+   every team's starters for live games, DEF and K included, marks the affected challenge entries, scouting rows and grader pairs
+   provisional, and re-runs once final; Step 11's HTML provisional notice names every team with a live starter.)
 
 ## This season's rules (2026)
 

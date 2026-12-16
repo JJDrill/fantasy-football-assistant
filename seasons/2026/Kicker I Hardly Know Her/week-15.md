@@ -12,6 +12,9 @@ Tue → Wed (~1:00-1:30am PT). Trade deadline passed Fri 11/21. **We're eliminat
 
 None. `get-alerts 15 7` shows only moves already logged in `week-14.md` (Browns DEF claim 12/9, Marks add / Gordon drop 12/12). The lineup is as the owner left it for Wk14.
 
+**Owner update (2026-12-15, after check #1):** the owner said they **will make all 4 check #1 moves** in Yahoo: Judkins IR → BN,
+Pickens over Burden, Concepcion at FLEX over Marks, Bucs DEF over Browns. Not yet verified in Yahoo (no Yahoo scripts run); the Saturday check confirms them.
+
 ### ⚠️ Judkins is in an IR slot with a **Q** tag: every add is blocked until he moves to BN
 
 Yahoo reset Judkins' tag from O to **Q** for Wk15. A Q player can't hold an IR slot, so Yahoo rejects every add or claim with **Error #845** until he's moved off IR
@@ -140,7 +143,7 @@ McBride (TE2) and four weak spots: **Mitchell (WR45) and Douglas (Q, WR41) start
 | Item | Status |
 |---|---|
 | Wk15 planning (Pickens back, Judkins/Gordon) carried from `week-14.md` | **Done** (this check). Gordon was dropped 12/12 |
-| Lineup changes (Judkins → BN; Pickens, Concepcion, Bucs in; Burden, Marks, Browns out) | **Open, owner, in Yahoo** by Sat 12/19 5:20pm PT |
+| Lineup changes (Judkins → BN; Pickens, Concepcion, Bucs in; Burden, Marks, Browns out) | **Owner said they'll make them (2026-12-15)**; verify at the Saturday check, in Yahoo by Sat 12/19 5:20pm PT |
 | Optional Hockenson claim | **Owner's call**, before ~1am PT Wed 12/16 (needs Judkins → BN first); we'd skip it |
 | Saturday check (~3:30pm PT Sat 12/19), before Burden locks | **Scheduled for the owner/coordinator to trigger**: Concepcion's status, ECR re-pull, FLEX call |
 | Lock-day check (~8:45am PT Sun 12/20) | **Scheduled for the owner/coordinator to trigger**: inactives, ECR re-pull, kickoff times, weather |

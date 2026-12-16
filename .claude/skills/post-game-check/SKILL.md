@@ -209,7 +209,9 @@ Chains `weekly-recap` and `challenge-tracker`.
      The renderer does the styling (inline CSS, no scripts or external fonts, phone layout, light/dark via `prefers-color-scheme`);
      don't hand-write HTML.
    - **Sections, in order:** banner = result (`good` for a win, `bad` for a loss; headline "W 133.14-112.36", detail = record and
-     opponent); a `warn` notice if anything was provisional (MNF live, pre-stat-correction); **Lineups**: a `bars` block of points by
+     opponent); a `warn` notice if anything was provisional (MNF live, pre-stat-correction), naming **every** team in the league with a
+   starter still playing (from the Step 2 sweep), their live players, and which challenge entries and scouting rows hang on them (owner
+   decision 2026-12-15); **Lineups**: a `bars` block of points by
      slot, us (`a`) vs. the opponent (`b`), player names in `aNote`/`bNote`, then a table of both starting lineups with points;
      **Decision scorecard**: table (decision, cell, pts vs. alternative, controllable/chance), row tone `good` = Right call, paid off,
      `warn` = Right call, bad luck, `bad` = either Wrong call; **Best possible lineup**: stats (actual, hindsight-best, gap, knowable
