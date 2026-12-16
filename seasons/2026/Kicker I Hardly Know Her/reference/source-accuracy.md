@@ -51,6 +51,7 @@ Sources:
 | 13 | RB2 | Gordon | Chase Brown | Gordon (71 → 72 → 84% snaps, 16 carries + 7 tgt Wk12 vs. Brown 73 → 59 → 59%) | Brown (RB21 vs. RB22, 12/06 30 experts; flipped back and forth all week). **Vegas: Brown** (CIN ~24.5 vs. MIA ~10.5) | — | — | Gordon (RB coin flip, usage tiebreak; logged as the usage-vs.-Vegas test case) | 4.6 | 8.3 | ✗ | ✓ | — | — | ✗ | 4.6 | 8.3 | ✗ | ✓ | ✗ |
 | 13 | Flex | Burden | Chase Brown | — (not compared: Burden 80% snaps / 7 tgt Wk12; Brown 59%) | Burden (FLEX37 vs. 39, 12/06) | — | — | Burden (ECR favorite in a coin flip, same kickoff; Chicago rain/wind flagged, not acted on) | 6.0 | 8.3 | — | ✗ | — | — | ✗ | 6.0 | 8.3 | — | ✗ | ✗ |
 | 14 | Flex | Marks (FA add 12/12) | Concepcion | — (not comparable: Marks new lead role, 44-53% snaps / 7-10 carries Wks 12-13; Concepcion 84-88% snaps, 3-8 tgt) | Marks (FLEX48 vs. 56 Thu, inside ~10; FLEX41 vs. 62 Sat, FLEX40 vs. 64 lock day, outside). **Vegas: Marks** (HOU ~24.0 vs. CLE ~20.5) | — | — | Marks (ECR; health tiebreak too: Concepcion Medium, limited Wed/Thu) | 7.0 | 12.4 | — | ✗ | — | — | ✗ | 7.0 | 12.4 | — | ✗ | ✗ |
+| 15 | Flex | Concepcion | Burden | Even (Burden 77% / 5 tgt Wk14; Concepcion 67% / 10 tgt, hamstring) | Burden by 1 (FLEX52 vs. 53, inside ~10; 12/16). Vegas: Burden (CHI ~26.25 vs. CLE ~18.6) | — | — | Concepcion (later kickoff, Rule 1 Flex; check #1, re-check Sat) | | | | | | | | | | | | |
 
 ## Running record
 
@@ -117,6 +118,8 @@ Marks and Brown both started). Record stays Vegas 2-0. For the record, the lower
 start/sit call.
 
 ## Notes
+
+- **Wk15 usage-vs.-Vegas RB watch (check #1, 2026-12-15):** no RB coin flip. Corum RB7 (LAR ~28) and Brown RB16 (CIN ~28.75) start; Marks RB35 (HOU ~21.25) and Judkins RB43 (Q, CLE ~18.6) are outside ~8. Running record stays Vegas 2-0 for the season-end review unless the Saturday/Sunday re-pull creates a close call.
 
 - Week 5 pre-check (2026-10-05, Monday night ECR): the first usage-vs-consensus disagreement is
   already there. Usage says Gordon over Montgomery (22-12 snaps over Wright, 9-100 in Wk4;

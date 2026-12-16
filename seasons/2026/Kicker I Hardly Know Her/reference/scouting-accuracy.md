@@ -142,3 +142,8 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 14 | J's Pancakes vs. Knights | winner | Knights win (forecast 132.5 vs. ~110.9 fixed) | W 133.14-112.36 (us) | miss |
 | 14 | True & Living 12th Gospel | manager | Gospel starts a TE other than McBride (bye) by lock | Higbee (added 12/11), 5.2 | hit |
 | 14 | True & Living 12th Gospel | score | Gospel scores under 110 vs. Maria (forecast 98.5 as set) | 110.18 final (beat Maria 100.96); 101.98 before MNF, then Meyers (JAX) scored 19.3 Monday night | miss (re-graded 2026-12-15; the first run graded it while Meyers was live) |
+| 15 | True & Living 12th Gospel | manager | Gospel starts Meyers (over Mitchell or Douglas) by lock | | |
+| 15 | True & Living 12th Gospel | weakness | Gospel's DEF (Eagles vs. SEA) scores under 5 | | |
+| 15 | True & Living 12th Gospel | strength | Cook + Watson + McBride score 45+ combined | | |
+| 15 | True & Living 12th Gospel | score | Gospel scores under 115 (forecast 108.1 as set) | | |
+| 15 | J's Pancakes vs. Gospel | winner | We win (forecast ~115.9 fixed vs. ~108.1) | | |

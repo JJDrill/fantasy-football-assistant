@@ -1,0 +1,170 @@
+# Week 15 — vs. True & Living 12th Gospel (4-10)
+
+## Pre-game check #1 (2026-12-15, Tue PT; `pre-game-check`, first check of the week)
+
+Scripts (one at a time): `get-matchup 15`, `get-alerts 15 7`, `get-yahoo-suggestions`, `get-free-agents` (all, WR, RB, TE, DEF, K), `get-all-rosters`, `scout-league 15`;
+`fantasypros-ecr.js` (Wk15, **12/15-12/16, 8-10 experts**: early-week ranks). **All worked; nothing asked of the owner.** Usage from `scout-league` (Sleeper, through Wk14).
+Vegas: early Wk15 lines from FOX Sports / VegasInsider / SportsBookReview summaries (ranges across books; implied totals below are midpoints and will move).
+**No pending claims or trades; waiver priority 8; IR 2 of 2 (Loveland O, Judkins Q).** Every free agent is on waivers until **Wed 12/16**; claims process overnight
+Tue → Wed (~1:00-1:30am PT). Trade deadline passed Fri 11/21. **We're eliminated (5-9); Wk15 is the last challenge week (Longest Pass).**
+
+### Owner moves since the last check (logged per Step 3)
+
+None. `get-alerts 15 7` shows only moves already logged in `week-14.md` (Browns DEF claim 12/9, Marks add / Gordon drop 12/12). The lineup is as the owner left it for Wk14.
+
+### ⚠️ Judkins is in an IR slot with a **Q** tag: every add is blocked until he moves to BN
+
+Yahoo reset Judkins' tag from O to **Q** for Wk15. A Q player can't hold an IR slot, so Yahoo rejects every add or claim with **Error #845** until he's moved off IR
+(same as Dowdle in Wk4). **We have room:** 14 named active players (15 allowed), so **Judkins → BN needs no drop**. That corrects the Wk14 hand-off ("activation needs a
+drop"): the Marks/Gordon and Browns/Tyson swaps left one bench spot open once Judkins went to IR. After the move the roster is 15/15, so any later add needs a drop.
+Loveland (O) stays on IR.
+
+### Kickoffs (PT) and Vegas (early lines, midpoints)
+
+| Kickoff | Game | Spread / total | Implied | Ours | Gospel |
+|---|---|---|---|---|---|
+| Thu 12/17 5:15pm | SF at LAC | SF −12, ~48.5 | — | none | none |
+| **Sat 12/19 2:00pm** | SEA at PHI | SEA −10.5, 39.5 | SEA ~25, PHI ~14.5 | Barner (BN) | **Eagles DEF** |
+| **Sat 12/19 5:20pm** | CHI at BUF | BUF −2.5, ~55 | **BUF ~28.75**, **CHI ~26.25** | **Allen, Burden** | Cook |
+| Sun 12/20 | CLE at NYG | NYG −2.75, ~40 | **NYG ~21.4**, **CLE ~18.6** | Likely, Concepcion, Browns DEF, Judkins | Sampson |
+| Sun | NO at TB | TB −6.5, ~43.5 | **TB ~25**, NO ~18.5 | McLaughlin, **Bucs DEF** | — |
+| Sun | DAL at LAR | LAR −4.5, 51.5 | **LAR ~28**, **DAL ~23.5** | Corum, Pickens | Higbee (BN) |
+| Sun | CIN at CAR | CIN −3.5, ~54 | **CIN ~28.75** | Brown | Burrow |
+| Sun | DET at MIN | MIN −3.5, ~46 | **DET ~21.25** | St. Brown | — |
+| Sun | JAX at HOU | JAX −2.5, ~45 | **HOU ~21.25** | Marks | Meyers (BN) |
+| Sun | NE at KC | KC −10.5, ~39 | KC ~24.75 | Mahomes (BN) | — |
+| Sun | MIA at GB | GB −13.5, ~43 | GB ~28.25 | — | Watson, Love (BN), Smack, Douglas (MIA ~14.75) |
+| Sun | NYJ vs. ARI | NYJ −3.5, ~44.5 | ARI ~20.5 | — | McBride, Mitchell |
+| Bye | none of ours | — | — | — | — |
+
+Sunday kickoff times weren't pinned down in this pass (most are 10:00am PT); the lock-day check confirms them. **The Saturday 5:20pm PT game locks Allen and Burden.**
+
+### Lineup (ECR 12/16): **NO-GO, 4 changes needed in Yahoo (before Sat 12/19 5:20pm PT, when Burden locks)**
+
+| Slot | Yahoo has | Recommended | ECR (FLEX) | Vegas implied | Decided by |
+|---|---|---|---|---|---|
+| QB | Allen | Allen | QB1 (1-2) | BUF ~28.75 (Sat night) | ECR. Mahomes QB7 (Q) is inside the ~8 window, but the implied-total tiebreak also says Allen (28.75 vs. 24.75) |
+| RB | Corum | Corum | RB7 (FLEX8) | LAR ~28 | ECR. Wk14's 32% snaps (below) didn't move the experts: range 6-8 |
+| RB | Brown | Brown | RB16 (FLEX26) | CIN ~28.75 | ECR. Marks RB35 is 19 back, Judkins RB43 (Q): both outside the ~8 window |
+| WR | **Burden** | **Pickens** (in for Burden) | WR15 (FLEX38) | LAR ~28 | **ECR: Pickens back from the bye, 9 WR spots ahead of Burden (WR24)** |
+| WR | St. Brown | St. Brown | WR5 (FLEX17) | DET ~21.25 | ECR |
+| TE | Likely | Likely | TE4 (FLEX50) | NYG ~21.4 | A top-4 TE starts; Barner TE19 |
+| W/R/T | **Marks** | **Concepcion** (in for Marks; Burden → BN) | WR26 / FLEX53 | CLE ~18.6 | FLEX: Marks FLEX81 is 28+ behind Burden (52) and Concepcion (53), outside the window. **Burden vs. Concepcion is a coin flip** (below) |
+| K | McLaughlin | McLaughlin | K10 | TB ~25 | Kickers interchangeable (free agents Shrader K3, Sanders K5: no swap) |
+| DEF | **Browns** | **Buccaneers** (in for Browns) | DST2 (2-5) | faces NO ~18.5 | **ECR: Bucs DST2 vs. Browns DST9, 7 spots, outside the ~3 window**; Vegas agrees (NO ~18.5 vs. NYG ~21.4) |
+
+**Changes (in Yahoo):** 1) **Judkins IR → BN** (do this first; no drop needed). 2) **Pickens BN → WR, Burden WR → BN.** 3) **Concepcion BN → W/R/T, Marks → BN.**
+4) **Bucs BN → DEF, Browns → BN.** Deadline: **Sat 12/19 5:20pm PT** for the WR/FLEX moves (Burden's game); Sunday 10:00am PT for the rest. Doing all of them now is simplest.
+
+**The FLEX call, Burden vs. Concepcion (FLEX 52 vs. 53, inside ~10).** Everyone inside ~10 FLEX spots of the last starter: Burden and Concepcion only (Marks 81 and
+Judkins 87 are outside). Rule 1 (Flex): coin flip → **later kickoff**: Concepcion (Sunday) is later than Burden (Saturday 5:20pm PT), so **Concepcion starts**.
+Other evidence, for the record: Vegas leans Burden (CHI ~26.25 vs. CLE ~18.6, gap ~7.7); usage is even (Burden 77% snaps / 5 targets in Wk14, 52-80% over three weeks;
+Concepcion 67% / 10 targets, 84-88% before the Wk14 hamstring); health: Concepcion was Medium in Wk14 (hamstring, limited Wed/Thu) and played 67%. **Re-check at the
+Saturday ~3:30pm PT check:** if Concepcion is on Cleveland's Wed-Fri report with the hamstring (or listed Q), Burden starts instead. That's the last moment Burden can be
+moved in. *(The written rule uses kickoff; a ~7.7-point implied gap is the RB watch item's threshold, not a WR/FLEX rule, so it's noted, not applied.)*
+
+**Usage-vs.-Vegas RB watch (last week): no RB coin flip.** Corum RB7 (LAR ~28) and Brown RB16 (CIN ~28.75) start; Marks RB35 (HOU ~21.25) and Judkins RB43 (CLE ~18.6)
+are outside the ~8 window. Logged in `reference/source-accuracy.md` notes. Running record stays Vegas 2-0 for the season-end review.
+
+**Bench ranked:** Burden WR24 / FLEX52 (coin flip, above). Marks RB35 / FLEX81 (50% snaps, 13 carries Wk14). Judkins RB43 (Q, concussion). Mahomes QB7 (Q, backup).
+Barner TE19 (backup TE). Browns DST9.
+
+### Hand-offs from the Wk14 post-game
+
+| Hand-off | Finding |
+|---|---|
+| Pickens back from the DAL bye | **Starts** (WR15). No Wk15 injury news found; no Yahoo tag. Played Wks 11-13 (77%, 73% snaps) |
+| Judkins concussion (IR 2 of 2) | Still in protocol as far as found (no Wk15 practice report yet; Cleveland's first report is Wed). **Yahoo tag Q → move to BN now** (above). RB43, doesn't start either way |
+| Bucs vs. NO vs. Browns at DEF | **Bucs** (DST2 vs. NO ~18.5) over Browns (DST9 at NYG ~21.4) |
+| Corum's snaps fell to 32% | **Cause not found.** No injury report or role-change news in this pass; Sleeper: 32% snaps but 11 carries for 93 (Kyren Williams 71%). His Wks 12-13 were 74% and 83%. ECR keeps him RB7 (range 6-8), so the experts read Wk14 as game-specific. **Watch Wednesday's Rams report**; a tag or a beat report on a timeshare would matter |
+| Mahomes tagged Q | **No Wk15 injury news found** (searches return 2024-25 stories only). He's the backup QB; Allen starts. No action |
+| Implied totals on close RB calls | No RB coin flip this week (above); totals logged anyway |
+
+### Waivers and claims (`waiver-targets`; every free agent on waivers until Wed 12/16)
+
+**No claim recommended.** Any claim also needs **Judkins → BN first** (Error #845) and then a drop (15/15).
+
+| Free agent | ECR (FLEX) | Verdict |
+|---|---|---|
+| T.J. Hockenson (MIN TE) | TE7 / FLEX62 | **Optional insurance only**: better backup TE than Barner (TE19), but Likely (TE4) starts and a backup TE only matters if Likely is ruled out. If the owner wants it: **claim Hockenson, drop Barner**, after moving Judkins to BN, before ~1am PT Wed. Small value; we'd skip it |
+| Packers DEF / Chiefs DEF | DST5 (vs. MIA ~14.75) / DST6 (vs. NE ~14.25) | Pass: the Bucs are DST2 |
+| Shrader K3, Sanders K5 | — | Pass: kickers interchangeable; McLaughlin K10 |
+| RJ Harvey (DEN RB) | RB29 / FLEX64 | Pass: behind Brown (RB16), wouldn't start |
+| Deebo Samuel (SF WR) | WR31 / FLEX68 | Pass: behind Burden and Concepcion |
+
+### Yahoo add/drop suggestions
+
+| Yahoo suggests | ECR | Verdict |
+|---|---|---|
+| Add T.J. Hockenson, drop AJ Barner | TE7 vs. TE19 | **Fair but optional** (above): backup TE only; needs Judkins to BN first |
+| Add Harrison Wallace III (ARI WR), drop AJ Barner | WR42 / FLEX86 | **Disagree**: wouldn't crack our WR order, and it leaves us with no backup TE |
+| Sit/start tab: "George Pickens", "Woody Marks" (names only) | Pickens WR15; Marks FLEX81 | **Agree** on starting Pickens; Marks goes to BN under our ranks |
+
+### Trades
+
+**Deadline passed Fri 11/21.** No pending trades or league trades (`get-alerts`). `trade-finder` skipped (no trade can be made); every `trades.md` entry was closed 11/25.
+
+### Alerts (`get-alerts 15 7`)
+
+- **Barner dropping (6.8k):** matches TE19; he's our backup TE. Not a concern (and Yahoo suggests dropping him too).
+- **Browns DEF dropping (5.1k):** post-week streaming churn; they're DST9 at NYG. Matches benching them.
+- **Bucs DEF adding (3.3k):** the league likes TB vs. NO too (DST2). Matches starting them.
+- Opponent: **Eagles DEF dropping (13.5k)** (DST24, at home vs. SEA ~25): Gospel's DEF is a weak spot. **Smack adding / Bass dropping**: Gospel starts Smack (K20) over Bass (K2).
+  Sampson dropping (5.7k), Higbee dropping (2.1k), Adonai Mitchell adding (1.1k).
+- League: Queen dropped Tucker Kraft (O) 12/14; Gospel added Sampson and Higbee 12/11; Brigid added the Jaguars DEF 12/10.
+
+### Byes and cover plan
+
+- **Wk15: no byes** on our roster (`get-matchup 15`). Pickens is back.
+- Wk16+: we're eliminated, and Wk15 is the last $10 challenge week. No cover adds planned.
+
+### Challenge: "Longest Pass" (Wk15)
+
+Rule: **"Starting QB who threw the longest single pass."** No tiebreak (owner decision 2026-12-05: show ties and flag them for the commissioner). No lineup constraint beyond
+starting our best QB: **Allen** (QB1, BUF ~28.75 in a ~55 total, the highest on the slate). Mahomes (Q, KC ~24.75 vs. NE) stays on the bench. Gospel's Burrow (QB2, CIN at
+CAR, ~54 total) is a strong rival entry. Allen plays Saturday night, so his number is known before Sunday.
+
+### Scouting (`team-scout`, `scouting/week-15.md`)
+
+Forecast (season averages, as set): **us 110.7 → ~115.9 with the four changes** vs. **Gospel 108.1**. Gospel is top-heavy: Burrow (QB2), Cook (RB9), Watson (WR6),
+McBride (TE2) and four weak spots: **Mitchell (WR45) and Douglas (Q, WR41) start over Meyers (WR37, 19.3 last week)**, **Smack (K20) over Bass (K2)**, and the **Eagles DEF
+(DST24) vs. SEA**. They're 0-3 in close games. Predictions logged in `reference/scouting-accuracy.md`.
+
+### Legal watch list (refreshed 12/15)
+
+- **Josh Jacobs (Dusty):** re-checked; no NFL decision found (newest coverage still Oct). Unchanged, Open.
+- **George Pickens (ours):** re-checked; still no Tier 1 report of any PED suspension. Unchanged, Unverified. He starts.
+
+### Open to-dos
+
+| Item | Status |
+|---|---|
+| Wk15 planning (Pickens back, Judkins/Gordon) carried from `week-14.md` | **Done** (this check). Gordon was dropped 12/12 |
+| Lineup changes (Judkins → BN; Pickens, Concepcion, Bucs in; Burden, Marks, Browns out) | **Open, owner, in Yahoo** by Sat 12/19 5:20pm PT |
+| Optional Hockenson claim | **Owner's call**, before ~1am PT Wed 12/16 (needs Judkins → BN first); we'd skip it |
+| Saturday check (~3:30pm PT Sat 12/19), before Burden locks | **Scheduled for the owner/coordinator to trigger**: Concepcion's status, ECR re-pull, FLEX call |
+| Lock-day check (~8:45am PT Sun 12/20) | **Scheduled for the owner/coordinator to trigger**: inactives, ECR re-pull, kickoff times, weather |
+| Corum role (Wed Rams report) and Judkins protocol | Carried over → Saturday check |
+
+### Next check
+
+**Saturday 12/19 ~3:30pm PT** (before the 5:20pm PT CHI-BUF lock): Cleveland's Wed-Fri reports for Concepcion (hamstring) and Judkins, Rams report for Corum, Pickens' status,
+ECR re-pull, settle Burden vs. Concepcion. Then **Sunday 12/20 ~8:45am PT**: inactives, ECR re-pull, Sunday kickoff times, weather.
+
+Sources: [FOX Sports Wk15 odds](https://www.foxsports.com/stories/nfl/2026-27-nfl-odds-week-15-lines-spreads-results-all-16-games);
+[VegasInsider Wk15 odds](https://www.vegasinsider.com/nfl/nfl-week-15-odds-2026/); [SportsBookReview Wk15 odds](https://www.sportsbookreview.com/picks/nfl/week-15-odds-betting-lines-2026/);
+[CBS Sports Wk15 picks](https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-week-15-best-spread-bets-include-cowboys-vs-rams/);
+[Pro-Football-Reference Wk15 (Saturday kickoffs)](https://www.pro-football-reference.com/years/2026/week_15.htm);
+[Cleveland19 (Judkins protocol, 12/9)](https://www.cleveland19.com/2026/12/09/judkins-concussion-protocol-status-uncertain-sunday/);
+[Fantasy Footballers (Judkins won't play Wk14)](https://www.thefantasyfootballers.com/news/652605/quinshon-judkins-wont-play-sunday/);
+[ESPN (Rams RB split)](https://africa.espn.com/nfl/story/_/id/47278231/los-angeles-rams-powered-one-two-punch-rb-duo-kyren-williams-blake-corum).
+
+## Injury/Availability Report (cached)
+
+| Player(s) | Yahoo tag | Finding | Checked | Source |
+|---|---|---|---|---|
+| Quinshon Judkins (IR) | Q | Concussion protocol since Wk13; ruled out Wk14; no Wk15 practice report yet (first report Wed). Must move IR → BN (Q can't hold IR) | 2026-12-15 PT | Yahoo (`get-matchup 15`); [Cleveland19](https://www.cleveland19.com/2026/12/09/judkins-concussion-protocol-status-uncertain-sunday/) |
+| Patrick Mahomes (BN) | Q | No Wk15 injury news found (search returned only 2024-25 injuries); backup only | 2026-12-15 PT | Yahoo (`get-matchup 15`) |
+| Colston Loveland (IR) | O | Unchanged; stays on IR | 2026-12-15 PT | Yahoo |
+| Allen, Corum, Brown, St. Brown, Pickens, Likely, Concepcion, Burden, Marks, Barner, McLaughlin | No tag | No Wk15 report yet; Concepcion (hamstring in Wk14) and Corum (snaps) to re-check Saturday | 2026-12-15 PT | Yahoo (`get-matchup 15`) |
+| Gospel: Caleb Douglas (W/R/T) | Q | Starting for Gospel with a Q tag | 2026-12-15 PT | Yahoo (`get-matchup 15`) |
