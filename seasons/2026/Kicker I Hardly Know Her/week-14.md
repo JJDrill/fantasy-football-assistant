@@ -657,6 +657,8 @@ Source accuracy through Wk14: ECR 15-11, usage 7-12, final call 11-15.
 
 **Re-check 2026-12-15 (owner reported Yahoo showing St. Brown at 20.5): unchanged, still a tie at 20.2.** `run-challenge.js 14` scraped live Yahoo roster pages: St. Brown 20.2, and our Yahoo matchup total is still 133.14 (it would read 133.44 at 20.5). Sleeper's half-PPR stat feed agrees: 10 rec, 92 yds, 1 TD, no rushing or return stats, so 5 + 9.2 + 6 = 20.2. No stat correction shows yet. The 20.5 was not reproducible (possibly a different Yahoo view or a cached projection). MNF is final: Lawrence 8.2 and Jaguars DEF 9, so neither took it. Official stat corrections finalize Thursday (2026-12-17), so it can still move.
 
+**Final after Thursday stat corrections (re-checked Fri 2026-12-18): no change, the tie stands.** `run-challenge.js 14` re-scraped Yahoo after the Thu 12/17 correction window: Tate 20.2 and St. Brown 20.2 tie for 1st, Kelce 19.5 3rd, and the rest of the order is the same (Purdy 19.48, Meyers 19.3, Brown 19.0). No missing stats. Our matchup total is unchanged at 133.14 (Knights 112.36). Per the owner's 2026-12-14 decision this is a tie and stays one, so there's nothing to ask the commissioner. Week 14 challenge is final.
+
 | Place | Team | Player | Points | Stat line | Gap to 1st |
 |---|---|---|---|---|---|
 | 1 (TIE) | Queen of the Damned | Carnell Tate (WR, TEN) | 20.2 | 6 rec, 112 yds, 1 TD | — |
