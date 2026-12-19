@@ -353,14 +353,77 @@ Sources: [Yahoo Sports (Browns Wed 12/16 practice report)](https://sports.yahoo.
 [PFT (Burrow limited Thu)](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-add-joe-burrow-to-injury-report-as-limited-in-thursdays-practice);
 [Bengals.com Wk15 injury report](https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals).
 
+## Pre-game check #4 (2026-12-19, Sat 3:30pm PT; Saturday check before the CHI-BUF lock)
+
+Scripts (one at a time): `get-matchup 15`, `get-alerts 15 3`; `fantasypros-ecr.js` (Wk15, **12/19, 37-41 experts**; QB/RB/WR/TE/K for our players, full DST).
+**All worked; nothing asked of the owner.** Time-boxed (~30 min) before the 5:20pm PT lock. **No pending claims or trades; waiver priority 7; IR 2 of 2 (Loveland O, Judkins O).**
+
+### Owner moves since the last check (logged per Step 3)
+
+- **Judkins BN → IR** (between Thu 12/17 3pm and Sat 12/19 3:30pm PT; no transaction, lineup move only; reason not given, matches Cleveland ruling him out Friday). Yahoo tag now **O**, so the IR slot is legal. IR is now full (2/2).
+- No adds/drops (`userTeamTransactions` empty). Lineup is otherwise exactly the 12/16 verified state.
+
+### Saturday games
+
+- **SEA at PHI (2pm PT, in progress):** only Barner (BN, 5.3 pts so far). No starter of ours affected.
+- **CHI at BUF (5:20pm PT):** Allen (QB) starts, no tag; Burden (BN) no tag. Inactives come out ~3:50pm PT; nothing on either team's reports touches Allen or Burden.
+
+### Lineup (ECR 12/19, 37-41 experts): **GO as set, no changes**
+
+| Slot | Yahoo has | ECR (range) | Verdict |
+|---|---|---|---|
+| QB | Allen | QB1 (1-2) | Keep. Mahomes QB12 |
+| RB | Corum | RB5 (2-9) | Keep |
+| RB | Brown | RB13 (11-22) | Keep. Marks RB33 |
+| WR | St. Brown | WR7 (4-9) | Keep |
+| WR | Pickens | WR13 (12-20) | Keep |
+| TE | Likely | TE4 (2-5) | Keep. Barner TE17 |
+| W/R/T | Concepcion | WR25 (18-29), **FLEX 53** | **Keep.** Burden WR20, **FLEX 47** (gap 6, inside ~10 window) |
+| K | McLaughlin | K8 (5-18) | Keep |
+| DEF | Chiefs | **DST2**, vs. NE (MNF) | Keep. Bucs DST6 (BN) |
+
+**FLEX decision: keep Concepcion.** The owner's trigger (a hamstring entry on Cleveland's Thu/Fri report, or a Q/worse tag) **did not fire**: Cleveland's Friday final report lists Judkins (out), Mike Hall Jr. (out) and Denzel Boston (Q, concussion + quad, limited Friday), and **not Concepcion**; Yahoo shows no tag. One point against Concepcion since Thursday: Boston was limited Friday and is Q, so he may play and the extra-target argument weakens. The ECR gap moved one spot (5 → 6) and stays inside the window, so later kickoff (Rule 1) still holds.
+
+### Injuries (fresh searches 12/19 3:35pm PT)
+
+- **Concepcion:** not on Cleveland's Friday final report; no Yahoo tag. Tier Medium → Low-Medium.
+- **Judkins (IR):** ruled **out** for Sunday (second straight game; concussion protocol).
+- **Boston (CLE WR, not ours):** Q, limited Friday.
+- **Allen, Burden:** no tag; no Bears/Bills report item found.
+- **Gospel:** **Burrow's Q tag is gone** in Yahoo (ribs, precautionary); Samuel Q, already played Thu (7.5 pts). Gospel's lineup unchanged from Thursday.
+
+### Challenge
+
+Unchanged: **Longest Pass**; Allen starts tonight. Burrow (untagged now) is Gospel's entry.
+
+### Open to-dos
+
+| Item | Status |
+|---|---|
+| Saturday check (Cleveland Thu/Fri reports, ECR re-pull, FLEX call) | **Done**: trigger not met; keep Concepcion |
+| Judkins protocol | **Done**: ruled out; owner moved him to IR (O) |
+| Lock-day check (~8:45am PT Sun 12/20) | **Carried over**: inactives, ECR re-pull, kickoff times, weather |
+
+### Next check
+
+**Sunday 12/20 ~8:45am PT**: inactives (Concepcion, Boston), ECR re-pull, weather. After 5:20pm PT tonight Burden is locked out of the FLEX choice; if Concepcion were a surprise inactive Sunday, Marks (RB33) is the bench fill.
+
+Report: `seasons/2026/Kicker I Hardly Know Her/week-15-pregame-4.html`.
+
+Sources: [Yahoo Sports (Browns Wk15 injury report: Judkins out, Boston in play)](https://sports.yahoo.com/nfl/articles/browns-week-15-injury-report-210003767.html);
+[Yahoo Sports (Browns-Giants final injury report)](https://sports.yahoo.com/nfl/articles/browns-giants-injury-report-final-211754350.html);
+[Archyde (Browns rule out Judkins)](https://www.archyde.com/browns-rule-out-quinshon-judkins-concussion/);
+[Bears.com (4 out for Saturday in Buffalo)](https://www.chicagobears.com/news/injury-update-4-players-out-for-saturday-night-s-game-in-buffalo);
+[Bills.com Wk15 injury report](https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-bears-week-15).
+
 ## Injury/Availability Report (cached)
 
 | Player(s) | Yahoo tag | Finding | Checked | Source |
 |---|---|---|---|---|
-| Quinshon Judkins (BN) | Q | Missed Wed 12/16 practice; still in concussion protocol; Monken: "difficult" to play without practicing. Bench only | 2026-12-17 3pm PT | Yahoo (`get-matchup 15`); [ByteWire](https://bytewire.news/browns-judkins-boston-remain-in-concussion-protocol-monken-doubtful-on-rb-vs-giants/) |
+| Quinshon Judkins (IR) | O | Ruled out for Sun 12/20 (concussion protocol, 2nd straight game); owner moved him to IR | 2026-12-19 3:35pm PT | Yahoo (`get-matchup 15`); [Yahoo Sports](https://sports.yahoo.com/nfl/articles/browns-week-15-injury-report-210003767.html) |
 | Patrick Mahomes (BN) | Q | Hamstring knock in Wk14; expected no limitations for MNF (Mon 12/21). Backup only | 2026-12-16 9am PT | [SI](https://www.si.com/betting/patrick-mahomes-injury-update-doesn-t-shift-patriots-vs-chiefs-odds-for-monday-night-in-nfl-week-15) |
 | Colston Loveland (IR) | O | Unchanged; stays on IR | 2026-12-15 PT | Yahoo |
-| Allen, Corum, Brown, St. Brown, Pickens, Likely, Concepcion, Burden, Marks, Barner, McLaughlin | No tag | Concepcion **not on Cleveland's Wed 12/16 report** (Thu report not located at 3pm PT); tier Medium (Wk14 hamstring). Corum: no Rams report item found. Others: no news | 2026-12-17 3pm PT | Yahoo (`get-matchup 15`); [Yahoo Sports Browns Wed report](https://sports.yahoo.com/nfl/articles/cleveland-browns-practice-report-wednesday-025501209.html) |
+| Allen, Corum, Brown, St. Brown, Pickens, Likely, Concepcion, Burden, Marks, Barner, McLaughlin | No tag | Concepcion **not on Cleveland's Friday final report** (Judkins O, Hall O, Boston Q listed). Allen/Burden: no Bears/Bills report item. Others: no news | 2026-12-19 3:35pm PT | Yahoo (`get-matchup 15`); [Yahoo Sports Browns-Giants final report](https://sports.yahoo.com/nfl/articles/browns-giants-injury-report-final-211754350.html) |
 | Gospel: Caleb Douglas (WR) | none (Q cleared) | Quad, day-to-day 12/14; Yahoo tag gone by 12/17 | 2026-12-17 3pm PT | Yahoo (`get-matchup 15`) |
-| Gospel: Joe Burrow (QB) | Q | Ribs; added to report Thu 12/17 as limited, left practice early; described as precautionary | 2026-12-17 3pm PT | [NBC Sports](https://www.nbcsports.com/fantasy/football/player-news/2026-12-17/burrow-ribs-added-to-injury-report-thursday); [Bengals.com](https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals) |
+| Gospel: Joe Burrow (QB) | none (Q cleared) | Ribs, limited Thu 12/17, precautionary; Yahoo Q tag gone by Sat 12/19 | 2026-12-19 3:35pm PT | Yahoo (`get-matchup 15`) |
 | Gospel: Deebo Samuel (WR) | Q | No current report found; plays Thu 12/17 5:15pm PT at LAC | 2026-12-17 3pm PT | Yahoo (`get-alerts 15 3`) |

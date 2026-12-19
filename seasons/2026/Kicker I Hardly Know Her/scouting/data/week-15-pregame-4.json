@@ -1,0 +1,58 @@
+{
+  "title": "Week 15 pre-game check #4",
+  "subtitle": "Kicker? I Hardly Know Her · J's Pancakes (5-9) vs. True & Living 12th Gospel (4-10) · Sat 12/19 3:30pm PT",
+  "banner": {
+    "tone": "good",
+    "headline": "GO: lineup set, nothing to change",
+    "detail": "ECR re-pulled 12/19 (37-41 experts) confirms every starter. Concepcion keeps W/R/T: he isn't on Cleveland's Friday final report and has no Yahoo tag, so the Burden trigger didn't fire."
+  },
+  "notices": [
+    { "tone": "warn", "text": "**Lock tonight:** Allen and Burden play CHI at BUF, **Sat 12/19 5:20pm PT**. No move needed." },
+    { "tone": "info", "text": "Owner moved **Judkins to IR** (Yahoo tag O; ruled out Friday). IR now 2 of 2. No pending claims or trades; waiver priority 7." },
+    { "tone": "info", "text": "Gospel: **Burrow's Q tag is gone**; lineup unchanged since Thursday." }
+  ],
+  "sections": [
+    { "heading": "Lineup by slot (ECR 12/19, 37-41 experts)", "blocks": [
+      { "type": "table", "columns": ["Slot", "Player", "ECR (FLEX)", "Game (PT)", "Tag", "Action"], "rows": [
+        { "tone": "good", "cells": ["QB", "Josh Allen", "QB1", "vs. CHI, Sat 5:20pm", "—", "Keep"] },
+        { "tone": "good", "cells": ["RB", "Blake Corum", "RB5", "vs. DAL, Sun", "—", "Keep"] },
+        { "tone": "good", "cells": ["RB", "Chase Brown", "RB13", "at CAR, Sun", "—", "Keep"] },
+        { "tone": "good", "cells": ["WR", "Amon-Ra St. Brown", "WR7", "at MIN, Sun", "—", "Keep"] },
+        { "tone": "good", "cells": ["WR", "George Pickens", "WR13", "at LAR, Sun", "—", "Keep"] },
+        { "tone": "good", "cells": ["TE", "Isaiah Likely", "TE4", "vs. CLE, Sun", "—", "Keep"] },
+        { "tone": "warn", "cells": ["W/R/T", "KC Concepcion Jr.", "WR25 (53)", "at NYG, Sun 10am", "—", "Keep over Burden (FLEX 47); trigger not met"] },
+        { "tone": "good", "cells": ["K", "Chase McLaughlin", "K8", "vs. NO, Sun", "—", "Keep"] },
+        { "tone": "good", "cells": ["DEF", "Chiefs", "DST2", "vs. NE, Mon 5:15pm", "—", "Keep (Bucs DST6 on BN)"] }
+      ] },
+      { "type": "text", "text": "Bench: Burden WR20 / FLEX47, Marks RB33, Mahomes QB12, Barner TE17 (playing now, 5.3), Bucs DST6. IR: Loveland (O), Judkins (O)." }
+    ] },
+    { "heading": "Close calls", "blocks": [
+      { "type": "list", "items": [
+        "**W/R/T, Concepcion (FLEX 53) vs. Burden (FLEX 47):** gap 6 spots, inside the ~10 window, so later kickoff keeps Concepcion. The owner's trigger (hamstring on Cleveland's Thu/Fri report, or a Q tag) **did not fire**. One point that weakens Concepcion's case: Denzel Boston was limited Friday and is Q, so he may play."
+      ] }
+    ] },
+    { "heading": "Opponent scouting", "blocks": [
+      { "type": "text", "text": "Unchanged since check #3. Burrow's Q tag is gone; Samuel (Q) already played Thursday (7.5)." }
+    ] },
+    { "heading": "Waivers and claims", "blocks": [
+      { "type": "list", "items": [ "Pending claims: none. Waiver priority 7. No claim recommended." ] }
+    ] },
+    { "heading": "Injuries and weather", "blocks": [
+      { "type": "table", "columns": ["Player", "Tag", "Finding", "Checked"], "rows": [
+        { "tone": "good", "cells": ["Concepcion (W/R/T)", "—", "Not on Cleveland's Friday final report (Yahoo Sports)", "12/19 3:35pm PT"] },
+        { "tone": "info", "cells": ["Judkins (IR)", "O", "Ruled out Sunday (concussion)", "12/19 3:35pm PT"] },
+        { "tone": "info", "cells": ["Boston (CLE, not ours)", "Q", "Limited Friday (concussion, quad)", "12/19 3:35pm PT"] },
+        { "tone": "good", "cells": ["Allen, Burden", "—", "No Bears/Bills report item; inactives ~3:50pm PT", "12/19 3:35pm PT"] },
+        { "tone": "good", "cells": ["Gospel: Burrow (QB)", "—", "Q tag cleared", "12/19 3:35pm PT"] }
+      ] },
+      { "type": "text", "text": "Weather is checked on lock day." }
+    ] },
+    { "heading": "Challenge", "blocks": [
+      { "type": "text", "text": "**Longest Pass.** Allen starts tonight; no lineup change. Burrow (untagged) is Gospel's entry." }
+    ] },
+    { "heading": "Next check", "blocks": [
+      { "type": "list", "items": [ "**Sun 12/20 ~8:45am PT**: inactives (Concepcion, Boston), ECR re-pull, weather. If Concepcion is a surprise inactive, Marks fills W/R/T." ] }
+    ] }
+  ],
+  "footer": "Generated 2026-12-19 from week-15.md, pre-game check #4."
+}
