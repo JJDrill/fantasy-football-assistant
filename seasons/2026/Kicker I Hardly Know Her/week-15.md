@@ -416,6 +416,70 @@ Sources: [Yahoo Sports (Browns Wk15 injury report: Judkins out, Boston in play)]
 [Bears.com (4 out for Saturday in Buffalo)](https://www.chicagobears.com/news/injury-update-4-players-out-for-saturday-night-s-game-in-buffalo);
 [Bills.com Wk15 injury report](https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-bears-week-15).
 
+## Pre-game check #5 (2026-12-20, Sun 12:00pm PT; lock-day check, started late)
+
+**Slip, logged:** this check was scheduled for ~8:45am PT and started at **12:00pm PT**, after the 10am PT lock. The slip cost nothing this time: every 10am starter (Brown, Likely, Concepcion, McLaughlin) was untagged and playing (all had points on the live board), and the only possible 10am change was already settled Saturday (Burden locked at 5:20pm PT Sat). Allen and Burden locked Saturday. Four starters were still unlocked: **Corum and Pickens (DAL at LAR, 1:25pm PT), St. Brown (DET at MIN, 5:20pm PT SNF), Chiefs DEF (vs. NE, Mon 5:15pm PT).**
+
+Scripts (one at a time): `get-matchup 15`, `get-alerts 15 2`, `fantasypros-ecr.js` (12/20, 39-44 experts; RB/WR/DST for the unlocked starters), `run-challenge 15`.
+**All worked; nothing asked of the owner. No pending claims or trades; waiver priority 7; IR 2 of 2 (Loveland O, Judkins O).**
+
+### Owner moves since the last check
+
+- None. `userTeamTransactions` empty; lineup is exactly the Saturday check #4 state.
+
+### Lineup: **GO as set, no changes (none possible for the unlocked slots)**
+
+| Slot | Player | ECR 12/20 | Game (PT) | Status |
+|---|---|---|---|---|
+| QB | Allen | — | Sat, final | **33.54**; locked |
+| RB | Corum | RB5 (2-7) | vs. DAL 1:25pm | No tag. Rams inactives not posted yet at noon; RotoWire lists him as RB1, no designation |
+| RB | Brown | — | at CAR 10am | Playing (7.0); locked |
+| WR | St. Brown | WR7 (4-9) | at MIN 5:20pm (SNF) | No tag; no Lions report item (RotoWire) |
+| WR | Pickens | WR13 (12-18) | at LAR 1:25pm | No tag; **not on the Cowboys' inactive list** (Barron, C. Brown, Clark, Ferguson, Klein, A. Smith) |
+| TE | Likely | — | vs. CLE 10am | Playing (3.0); locked |
+| W/R/T | Concepcion | — | at NYG 10am | Playing (2.5); locked |
+| K | McLaughlin | — | vs. NO 10am | Playing (5.0); locked |
+| DEF | Chiefs | DST2 (1-5) | vs. NE Mon 5:15pm | Keep. Bucs DST6 already playing (10.0) and locked |
+
+**No unlocked bench alternative exists** for any open slot: Marks (RB, HOU-JAX) and Barner/Burden are locked; Mahomes is QB-only and Allen is final. ECR on the four open starters is unchanged from 12/19 (Corum RB5, St. Brown WR7, Pickens WR13, Chiefs DST2). A swap would need a free-agent add and a drop, and nothing justifies one.
+
+**Contingency (only if Corum shows up on the Rams' inactive list, ~11:55am-12:30pm PT):** the fix would be a free-agent RB from a 1:25pm or later game, dropping a bench player whose game has finished (Barner or Marks). Not expected: Corum has no tag and no report item all week.
+
+### Alerts
+
+- **Marks (BN) mass-drop** (1,966 drops vs. 904 adds): normal churn after a quiet start (1.5 pts so far); he's bench-only and locked. Nothing to act on.
+- **Chiefs DEF, McLaughlin, Bucs DEF:** league-wide adds (streaming demand), which supports the picks.
+- League: Russini's Source added Xavier Hutchinson (HOU WR) at 9:05am. Nothing that touches us.
+
+### Live score (noon PT)
+
+J's Pancakes **51.04**, Gospel 38.86. Still to play for us: Corum, Pickens, St. Brown, Chiefs DEF. For Gospel: Harvey (DEN-LV), McBride (ARI-NYJ), Jets DEF, plus the rest of the early games.
+
+### Challenge: Longest Pass
+
+Allen (50 yds) is **tied for 1st with Purdy (50)**; Burrow 47 is 3rd. QBs from later games could still pass both. No lineup lever left (Allen is final). If the tie holds, the script flags it for the commissioner (as in the Wk14 tie, owner decides).
+
+### Weather
+
+Corum/Pickens at SoFi (indoor), St. Brown at U.S. Bank Stadium (indoor). Chiefs at Arrowhead Monday: weather not checked at this point (DEF only, nothing to swap).
+
+### Open to-dos
+
+| Item | Status |
+|---|---|
+| Lock-day check (~8:45am PT Sun 12/20) | **Done late** (12:00pm PT); slip logged above |
+| Concepcion / Boston inactives | **Done**: Concepcion playing (2.5 pts on the board) |
+| Rams inactives (Corum) | **Carried over to the owner**: not posted at noon; contingency above |
+
+### Next check
+
+None planned before Monday. Post-game check after MNF (Mon 12/21).
+
+Report: `seasons/2026/Kicker I Hardly Know Her/week-15-pregame-5.html`.
+
+Sources: [RotoWire (Cowboys at Rams, Wk15 2026: kickoff, Cowboys inactives, Corum/Pickens)](https://www.rotowire.com/betting/nfl/game.php?id=2978735);
+[RotoWire (Lions at Vikings, Wk15 2026: kickoff 8:20pm ET, St. Brown)](https://www.rotowire.com/betting/nfl/game.php?id=2978741).
+
 ## Injury/Availability Report (cached)
 
 | Player(s) | Yahoo tag | Finding | Checked | Source |
@@ -423,7 +487,8 @@ Sources: [Yahoo Sports (Browns Wk15 injury report: Judkins out, Boston in play)]
 | Quinshon Judkins (IR) | O | Ruled out for Sun 12/20 (concussion protocol, 2nd straight game); owner moved him to IR | 2026-12-19 3:35pm PT | Yahoo (`get-matchup 15`); [Yahoo Sports](https://sports.yahoo.com/nfl/articles/browns-week-15-injury-report-210003767.html) |
 | Patrick Mahomes (BN) | Q | Hamstring knock in Wk14; expected no limitations for MNF (Mon 12/21). Backup only | 2026-12-16 9am PT | [SI](https://www.si.com/betting/patrick-mahomes-injury-update-doesn-t-shift-patriots-vs-chiefs-odds-for-monday-night-in-nfl-week-15) |
 | Colston Loveland (IR) | O | Unchanged; stays on IR | 2026-12-15 PT | Yahoo |
-| Allen, Corum, Brown, St. Brown, Pickens, Likely, Concepcion, Burden, Marks, Barner, McLaughlin | No tag | Concepcion **not on Cleveland's Friday final report** (Judkins O, Hall O, Boston Q listed). Allen/Burden: no Bears/Bills report item. Others: no news | 2026-12-19 3:35pm PT | Yahoo (`get-matchup 15`); [Yahoo Sports Browns-Giants final report](https://sports.yahoo.com/nfl/articles/browns-giants-injury-report-final-211754350.html) |
+| Corum, St. Brown, Pickens (unlocked starters) | No tag | Pickens **not on the Cowboys' inactive list**; Rams inactives (Corum) not posted at noon, no designation; St. Brown no Lions report item (SNF) | 2026-12-20 12:00pm PT | Yahoo (`get-matchup 15`); [RotoWire DAL-LAR](https://www.rotowire.com/betting/nfl/game.php?id=2978735); [RotoWire DET-MIN](https://www.rotowire.com/betting/nfl/game.php?id=2978741) |
+| Allen, Brown, Likely, Concepcion, Burden, Marks, Barner, McLaughlin | No tag | All played or playing (points on the live board, 12/20 noon). Concepcion was not on Cleveland's Friday final report | 2026-12-20 12:00pm PT | Yahoo (`get-matchup 15`) |
 | Gospel: Caleb Douglas (WR) | none (Q cleared) | Quad, day-to-day 12/14; Yahoo tag gone by 12/17 | 2026-12-17 3pm PT | Yahoo (`get-matchup 15`) |
 | Gospel: Joe Burrow (QB) | none (Q cleared) | Ribs, limited Thu 12/17, precautionary; Yahoo Q tag gone by Sat 12/19 | 2026-12-19 3:35pm PT | Yahoo (`get-matchup 15`) |
 | Gospel: Deebo Samuel (WR) | Q | No current report found; plays Thu 12/17 5:15pm PT at LAC | 2026-12-17 3pm PT | Yahoo (`get-alerts 15 3`) |

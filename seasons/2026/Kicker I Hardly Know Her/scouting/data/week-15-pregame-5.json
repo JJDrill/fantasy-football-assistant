@@ -1,0 +1,55 @@
+{
+  "title": "Week 15 pre-game check #5 (lock day)",
+  "subtitle": "Kicker? I Hardly Know Her · J's Pancakes (5-9) vs. True & Living 12th Gospel (4-10) · Sun 12/20 12:00pm PT",
+  "banner": {
+    "tone": "good",
+    "headline": "GO: lineup set, nothing to change",
+    "detail": "The four unlocked starters (Corum, Pickens, St. Brown, Chiefs DEF) are untagged and their 12/20 ECR is unchanged. No unlocked bench player could replace any of them anyway."
+  },
+  "notices": [
+    { "tone": "warn", "text": "**Slip:** this check started at 12:00pm PT, after the 10am lock (scheduled for 8:45am). It cost nothing: every 10am starter is playing." },
+    { "tone": "warn", "text": "**Rams inactives** (Corum) weren't posted at noon. If Corum is listed inactive before **1:25pm PT**, add a free-agent RB from a 1:25pm or later game and drop Barner or Marks. Not expected." },
+    { "tone": "info", "text": "Live: **J's Pancakes 51.04, Gospel 38.86**. Challenge: Allen is **tied for 1st** (50-yd pass) with Purdy." }
+  ],
+  "sections": [
+    { "heading": "Lineup by slot (ECR 12/20, 39-44 experts)", "blocks": [
+      { "type": "table", "columns": ["Slot", "Player", "ECR", "Game (PT)", "Tag", "Action"], "rows": [
+        { "tone": "good", "cells": ["QB", "Josh Allen", "—", "vs. CHI, Sat (final)", "—", "33.54, locked"] },
+        { "tone": "warn", "cells": ["RB", "Blake Corum", "RB5", "vs. DAL, Sun 1:25pm", "—", "Keep; Rams inactives pending"] },
+        { "tone": "good", "cells": ["RB", "Chase Brown", "—", "at CAR, 10am", "—", "Playing, locked"] },
+        { "tone": "good", "cells": ["WR", "Amon-Ra St. Brown", "WR7", "at MIN, Sun 5:20pm", "—", "Keep"] },
+        { "tone": "good", "cells": ["WR", "George Pickens", "WR13", "at LAR, Sun 1:25pm", "—", "Keep; active"] },
+        { "tone": "good", "cells": ["TE", "Isaiah Likely", "—", "vs. CLE, 10am", "—", "Playing, locked"] },
+        { "tone": "good", "cells": ["W/R/T", "KC Concepcion Jr.", "—", "at NYG, 10am", "—", "Playing, locked"] },
+        { "tone": "good", "cells": ["K", "Chase McLaughlin", "—", "vs. NO, 10am", "—", "Playing, locked"] },
+        { "tone": "good", "cells": ["DEF", "Chiefs", "DST2", "vs. NE, Mon 5:15pm", "—", "Keep (Bucs locked on BN)"] }
+      ] },
+      { "type": "text", "text": "Bench: Burden (locked Sat, 18.2), Marks (playing), Mahomes (QB only), Barner (final), Bucs (playing). IR: Loveland (O), Judkins (O)." }
+    ] },
+    { "heading": "Close calls", "blocks": [
+      { "type": "text", "text": "None. The FLEX call was settled Saturday (Concepcion over Burden), and no open slot has an unlocked alternative on the roster." }
+    ] },
+    { "heading": "Opponent scouting", "blocks": [
+      { "type": "text", "text": "Unchanged since check #3. Gospel still to play: Harvey (DEN-LV), McBride (ARI-NYJ), Jets DEF. Samuel's Q tag doesn't matter; he played Thursday." }
+    ] },
+    { "heading": "Waivers and claims", "blocks": [
+      { "type": "list", "items": [ "Pending claims: none. Waiver priority 7. No add recommended.", "Marks mass-drop flag: normal churn (bench only, locked)." ] }
+    ] },
+    { "heading": "Injuries and weather", "blocks": [
+      { "type": "table", "columns": ["Player", "Tag", "Finding", "Checked"], "rows": [
+        { "tone": "good", "cells": ["Pickens (WR)", "—", "Not on the Cowboys' inactive list (RotoWire)", "12/20 12:00pm PT"] },
+        { "tone": "warn", "cells": ["Corum (RB)", "—", "Rams inactives not posted yet; no designation (RotoWire)", "12/20 12:00pm PT"] },
+        { "tone": "good", "cells": ["St. Brown (WR)", "—", "No Lions report item; plays SNF", "12/20 12:00pm PT"] },
+        { "tone": "good", "cells": ["10am starters", "—", "All playing (points on the board)", "12/20 12:00pm PT"] }
+      ] },
+      { "type": "text", "text": "SoFi and U.S. Bank Stadium are indoors. Arrowhead (Monday, DEF only) not checked." }
+    ] },
+    { "heading": "Challenge", "blocks": [
+      { "type": "text", "text": "**Longest Pass:** Allen 50 yds, tied for 1st with Purdy; Burrow 47. QBs in later games can still pass them. A tie goes to the commissioner." }
+    ] },
+    { "heading": "Next check", "blocks": [
+      { "type": "list", "items": [ "No more pre-game checks this week. Post-game review after MNF (Mon 12/21)." ] }
+    ] }
+  ],
+  "footer": "Generated 2026-12-20 from week-15.md, pre-game check #5."
+}
