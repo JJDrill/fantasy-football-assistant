@@ -15,7 +15,9 @@ function parseStandingsRow(raw) {
 }
 
 async function getStandings(page) {
-  await page.goto(LEAGUE_URL);
+  // Ask for the Standings tab explicitly: once the playoffs start, the league home page
+  // defaults to the Playoffs tab, which has no "Rank" table (seen 2026-12-22, after Wk15).
+  await page.goto(`${LEAGUE_URL}?module=standings&lhst=stand`);
   await assertLoggedIn(page);
 
   const rows = page.locator('table:has(th:has-text("Rank")) tbody tr');

@@ -326,6 +326,7 @@ swapped for his best-ranked such player (each bench player used once), for both 
 | 12 | Brian | L by 37.8 | Corum for Gordon +12.7 (on the 11/29 ranks, published after Corum played Wed; on the 11/25 ranks we used, RB21 vs. RB22, a coin flip) | Rodriguez for Taylor −9.6; Croskey-Merritt for Mason +1.7 (plus an empty DEF slot, Giants 7 on BN, which the grader doesn't count) | L by 17.2 (L by ~29.9 without our post-lock-rank swap: a roster/production loss; we scored 0 TDs) |
 | 13 | Russini | L by 22.9 | Brown for Gordon +3.7 (RB21 vs. RB22 on the 30-expert lock-day ranks: a 1-spot coin flip broken on usage; Gordon hurt his ankle in Q1, 34% snaps) | none | L by 19.2 (a roster/production loss: hindsight-best lineup wins by 4.1, but only with Concepcion over Pickens and Barner/Likely over Burden, all against ECR; ex-TD still L 87.4-98.3) |
 | 14 | Knights | W by 20.8 | none | Steelers for Lions 0 (both 4, final) | W by 20.8 (a production win: ex-TD 103.1-94.4; hindsight-best lineup +10.4, all against lock-day ECR) |
+| 15 | Gospel | W by 18.4 | Burden for Concepcion +13.6 (FLEX 47 vs. 52 at lock: inside the ~10 window, later-kickoff tiebreak) | Bass for Smack +5 (K2 vs. K20) | W by 27.0 (a production win: ex-TD 100.0-81.7; their hindsight-best 108.2 needed Love over Burrow, a QB coin flip) |
 
 1. **Our own against-ECR calls cost one game outright: Wk4 (Sadiq over Likely).** Following ECR on our side alone would make us 3-3,
    not 2-4. Wk2 is closer than it looks: ECR's whole lineup still loses by 1.0, because Stevenson over Dowdle would have cost 2.3.
@@ -521,6 +522,24 @@ The loss to Russini ends it: 4-9 with two to play, three games behind Queen and 
 
 We beat the Knights (their 3rd loss) and are still out. Three 7-7 teams (Queen, Dusty, Rayrays) fight for the 4th spot in Wk15; Brigid clinched.
 
+**Final regular-season standings (after Wk15, 2026-12-22; from `run-challenge.js 15` standings. `playoff-odds.js` only runs through Wk14, since there's nothing left to simulate):**
+
+| Seed | Team | Record | PF | PA |
+|---|---|---|---|---|
+| 1 | Knights | 12-3 | 1988.38 | 1590.88 |
+| 2 | Russini | 12-3 | 1789.10 | 1548.06 |
+| 3 | Brigid | 10-5 | 1562.22 | 1548.52 |
+| 4 | Queen | 8-7 | 1670.00 | 1670.78 |
+| 5 | Dusty | 7-8 | 1674.96 | 1824.34 |
+| 6 | Rayrays | 7-8 | 1539.10 | 1630.40 |
+| 7 | **Us** | **6-9** | **1648.66** | **1625.12** |
+| 8 | Maria | 6-9 | 1582.60 | 1625.40 |
+| 9 | Gospel | 4-11 | 1614.50 | 1618.12 |
+| 10 | Brian | 3-12 | 1188.98 | 1576.88 |
+
+Queen took the 4th spot (beat Maria 98.28-90.30; Dusty and Rayrays both lost). We finished 6-9 with the **5th-most points** (1648.66, 109.9/game) and more PF than PA: about a
+.500 team's scoring with a 6-9 record. Our season is over (no Wk16 matchup for us in Yahoo); Wks 16-17 are the playoffs for the top 4.
+
 ## Recurring mistakes (the part we can fix)
 
 1. **The TE blind spot: Likely never got re-ranked.** Targets by week: Likely 8 / 10 / 5 / 12;
@@ -686,6 +705,12 @@ the ladder isn't earning its place.
 | 14 | Blake Corum | RB | No tag | No designation | None found | No | Low | Low | Low | **32% vs. 79%** (Wks 12-13) | Limited (no injury found; Kyren Williams 71%) | 11.6 (no TD) | 12.78 | Below avg (just; 11 carries for 93) |
 | 14 | Amon-Ra St. Brown | WR | No tag | No designation | Rib (earlier) | No | Low | Low | Low | 86% vs. 86% (Wks 12-13) | Full | 20.2 (14.2 ex-TD) | 15.08 | Above avg |
 | 14 | Luther Burden III | WR | No tag | No designation | None | No | Low | Low | Low | 77% vs. 66% (Wks 12-13) | Full | 13.1 (7.1 ex-TD) | 15.08 | Below avg |
+| 15 | KC Concepcion Jr. | WR (FLEX) | Off Cleveland's Wed-Fri reports (limited Wed/Thu in Wk14) | No designation | Hamstring (soft tissue, Wk14) | Yes (game 2 of 3) | Low | Medium | Medium (Low-Medium at lock) | **75% vs. 86%** (Wks 12-13) | Limited (no exit report found; 3 targets) | 4.6 | 10.80 | Below avg |
+| 15 | Isaiah Likely | TE | No tag | No designation | Groin (soft tissue, Q in Wk12) | Yes (game 3 of 3) | Low | Medium | Medium | 85% vs. 81% (Wks 13-14) | Full | 3.0 | 7.22 | Below avg (5 targets, 2 catches) |
+| 15 | Amon-Ra St. Brown | WR | No tag; no Lions report item | No designation | Rib (earlier) | No | Low | Low | Low | **42% vs. 86%** (Wks 13-14) | Limited (cause not found; Yahoo shows him Q after the game, so possibly in-game) | 4.9 | 10.80 | Below avg (3 targets) |
+| 15 | Blake Corum | RB | Not on the Rams' report | No designation | None | No | Low | Low | Low | 81% vs. 79% (Wks 12-13; Wk14's 32% excluded, cause never found) | Full | 22.4 (16.4 ex-TD) | 12.85 | Above avg (27 carries for 149) |
+| 15 | Chase Brown | RB | No tag | No designation | None | No | Low | Low | Low | 71% vs. 73% (Wks 13-14) | Full | 10.1 (no TD) | 12.85 | Below avg (13 carries for 88) |
+| 15 | George Pickens | WR | No tag; active | No designation | None (back from the Wk14 bye) | No | Low | Low | Low | 74% vs. 75% (Wks 12-13) | Full | 11.5 (no TD; 11 targets) | 10.80 | Above avg |
 
 **Week 6 note (2026-10-20):** the one **High**-tier player, Kamara (Q, back; limited all week), was **benched** for Kendre Miller,
 so he isn't a starter row. He played 26% of snaps vs. 32% average over Wks 3-5 (not a 10+ drop, so Full by the snap test) and scored
@@ -768,6 +793,20 @@ Steelers, 0: both 4, final); their best bench swap (Nabers for D. Smith, 0 on 4 
 call" cells.** Losses on calls: Marks over Concepcion (−5.4, outside the window at lock; ECR, Vegas and the health tier all said Marks) and Browns over Bucs (−5, a DST near-tie
 broken by Vegas). Process: lock-day check ran with a fresh re-pull; the owner's Saturday St. Brown-to-BN slip was caught by the verification and fixed the same day (cost 0).
 Ladder record now: High started 3 (unchanged; Judkins benched and out); **Medium started 13, 6 below avg** (Likely above; Concepcion benched, Limited, below).
+
+**Week 15 note (2026-12-22):** two Medium starters, both below average: **Concepcion** (hamstring a week earlier, off every report; Low-Medium at lock) was Limited by the snap test
+again (75% vs. 86%) and scored 4.6; **Likely** (groin, game 3 of 3) played full snaps and scored 3.0 on 5 targets. **Judkins (High: concussion, out)** was on IR. The biggest snap
+drop came from a **Low** player: St. Brown, 42% vs. 86% with no pre-game tag (now Q in Yahoo; cause not found), so it can't count against the ladder. **Season record: High started
+3 (unchanged); Medium started 15, 8 below avg (53%), and 4 of the 15 were Limited by the snap test (St. Brown Wk8 and Wk9, Pickens Wk11, Concepcion Wk15).** Medium reads as
+"a coin flip on the result, sometimes a reduced role," not "expect a bad game." For the season-end review.
+
+**Cross-week audit, Wk15 (W 106.04-87.68; 6-9 final, 7th; eliminated; final after MNF, no provisional marks needed: our Chiefs DEF and Mahomes (BN) were the only league
+starters/bench in NE-KC, and the Chiefs' 6 was in before this review):** hindsight-best lineup from the roster: **+17.1** (Burden for Concepcion at FLEX +13.6, Barner for Likely
++3.5) → 123.14. **Knowable gap: 0**: Burden vs. Concepcion was a FLEX coin flip (5-6 spots at lock, inside ~10) broken by the written later-kickoff tiebreak, and Barner (TE17)
+vs. Likely (TE4) was outside every window with targets agreeing (Likely 11-12 targets/game vs. 2). The grader lists Burden-for-Concepcion as our one swap against ECR (+13.6), inside the
+window. Gospel: one swap against ECR (Bass over Smack at K, +5); hindsight-best 108.2 (Love 27.3 on BN for Burrow 17.18), which would have won by 2.2, but only the +5 was
+knowable for them. Ex-TD 100.04 vs. 81.68 (TDs 1-1: Corum, Watson): **a production win.** **No "Wrong call" result cells.** One process slip: the lock-day check started at noon PT
+instead of ~8:45am (recurring mistake #5, 4th time: Wk7, Wk8, Wk11, Wk15); cost 0 because nothing at 10am needed changing. Ladder: Medium started 15, 8 below avg.
 
 **Recently returned** (column added 2026-10-08): "Yes (game N of 2/3)" when the `lineup-advice`
 bump applied, meaning within 2 games of the last Q/D/O or missed game, or 3 for soft tissue. Log

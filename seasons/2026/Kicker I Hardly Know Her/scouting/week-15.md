@@ -56,3 +56,15 @@ Luck read: they score like a .500 team; the record is mostly bad luck.
 | strength | Cook + Watson + McBride score 45+ combined |
 | score | Gospel scores under 115 (forecast 108.1 as set) |
 | winner | We win (forecast ~115.9 fixed vs. ~108.1) |
+
+### How it played out
+
+**Final (2026-12-22, after MNF): W 106.04-87.68 (us).** Gospel's set lineup: Burrow 17.18, Cook 11.5, Harvey 8.7, Douglas 3.1, Samuel 7.5, McBride 10.1, Watson 14.6,
+Smack 4, Jets DEF 11. Bench: Love 27.3, Bass 9, Tucker 8.5, Mitchell 5.9, Higbee 0.9, Meyers 0.
+
+- **Hits (2):** Gospel under 115 (87.68), we win.
+- **Misses (2):** "Gospel starts Meyers" (bad read: they answered the WR hole with Wednesday adds, Samuel and Harvey, not a bench promotion; Meyers then caught 0 of 5, so the
+  miss cost them nothing). "Cook + Watson + McBride 45+" (36.2; luck more than a bad read: Cook 20 carries for 115 and McBride 11 targets, but only Watson scored a TD).
+- **Push (1):** the Eagles DEF read. They dropped the Eagles for the Jets (11); the Eagles scored 3 on the wire, so the weakness read itself was right.
+- **What the "tell them" list was worth:** Bass over Smack (+5) was their one swap against ECR (grader). Love over Burrow (+10.12) was a QB coin flip by rank. Their
+  hindsight-best lineup (Love, Tucker for Douglas, Bass) was **108.2, enough to win by 2.2**, but only +5 of it was knowable on ECR, so the result didn't hinge on their calls.

@@ -480,6 +480,141 @@ Report: `seasons/2026/Kicker I Hardly Know Her/week-15-pregame-5.html`.
 Sources: [RotoWire (Cowboys at Rams, Wk15 2026: kickoff, Cowboys inactives, Corum/Pickens)](https://www.rotowire.com/betting/nfl/game.php?id=2978735);
 [RotoWire (Lions at Vikings, Wk15 2026: kickoff 8:20pm ET, St. Brown)](https://www.rotowire.com/betting/nfl/game.php?id=2978741).
 
+## Post-game review (2026-12-22, Tue PT, `post-game-check`; final after MNF)
+
+**✅ FINAL.** MNF (NE at KC, Mon 12/21) was over before this review. League-wide live-game sweep (Step 2): the only players in that game on any roster were **our Chiefs DEF
+(starter, 6)** and **Mahomes (our BN, 6.46)**; no other team had a starter in it. Nothing is provisional except the usual stat corrections (finalize Thu 12/24).
+
+Scripts (one at a time): `get-matchup 15`, `get-scoreboard 15`, `run-challenge 15`, `get-alerts 15 7`, `scout-league 15`, `grade-league-decisions 15` + `--summary`;
+Sleeper Wk12-15 stats. **Two script issues, both handled; nothing asked of the owner:**
+- `run-challenge 15` first came back with **no teams**: Yahoo's league home page now opens on the **Playoffs** tab, so `getStandings` found no "Rank" table (this also breaks
+  `scout-league` and `grade-league-decisions`). **Fixed** `yahoo/pages/standings-page.js` to load `?module=standings&lhst=stand` explicitly; tests pass (15/15) and every script
+  then ran clean. (Owner question below: keep the fix.)
+- `get-alerts 16 7` errors ("No matchup found for team 2 in week 16": we have no Wk16 game), so `get-alerts 15 7` was used. `playoff-odds.js` only accepts Wks 1-14 (nothing left
+  to simulate), so the final standings are recorded instead.
+
+### Result: W 106.04-87.68 (final record 6-9, 7th; eliminated)
+
+Josh Allen (33.54: 296 yards, 4 TD passes, a 50-yard bomb that tied for the challenge lead) and Blake Corum (22.4: 27 carries for 149 and a TD on 81% snaps) did most of it.
+The rest was thin: St. Brown played only 42% of snaps (4.9), Likely 3.0, Concepcion 4.6, while Luther Burden caught 6 for 92 and a TD on our bench (18.2). Gospel never got going:
+Burrow 17.18 with Jordan Love's 27.3 on their bench, Douglas 3.1, Meyers (BN) 0. Season ends 6-9 with the league's 5th-most points.
+
+**Recap:** The Pancakes closed the season the way they spent it: scoring enough to beat a .500 team and finishing with a losing record anyway. Josh Allen threw four touchdowns,
+uncorked a 50-yarder that ties Brock Purdy for the Longest Pass crown, and Blake Corum ran 27 times like he was trying to get the Rams into the playoffs personally. The
+Gospel's manager, meanwhile, benched a 27-point Jordan Love for a 17-point Joe Burrow and started Trey Smack over Tyler Bass, which is a lot of sermon for 87 points. We left 18.2
+of Luther Burden on the bench, sure, but you can afford a little charity at Christmas. 6-9, 1,648 points, and one last win: see everyone in August.
+
+### Owner moves this week (from `get-alerts 15 7` and the checks)
+
+| When | Move | Logged |
+|---|---|---|
+| Tue 12/15 | Judkins (Q) IR → BN; Pickens → WR, Burden → BN; Concepcion → W/R/T, Marks → BN; Bucs → DEF, Browns → BN | Check #1, verified 12/15 |
+| Wed 12/16 9:50am PT | **Chiefs DEF added (free agent), Browns DEF dropped**; Chiefs → DEF, Bucs → BN | Check #2, verified 12/16; `waiver-log.md` |
+| Thu 12/17-Sat 12/19 | Judkins (O, ruled out) BN → IR | Check #4 |
+
+### Decision scorecard
+
+| Decision | What we knew then | Cell | Pts vs. alternative | Controllable? |
+|---|---|---|---|---|
+| Allen over Mahomes | QB1 vs. QB7-12 (inside ~8 early in the week); implied BUF ~28.75 vs. KC ~24.75 agreed | Right call, paid off | **+27.08** (33.54 vs. 6.46) | Controllable |
+| Pickens at WR over Burden (Tue) | WR15 vs. WR24 (13 vs. 20 at lock); no WR window; Pickens back from the bye, no tag | Right call, bad luck | −6.7 (11.5 vs. 18.2; −0.7 ex-TD) | Chance (outside every window; Burden's TD) |
+| **Concepcion at FLEX over Burden** | FLEX 52-53 vs. 47-52 all week (gap 1-6, inside ~10); Rule 1 tiebreak: later kickoff (Concepcion Sun vs. Burden Sat); ECR and Vegas (CHI ~26.25 vs. CLE ~18.6) both leaned Burden; usage even; Concepcion off every report (owner's 12/16 trigger didn't fire) | Right call, bad luck | **−13.6** (4.6 vs. 18.2; −7.6 ex-TD) | Chance (coin flip, written tiebreak); see lesson 2 |
+| Concepcion at FLEX over Marks | FLEX53 vs. FLEX81, outside the window | Right call, paid off | +1.5 | Controllable |
+| Brown at RB over Marks | RB13-16 vs. RB33-35, outside ~8 | Right call, paid off | +7.0 | Controllable |
+| Corum at RB | RB5-7 all week; Wk14's 32% snaps unexplained, ECR didn't move | Right call, paid off | +19.3 vs. Marks | Controllable |
+| Likely at TE over Barner | TE4 vs. TE17-19. Neither top 3, so a toss-up by Rule 1: targets (Likely 11-12 a game vs. Barner 2) decided it. *Check #1 wrote "a top-4 TE starts", a misquote of the rule; same answer* | Right call, bad luck | −3.5 (3.0 vs. 6.5) | Chance |
+| Bucs over Browns (Tue), then **Chiefs add, drop Browns, Chiefs over Bucs** (Wed) | DST2 vs. DST9 (Tue); Chiefs DST4 vs. Bucs DST5 Wed, DST2 vs. DST6 at lock; NE ~14.5 vs. NO ~18.5 implied | Right call, paid off (small) | +1 vs. the Bucs (5); +3 vs. the Browns (3) | Chance (DEF rankings ~58%) |
+| McLaughlin at K | K8-10; kickers interchangeable | Right call (noise) | 10 (K avg 7.1) | Chance |
+| Judkins IR → BN Tue (Q tag blocked adds, Error #845), back to IR when ruled O | Yahoo tag Q; 14/15 actives, no drop needed | Right call | 0 (enabled the Chiefs add) | Controllable |
+| Skipped the optional Hockenson claim | TE7, backup only behind Likely TE4 | Right call | 0 (Maria claimed him) | — |
+| **Lock-day check started at noon PT, after the 10am lock** | Scheduled ~8:45am "for the owner/coordinator to trigger"; recurring mistake #5 | **Wrong call, got away with it** (process) | 0: every 10am starter was active and nothing at 10am could have improved on ECR | Controllable |
+
+**No "Wrong call, cost us" cells.** The two big losses (Concepcion over Burden −13.6, Pickens over Burden −6.7, overlapping: Burden could fill only one slot) were a coin flip broken by
+the written tiebreak and an outside-the-window ECR call. The one process slip (late lock-day check) cost nothing.
+
+### Controllable vs. chance
+
+- **Hindsight-best lineup from the roster: +17.1** → 123.14: Burden for Concepcion at FLEX (+13.6), Barner for Likely at TE (+3.5).
+- **Knowable gap: 0** by our rules. The grader's one "swap against ECR" for us is Burden for Concepcion (FLEX 47 vs. 52 on lock-day ECR), inside the ~10 window and broken by
+  the written tiebreak. Barner was TE17. (If the tiebreak had been "ECR favorite" or "big implied gap", that +13.6 would have been knowable: lesson 2.)
+- **Gospel's mistakes:** one against ECR, Smack (K20) over Bass (K2), +5. Love (27.3, BN) over Burrow (17.18) was a QB coin flip by rank. Their hindsight-best lineup (Love, Tucker
+  for Douglas +5.4, Bass) is **108.2, which beats our 106.04 by 2.2**, but only +5 of it was knowable. The result didn't hinge on them.
+- **What would have flipped it (they needed +18.37):** all three of their hindsight swaps plus a little more; or Allen having an ordinary day (his 33.54 was 12.7 over the QB
+  average of 20.80). TDs: 1-1 (Corum, Watson). **Ex-TD 100.04 vs. 81.68: a production win.** If both teams had followed ECR: W by 26.96.
+
+### Graded carry-overs
+
+- **Usage vs. Vegas in close RB calls (last week of the watch):** no RB coin flip in Wk15 (Corum RB5 and Brown RB13 start; Marks RB33-35 and Judkins outside ~8). **Running record
+  stays Vegas 2-0** for the season-end review. The FLEX call above is the same pattern outside RB: Vegas leaned Burden by ~7.7 and was right (lesson 2).
+- **Corum's Wk14 snap drop (32%):** back to 81% (27 carries). The experts were right to treat it as game-specific.
+- **Pickens back from the bye:** 74% snaps, 11 targets, 11.5 (no TD). Full role.
+
+### Lessons learned → proposed process updates
+
+1. **The lock-day check slipped again (4th time: Wk7, Wk8, Wk11, Wk15).** The Wk11 fix ("`pre-game-check` schedules the lock-day check at the end of check #1") wrote the time
+   down but left it "for the owner/coordinator to trigger", and this week nobody did until noon. Cost 0 this time, by luck of the schedule (Saturday game, nothing to change at 10am).
+   Proposed wording, `pre-game-check` (end of check #1): *"Schedule the lock-day check as a real timed job for ~8:45am PT on lock day (an Orca/Claude scheduled task or cron, not
+   a note), and confirm it's scheduled in the report. If a check starts after a lock, say so in its first line."* Scope: **all seasons** (a skill step). **Recommendation: change now**
+   (cheap; takes effect next season).
+2. **Our coin-flip tiebreaks against the ECR favorite are 0-6 since Wk5 (−47.7), and Vegas is 3-0 when it disagreed with the tiebreak we used.** Calls against ECR, all inside a
+   window or on rank timing: Wk6 Miller over Kamara (−5.9), Wk9 Kamara over Corum (−5.4), Wk11 Likely over Loveland (−6.4, skipped re-pull), Wk12 Gordon over Corum (−12.7), Wk13
+   Gordon over Brown (−3.7), Wk15 Concepcion over Burden (−13.6). League-wide the favorite wins **54% inside the windows** (102 of 190), so 0-6 is a ~2.5% event by chance: probably
+   mostly bad luck, but every miss went the same way. Candidate wording for `season-lessons.md` Rule 1 (all positions), *not applied*: *"Inside a coin-flip window, start the ECR
+   favorite unless a tiebreak signal is clear: an implied team-total gap of ~7+ points, a real role change (snap share up 15+ over 2 games), or a health-tier gap. Later kickoff
+   only breaks an exact tie."* This also absorbs the RB usage-vs.-Vegas watch (Vegas 2-0) and this week's FLEX case. Evidence: n=6 for us, n=190 league-wide. Scope: this season's Rule 1
+   now; if adopted, a candidate for `methodology/rules.md` (all seasons, Provisional). **Recommendation: watch → decide at the season-end review** (no 2026 lineups left to set).
+3. **Health ladder:** Medium starters finished 8 of 15 below average, and 4 of 15 were Limited by snaps (Concepcion again this week, 75% vs. 86%). No better than Low at predicting
+   a bad game. **Recommendation: no change now; bring to the season-end review.**
+4. **TE rule misquoted in check #1** ("a top-4 TE starts"; the rule is top 3, else targets). Same answer this week (targets agreed). One-off wording slip. **No change.**
+
+**Running records (Wks 1-15, final):** inside the windows the favorite won 102 of 190 (54%), outside 849 of 1204 (71%). RB 4-8 48% (n=50) vs. 9-15 68% (n=63): keep ~8.
+TE neither top 3 58% (n=48): rule holds. WR within 20 61% (no WR window). FLEX inside ~10 55%, 11-25 64% (keep ~10). Close QBs (gap under 8) 43%. DEF 58%, K 50%.
+Source accuracy through Wk15: ECR 16-11, usage 7-12, final call 11-16 (ex-TD 15-12 / 10-9 / 14-13).
+
+### Challenge: "Longest Pass" (starting QB who threw the longest single pass)
+
+**⚠️ TIE for 1st: ask the commissioner** (no Wk15 tiebreak in the rules; owner decision 2026-12-05: show ties, don't pick a winner). Allen and Purdy both threw 50-yard
+completions (Sleeper `pass_lng`). Final after MNF (Mahomes, 19, was on our bench); pre-stat-correction (corrections finalize Thu 12/24). **Open for the owner:** ask the commissioner,
+or let it stand as a tie like Wk14.
+
+| Place | Team | Player | Longest pass | Game line | Gap to 1st |
+|---|---|---|---|---|---|
+| 1 (TIE) | Queen of the Damned | Brock Purdy (SF) | 50 yds | 23.58 pts, 1 INT | — |
+| 1 (TIE) | **J's Pancakes** | **Josh Allen** (BUF) | 50 yds | 33.54 pts: 296 yds, 4 TD, 1 INT | — |
+| 3 | True & Living 12th Gospel | Joe Burrow (CIN) | 47 yds | 17.18 pts: 257 yds, 2 TD, 1 INT | 3 |
+
+Rest: Prescott 41 (Knights), Daniels 35 (Russini), Nix 32 (Brian), Cousins 28 (Dusty), Stroud 27 (Maria), Ward 25 (Rayrays), Richardson 24 (Brigid). Gospel's benched Love: 24.
+
+**Shareable:**
+```
+🏈 Wk15 Longest Pass: longest pass by a starting QB
+⚠️ TIE: ask the commissioner (no Wk15 tiebreak in the rules)
+🥇 Queen of the Damned: Brock Purdy, 50 yds (TIE for 1st)
+🥇 J's Pancakes: Josh Allen, 50 yds (TIE for 1st)
+🥉 True & Living 12th Gospel: Joe Burrow, 47 yds, 3 back
+(Final after MNF; pre-stat-correction)
+```
+
+### Scouting accuracy
+
+Wk15 (final): **2 hits, 2 misses, 1 push (50%).** Hits: Gospel under 115 (87.68), we win. Misses: Gospel starts Meyers (they added Samuel and Harvey instead; Meyers caught 0 of
+5), Cook + Watson + McBride 45+ (36.2, one TD among them). Push: Eagles DEF (dropped for the Jets). **Biggest miss: "Gospel starts Meyers"**: this manager fixes a weak spot with a
+Wednesday add, not a bench promotion. Season: 45-40-4 (53%). Details in `scouting/week-15.md` "How it played out".
+
+### Logs updated
+
+Source accuracy (FLEX Concepcion vs. Burden; running record through Wk15), injury-tier tracker (Concepcion, Likely, St. Brown, Corum, Brown, Pickens) + Wk15 note, cross-week audit,
+"Our games, re-scored" (Wk15 row), final standings (in place of playoff odds), waiver log (Chiefs DEF; Since columns), scouting accuracy + `scouting/week-15.md`, league-decisions
+(Wks 1-15, manager habits), `challenges.md` (Wk15 tie). No trades (deadline passed 11/21).
+
+### Hand-offs to pre-game
+
+- **None for 2026 lineups:** we have no Wk16 matchup (eliminated; Yahoo shows no game for us). Wks 16-17 are the top 4's playoffs (Knights, Russini, Brigid, Queen).
+- Season-end review items: lesson 2 (coin-flip default to the ECR favorite, incl. the RB usage-vs.-Vegas watch, Vegas 2-0), the health ladder (Medium), scouting types.
+- St. Brown (42% snaps) and Brown now tagged Q in Yahoo; cause not found. Matters only if anything is still being played.
+
+Report: `seasons/2026/Kicker I Hardly Know Her/week-15-report.html`.
+
 ## Injury/Availability Report (cached)
 
 | Player(s) | Yahoo tag | Finding | Checked | Source |

@@ -1,0 +1,98 @@
+{
+  "title": "Week 15 post-game review",
+  "subtitle": "Kicker? I Hardly Know Her · J's Pancakes vs. True & Living 12th Gospel · reviewed Tue 12/22, final after MNF",
+  "banner": { "tone": "good", "headline": "W 106.04-87.68", "detail": "Final record **6-9** (7th, eliminated) vs. True & Living 12th Gospel. 5th-most points in the league." },
+  "notices": [
+    { "tone": "info", "text": "**Final after MNF.** League-wide sweep: the only players in NE at KC were our Chiefs DEF (starter, 6) and Mahomes (our bench, 6.46). No other team had a starter in it, so nothing is provisional. Points are pre-stat-correction (corrections finalize Thu 12/24)." },
+    { "tone": "warn", "text": "**Script fix:** Yahoo's league page now opens on the Playoffs tab, so the standings scraper found no teams. `yahoo/pages/standings-page.js` now loads the Standings tab explicitly; tests pass and every script then ran clean." }
+  ],
+  "sections": [
+    { "heading": "Lineups: points by slot", "blocks": [
+      { "type": "bars", "legend": ["J's Pancakes (106.04)", "Gospel (87.68)"], "rows": [
+        { "label": "QB", "a": 33.54, "b": 17.18, "aNote": "Allen", "bNote": "Burrow" },
+        { "label": "RB", "a": 22.4, "b": 11.5, "aNote": "Corum", "bNote": "Cook" },
+        { "label": "RB", "a": 10.1, "b": 8.7, "aNote": "Brown", "bNote": "Harvey" },
+        { "label": "WR", "a": 4.9, "b": 3.1, "aNote": "St. Brown", "bNote": "Douglas" },
+        { "label": "WR", "a": 11.5, "b": 7.5, "aNote": "Pickens", "bNote": "Samuel" },
+        { "label": "TE", "a": 3, "b": 10.1, "aNote": "Likely", "bNote": "McBride" },
+        { "label": "FLEX", "a": 4.6, "b": 14.6, "aNote": "Concepcion", "bNote": "Watson" },
+        { "label": "K", "a": 10, "b": 4, "aNote": "McLaughlin", "bNote": "Smack" },
+        { "label": "DEF", "a": 6, "b": 11, "aNote": "Chiefs", "bNote": "Jets" }
+      ] },
+      { "type": "table", "columns": ["Slot", "J's Pancakes", "Pts", "Gospel", "Pts"], "rows": [
+        ["QB", "Josh Allen", "33.54", "Joe Burrow", "17.18"],
+        ["RB", "Blake Corum", "22.4", "James Cook III", "11.5"],
+        ["RB", "Chase Brown", "10.1", "RJ Harvey", "8.7"],
+        ["WR", "Amon-Ra St. Brown", "4.9", "Caleb Douglas", "3.1"],
+        ["WR", "George Pickens", "11.5", "Deebo Samuel Sr.", "7.5"],
+        ["TE", "Isaiah Likely", "3.0", "Trey McBride", "10.1"],
+        ["W/R/T", "KC Concepcion Jr.", "4.6", "Christian Watson", "14.6"],
+        ["K", "Chase McLaughlin", "10", "Trey Smack", "4"],
+        ["DEF", "Chiefs", "6", "Jets", "11"],
+        ["Bench", "Burden 18.2, Barner 6.5, Mahomes 6.46, Bucs 5, Marks 3.1", "", "Love 27.3, Bass 9, Tucker 8.5, Mitchell 5.9, Higbee 0.9, Meyers 0", ""]
+      ] }
+    ] },
+    { "heading": "Decision scorecard", "blocks": [
+      { "type": "table", "columns": ["Decision", "Cell", "Pts vs. alternative", "Controllable?"], "rows": [
+        { "tone": "good", "cells": ["Allen over Mahomes (QB1 vs. QB7-12; BUF ~28.75 vs. KC ~24.75)", "Right call, paid off", "+27.08", "Controllable"] },
+        { "tone": "warn", "cells": ["Concepcion at FLEX over Burden (FLEX 52-53 vs. 47-52, inside ~10; later-kickoff tiebreak; ECR and Vegas leaned Burden)", "Right call, bad luck", "−13.6 (−7.6 ex-TD)", "Chance (coin flip)"] },
+        { "tone": "warn", "cells": ["Pickens at WR over Burden (WR13-15 vs. WR20-24)", "Right call, bad luck", "−6.7 (−0.7 ex-TD)", "Chance"] },
+        { "tone": "warn", "cells": ["Likely at TE over Barner (TE4 vs. TE17; targets 11-12 vs. 2)", "Right call, bad luck", "−3.5", "Chance"] },
+        { "tone": "good", "cells": ["Corum at RB (RB5-7)", "Right call, paid off", "+19.3 vs. Marks", "Controllable"] },
+        { "tone": "good", "cells": ["Brown at RB over Marks (RB13 vs. RB33)", "Right call, paid off", "+7.0", "Controllable"] },
+        { "tone": "good", "cells": ["Concepcion at FLEX over Marks (FLEX53 vs. 81)", "Right call, paid off", "+1.5", "Controllable"] },
+        { "tone": "good", "cells": ["Chiefs DEF add (drop Browns), Chiefs over Bucs (DST2 vs. DST6 at lock)", "Right call, paid off (small)", "+1 vs. Bucs; +3 vs. Browns", "Chance"] },
+        { "tone": "good", "cells": ["McLaughlin at K (K8-10)", "Right call (noise)", "10 (K avg 7.1)", "Chance"] },
+        { "tone": "good", "cells": ["Judkins IR → BN to clear Error #845, back to IR when ruled out", "Right call", "0 (enabled the Chiefs add)", "Controllable"] },
+        { "tone": "bad", "cells": ["Lock-day check started at noon PT, after the 10am lock (4th slip)", "Wrong call, got away with it", "0", "Controllable"] }
+      ] },
+      { "type": "text", "text": "**No \"Wrong call, cost us\" cells.** The big losses were a FLEX coin flip broken by the written tiebreak and an outside-the-window ECR call; Burden could fill only one slot." }
+    ] },
+    { "heading": "Best possible lineup", "blocks": [
+      { "type": "stats", "items": [
+        { "label": "Actual", "value": "106.04" },
+        { "label": "Hindsight-best", "value": "123.14" },
+        { "label": "Gap", "value": "+17.1" },
+        { "label": "Knowable gap", "value": "0" }
+      ] },
+      { "type": "list", "items": [
+        "Burden for Concepcion at FLEX: +13.6 (coin flip inside ~10, written tiebreak)",
+        "Barner for Likely at TE: +3.5 (TE17 vs. TE4, outside every window)",
+        "Gospel's hindsight-best (Love, Tucker, Bass) was 108.2, enough to win by 2.2, but only Bass over Smack (+5) was knowable for them",
+        "Ex-TD 100.04 vs. 81.68 (TDs 1-1): a production win. If both teams had followed ECR: W by 26.96"
+      ] }
+    ] },
+    { "heading": "Challenge: Longest Pass", "blocks": [
+      { "type": "text", "text": "**⚠️ TIE for 1st: ask the commissioner** (no Wk15 tiebreak in the rules). Final after MNF, pre-stat-correction." },
+      { "type": "table", "columns": ["Place", "Team", "Player", "Longest pass", "Gap to 1st"], "rows": [
+        { "tone": "good", "cells": ["1 (TIE)", "Queen of the Damned", "Brock Purdy", "50 yds", "—"] },
+        { "tone": "good", "cells": ["1 (TIE)", "**J's Pancakes**", "**Josh Allen**", "50 yds", "—"] },
+        ["3", "True & Living 12th Gospel", "Joe Burrow", "47 yds", "3"]
+      ] },
+      { "type": "code", "text": "🏈 Wk15 Longest Pass: longest pass by a starting QB\n⚠️ TIE: ask the commissioner (no Wk15 tiebreak in the rules)\n🥇 Queen of the Damned: Brock Purdy, 50 yds (TIE for 1st)\n🥇 J's Pancakes: Josh Allen, 50 yds (TIE for 1st)\n🥉 True & Living 12th Gospel: Joe Burrow, 47 yds, 3 back\n(Final after MNF; pre-stat-correction)" }
+    ] },
+    { "heading": "Scouting accuracy", "blocks": [
+      { "type": "stats", "items": [
+        { "label": "Wk15", "value": "2-2-1 (50%)" },
+        { "label": "Season", "value": "45-40-4 (53%)" }
+      ] },
+      { "type": "text", "text": "Hits: Gospel under 115 (87.68), we win. Misses: Gospel starts Meyers (they added Samuel and Harvey instead), Cook + Watson + McBride 45+ (36.2). Push: Eagles DEF (dropped). **Biggest miss: \"Gospel starts Meyers\"**: this manager fixes weak spots with Wednesday adds, not bench promotions." }
+    ] },
+    { "heading": "Proposed process changes", "blocks": [
+      { "type": "list", "items": [
+        "**Schedule the lock-day check as a real timed job?** It slipped a 4th time (Wk7, 8, 11, 15); the Wk11 fix only wrote the time down. Change `pre-game-check` so check #1 schedules a ~8:45am PT lock-day job and confirms it. All seasons. **Recommendation: yes, change now.**",
+        "**Default to the ECR favorite inside coin-flip windows?** Our tiebreaks against the favorite are 0-6 since Wk5 (−47.7); Vegas is 3-0 when it disagreed with our tiebreak. Candidate: start the favorite unless an implied-total gap of ~7+, a real role change or a health-tier gap says otherwise; later kickoff only for exact ties. **Recommendation: watch, decide at the season-end review.**",
+        "**Change the health ladder?** Medium starters 8 of 15 below average, 4 of 15 Limited by snaps. **Recommendation: no change now; season-end review.**",
+        "**Keep the standings-page scraper fix?** Needed for every Yahoo script once the playoffs start. **Recommendation: yes (already in this commit).**"
+      ] }
+    ] },
+    { "heading": "Hand-offs to next week", "blocks": [
+      { "type": "list", "items": [
+        "None for 2026 lineups: no Wk16 matchup for us. Wks 16-17 are the playoffs for Knights, Russini, Brigid, Queen",
+        "Season-end review: coin-flip default (incl. the RB usage-vs.-Vegas watch, Vegas 2-0), health ladder, scouting types",
+        "Owner: Wk15 Longest Pass tie (Allen and Purdy, 50): ask the commissioner or let it stand"
+      ] }
+    ] }
+  ],
+  "footer": "Generated 2026-12-22 by post-game-check. Source of record: seasons/2026/Kicker I Hardly Know Her/week-15.md."
+}

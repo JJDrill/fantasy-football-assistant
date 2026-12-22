@@ -24,15 +24,15 @@ Week 7 is partial: reports were written after TNF, so no prediction is logged wh
 | Type | Hits | Misses | Pushes | Rate |
 |---|---|---|---|---|
 | lineup | 5 | 2 | 1 | 71% |
-| score | 8 | 7 | 0 | 53% |
+| score | 9 | 7 | 0 | 56% |
 | luck | 2 | 1 | 0 | 67% |
 | injury | 4 | 3 | 0 | 57% |
-| weakness | 7 | 9 | 2 | 44% |
-| winner | 4 | 7 | 0 | 36% |
-| manager | 8 | 4 | 0 | 67% |
-| strength | 4 | 3 | 0 | 57% |
+| weakness | 7 | 9 | 3 | 44% |
+| winner | 5 | 7 | 0 | 42% |
+| manager | 8 | 5 | 0 | 62% |
+| strength | 4 | 4 | 0 | 50% |
 | trend | 1 | 2 | 0 | 33% |
-| **All (through Wk14)** | **43** | **38** | **3** | **53%** |
+| **All (through Wk15)** | **45** | **40** | **4** | **53%** |
 
 Wk8 alone: 5 hits, 3 misses, 1 push (63%). Biggest miss: "Chase under 15" (25.6). His low average was a slow start, not a trend: don't
 score a WR3 as a weakness off a season average.
@@ -52,6 +52,10 @@ Prescott (QB8) and Higgins scored 0. A team's season average (136) says little a
 Wk14 alone (final, re-graded 2026-12-15): 3 hits, 4 misses (43%); "Gospel under 110" flipped to a miss by 0.18 on Meyers' MNF game. Biggest miss: "Darnold under 16" (29.36: five TD passes against the Giants). A QB18's season average can't see a TD burst; luck more
 than a bad read, but **weakness** reads are now 7-9, the weakest type with 16+ graded. "Knights win" missed for the 2nd time against a scored favorite (our Wk11-12 misses went the
 other way): winner reads 4-7, so keep treating the forecast margin as a lean.
+Wk15 alone (final, 2026-12-22): 2 hits, 2 misses, 1 push (50%). Hits: Gospel under 115 (87.68), we win. Misses: "Gospel starts Meyers" (they streamed Samuel instead and
+benched Meyers, who then caught 0 of 5: the manager read was wrong and it cost them nothing) and "Cook + Watson + McBride 45+" (36.2: no TD among the three). Push: the Eagles
+DEF read (they dropped it; Eagles scored 3). **Biggest miss: "Gospel starts Meyers"**: a "what we'd tell them" fix isn't a prediction of what they'll do; this manager answers a
+weak spot with a waiver add (Harvey, Samuel, Jets all added Wed), not a bench promotion. Season: 45-40-4 (53%). Final regular-season week of scouting.
 Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is far too small to trust any type yet.
 
 ## Predictions
@@ -142,8 +146,8 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 14 | J's Pancakes vs. Knights | winner | Knights win (forecast 132.5 vs. ~110.9 fixed) | W 133.14-112.36 (us) | miss |
 | 14 | True & Living 12th Gospel | manager | Gospel starts a TE other than McBride (bye) by lock | Higbee (added 12/11), 5.2 | hit |
 | 14 | True & Living 12th Gospel | score | Gospel scores under 110 vs. Maria (forecast 98.5 as set) | 110.18 final (beat Maria 100.96); 101.98 before MNF, then Meyers (JAX) scored 19.3 Monday night | miss (re-graded 2026-12-15; the first run graded it while Meyers was live) |
-| 15 | True & Living 12th Gospel | manager | Gospel starts Meyers (over Mitchell or Douglas) by lock | | |
-| 15 | True & Living 12th Gospel | weakness | Gospel's DEF (Eagles vs. SEA) scores under 5 | | |
-| 15 | True & Living 12th Gospel | strength | Cook + Watson + McBride score 45+ combined | | |
-| 15 | True & Living 12th Gospel | score | Gospel scores under 115 (forecast 108.1 as set) | | |
-| 15 | J's Pancakes vs. Gospel | winner | We win (forecast ~115.9 fixed vs. ~108.1) | | |
+| 15 | True & Living 12th Gospel | manager | Gospel starts Meyers (over Mitchell or Douglas) by lock | Meyers on BN (0: 5 targets, no catches); they added Samuel and started Douglas (3.1) and Samuel (7.5) | miss |
+| 15 | True & Living 12th Gospel | weakness | Gospel's DEF (Eagles vs. SEA) scores under 5 | Eagles dropped 12/16 for the Jets (started, 11); Eagles scored 3 on the wire | push (premise didn't happen; the read on the Eagles was right) |
+| 15 | True & Living 12th Gospel | strength | Cook + Watson + McBride score 45+ combined | 11.5 + 14.6 + 10.1 = 36.2 (Cook 20 carries for 115, no TD; McBride 11 targets, no TD) | miss |
+| 15 | True & Living 12th Gospel | score | Gospel scores under 115 (forecast 108.1 as set) | 87.68 (Love 27.3 on BN behind Burrow 17.18) | hit |
+| 15 | J's Pancakes vs. Gospel | winner | We win (forecast ~115.9 fixed vs. ~108.1) | W 106.04-87.68 | hit |
