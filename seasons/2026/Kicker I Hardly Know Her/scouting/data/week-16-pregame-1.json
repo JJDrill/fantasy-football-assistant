@@ -1,0 +1,51 @@
+{
+  "title": "Week 16 pre-game check #1",
+  "subtitle": "Kicker? I Hardly Know Her · J's Pancakes · no matchup (eliminated, 6-9, 7th) · Wed 12/23 PT",
+  "banner": { "tone": "good", "headline": "GO: nothing to set, we have no Week 16 game", "detail": "Yahoo shows no Wk16 matchup for us. Wks 16-17 are the top 4's playoffs. No $10 challenge this week." },
+  "notices": [
+    { "tone": "warn", "text": "Both IR players (Judkins, Loveland) are now tagged Q: Yahoo blocks every add (Error #845) until both move to BN, which needs one drop. Only matters if you want to make a move." },
+    { "tone": "info", "text": "Weekly automations will keep running Wks 16-17 with nothing to check. Recommend pausing them until 2027 (your call)." }
+  ],
+  "sections": [
+    { "heading": "Lineup by slot", "blocks": [
+      { "type": "text", "text": "No matchup, so none of these points count. Shown for the record (from get-all-rosters, 12/23)." },
+      { "type": "table", "columns": ["Slot", "Player", "Game (PT)", "Tag", "Action"], "rows": [
+        ["QB", "Josh Allen", "Fri 12/25 1:30pm at DEN", "", "None"],
+        ["RB", "Blake Corum", "Fri 12/25 5:15pm at SEA", "", "None"],
+        ["RB", "Chase Brown", "vs. IND", "Q", "None"],
+        ["WR", "Amon-Ra St. Brown", "vs. NYG", "Q", "None"],
+        ["WR", "George Pickens", "vs. JAX", "", "None"],
+        ["TE", "Isaiah Likely", "at DET", "", "None"],
+        ["W/R/T", "KC Concepcion Jr.", "vs. BAL", "", "None"],
+        ["K", "Chase McLaughlin", "vs. ATL", "", "None"],
+        ["DEF", "Chiefs", "vs. SF", "", "None"],
+        ["BN", "Marks, Burden, Mahomes, Barner, Bucs DEF", "Marks Thu 12/24 5:15pm; Burden Fri 10am", "", "None"],
+        { "tone": "warn", "cells": ["IR", "Judkins, Loveland", "", "Q, Q", "Q can't hold IR: blocks adds"] }
+      ] }
+    ] },
+    { "heading": "Close calls", "blocks": [ { "type": "text", "text": "None: no lineup that scores." } ] },
+    { "heading": "Opponent scouting", "blocks": [ { "type": "text", "text": "No opponent this week. team-scout not run." } ] },
+    { "heading": "Waivers and claims", "blocks": [
+      { "type": "list", "items": [
+        "No pending claims or trades. Waiver priority 5. Trade deadline passed Fri 11/21.",
+        "No adds recommended (no games left for us). Adds are blocked anyway until the two Q players leave IR.",
+        "Yahoo suggestions, waiver-targets and trade-finder not run: nothing to act on.",
+        "League moves 12/20-12/23: Knights +Texans DEF/-Packers DEF; Queen +Gesicki; Lil Unk +Matt Gay/-Drew Stevens; Russini +X. Hutchinson."
+      ] }
+    ] },
+    { "heading": "Injuries and weather", "blocks": [
+      { "type": "text", "text": "Yahoo tags 12/23: Chase Brown Q, St. Brown Q, Judkins Q (IR), Loveland Q (IR). Not researched further: no points count. Legal watch: Pickens re-checked, nothing new." }
+    ] },
+    { "heading": "Challenge", "blocks": [
+      { "type": "text", "text": "No Wk16 challenge. Wk15 Longest Pass (Allen/Purdy tie at 50 yds) gets a final look after Thu 12/24 stat corrections: one-off run Fri 12/25 9:00am PT." }
+    ] },
+    { "heading": "Next check", "blocks": [
+      { "type": "list", "items": [
+        "Thu 12/24 3:00pm PT re-check (automation): nothing to check unless the owner wants it.",
+        "Fri 12/25 9:00am PT: Wk15 Longest Pass final after stat corrections.",
+        "Sun 12/27 8:45am PT: timed lock-day check (automation enabled); no Wk16 game, so it should confirm and stop."
+      ] }
+    ] }
+  ],
+  "footer": "Generated 2026-12-23 from week-16.md (source of record)."
+}
