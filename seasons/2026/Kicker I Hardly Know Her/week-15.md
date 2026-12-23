@@ -489,7 +489,7 @@ Scripts (one at a time): `get-matchup 15`, `get-scoreboard 15`, `run-challenge 1
 Sleeper Wk12-15 stats. **Two script issues, both handled; nothing asked of the owner:**
 - `run-challenge 15` first came back with **no teams**: Yahoo's league home page now opens on the **Playoffs** tab, so `getStandings` found no "Rank" table (this also breaks
   `scout-league` and `grade-league-decisions`). **Fixed** `yahoo/pages/standings-page.js` to load `?module=standings&lhst=stand` explicitly; tests pass (15/15) and every script
-  then ran clean. (Owner question below: keep the fix.)
+  then ran clean. (Owner decision 2026-12-22: keep the fix.)
 - `get-alerts 16 7` errors ("No matchup found for team 2 in week 16": we have no Wk16 game), so `get-alerts 15 7` was used. `playoff-odds.js` only accepts Wks 1-14 (nothing left
   to simulate), so the final standings are recorded instead.
 
@@ -555,14 +555,14 @@ the written tiebreak and an outside-the-window ECR call. The one process slip (l
    down but left it "for the owner/coordinator to trigger", and this week nobody did until noon. Cost 0 this time, by luck of the schedule (Saturday game, nothing to change at 10am).
    Proposed wording, `pre-game-check` (end of check #1): *"Schedule the lock-day check as a real timed job for ~8:45am PT on lock day (an Orca/Claude scheduled task or cron, not
    a note), and confirm it's scheduled in the report. If a check starts after a lock, say so in its first line."* Scope: **all seasons** (a skill step). **Recommendation: change now**
-   (cheap; takes effect next season).
+   (cheap; takes effect next season). **Owner: changed now, all seasons (2026-12-22): fixed 8:45am PT Sunday timed run.**
 2. **Our coin-flip tiebreaks against the ECR favorite are 0-6 since Wk5 (−47.7), and Vegas is 3-0 when it disagreed with the tiebreak we used.** Calls against ECR, all inside a
    window or on rank timing: Wk6 Miller over Kamara (−5.9), Wk9 Kamara over Corum (−5.4), Wk11 Likely over Loveland (−6.4, skipped re-pull), Wk12 Gordon over Corum (−12.7), Wk13
    Gordon over Brown (−3.7), Wk15 Concepcion over Burden (−13.6). League-wide the favorite wins **54% inside the windows** (102 of 190), so 0-6 is a ~2.5% event by chance: probably
    mostly bad luck, but every miss went the same way. Candidate wording for `season-lessons.md` Rule 1 (all positions), *not applied*: *"Inside a coin-flip window, start the ECR
    favorite unless a tiebreak signal is clear: an implied team-total gap of ~7+ points, a real role change (snap share up 15+ over 2 games), or a health-tier gap. Later kickoff
    only breaks an exact tie."* This also absorbs the RB usage-vs.-Vegas watch (Vegas 2-0) and this week's FLEX case. Evidence: n=6 for us, n=190 league-wide. Scope: this season's Rule 1
-   now; if adopted, a candidate for `methodology/rules.md` (all seasons, Provisional). **Recommendation: watch → decide at the season-end review** (no 2026 lineups left to set).
+   now; if adopted, a candidate for `methodology/rules.md` (all seasons, Provisional). **Recommendation: watch → decide at the season-end review** (no 2026 lineups left to set). **Owner: no change now; on the season-end watch list (2026-12-22).**
 3. **Health ladder:** Medium starters finished 8 of 15 below average, and 4 of 15 were Limited by snaps (Concepcion again this week, 75% vs. 86%). No better than Low at predicting
    a bad game. **Recommendation: no change now; bring to the season-end review.**
 4. **TE rule misquoted in check #1** ("a top-4 TE starts"; the rule is top 3, else targets). Same answer this week (targets agreed). One-off wording slip. **No change.**
@@ -573,9 +573,9 @@ Source accuracy through Wk15: ECR 16-11, usage 7-12, final call 11-16 (ex-TD 15-
 
 ### Challenge: "Longest Pass" (starting QB who threw the longest single pass)
 
-**⚠️ TIE for 1st: ask the commissioner** (no Wk15 tiebreak in the rules; owner decision 2026-12-05: show ties, don't pick a winner). Allen and Purdy both threw 50-yard
-completions (Sleeper `pass_lng`). Final after MNF (Mahomes, 19, was on our bench); pre-stat-correction (corrections finalize Thu 12/24). **Open for the owner:** ask the commissioner,
-or let it stand as a tie like Wk14.
+**⚠️ TIE for 1st, and it stays a tie** (no Wk15 tiebreak in the rules; owner decision 2026-12-05: show ties, don't pick a winner; **owner decision 2026-12-22: let it
+stand like Wk14, not asking the commissioner**). Allen and Purdy both threw 50-yard completions (Sleeper `pass_lng`). Final after MNF (Mahomes, 19, was on our bench);
+pre-stat-correction: the **Thu 12/24 stat corrections could still change it** (re-check with `run-challenge.js 15` after they post).
 
 | Place | Team | Player | Longest pass | Game line | Gap to 1st |
 |---|---|---|---|---|---|
@@ -588,7 +588,7 @@ Rest: Prescott 41 (Knights), Daniels 35 (Russini), Nix 32 (Brian), Cousins 28 (D
 **Shareable:**
 ```
 🏈 Wk15 Longest Pass: longest pass by a starting QB
-⚠️ TIE: ask the commissioner (no Wk15 tiebreak in the rules)
+⚠️ TIE for 1st (no Wk15 tiebreak in the rules)
 🥇 Queen of the Damned: Brock Purdy, 50 yds (TIE for 1st)
 🥇 J's Pancakes: Josh Allen, 50 yds (TIE for 1st)
 🥉 True & Living 12th Gospel: Joe Burrow, 47 yds, 3 back
@@ -612,6 +612,17 @@ Source accuracy (FLEX Concepcion vs. Burden; running record through Wk15), injur
 - **None for 2026 lineups:** we have no Wk16 matchup (eliminated; Yahoo shows no game for us). Wks 16-17 are the top 4's playoffs (Knights, Russini, Brigid, Queen).
 - Season-end review items: lesson 2 (coin-flip default to the ECR favorite, incl. the RB usage-vs.-Vegas watch, Vegas 2-0), the health ladder (Medium), scouting types.
 - St. Brown (42% snaps) and Brown now tagged Q in Yahoo; cause not found. Matters only if anything is still being played.
+
+### Owner decisions (2026-12-22)
+
+1. **Longest Pass tie: let it stand** like Wk14; not asking the commissioner. Thu 12/24 stat corrections could still change it. Recorded above and in
+   `reference/challenges.md`.
+2. **Lesson 1 (lock-day check): changed now, all seasons.** The lock-day check is a fixed **timed run at 8:45am PT every Sunday** (recurring Orca
+   automation, moved from 8:30am to 8:45am PT, America/Los_Angeles), before the 10am PT lock; no longer a note to trigger by hand. Applied in
+   `pre-game-check` (Step 4, "Lock-day check" bullet; Step 6 "Next check") and `season-lessons.md` (recurring mistake #5).
+3. **Lesson 2 (FLEX/coin-flip tiebreak: start the ECR favorite, later kickoff only for exact ties): no change now.** Added to the new
+   "Season-end review watch list" in `season-lessons.md` and noted on Rule 1's Flex line.
+4. **Standings-scraper fix** (`yahoo/pages/standings-page.js`, Playoffs tab): **kept**, no change needed.
 
 Report: `seasons/2026/Kicker I Hardly Know Her/week-15-report.html`.
 

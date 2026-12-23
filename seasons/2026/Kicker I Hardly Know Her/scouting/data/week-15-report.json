@@ -63,13 +63,13 @@
       ] }
     ] },
     { "heading": "Challenge: Longest Pass", "blocks": [
-      { "type": "text", "text": "**⚠️ TIE for 1st: ask the commissioner** (no Wk15 tiebreak in the rules). Final after MNF, pre-stat-correction." },
+      { "type": "text", "text": "**⚠️ TIE for 1st, and it stays a tie** (no Wk15 tiebreak in the rules; owner decision 2026-12-22: let it stand like Wk14). Thu 12/24 stat corrections could still change it. Final after MNF, pre-stat-correction." },
       { "type": "table", "columns": ["Place", "Team", "Player", "Longest pass", "Gap to 1st"], "rows": [
         { "tone": "good", "cells": ["1 (TIE)", "Queen of the Damned", "Brock Purdy", "50 yds", "—"] },
         { "tone": "good", "cells": ["1 (TIE)", "**J's Pancakes**", "**Josh Allen**", "50 yds", "—"] },
         ["3", "True & Living 12th Gospel", "Joe Burrow", "47 yds", "3"]
       ] },
-      { "type": "code", "text": "🏈 Wk15 Longest Pass: longest pass by a starting QB\n⚠️ TIE: ask the commissioner (no Wk15 tiebreak in the rules)\n🥇 Queen of the Damned: Brock Purdy, 50 yds (TIE for 1st)\n🥇 J's Pancakes: Josh Allen, 50 yds (TIE for 1st)\n🥉 True & Living 12th Gospel: Joe Burrow, 47 yds, 3 back\n(Final after MNF; pre-stat-correction)" }
+      { "type": "code", "text": "🏈 Wk15 Longest Pass: longest pass by a starting QB\n⚠️ TIE for 1st (no Wk15 tiebreak in the rules)\n🥇 Queen of the Damned: Brock Purdy, 50 yds (TIE for 1st)\n🥇 J's Pancakes: Josh Allen, 50 yds (TIE for 1st)\n🥉 True & Living 12th Gospel: Joe Burrow, 47 yds, 3 back\n(Final after MNF; pre-stat-correction)" }
     ] },
     { "heading": "Scouting accuracy", "blocks": [
       { "type": "stats", "items": [
@@ -80,17 +80,17 @@
     ] },
     { "heading": "Proposed process changes", "blocks": [
       { "type": "list", "items": [
-        "**Schedule the lock-day check as a real timed job?** It slipped a 4th time (Wk7, 8, 11, 15); the Wk11 fix only wrote the time down. Change `pre-game-check` so check #1 schedules a ~8:45am PT lock-day job and confirms it. All seasons. **Recommendation: yes, change now.**",
-        "**Default to the ECR favorite inside coin-flip windows?** Our tiebreaks against the favorite are 0-6 since Wk5 (−47.7); Vegas is 3-0 when it disagreed with our tiebreak. Candidate: start the favorite unless an implied-total gap of ~7+, a real role change or a health-tier gap says otherwise; later kickoff only for exact ties. **Recommendation: watch, decide at the season-end review.**",
+        "**Schedule the lock-day check as a real timed job?** It slipped a 4th time (Wk7, 8, 11, 15); the Wk11 fix only wrote the time down. Change `pre-game-check` so check #1 schedules a ~8:45am PT lock-day job and confirms it. All seasons. **Recommendation: yes, change now.** **Owner (12/22): changed, all seasons: fixed 8:45am PT Sunday timed run.**",
+        "**Default to the ECR favorite inside coin-flip windows?** Our tiebreaks against the favorite are 0-6 since Wk5 (−47.7); Vegas is 3-0 when it disagreed with our tiebreak. Candidate: start the favorite unless an implied-total gap of ~7+, a real role change or a health-tier gap says otherwise; later kickoff only for exact ties. **Recommendation: watch, decide at the season-end review.** **Owner (12/22): no change now; on the season-end watch list.**",
         "**Change the health ladder?** Medium starters 8 of 15 below average, 4 of 15 Limited by snaps. **Recommendation: no change now; season-end review.**",
-        "**Keep the standings-page scraper fix?** Needed for every Yahoo script once the playoffs start. **Recommendation: yes (already in this commit).**"
+        "**Keep the standings-page scraper fix?** Needed for every Yahoo script once the playoffs start. **Recommendation: yes (already in this commit).** **Owner (12/22): kept.**"
       ] }
     ] },
     { "heading": "Hand-offs to next week", "blocks": [
       { "type": "list", "items": [
         "None for 2026 lineups: no Wk16 matchup for us. Wks 16-17 are the playoffs for Knights, Russini, Brigid, Queen",
         "Season-end review: coin-flip default (incl. the RB usage-vs.-Vegas watch, Vegas 2-0), health ladder, scouting types",
-        "Owner: Wk15 Longest Pass tie (Allen and Purdy, 50): ask the commissioner or let it stand"
+        "Wk15 Longest Pass tie (Allen and Purdy, 50) stands (owner, 12/22); re-check after Thu 12/24 stat corrections"
       ] }
     ] }
   ],

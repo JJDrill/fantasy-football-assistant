@@ -554,6 +554,10 @@ Queen took the 4th spot (beat Maria 98.28-90.30; Dusty and Rayrays both lost). W
    scratch, but not against "active but limited or bad," because the player locks at kickoff.
 5. **The lock-day check slips (Wk7, Wk8, Wk11): lineups confirmed on 2-day-old ECR.** (Added 2026-11-26, Wk11 post-game
    lesson 1, user approved. Fix: `pre-game-check` now schedules the lock-day check at the end of check #1.)
+   **Slipped a 4th time in Wk15** (started at noon PT, after the 10am lock; cost 0). **Owner decision 2026-12-22 (Wk15 post-game
+   lesson 1), all seasons:** the lock-day check is now a **fixed timed run at 8:45am PT every Sunday**: a recurring Orca automation
+   (moved from 8:30am to 8:45am PT, timezone America/Los_Angeles), not a note for anyone to trigger. `pre-game-check` confirms it at
+   check #1 and flags any check that starts after a lock in its first line.
 6. **A provisional post-game flagged only the teams it noticed (Wk14).** The first Wk14 run (before MNF ended) flagged Brigid's
    Lawrence and Jaguars DEF but missed Gospel's Meyers and Maria's Little (JAX K), so "Gospel under 110" was graded a hit at 101.98; it
    finished 110.18, a miss. (Added 2026-12-15, Wk14 post-game lesson 4, owner approved, all seasons. Fix: `post-game-check` Step 2 sweeps
@@ -591,6 +595,10 @@ no matchup grades, process vs. outcome, judge on points scored, read the trade m
    - **WR:** ECR + Vegas. Override only for a clear role change ECR hasn't caught. (No window: within 20 spots the favorite still won 60%.)
    - **Flex:** FLEX ECR. Within ~10 flex spots it's a coin flip: compare everyone in the window, any position, then start the
      **later kickoff**. (Gap 11-25: 69%, so the window stays ~10.)
+     **Watch (owner decision 2026-12-22, Wk15 post-game lesson 2): not changed; on the season-end review watch list (below).** Candidate
+     wording, *not applied*: "Inside a coin-flip window, start the ECR favorite unless a tiebreak signal is clear (implied team-total gap
+     of ~7+, a real role change, or a health-tier gap). Later kickoff only breaks an exact tie." Our coin-flip tiebreaks against the ECR
+     favorite: 0-6 since Wk5 (−47.7), incl. Wk15 Concepcion over Burden at FLEX (−13.6); league-wide favorite 54% inside the windows (n=190).
    - **QB:** ECR + Vegas. **Within ~8 spots it's a coin flip: break it on implied team total, then health tier.** (Wks 1-10: within a
      team, gap under 8, 15 of 30 (50%); across teams 53% at 1-3, 61% at 4-8.) Low stakes for us while Allen ranks QB1-5.
      **Watch (owner decision 2026-11-26, Wk11 lesson 3): the implied-total tiebreak is 0-3 for us (Wk9 −2.6, Wk10 −12.08, Wk11 −10.8,
@@ -634,6 +642,22 @@ no matchup grades, process vs. outcome, judge on points scored, read the trade m
 
 *Superseded 2026-10-11: "usage → Vegas → health → matchup grade" for every position. That made usage
 primary at RB/WR, which the backtest didn't support.*
+
+## Season-end review watch list (2026)
+
+Open items the season-end review decides (keep / drop / change, with scope). Nothing here is applied yet.
+
+1. **Coin-flip tiebreak: start the ECR favorite; later kickoff only for exact ties** (owner decision 2026-12-22, Wk15 post-game lesson 2:
+   don't change the rule now). Evidence: our tiebreaks against the ECR favorite are 0-6 since Wk5 (−47.7: Wk6 Miller/Kamara, Wk9 Kamara/Corum,
+   Wk11 Likely/Loveland, Wk12 Gordon/Corum, Wk13 Gordon/Brown, Wk15 Concepcion/Burden FLEX); Vegas 3-0 when it disagreed with our tiebreak;
+   league-wide the favorite won 102 of 190 (54%) inside the windows. Candidate wording in Rule 1 (Flex line). If adopted: this season's Rule 1
+   for every position, and a candidate for `methodology/rules.md` (all seasons, Provisional).
+2. **RB usage vs. Vegas in close calls** (owner decisions 2026-12-08 and 2026-12-14): Vegas 2-0, no Wk14-15 test case. Rule 1 (RB line);
+   item 1 would absorb it.
+3. **RB rising role vs. steady share** (owner decision 2026-12-01): n=1 for the trend case. Rule 1 (RB line).
+4. **Health ladder:** Medium starters 8 of 15 below average, 4 of 15 Limited by snaps; no better than Low (Wk15 post-game lesson 3).
+   Injury-risk tier tracker below.
+5. **Scouting prediction types:** which types to keep (`scouting-accuracy.md`, season 45-40-4).
 
 ## Injury-risk tier tracker
 

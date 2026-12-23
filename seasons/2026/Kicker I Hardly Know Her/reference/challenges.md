@@ -38,8 +38,9 @@ Owner decision (2026-12-14): it stays a tie; the owner will not ask the commissi
 Re-check 2026-12-15 (owner saw St. Brown at 20.5 on Yahoo): live Yahoo scrape and Sleeper both still show 20.2 (10 rec, 92 yds, 1 TD); still a tie, MNF final. Stat corrections finalize Thu 2026-12-17.
 
 **Week 15 (Longest Pass):** Josh Allen (ours) and Queen of the Damned's Brock Purdy tied for 1st at 50 yds (Sleeper `pass_lng`, final after MNF; Mahomes 19 on MNF
-was on our bench). Burrow (Gospel) 3rd at 47. No Wk15 tiebreak in the rules: shown as a tie, "ask the commissioner". **Open for the owner** (2026-12-22): ask the
-commissioner, or let it stand as a tie like Wk14. Pre-stat-correction; corrections finalize Thu 2026-12-24.
+was on our bench). Burrow (Gospel) 3rd at 47. No Wk15 tiebreak in the rules: shown as a tie.
+Owner decision (2026-12-22): it stays a tie, like Wk14; the owner will not ask the commissioner. Pre-stat-correction: the Thu 2026-12-24
+stat corrections could still change it (re-check with `run-challenge.js 15` after they post).
 
 ## Resolved: superflex / IDP mismatch (flagged 2026-08-18, fixed 2026-08-26)
 
