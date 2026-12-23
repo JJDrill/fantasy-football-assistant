@@ -573,14 +573,14 @@ Source accuracy through Wk15: ECR 16-11, usage 7-12, final call 11-16 (ex-TD 15-
 
 ### Challenge: "Longest Pass" (starting QB who threw the longest single pass)
 
-**⚠️ TIE for 1st, and it stays a tie** (no Wk15 tiebreak in the rules; owner decision 2026-12-05: show ties, don't pick a winner; **owner decision 2026-12-22: let it
-stand like Wk14, not asking the commissioner**). Allen and Purdy both threw 50-yard completions (Sleeper `pass_lng`). Final after MNF (Mahomes, 19, was on our bench);
-pre-stat-correction: the **Thu 12/24 stat corrections could still change it** (re-check with `run-challenge.js 15` after they post).
+**🏆 WE WON: J's Pancakes, Josh Allen** (source: owner, 2026-12-23; replaces the tie). Our data showed Allen and Purdy tied for 1st, both with 50-yard
+completions (Sleeper `pass_lng`, final after MNF, pre-stat-correction; Mahomes, 19, was on our bench), and the 2026-12-22 decision was to let the tie stand. The owner
+then reported the win; how the tie was settled was not recorded. The owner closed out the week, so there is no post-stat-correction re-run.
 
 | Place | Team | Player | Longest pass | Game line | Gap to 1st |
 |---|---|---|---|---|---|
-| 1 (TIE) | Queen of the Damned | Brock Purdy (SF) | 50 yds | 23.58 pts, 1 INT | — |
-| 1 (TIE) | **J's Pancakes** | **Josh Allen** (BUF) | 50 yds | 33.54 pts: 296 yds, 4 TD, 1 INT | — |
+| 1 (won, per owner) | **J's Pancakes** | **Josh Allen** (BUF) | 50 yds | 33.54 pts: 296 yds, 4 TD, 1 INT | — |
+| 2 (50 yds in our data) | Queen of the Damned | Brock Purdy (SF) | 50 yds | 23.58 pts, 1 INT | 0 |
 | 3 | True & Living 12th Gospel | Joe Burrow (CIN) | 47 yds | 17.18 pts: 257 yds, 2 TD, 1 INT | 3 |
 
 Rest: Prescott 41 (Knights), Daniels 35 (Russini), Nix 32 (Brian), Cousins 28 (Dusty), Stroud 27 (Maria), Ward 25 (Rayrays), Richardson 24 (Brigid). Gospel's benched Love: 24.
@@ -588,11 +588,10 @@ Rest: Prescott 41 (Knights), Daniels 35 (Russini), Nix 32 (Brian), Cousins 28 (D
 **Shareable:**
 ```
 🏈 Wk15 Longest Pass: longest pass by a starting QB
-⚠️ TIE for 1st (no Wk15 tiebreak in the rules)
-🥇 Queen of the Damned: Brock Purdy, 50 yds (TIE for 1st)
-🥇 J's Pancakes: Josh Allen, 50 yds (TIE for 1st)
+🏆 Winner: J's Pancakes, Josh Allen, 50 yds
+🥈 Queen of the Damned: Brock Purdy, 50 yds
 🥉 True & Living 12th Gospel: Joe Burrow, 47 yds, 3 back
-(Final after MNF; pre-stat-correction)
+(Win per the owner, 12/23; week closed)
 ```
 
 ### Scouting accuracy
@@ -605,7 +604,7 @@ Wednesday add, not a bench promotion. Season: 45-40-4 (53%). Details in `scoutin
 
 Source accuracy (FLEX Concepcion vs. Burden; running record through Wk15), injury-tier tracker (Concepcion, Likely, St. Brown, Corum, Brown, Pickens) + Wk15 note, cross-week audit,
 "Our games, re-scored" (Wk15 row), final standings (in place of playoff odds), waiver log (Chiefs DEF; Since columns), scouting accuracy + `scouting/week-15.md`, league-decisions
-(Wks 1-15, manager habits), `challenges.md` (Wk15 tie). No trades (deadline passed 11/21).
+(Wks 1-15, manager habits), `challenges.md` (Wk15 tie, then the owner-reported win on 12/23). No trades (deadline passed 11/21).
 
 ### Hand-offs to pre-game
 
@@ -615,8 +614,8 @@ Source accuracy (FLEX Concepcion vs. Burden; running record through Wk15), injur
 
 ### Owner decisions (2026-12-22)
 
-1. **Longest Pass tie: let it stand** like Wk14; not asking the commissioner. Thu 12/24 stat corrections could still change it. Recorded above and in
-   `reference/challenges.md`.
+1. **Longest Pass tie: let it stand** like Wk14; not asking the commissioner. **Superseded 2026-12-23:** the owner reported that we won (Allen), and
+   closed out the week with no post-stat-correction re-run. Recorded above and in `reference/challenges.md`.
 2. **Lesson 1 (lock-day check): changed now, all seasons.** The lock-day check is a fixed **timed run at 8:45am PT every Sunday** (recurring Orca
    automation, moved from 8:30am to 8:45am PT, America/Los_Angeles), before the 10am PT lock; no longer a note to trigger by hand. Applied in
    `pre-game-check` (Step 4, "Lock-day check" bullet; Step 6 "Next check") and `season-lessons.md` (recurring mistake #5).

@@ -37,10 +37,10 @@ same way. This matches how the Wk3 (kicker) and Wk9 (incompletions) ties were al
 Owner decision (2026-12-14): it stays a tie; the owner will not ask the commissioner.
 Re-check 2026-12-15 (owner saw St. Brown at 20.5 on Yahoo): live Yahoo scrape and Sleeper both still show 20.2 (10 rec, 92 yds, 1 TD); still a tie, MNF final. Stat corrections finalize Thu 2026-12-17.
 
-**Week 15 (Longest Pass):** Josh Allen (ours) and Queen of the Damned's Brock Purdy tied for 1st at 50 yds (Sleeper `pass_lng`, final after MNF; Mahomes 19 on MNF
-was on our bench). Burrow (Gospel) 3rd at 47. No Wk15 tiebreak in the rules: shown as a tie.
-Owner decision (2026-12-22): it stays a tie, like Wk14; the owner will not ask the commissioner. Pre-stat-correction: the Thu 2026-12-24
-stat corrections could still change it (re-check with `run-challenge.js 15` after they post).
+**Week 15 (Longest Pass): WON by J's Pancakes (Josh Allen)** (source: owner, 2026-12-23; replaces the tie). Our data had Allen and
+Queen of the Damned's Brock Purdy tied for 1st at 50 yds (Sleeper `pass_lng`, final after MNF, pre-stat-correction; Mahomes 19 on MNF was on our bench), Burrow (Gospel)
+3rd at 47. Owner decision (2026-12-22) had been to let the tie stand like Wk14. On 2026-12-23 the owner reported that we won; how the tie was settled was not
+recorded. The owner closed out the week: no post-stat-correction re-run.
 
 ## Resolved: superflex / IDP mismatch (flagged 2026-08-18, fixed 2026-08-26)
 
