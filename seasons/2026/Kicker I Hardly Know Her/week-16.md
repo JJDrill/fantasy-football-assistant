@@ -141,6 +141,14 @@ Report: `seasons/2026/Kicker I Hardly Know Her/week-16-pregame-2.html`.
 kickoff, so flag it at the top if he isn't. (2) Re-check Judkins (concussion protocol, Thursday practice report). Marks is the pick unless Judkins is a full
 participant and cleared. Also look at Chase Brown, St. Brown and Concepcion on the Thursday reports.
 
+## Owner moves verified (2026-12-23, Wed PT; `get-matchup 16`)
+
+**GO: all 3 approved swaps are in Yahoo.** Marks is at RB with Chase Brown on BN, Burden is at WR with St. Brown on BN, and the Bucs DEF starts with the Chiefs on BN.
+Starters: Allen (QB), Corum and Marks (RB), Pickens and Burden (WR), Likely (TE), Concepcion (W/R/T, Q knee, already known; conditional Wallace plan stands), McLaughlin (K),
+Bucs (DEF). **No empty or inactive starters.** Nothing else changed: same 14 active players plus Judkins (Q) and Loveland (no tag) on IR, so adds are still blocked until
+they move to BN. Bench: St. Brown (Q), Chase Brown (Q), Mahomes, Barner, Chiefs DEF.
+The Thu 3pm PT hand-off item (1) is done. Item (2), Judkins and the Thursday reports, still stands.
+
 ## Injury/Availability Report (cached)
 
 | Player(s) | Yahoo tag | Finding | Checked | Source |
