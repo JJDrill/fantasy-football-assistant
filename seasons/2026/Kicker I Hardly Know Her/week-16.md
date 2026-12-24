@@ -133,6 +133,14 @@ Outdoor games with our passing/kicking players: BUF at DEN (Allen, Fri), GB at C
 
 Report: `seasons/2026/Kicker I Hardly Know Her/week-16-pregame-2.html`.
 
+**Owner decision (2026-12-23, after check #2):** the owner **approved all 3 swaps** and will make them in Yahoo: **Marks over Chase Brown at RB** (before Thu 12/24
+5:15pm PT), **Burden over St. Brown at WR** (before Fri 12/25 10:00am PT), **Bucs DEF over Chiefs DEF** (before Sun 12/27 10:00am PT). Not yet verified in Yahoo
+(no Yahoo scripts run for this note). Decision 4 (conditional Wallace add) and decision 5 (process change) are still open.
+
+**Hand-off to the Thu 12/24 3:00pm PT re-check:** (1) verify with `get-matchup 16` that all 3 swaps are in Yahoo. Marks must be in the RB slot before his 5:15pm PT
+kickoff, so flag it at the top if he isn't. (2) Re-check Judkins (concussion protocol, Thursday practice report). Marks is the pick unless Judkins is a full
+participant and cleared. Also look at Chase Brown, St. Brown and Concepcion on the Thursday reports.
+
 ## Injury/Availability Report (cached)
 
 | Player(s) | Yahoo tag | Finding | Checked | Source |
