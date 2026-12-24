@@ -1,0 +1,293 @@
+{
+  "title": "Week 16 pre-game check #3",
+  "subtitle": "Kicker? I Hardly Know Her · Consolation Bracket · J's Pancakes (7) vs. THE Lil Unk Rayrays (6) · Thu 12/24 3pm PT",
+  "banner": {
+    "tone": "bad",
+    "headline": "NO-GO: 1 change needed in Yahoo",
+    "detail": "Chase Brown in at RB for Woody Marks, before Thu 12/24 5:15pm PT."
+  },
+  "notices": [
+    {
+      "tone": "warn",
+      "text": "This reverses Wednesday's RB swap: Chase Brown practiced in full today. He is still Questionable."
+    },
+    {
+      "tone": "warn",
+      "text": "If Brown starts, check his status Sat 12/26 at 12:05pm PT. If he's out, Judkins can move from IR to BN (no drop) and start Sunday, if cleared."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Lineup by slot",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Slot",
+            "Player",
+            "ECR",
+            "Game (PT)",
+            "Status",
+            "Action"
+          ],
+          "rows": [
+            {
+              "tone": "good",
+              "cells": [
+                "QB",
+                "Josh Allen",
+                "QB1",
+                "Fri 1:30pm at DEN",
+                "",
+                "Keep"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "RB",
+                "Blake Corum",
+                "RB10 / FLEX14",
+                "Fri 5:15pm at SEA",
+                "",
+                "Keep"
+              ]
+            },
+            {
+              "tone": "bad",
+              "cells": [
+                "RB",
+                "Woody Marks",
+                "RB35 / FLEX79",
+                "Thu 5:15pm at PHI",
+                "Healthy",
+                "Bench; start Chase Brown (RB39, Q ankle, Sat 1:30pm at IND)"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "WR",
+                "George Pickens",
+                "WR13 / FLEX32",
+                "Sun 5:20pm vs. JAX",
+                "",
+                "Keep"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "WR",
+                "Luther Burden III",
+                "WR17 / FLEX42",
+                "Fri 10:00am vs. GB",
+                "Wind",
+                "Keep"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "TE",
+                "Isaiah Likely",
+                "TE4 / FLEX49",
+                "Mon 5:15pm at DET",
+                "",
+                "Keep"
+              ]
+            },
+            {
+              "tone": "warn",
+              "cells": [
+                "W/R/T",
+                "KC Concepcion Jr.",
+                "WR26 / FLEX57",
+                "Sun 10:00am at BAL",
+                "Q knee, limited Wed/Thu",
+                "Hold for Friday's report"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "K",
+                "Chase McLaughlin",
+                "K13",
+                "Sun 10:00am at ATL",
+                "",
+                "Keep"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "DEF",
+                "Buccaneers",
+                "DST5",
+                "Sun 10:00am at ATL",
+                "",
+                "Keep"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Close calls",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "RB2",
+            "Chase Brown",
+            "Woody Marks",
+            "Quinshon Judkins"
+          ],
+          "rows": [
+            [
+              "ECR",
+              "RB39 (12-79)",
+              "RB35 (25-41)",
+              "RB34 (29-44)"
+            ],
+            [
+              "Implied total",
+              "CIN ~30.5",
+              "HOU ~22",
+              "CLE ~19"
+            ],
+            [
+              "Carries Wks 12-15",
+              "12 / 4 / 17 / 13",
+              "7 / 10 / 13 / 4",
+              "12 / 12 / out / out"
+            ],
+            [
+              "Half-PPR Wks 12-15",
+              "3.5 / 8.3 / 19.0 / 10.1",
+              "6.8 / 6.9 / 7.0 / 3.1",
+              "7.6 / 9.4 / out / out"
+            ],
+            [
+              "Health tier",
+              "Medium: full Thu, Questionable",
+              "Low",
+              "Medium: full Wed/Thu"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**RB2: Chase Brown.** All three are inside the ~8-spot RB window, so usage decides. Brown has the lead role and the best scoring environment; Marks is splitting carries with Jawhar Jordan.",
+            "**Risk:** Rapoport called Brown \"very much in doubt\" earlier Thursday. He could also be active but limited.",
+            "**FLEX:** Concepcion (FLEX57) vs. Harrison Wallace III (FLEX56, still a free agent). Coin flip; the owner's decision waits for Friday's report."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Opponent scouting",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lineup and scouting unchanged since check #2. Bijan Robinson (RB33) missed practice Wed and Thu. Caleb Williams (QB6) plays in the windy Chicago game."
+        }
+      ]
+    },
+    {
+      "heading": "Waivers and claims",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "No pending claims or trades, no owner transactions. Waiver priority 5.",
+            "Judkins (Q) and Loveland (no tag) in IR slots still block every add."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Injuries and weather",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Player",
+            "Finding (checked Thu 3:05pm PT)",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Chase Brown",
+              "Ankle: limited, limited, full; Questionable",
+              "Bengals"
+            ],
+            [
+              "Concepcion",
+              "Knee: limited Wed and Thu",
+              "Browns"
+            ],
+            [
+              "Judkins (IR)",
+              "Concussion: full Wed and Thu; clearance not reported",
+              "Browns"
+            ],
+            [
+              "Loveland (IR)",
+              "Cleared for Friday; pitch count expected",
+              "NBC Sports"
+            ],
+            [
+              "St. Brown (BN)",
+              "Broken rib; no practice Thu",
+              "NBC Sports"
+            ],
+            [
+              "Bijan Robinson (opp)",
+              "Knee: no practice Wed or Thu",
+              "BVM Sports"
+            ],
+            [
+              "Drake London (opp BN)",
+              "Concussion: limited Thu",
+              "Yahoo Sports"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Chicago, Fri:** ~30°F, wind 12-20 mph, gusts 25-29. Burden stays in.",
+            "**Denver, Fri:** ~43°F, 14 mph, some light rain earlier. **Baltimore, Sun:** 46-48°F, light wind."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Challenge",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "No $10 challenge in Week 16."
+        }
+      ]
+    },
+    {
+      "heading": "Next check",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Fri 12/25 2:30pm PT: Concepcion's final report and the Wallace decision (scheduled).",
+            "Sat 12/26 12:05pm PT: Chase Brown active or inactive (proposed, not scheduled).",
+            "Sun 12/27 8:45am PT: timed lock-day check (scheduled): inactives, ECR re-pull, weather."
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": "Generated 2026-12-24 from week-16.md (source of record)."
+}

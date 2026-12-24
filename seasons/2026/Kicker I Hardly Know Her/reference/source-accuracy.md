@@ -52,6 +52,7 @@ Sources:
 | 13 | Flex | Burden | Chase Brown | — (not compared: Burden 80% snaps / 7 tgt Wk12; Brown 59%) | Burden (FLEX37 vs. 39, 12/06) | — | — | Burden (ECR favorite in a coin flip, same kickoff; Chicago rain/wind flagged, not acted on) | 6.0 | 8.3 | — | ✗ | — | — | ✗ | 6.0 | 8.3 | — | ✗ | ✗ |
 | 14 | Flex | Marks (FA add 12/12) | Concepcion | — (not comparable: Marks new lead role, 44-53% snaps / 7-10 carries Wks 12-13; Concepcion 84-88% snaps, 3-8 tgt) | Marks (FLEX48 vs. 56 Thu, inside ~10; FLEX41 vs. 62 Sat, FLEX40 vs. 64 lock day, outside). **Vegas: Marks** (HOU ~24.0 vs. CLE ~20.5) | — | — | Marks (ECR; health tiebreak too: Concepcion Medium, limited Wed/Thu) | 7.0 | 12.4 | — | ✗ | — | — | ✗ | 7.0 | 12.4 | — | ✗ | ✗ |
 | 15 | Flex | Concepcion | Burden | Even (Burden 77% / 5 tgt Wk14; Concepcion 67% / 10 tgt, hamstring) | Burden by 1 (FLEX52 vs. 53, inside ~10; 12/16). Vegas: Burden (CHI ~26.25 vs. CLE ~18.6) | — | — | Concepcion (later kickoff, Rule 1 Flex; check #1, held Sat: no hamstring entry, no tag; Burden FLEX47 vs. 53 at lock, still inside) | 4.6 | 18.2 | — | ✓ | — | — | ✗ | 4.6 | 12.2 | — | ✓ | ✗ |
+| 16 | RB2 | Chase Brown | Marks | Chase Brown (71% snaps / 13 carries Wk15 vs. Marks 57% / 4, splitting with Jordan) | Marks (RB35 vs. RB39, 12/24; inside ~8). **Vegas: Brown** (CIN ~30.5 vs. HOU ~22) | — (Marks ~36.5-40.5 rush yds; Brown not found) | — | Pending owner, Thu 5:15pm PT (check #3 recommends Brown) | | | | | — | — | | | | | | |
 
 ## Running record
 

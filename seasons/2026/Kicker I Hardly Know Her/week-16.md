@@ -1,5 +1,95 @@
 # Week 16 — vs. THE Lil Unk Rayrays (7-8), Consolation Bracket
 
+## Pre-game check #3 (2026-12-24, Thu 3:03pm PT; `pre-game-check`, Thursday re-check before the 5:15pm PT lock)
+
+**Result: NO-GO: 1 change recommended, before Thu 12/24 5:15pm PT: Chase Brown → RB, Woody Marks → BN.** This reverses the RB swap approved Wed 12/23, because today's
+injury report changed the facts. All 3 approved swaps are still in Yahoo (`get-matchup 16`). Owner's call; nothing changed in Yahoo.
+
+Scripts (all worked): `get-matchup 16`, `get-alerts 16 3`, `get-free-agents WR`, `fantasypros-ecr` (Wk16, **12/24, 29-38 experts**), Sleeper usage Wks 12-15.
+
+### The RB2 call: Chase Brown vs. Marks vs. Judkins
+
+| | Chase Brown | Woody Marks | Quinshon Judkins (IR slot) |
+|---|---|---|---|
+| ECR 12/24 | RB39 (range 12-79; was RB55 on 12/23) | RB35 (25-41) | RB34 (29-44) |
+| Implied total | CIN ~30.5 | HOU ~22 | CLE ~19 |
+| Usage Wks 12-15 | 12/4/17/13 carries; 59/64/82/71% snaps | 7/10/13/4 carries; 44/53/50/57% snaps | 12/12 carries Wks 12-13, then out |
+| Half-PPR Wks 12-15 | 3.5 / 8.3 / 19.0 / 10.1 | 6.8 / 6.9 / 7.0 / 3.1 | 7.6 / 9.4 / — / — |
+| Health | Ankle: limited Tue/Wed, **FULL Thu**, Questionable. Tier Medium | Not on the report. Low | Concussion: **FULL Wed and Thu**, not reported cleared. Medium |
+| Kickoff (PT) | Sat 1:30pm | **Thu 5:15pm** | Sun 10:00am |
+
+- **Decision: Chase Brown.** The three are within 5 ECR spots, inside the ~8-spot RB window, so usage decides, and Brown has the clear lead role. Vegas agrees by ~8.5 points.
+  Marks is now splitting work with Jawhar Jordan (4 carries vs. Jordan's 5 in Wk15); his rushing prop is only ~36.5-40.5 yards.
+- **Why ECR may lag:** Brown's 12-79 range mixes experts who assume he sits with those who assume he plays. NBC calls him an RB2/FLEX if active.
+- **Safety net:** if Brown is inactive Saturday (list ~12:00pm PT), Judkins (RB34, level with Marks) can replace him: Judkins IR → BN uses our one open roster spot, **no drop
+  needed**, then → RB before Sun 10:00am PT. This depends on Judkins being cleared. Starting Marks tonight gives up both options.
+- **The risk:** Rapoport said Thursday Brown was "very much in doubt". Coach Zac Taylor "feels good" about him, and the full practice was reported after both. He could be active but limited,
+  and Judkins can't cover that once Brown kicks off.
+- Wed's plan was to start Marks unless Judkins and Brown both practiced in full. Both did (though Judkins' formal clearance hasn't been reported).
+
+### Lineup by slot (ECR 12/24)
+
+| Slot | Player | ECR | Kickoff (PT) | Status | Action |
+|---|---|---|---|---|---|
+| QB | Allen | QB1 | Fri 1:30pm | Not among the Bills' designations found | keep (Mahomes QB14) |
+| RB | Corum | RB10 | Fri 5:15pm | Not listed; Adams out | keep |
+| RB | **Marks** | RB35 | **Thu 5:15pm** | Healthy | **→ BN; Chase Brown (RB39, Q) in** |
+| WR | Pickens | WR13 | Sun 5:20pm | No tag | keep |
+| WR | Burden | WR17 | Fri 10:00am | No tag; not on the Bears report found | keep |
+| TE | Likely | TE4 | Mon 5:15pm | No tag | keep |
+| W/R/T | Concepcion | WR26 / FLEX57 | Sun 10:00am | Q, knee: limited Wed and Thu | hold until Friday's report |
+| K | McLaughlin | K13 | Sun 10:00am | No tag | keep |
+| DEF | Buccaneers | DST5 | Sun 10:00am | | keep (Chiefs DST27) |
+
+Bench: St. Brown WR40 / FLEX88 (broken rib, no practice Thu), Barner TE20, Mahomes QB14, Chiefs DST27; IR: Judkins RB34, Loveland TE25 (cleared, pitch count expected).
+
+### Concepcion and Wallace (decision still waits for Friday)
+
+Concepcion was limited Wed and Thu (knee). Harrison Wallace III is **still a free agent**, FLEX56 vs. Concepcion's FLEX57: still a coin flip. Nothing material changed, so the owner's decision
+stands and the Fri 2:30pm PT check handles it. St. Brown is now a less likely FLEX fallback. If Judkins is moved to BN for the RB safety net, the Wallace plan needs the same total
+drops as before (2).
+
+### Alerts, trades, waivers
+
+- No owner transactions and no pending claims or trades. Waiver priority 5. Trade deadline has passed.
+- Drop trends: Chiefs DEF (17k drops) is benched; Bucs DEF is ordinary streaming churn (5.4k drops vs. 4.8k adds, still DST5); Marks (5.4k drops) fits his shrinking role. Loveland adds follow his clearance.
+- IR still blocks adds: Judkins is Q and Loveland has no tag.
+
+### Opponent (Rayrays)
+
+Unchanged lineup. **Bijan Robinson missed practice Wed and Thu** (knee; RB33), day-to-day. London was limited (concussion; bench). Caleb Williams QB6, in the windy Chicago game.
+
+### Weather and Vegas
+
+- **GB at CHI (Fri): flag.** ~30°F, wind forecasts 12-20 mph, gusts 25-29, no rain. Burden stays: WR17 vs. the next option at WR26 (Concepcion, Q).
+- BUF at DEN (Fri): ~43°F, 14 mph, 45% chance of light rain earlier in the day. CLE at BAL (Sun): 46-48°F, 3-5 mph, up to 18% rain. No action on either.
+- Lines are close to Wednesday's: HOU -7 to -7.5 / 36-37.5; CIN -7 to -7.5 / 53.5; TB -2.5 to -3.5 / 42.5; BAL -2.5 to -3 / 40.5-41.5.
+
+### Challenge
+
+No $10 challenge in Wk16.
+
+### Open to-dos
+
+| Item | Status |
+|---|---|
+| Verify the 3 approved swaps | **Done**: all in |
+| Re-check Judkins and Chase Brown before Marks locks | **Done**: both full Thu; recommendation changed to Chase Brown |
+| Weather | **Done** (above); refresh Sunday |
+| Wk15 Longest Pass re-run | **Dropped**: owner closed the week 12/23 |
+| Conditional Wallace add | **Carried over** to Fri 12/25 2:30pm PT (automation enabled) |
+| Chase Brown active/inactive | **New**: Sat 12/26 ~12:00pm PT. No timed check exists; the owner needs to look or approve one |
+| Lock-day check | Sun 12/27 8:45am PT, timed run (enabled) |
+| Season-end review items | **Carried over** to the season-end review |
+
+### Decisions for the owner
+
+1. **Chase Brown → RB, Marks → BN. Before Thu 12/24 5:15pm PT.** Recommended. Doing nothing keeps Marks, who locks at kickoff.
+2. **If 1 is done: a one-off check Sat 12/26 12:05pm PT** for Brown's status (he locks 1:30pm PT). Recommended. If he's inactive: Judkins → BN, then → RB before Sun 10:00am PT.
+3. **Wallace for Concepcion:** nothing to do until Friday's report.
+
+No process changes proposed. Report: `seasons/2026/Kicker I Hardly Know Her/week-16-pregame-3.html`.
+
 ## Pre-game check #2 (2026-12-23, Wed PT; `pre-game-check`, full first-of-week check, redone against the real matchup)
 
 **We DO have a Week 16 game: Consolation Bracket (5th-place bracket), J's Pancakes (7 seed) vs. THE Lil Unk Rayrays (6 seed).** The owner saw it in Yahoo; check #1
@@ -157,15 +247,16 @@ our team page ("Week N vs <team>") before anything says "no game". Applied in `p
 
 | Player(s) | Yahoo tag | Finding | Checked | Source |
 |---|---|---|---|---|
-| Amon-Ra St. Brown (WR, starter) | Q | Ribs, left Wk15 SNF in the 2nd quarter (42% snaps). Campbell: not long term, re-evaluated mid-week; Wk16 (MNF) status TBD. Tier: High until he practices | 2026-12-23 PT | [theScore](https://thescore.com/nfl/news/3689773/lions-st-brown-ruled-out-vs-vikings-with-injured-ribs); [Fantasy Footballers](https://www.thefantasyfootballers.com/news/654520/amon-ra-st-brown-injury-downplayed-but-week-16-status-tbd/) |
-| Chase Brown (RB, starter) | Q | Ankle, hurt late Sun 12/20 (Sleeper: Q, ankle). ECR RB55 (range 15-79). Tier: High | 2026-12-23 PT | [Fantasy Footballers](https://www.thefantasyfootballers.com/news/654314/chase-brown-hurts-ankle-late-sunday/) (Tier 2); Sleeper |
-| KC Concepcion Jr. (W/R/T, starter) | Q | Knee (Sleeper). No 2026 report found yet; played Wk15 (75% snaps). Tier: Medium pending Friday report | 2026-12-23 PT | Yahoo (`get-matchup 16`); Sleeper |
-| Quinshon Judkins (IR) | Q | Concussion protocol, missed Wks 14-15; Monken expected him at practice Wed | 2026-12-23 PT | [ClutchPoints](https://clutchpoints.com/nfl/cleveland-browns/browns-todd-monken-gives-positive-quinshon-judkins-injury-update-after-missing-giants-game) |
-| Colston Loveland (IR) | none | No tag now, so not IR-eligible; TE36 | 2026-12-23 PT | Yahoo (`get-matchup 16`) |
+| Amon-Ra St. Brown (WR, BN) | Q | **Broken rib**; no practice Thu 12/24; playing MNF depends on pain tolerance. Tier: High | 2026-12-24 3:05pm PT | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/amon-ra-st-brown-has-broken-rib-dnp-on-thu) |
+| Chase Brown (RB, BN) | Q | Ankle: limited Tue/Wed, **full Thu**, Questionable. Taylor "feels good"; Rapoport earlier "very much in doubt". Tier: Medium (play risk Medium, limited risk Medium) | 2026-12-24 3:05pm PT | [Bengals](https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals); [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/chase-brown-ankle-upgrades-to-full-questionable) |
+| KC Concepcion Jr. (W/R/T, starter) | Q | Knee: limited Wed and Thu. Tier: Medium pending Friday | 2026-12-24 3:05pm PT | [Browns](https://www.clevelandbrowns.com/team/injury-report/week/REG-16) |
+| Quinshon Judkins (IR) | Q | Concussion: full Wed and Thu; formal clearance not reported. Tier: Medium | 2026-12-24 3:05pm PT | [Browns](https://www.clevelandbrowns.com/team/injury-report/week/REG-16) |
+| Colston Loveland (IR) | none | Knee (MCL): cleared for Fri, pitch count expected; TE25 | 2026-12-24 3:05pm PT | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/colston-loveland-knee-cleared-to-play-in-week-16) |
 | Ollie Gordon II (FA) | Q | Ankle, 0 snaps Wk15; Achane on IR (ACL) | 2026-12-23 PT | Sleeper |
-| Allen, Corum, Pickens, Likely, Burden, Marks, McLaughlin | none | No tag | 2026-12-23 PT | Yahoo (`get-matchup 16`) |
-| Rayrays: Bijan Robinson (RB) | Q | Knee (knee-to-knee in Wk15), day-to-day | 2026-12-21 | [Field Level Media](https://fieldlevelmedia.com/news/falcons-bijan-robinson-day-to-day-drake-london-in-protocol/) |
-| Rayrays: Drake London (BN) | Q | Concussion protocol | 2026-12-21 | [Field Level Media](https://fieldlevelmedia.com/news/falcons-bijan-robinson-day-to-day-drake-london-in-protocol/) |
+| Allen, Corum, Pickens, Likely, Burden, McLaughlin | none | No tag | 2026-12-24 3:05pm PT | Yahoo (`get-matchup 16`) |
+| Woody Marks (RB, starter) | none | Not on the Texans' final report | 2026-12-24 3:05pm PT | [Texans](https://www.houstontexans.com/team/injury-report/) |
+| Rayrays: Bijan Robinson (RB) | Q | Knee: missed practice Wed and Thu, day-to-day | 2026-12-24 3:05pm PT | [BVM Sports](https://bvmsports.com/2026/12/24/falcons-injury-report-bijan-robinson-misses-practice-again/) (Tier 2) |
+| Rayrays: Drake London (BN) | Q | Concussion: limited Thu | 2026-12-24 3:05pm PT | [Yahoo](https://sports.yahoo.com/nfl/articles/falcons-bijan-robinson-drake-london-191328493.html) |
 
 ## Pre-game check #1 (2026-12-23, Wed PT; `pre-game-check`, first check of the week) — ⚠️ SUPERSEDED by check #2
 
