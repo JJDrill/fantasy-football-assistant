@@ -36,6 +36,13 @@ either individually, use those skills directly instead.
    Try each; note which succeed and which fall back (missing script, expired session,
    Yahoo API not yet approved — all expected until OAuth + Yahoo API approval is done).
 
+   **"No matchup found" in Weeks 15-17 is not proof of no game** (added 2026-12-23, Wk16 check #2 proposal 5, owner
+   approved; all seasons). When `get-matchup.js` (or `get-alerts.js`) says "No matchup found" in a playoff week, open our
+   team page (`/f1/109715/2`) and look for "Week N vs <team>" before writing "no game". Seeds 5-8 play a Consolation
+   Bracket in Wks 16-17. Wk16 check #1 wrote "eliminated, no game" because the scraper missed the consolation list; the
+   owner caught it in Yahoo. If the team page shows an opponent, treat the script result as a scraper bug: fix it or work
+   from the team page, and run the full check against that matchup.
+
 3. **Ask only for what live data couldn't get, in ONE combined message, before any
    analysis.** When every script in Step 2 worked, ask nothing and go straight to Step 4
    (changed 2026-10-08: the user doesn't want to be asked about trades or concerns).

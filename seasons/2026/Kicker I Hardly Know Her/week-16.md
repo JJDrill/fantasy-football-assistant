@@ -149,6 +149,10 @@ Bucs (DEF). **No empty or inactive starters.** Nothing else changed: same 14 act
 they move to BN. Bench: St. Brown (Q), Chase Brown (Q), Mahomes, Barner, Chiefs DEF.
 The Thu 3pm PT hand-off item (1) is done. Item (2), Judkins and the Thursday reports, still stands.
 
+**Owner decision (2026-12-23): proposal 5 approved, all seasons.** In Weeks 15-17, a "No matchup found" from `get-matchup.js` or `get-alerts.js` gets confirmed on
+our team page ("Week N vs <team>") before anything says "no game". Applied in `pre-game-check` (Step 2, after "Try each") and `post-game-check` (Step 2, after the
+`get-alerts` bullet). Decision 4 (conditional Wallace add) is still open.
+
 ## Injury/Availability Report (cached)
 
 | Player(s) | Yahoo tag | Finding | Checked | Source |

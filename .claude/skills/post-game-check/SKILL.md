@@ -24,6 +24,11 @@ Chains `weekly-recap` and `challenge-tracker`.
    - `yahoo/get-matchup.js <week>` and `yahoo/get-scoreboard.js <week>` (box score, final)
    - `yahoo/run-challenge.js <week>` (challenge result, plus every team's starters/bench)
    - `yahoo/get-alerts.js <next week> 7` (our adds/drops/trades during the week, with timestamps)
+   - **"No matchup found" in Weeks 15-17 is not proof of no game** (added 2026-12-23, Wk16 proposal 5, owner approved;
+     all seasons). If `get-matchup.js` or `get-alerts.js <next week>` says "No matchup found" for a playoff week, open our
+     team page (`/f1/109715/2`) and look for "Week N vs <team>" before writing "no game" or "no next-week matchup" in
+     the hand-offs. Seeds 5-8 play a Consolation Bracket in Wks 16-17. The Wk15 post-game read `get-alerts 16`'s error as
+     "eliminated, no Wk16 game", but we had a consolation game.
    - Sleeper weekly stats (`yahoo/sleeper-stats.js` → `getWeekStats`) for snaps, carries
      and targets
    - **Any game still live (usually MNF)?** (owner decision 2026-12-15, all seasons; Wk14's first run missed Gospel's Meyers
