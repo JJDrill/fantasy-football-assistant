@@ -36,6 +36,7 @@ async function main() {
 
       const result = {
         week: Number(week),
+        bracket: matchup.bracket,
         userTeam: userRoster,
         opponent: opponentRoster,
       };

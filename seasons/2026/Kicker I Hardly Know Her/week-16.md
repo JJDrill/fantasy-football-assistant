@@ -1,8 +1,157 @@
-# Week 16 — no matchup (eliminated, 6-9, 7th)
+# Week 16 — vs. THE Lil Unk Rayrays (7-8), Consolation Bracket
 
-## Pre-game check #1 (2026-12-23, Wed PT; `pre-game-check`, first check of the week)
+## Pre-game check #2 (2026-12-23, Wed PT; `pre-game-check`, full first-of-week check, redone against the real matchup)
 
-**Result: GO, nothing to set. We have no Week 16 game.** Yahoo shows no Wk16 matchup for us (eliminated; Wks 16-17 are the top 4's playoffs: Knights, Russini,
+**We DO have a Week 16 game: Consolation Bracket (5th-place bracket), J's Pancakes (7 seed) vs. THE Lil Unk Rayrays (6 seed).** The owner saw it in Yahoo; check #1
+missed it. **Result: NO-GO: 3 changes needed in Yahoo** (below). Nothing asked of the owner during the check.
+
+### Why check #1 missed the matchup (and the fix)
+
+- `yahoo/pages/matchup-page.js` `getPairings()` reads the league home page's matchups widget with the selector `.matchups-body ul.List > li.Listitem`. In playoff weeks
+  the widget splits into a **"Championship Bracket"** list and a **"Consolation Bracket"** list. The consolation games sit in a second `<ul class="List-rich">`, so the
+  old selector only returned the 2 championship semifinals. `findUserMatchup()` found no game for team 2 and every script threw "No matchup found for team 2 in week 16".
+  The team page (`/f1/109715/2`) showed "Week 16 vs THE Lil Unk Rayrays • 6th" all along.
+- The same bug hit `get-alerts.js`, `get-scoreboard.js`, `scout-league.js` and `grade-league-decisions.js` (all use `getPairings`). The Wk15 post-game also saw
+  `get-alerts 16` fail and read it as "eliminated, no game".
+- **Fix:** the selector is now `.matchups-body li.Listitem` (every list in the widget), duplicate pairings are dropped, and each pairing carries a `bracket` label
+  ("Championship Bracket" / "Consolation Bracket"; null in the regular season). `get-matchup.js` prints `bracket` too. Tests: `matchup-page.test.js` 4/4 pass (2 new).
+  Live check: `get-scoreboard 16` now returns all 4 games (2 championship, 2 consolation: us vs. Rayrays, Maria vs. Dusty).
+
+Scripts (one at a time, all worked after the fix): `get-scoreboard 16`, `get-matchup 16`, `get-alerts 16 7`, `fantasypros-ecr` (Wk16, **12/23, 14-18 experts**), `get-free-agents`
+(RB, WR, DEF), `get-yahoo-suggestions`, `scout-league 16`; Sleeper usage Wks 13-15. Vegas: bet365 lines as of 12/23
+([FOX Sports](https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games)).
+
+### Owner moves since the last check
+
+None (`userTeamTransactions` empty for 12/16-12/23; lineup is as left for Wk15).
+
+### Pending items, waivers, IR
+
+- **No pending claims or trades.** Waiver priority 5. Trade deadline passed Fri 11/21 (no trade-finder run; every `trades.md` entry was closed 11/25).
+- **IR is blocking every add (Error #845):** Judkins is tagged **Q** and Loveland has **no tag** (`get-matchup 16`), so neither is IR-eligible. Both must leave IR before
+  any pickup. We have 14 named active players (15 allowed), so moving both to BN needs **1 drop**, and each add after that needs another.
+- Free agents are immediate (FA, not waivers), except the Packers DEF (W, clears 12/25).
+
+### Kickoffs (PT) and Vegas (bet365, 12/23)
+
+| Kickoff (PT) | Game | Spread / total | Implied | Ours | Rayrays |
+|---|---|---|---|---|---|
+| **Thu 12/24 5:15pm** | HOU at PHI | HOU −7.5, 36.5 | HOU 22, PHI 14.5 | Marks (BN) | — |
+| **Fri 12/25 10:00am** | GB at CHI | CHI −3.5, 48.5 | CHI 26, GB 22.5 | **Burden** (BN→WR), Loveland (IR) | **Caleb Williams, Monangai** |
+| **Fri 12/25 1:30pm** | BUF at DEN | BUF −3.5, 52.5 | BUF 28, DEN 24.5 | **Allen** | Waddle (BN), Bills DEF (BN) |
+| **Fri 12/25 5:15pm** | LAR at SEA | SEA −3.5, 40.5 | SEA 22, LAR 18.5 | **Corum**, Barner (BN) | **Seahawks DEF** |
+| Sat 12/26 1:30pm | CIN at IND | CIN −7.5, 53.5 | CIN 30.5, IND 23 | Chase Brown | — |
+| Sat 12/26 5:00pm | WAS at MIN | MIN −6.5, 42.5 | MIN 24.5, WAS 18 | — | Okonkwo |
+| Sun 12/27 10:00am | TB at ATL | TB −2.5, 42.5 | TB 22.5, ATL 20 | McLaughlin, Bucs DEF | Bijan, London (BN) |
+| Sun 12/27 10:00am | CLE at BAL | BAL −2.5, 40.5 | BAL 21.5, CLE 19 | Concepcion, Judkins (IR) | — |
+| Sun 12/27 10:00am | CAR at PIT | CAR −2.5, 42.5 | CAR 22.5, PIT 20 | — | McMillan |
+| Sun 12/27 1:05pm | TEN at LV | LV −2.5, 51.5 | LV 27, TEN 24.5 | — | Ayomanor, Gay |
+| Sun 12/27 1:25pm | SF at KC | SF −3.5, 47.5 | SF 25.5, KC 22 | Chiefs DEF, Mahomes (BN) | — |
+| Sun 12/27 5:20pm | JAX at DAL | JAX −3.5, 54.5 | JAX 29, DAL 25.5 | Pickens | Javonte Williams |
+| Mon 12/28 5:15pm | NYG at DET | DET −5.5, 50.5 | DET 28, NYG 22.5 | Likely, St. Brown | — |
+
+Schedule: [FBSchedules](https://fbschedules.com/nfl-schedule-2026-week-16-tv-slate-finalized/), [CBS Sports](https://cbssports.com/nfl/news/2026-nfl-christmas-games-schedule-matchups-tv-channels).
+**Early locks for our starters:** Burden Fri 10:00am (once moved in), Allen Fri 1:30pm, Corum Fri 5:15pm. Marks locks Thu 5:15pm if he's going to start.
+
+### Lineup by slot (ECR 12/23)
+
+| Slot | As set | ECR | Recommended | ECR | Why |
+|---|---|---|---|---|---|
+| QB | Allen | QB1 | keep | | QB1, BUF ~28 |
+| RB | Corum | RB9 | keep | | 27 carries, 81% snaps in Wk15 |
+| RB | **Chase Brown (Q, ankle)** | RB55 (15-79) | **Woody Marks** | RB38 | Brown hurt his ankle Sun 12/20; ECR has him barely playing. See close call 1 |
+| WR | Pickens | WR13 | keep | | 11 targets in Wk15 |
+| WR | **St. Brown (Q, ribs)** | WR44 (4-49) | **Luther Burden III** | WR18 | St. Brown left Wk15 with ribs; status TBD for MNF. 26 spots, not close. **Before Fri 10:00am PT** |
+| TE | Likely | TE4 | keep | | top-3-ish TE; MNF |
+| W/R/T | Concepcion (Q, knee) | FLEX57 | keep for now | | Coin flip with Wallace (FA, FLEX55); see close call 2 |
+| K | McLaughlin | K12 | keep | | Kickers are interchangeable; adds are blocked anyway |
+| DEF | **Chiefs** | DST23 | **Buccaneers** | DST5 | vs. ATL ~20 with Bijan/London hurt; Chiefs face SF ~25.5. **Before Sun 10:00am PT** |
+
+Bench ranked: Mahomes QB16 (no use behind Allen), Barner TE20 (backup TE), Judkins RB34 (IR, concussion), Loveland TE36 (IR), St. Brown/Chase Brown after the swaps.
+
+### Close calls
+
+1. **RB2: Marks (RB38, healthy) vs. Judkins (RB34, IR, Q concussion) vs. Ollie Gordon (FA, RB27, Q ankle) vs. Chase Brown (RB55, Q ankle).**
+   - Marks vs. Judkins is inside the ~8-spot RB window. Usage: Marks 10/13/4 carries, 50-57% snaps, healthy (HOU ~22). Judkins missed Wks 14-15 (concussion);
+     Monken expected him back at practice Wed ([ClutchPoints](https://clutchpoints.com/nfl/cleveland-browns/browns-todd-monken-gives-positive-quinshon-judkins-injury-update-after-missing-giants-game)).
+     He carries the recently-returned bump, so health breaks the tie: **Marks.**
+   - Gordon is 11 spots ahead of Marks (outside the window), but he played 0 snaps in Wk15 (ankle, Q) and adding him costs 2 drops (IR cleanup + the add).
+     Achane is on IR (ACL), so Gordon's RB27 assumes he plays. Not worth it; his status won't be known until Friday, after Marks locks.
+   - **Marks locks Thu 5:15pm PT.** The Thu 3pm PT re-check sees the Thursday practice reports first. Unless Judkins is a full participant and Chase Brown is
+     practicing in full (unlikely), start Marks.
+2. **FLEX: Concepcion (FLEX57, Q knee) vs. Harrison Wallace III (FA, WR26/FLEX55, healthy, ARI at NO ~19).** Inside the ~10-spot FLEX window, same 10am kickoff.
+   Health would tip it to Wallace, but the add needs the IR cleanup and 2 drops (Chiefs DEF + Barner). **Plan: hold Concepcion; if he's limited/Q on Cleveland's
+   Friday report, do the IR cleanup and add Wallace** (Yahoo suggests the same add, dropping Barner). Gordon (FLEX61) is behind both.
+3. **St. Brown later:** if Detroit clears St. Brown by Saturday, he plays MNF (latest kickoff) and could replace Concepcion at FLEX. Burden still goes in Friday.
+
+### Waivers and Yahoo suggestions
+
+- **Top adds (all need the IR cleanup first):** Harrison Wallace III (WR26, conditional on Concepcion, above); Ollie Gordon II (RB27, Q ankle, not recommended);
+  Saints DEF (DST4, vs. ARI) and Lions DEF (DST6) are no better than Bucs (DST5).
+- **Drop order if needed:** Chiefs DEF (DST23, benched), Barner (TE20; Loveland covers TE once off IR), Mahomes (QB16, no use behind Allen).
+- **Yahoo suggestion: add Harrison Wallace III, drop AJ Barner.** Verdict: **reasonable, conditional.** Wallace is WR26/FLEX55, a coin flip with Concepcion. Do it only
+  if Concepcion is limited Friday, and only after moving Judkins and Loveland off IR (Error #845 otherwise).
+- Yahoo's sit/start tab: "TB", "KC" (DEF comparison). Matches Bucs over Chiefs.
+
+### Byes
+
+None: no NFL byes in Wks 16-17. No cover adds.
+
+### Challenge
+
+No $10 challenge in Wk16 (challenges ran Wks 1-15, `reference/challenges.md`). Nothing constrains the lineup.
+
+### Scouting (`team-scout`, `scouting/week-16.md`)
+
+Rayrays (7-8, 102.6 a game) forecast 110.6 as set vs. our 114.1 as set (about 107 after the fixes; season averages overstate our injured starters, so the real gap is a coin flip).
+Strengths: Caleb Williams QB5 (CHI ~26), Gay K2, Seahawks DST3. Weaknesses: Okonkwo TE27 (4.8 avg) vs. our Likely TE4; Bijan (Q, knee) and London (concussion)
+uncertain. Other consolation game: Maria (Barkley on IR in their FLEX) vs. Dusty. Wk17: Maria/Dusty winner (5th place) if we win, loser (7th place) if we lose.
+
+### Weather
+
+Outdoor games with our passing/kicking players: BUF at DEN (Allen, Fri), GB at CHI (Burden, Fri), CLE at BAL (Concepcion, Sun). Pickens (DAL), Likely (DET) and McLaughlin
+(ATL) are indoors. **No 2026 forecasts found yet** (search returned past seasons only); the Thu 3pm PT re-check looks again.
+
+### Open to-dos
+
+| Item | Status |
+|---|---|
+| Check #1 conclusions (no game; pause automations) | **Dropped**: wrong, superseded by this check |
+| Wk15 Longest Pass tie, Thu 12/24 stat corrections | **Carried over** to the one-off automation (Fri 12/25 9:00am PT) |
+| Thu 12/24 3:00pm PT re-check (automation) | **Carried over**: Thursday practice reports for Judkins, Chase Brown, St. Brown, Concepcion; Marks call before 5:15pm PT; weather |
+| Lock-day check | **Sun 12/27 8:45am PT, timed run** (automation enabled): inactives, ECR re-pull, Concepcion/Wallace call, weather |
+| Season-end review items | **Carried over** (the season isn't over: Wk17 is the consolation final) |
+
+### Decisions for the owner
+
+1. **Burden → WR, St. Brown → BN.** Before **Fri 12/25 10:00am PT**. Recommended.
+2. **Bucs DEF → DEF, Chiefs → BN.** Before **Sun 12/27 10:00am PT**. Recommended.
+3. **Marks → RB, Chase Brown → BN.** Before **Thu 12/24 5:15pm PT** (Marks' kickoff). Recommended, unless Thursday's reports show Judkins fully cleared (the Thu 3pm check will say).
+4. **Conditional, Friday/Sunday:** if Concepcion is limited/Q on Friday, move Judkins and Loveland to BN, drop Chiefs DEF and Barner, add Harrison Wallace III and start him at FLEX.
+5. **Process change (proposed, not applied):** in `pre-game-check` Step 2, if `get-matchup` says "No matchup found" in Wks 15-17, confirm on the team page
+   ("Week N vs ...") before writing "no game". Recommendation: adopt; the scraper fix covers this bracket layout, but a second check is cheap.
+
+Report: `seasons/2026/Kicker I Hardly Know Her/week-16-pregame-2.html`.
+
+## Injury/Availability Report (cached)
+
+| Player(s) | Yahoo tag | Finding | Checked | Source |
+|---|---|---|---|---|
+| Amon-Ra St. Brown (WR, starter) | Q | Ribs, left Wk15 SNF in the 2nd quarter (42% snaps). Campbell: not long term, re-evaluated mid-week; Wk16 (MNF) status TBD. Tier: High until he practices | 2026-12-23 PT | [theScore](https://thescore.com/nfl/news/3689773/lions-st-brown-ruled-out-vs-vikings-with-injured-ribs); [Fantasy Footballers](https://www.thefantasyfootballers.com/news/654520/amon-ra-st-brown-injury-downplayed-but-week-16-status-tbd/) |
+| Chase Brown (RB, starter) | Q | Ankle, hurt late Sun 12/20 (Sleeper: Q, ankle). ECR RB55 (range 15-79). Tier: High | 2026-12-23 PT | [Fantasy Footballers](https://www.thefantasyfootballers.com/news/654314/chase-brown-hurts-ankle-late-sunday/) (Tier 2); Sleeper |
+| KC Concepcion Jr. (W/R/T, starter) | Q | Knee (Sleeper). No 2026 report found yet; played Wk15 (75% snaps). Tier: Medium pending Friday report | 2026-12-23 PT | Yahoo (`get-matchup 16`); Sleeper |
+| Quinshon Judkins (IR) | Q | Concussion protocol, missed Wks 14-15; Monken expected him at practice Wed | 2026-12-23 PT | [ClutchPoints](https://clutchpoints.com/nfl/cleveland-browns/browns-todd-monken-gives-positive-quinshon-judkins-injury-update-after-missing-giants-game) |
+| Colston Loveland (IR) | none | No tag now, so not IR-eligible; TE36 | 2026-12-23 PT | Yahoo (`get-matchup 16`) |
+| Ollie Gordon II (FA) | Q | Ankle, 0 snaps Wk15; Achane on IR (ACL) | 2026-12-23 PT | Sleeper |
+| Allen, Corum, Pickens, Likely, Burden, Marks, McLaughlin | none | No tag | 2026-12-23 PT | Yahoo (`get-matchup 16`) |
+| Rayrays: Bijan Robinson (RB) | Q | Knee (knee-to-knee in Wk15), day-to-day | 2026-12-21 | [Field Level Media](https://fieldlevelmedia.com/news/falcons-bijan-robinson-day-to-day-drake-london-in-protocol/) |
+| Rayrays: Drake London (BN) | Q | Concussion protocol | 2026-12-21 | [Field Level Media](https://fieldlevelmedia.com/news/falcons-bijan-robinson-day-to-day-drake-london-in-protocol/) |
+
+## Pre-game check #1 (2026-12-23, Wed PT; `pre-game-check`, first check of the week) — ⚠️ SUPERSEDED by check #2
+
+> **Wrong: we do have a Wk16 game.** `get-matchup.js` missed the Consolation Bracket (scraper bug, fixed in check #2). Everything below about "no matchup", skipped steps and pausing automations is withdrawn. Kept as the record of what check #1 said.
+
+**Result (withdrawn): GO, nothing to set. We have no Week 16 game.** Yahoo shows no Wk16 matchup for us (eliminated; Wks 16-17 are the top 4's playoffs: Knights, Russini,
 Brigid, Queen). No $10 challenge this week (Wk15 Longest Pass was the last one, per `reference/challenges.md`). Nothing asked of the owner.
 
 Scripts (one at a time):

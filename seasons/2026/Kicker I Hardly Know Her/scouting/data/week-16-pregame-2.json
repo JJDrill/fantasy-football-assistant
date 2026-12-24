@@ -1,0 +1,76 @@
+{
+  "title": "Week 16 pre-game check #2",
+  "subtitle": "Kicker? I Hardly Know Her · Consolation Bracket · J's Pancakes (7) vs. THE Lil Unk Rayrays (6) · Wed 12/23 PT",
+  "banner": { "tone": "bad", "headline": "NO-GO: 3 changes needed in Yahoo", "detail": "1) Marks in at RB for Chase Brown, before Thu 12/24 5:15pm PT. 2) Burden in at WR for St. Brown, before Fri 12/25 10:00am PT. 3) Bucs DEF in for Chiefs, before Sun 12/27 10:00am PT." },
+  "notices": [
+    { "tone": "warn", "text": "Check #1 was wrong: we DO have a Week 16 game (Consolation Bracket). The scraper only read the Championship Bracket list; fixed." },
+    { "tone": "warn", "text": "Thursday lock: Marks plays Thu 5:15pm PT. Christmas locks: Burden 10:00am, Allen 1:30pm, Corum 5:15pm PT." },
+    { "tone": "warn", "text": "IR blocks every add (Error #845): Judkins (Q) and Loveland (no tag) must move to BN first, which needs 1 drop." }
+  ],
+  "sections": [
+    { "heading": "Lineup by slot", "blocks": [
+      { "type": "table", "columns": ["Slot", "Player", "ECR", "Game (PT)", "Tag", "Action"], "rows": [
+        { "tone": "good", "cells": ["QB", "Josh Allen", "QB1", "Fri 1:30pm at DEN (BUF ~28)", "", "Keep"] },
+        { "tone": "good", "cells": ["RB", "Blake Corum", "RB9 / FLEX13", "Fri 5:15pm at SEA (LAR ~18.5)", "", "Keep"] },
+        { "tone": "bad", "cells": ["RB", "Chase Brown", "RB55", "Sat 1:30pm at IND", "Q ankle", "Bench; start Woody Marks (RB38, Thu 5:15pm)"] },
+        { "tone": "bad", "cells": ["WR", "Amon-Ra St. Brown", "WR44", "Mon 5:15pm vs. NYG", "Q ribs", "Bench; start Luther Burden III (WR18, Fri 10am)"] },
+        { "tone": "good", "cells": ["WR", "George Pickens", "WR13", "Sun 5:20pm vs. JAX (DAL ~25.5)", "", "Keep"] },
+        { "tone": "good", "cells": ["TE", "Isaiah Likely", "TE4", "Mon 5:15pm at DET", "", "Keep"] },
+        { "tone": "warn", "cells": ["W/R/T", "KC Concepcion Jr.", "WR25 / FLEX57", "Sun 10am at BAL (CLE ~19)", "Q knee", "Keep; Wallace (FLEX55) if limited Friday"] },
+        { "tone": "good", "cells": ["K", "Chase McLaughlin", "K12", "Sun 10am at ATL", "", "Keep"] },
+        { "tone": "bad", "cells": ["DEF", "Chiefs", "DST23", "Sun 1:25pm vs. SF (~25.5)", "", "Bench; start Buccaneers (DST5)"] }
+      ] }
+    ] },
+    { "heading": "Close calls", "blocks": [
+      { "type": "list", "items": [
+        "**RB2:** Marks (RB38, healthy, 50-57% snaps) vs. Judkins (RB34, IR, concussion; Monken expected him at practice Wed). Inside the ~8-spot window; health breaks it: Marks. Gordon (FA, RB27) had 0 snaps in Wk15 (ankle) and costs 2 drops: pass. Thu 3pm check confirms before Marks locks.",
+        "**FLEX:** Concepcion (FLEX57, Q knee) vs. Harrison Wallace III (FA, FLEX55, healthy). Coin flip, same 10am kickoff. Hold Concepcion; if he's limited Friday, clear IR and add Wallace (drop Chiefs DEF + Barner).",
+        "**St. Brown:** if cleared by Saturday he plays MNF (latest kickoff) and can replace Concepcion at FLEX. Burden still goes in Friday."
+      ] }
+    ] },
+    { "heading": "Opponent scouting", "blocks": [
+      { "type": "stats", "items": [
+        { "label": "Forecast us (as set)", "value": "114.1" },
+        { "label": "Forecast Rayrays", "value": "110.6" },
+        { "label": "Rayrays record", "value": "7-8" }
+      ] },
+      { "type": "list", "items": [
+        "Strengths: Caleb Williams QB5 (CHI ~26), Matt Gay K2, Seahawks DST3, McMillan WR10.",
+        "Weaknesses: Okonkwo TE27 (4.8 avg) vs. our Likely TE4; Bijan (Q knee) and London (concussion) uncertain; thin WR2/FLEX.",
+        "Forecasts use season averages, so injured starters count in full on both sides. After our fixes it's close to a coin flip."
+      ] }
+    ] },
+    { "heading": "Waivers and claims", "blocks": [
+      { "type": "list", "items": [
+        "No pending claims or trades. Waiver priority 5. Trade deadline passed 11/21.",
+        "Any add first needs Judkins and Loveland moved off IR (1 drop), then 1 more drop per add. Drop order: Chiefs DEF, Barner, Mahomes.",
+        "Yahoo suggests: add Harrison Wallace III, drop AJ Barner. Verdict: reasonable, conditional on Concepcion's Friday status.",
+        "Ollie Gordon II (RB27, Q ankle): not recommended. Saints/Lions DEF: no better than Bucs."
+      ] }
+    ] },
+    { "heading": "Injuries and weather", "blocks": [
+      { "type": "table", "columns": ["Player", "Tag", "Finding"], "rows": [
+        ["St. Brown", "Q", "Ribs; not long term per Campbell; MNF status TBD"],
+        ["Chase Brown", "Q", "Ankle, hurt 12/20"],
+        ["Concepcion", "Q", "Knee; played 75% snaps Wk15; no report yet"],
+        ["Judkins (IR)", "Q", "Concussion; expected back at practice Wed"],
+        ["Loveland (IR)", "none", "Not IR-eligible"],
+        ["Bijan Robinson (opp)", "Q", "Knee, day-to-day"],
+        ["Drake London (opp BN)", "Q", "Concussion protocol"]
+      ] },
+      { "type": "text", "text": "Weather: no 2026 forecasts found yet for DEN, CHI, BAL (outdoor games with Allen, Burden, Concepcion). Re-checked Thursday." }
+    ] },
+    { "heading": "Challenge", "blocks": [ { "type": "text", "text": "No $10 challenge in Week 16 (challenges ran Weeks 1-15). Nothing constrains the lineup." } ] },
+    { "heading": "Why check #1 missed the game", "blocks": [
+      { "type": "text", "text": "The matchup scraper read only the first list in the league-home widget. In playoff weeks Yahoo shows a Championship Bracket list and a separate Consolation Bracket list. Fixed in yahoo/pages/matchup-page.js: reads every list, tags each game with its bracket, drops duplicates. Tests pass; get-scoreboard 16 now shows all 4 games." }
+    ] },
+    { "heading": "Next check", "blocks": [
+      { "type": "list", "items": [
+        "Thu 12/24 3:00pm PT re-check: Thursday practice reports (Judkins, Chase Brown, St. Brown, Concepcion), Marks call before 5:15pm PT, weather.",
+        "Fri 12/25 9:00am PT: Wk15 Longest Pass final after stat corrections.",
+        "Sun 12/27 8:45am PT: timed lock-day check (inactives, ECR re-pull, Concepcion/Wallace call)."
+      ] }
+    ] }
+  ],
+  "footer": "Generated 2026-12-23 from week-16.md (source of record)."
+}

@@ -151,3 +151,8 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 15 | True & Living 12th Gospel | strength | Cook + Watson + McBride score 45+ combined | 11.5 + 14.6 + 10.1 = 36.2 (Cook 20 carries for 115, no TD; McBride 11 targets, no TD) | miss |
 | 15 | True & Living 12th Gospel | score | Gospel scores under 115 (forecast 108.1 as set) | 87.68 (Love 27.3 on BN behind Burrow 17.18) | hit |
 | 15 | J's Pancakes vs. Gospel | winner | We win (forecast ~115.9 fixed vs. ~108.1) | W 106.04-87.68 | hit |
+| 16 | THE Lil Unk Rayrays | manager | Rayrays start Braelon Allen (RB23) by lock, over Monangai (RB26) or an injured Bijan | | |
+| 16 | THE Lil Unk Rayrays | strength | Caleb Williams + McMillan score 35+ combined (QB5, WR10; CHI ~26, CAR ~22.5) | | |
+| 16 | THE Lil Unk Rayrays | weakness | Okonkwo (TE27, 4.8 avg) scores under 6 | | |
+| 16 | THE Lil Unk Rayrays | score | Rayrays score under 115 (forecast 110.6 as set) | | |
+| 16 | J's Pancakes vs. Rayrays | winner | We win, if the 3 recommended swaps are made (Burden, Marks/RB2, Bucs DEF) | | |
