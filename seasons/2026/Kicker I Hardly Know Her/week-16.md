@@ -1,5 +1,28 @@
 # Week 16 — vs. THE Lil Unk Rayrays (7-8), Consolation Bracket
 
+## Friday check (2026-12-25, Fri 2:30pm PT; `get-matchup 16`, `fantasypros-ecr` FLEX; no moves made)
+
+**Recommendation: keep the plan.** Concepcion stays at FLEX now. On **Sat 12/26**, swap **Chase Brown in for Concepcion if Brown is on the active list (~12:00pm PT)**, before Brown's
+**1:30pm PT** kickoff. The Sat 12:05pm PT check handles it. If Brown is inactive, Concepcion starts (Sun 10:00am PT lock). **No add or drop is needed:** Concepcion has no
+designation, so the Wallace and Judkins backups aren't triggered.
+
+**Live lineup (`get-matchup 16`, 2:30pm PT): unchanged.** Allen (live, 3.54), Corum, Marks (8.9, final), Pickens, Burden (3.7, final), Likely, Concepcion (W/R/T), McLaughlin, Bucs DEF. Bench: St. Brown (Q),
+Chase Brown (Q), Mahomes, Barner, Loveland (3.7, final), Chiefs DEF. IR: Judkins. No empty or inactive starters. Opponent: Bijan and London are now **O** (on BN); Braelon Allen starts at RB (our "manager" prediction).
+
+| Player | Final practice / designation | Yahoo tag | FLEX ECR 12/25 (40 experts) | Locks (PT) |
+|---|---|---|---|---|
+| **KC Concepcion Jr.** (W/R/T) | Knee; **no designation**: off the Browns' final report, will play ([RotoBaller](https://www.rotoballer.com/player-news/kc-concepcion-off-the-injury-report-will-play-sunday-in-baltimore/2030782)). Tier: Medium (limited earlier in the week) | none (Q cleared) | FLEX60 (52-76) | Sun 10:00am |
+| **Chase Brown** (BN) | Ankle: limited Tue/Wed, full Thu, **Questionable**, trending toward playing; Rapoport: "very much in doubt" ([ESPN](https://www.espn.com/nfl/story/_/id/50874917/bengals-rb-chase-brown-ankle-questionable-vs-colts), [CBS](https://www.cbssports.com/fantasy/football/news/bengals-chase-brown-officially-questionable-for-saturday/)) | Q | FLEX50 (15-171) | Sat 1:30pm |
+| **Quinshon Judkins** (IR) | Concussion: full all week, **no designation**, set to return ([Browns Nation](https://www.brownsnation.com/2-browns-players-ruled-out-for-ravens-game/)) | none | FLEX81 (60-106) | Sun 10:00am |
+| **Amon-Ra St. Brown** (BN) | Rib: tests show no long-term problem; Campbell won't commit; Lions' final report not out yet (MNF) ([TSN](https://www.tsn.ca/nfl/article/report-lions-wr-st-brown-gets-good-news-on-injury-has-chance-to-face-giants-n1-50852208)) | Q | FLEX66 (11-104) | Mon 5:15pm |
+| Harrison Wallace III (FA) | Not on Arizona's report | — | FLEX57 (52-68) | Sun 10:00am |
+
+- **Why no backup:** Concepcion is healthy enough to play and has no tag. Wallace is 3 FLEX spots ahead, a coin flip, and costs 2 drops. Judkins (FLEX81) ranks well below Concepcion.
+- **IR note:** Judkins now has **no tag**, so he isn't IR-eligible and still blocks every add (Error #845). The bench is full, so moving him to BN needs a drop. It only matters if an add is wanted.
+- **St. Brown:** a Monday fallback only if Brown and Concepcion both fall through, and Monday's status is still open. Not part of the plan.
+
+**Next:** Sat 12/26 12:05pm PT, Brown's active/inactive status (one-off check); Sun 12/27 8:45am PT, timed lock-day check (Concepcion inactives, weather).
+
 ## Owner move verified + Saturday plan approved (2026-12-25, Fri 9:01am PT; `get-matchup 16`, `get-alerts 16 2`)
 
 - **Owner move: Loveland IR → BN. Verified**, before his Fri 10:00am PT lock. Reason: keep adds possible later this week (FLEX follow-up below). No one was dropped (same 16 players, no transactions),
