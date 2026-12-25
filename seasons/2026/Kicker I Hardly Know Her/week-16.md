@@ -1,5 +1,35 @@
 # Week 16 — vs. THE Lil Unk Rayrays (7-8), Consolation Bracket
 
+## FLEX follow-up (2026-12-25, Fri 8:55am PT; owner's questions: Barner? a free agent? Pickens at FLEX?)
+
+**Recommendation: keep Concepcion at FLEX for now, and switch to Chase Brown Sat 12/26 if he's on the active list (~12:00pm PT), before his 1:30pm PT lock.** No add or drop needed.
+
+**Live lineup (`get-matchup 16`, read twice, last 8:56am PT): unchanged since check #3.** Marks stayed at RB and scored **8.9** (17 carries, 68 yds; 2 catches, 11 yds), so RB is
+closed. The owner's answer on Brown-for-Marks (Brown is also Q; asked about Barner or a free agent) reached this check only after the Thu lock. No empty or inactive starters. **Burden is active**
+(not among the [Bears inactives](https://chicago.suntimes.com/bears/2026/12/25/bears-packers-inactives-secondary-looking-relatively-solid-for-christmas-day-game)). Concepcion is the only tagged starter.
+
+| FLEX option | ECR 12/25 (40 experts) | Status | Locks (PT) | Moves needed |
+|---|---|---|---|---|
+| **Chase Brown** (BN) | FLEX71 (18-217), RB30 (12-67) | Q ankle, full Thu; ESPN: trending toward playing | Sat 1:30pm | None: swap with Concepcion |
+| Concepcion (starting) | FLEX60, WR26 | Q knee, limited Wed/Thu | Sun 10:00am | None |
+| Harrison Wallace III (FA) | FLEX57, WR25 | Not on Arizona's report | Sun 10:00am | IR cleanup + add: 2 drops in all |
+| Ollie Gordon II (FA) | FLEX49, RB24 | Q ankle, limited Wed/Thu, missed 2 games | Sun (kickoff not checked) | Same as Wallace: 2 drops |
+| Brian Robinson Jr. (FA) | FLEX72, RB33 | Rank depends on Bijan sitting | Sun 10:00am | Same: 2 drops |
+| St. Brown (BN) | FLEX67, WR36 | Broken rib, no practice Thu | Mon 5:15pm | None |
+| Judkins (IR) | FLEX81, RB36 | Q concussion, full Wed/Thu | Sun 10:00am | IR → BN (open spot, no drop) |
+| AJ Barner (BN) | FLEX126, TE21 | Healthy | Fri 5:15pm | None; TE, so eligible at TE and W/R/T only |
+
+- **Why Brown if active:** his FLEX71 averages in experts who assume he sits (range 18-217). Being active removes that doubt. He leads the backfield (71-82% of snaps Wks 14-15) for a team implied for ~30.5
+  points; Cleveland is ~19. Risk: active but limited.
+- **Barner: no.** 66 FLEX spots behind Concepcion.
+- **Pickens at FLEX: no gain.** He already starts at WR. Moving him opens a WR slot, which only a WR can fill (Concepcion, St. Brown, or Wallace after the add), so the same players start. It would also
+  keep Chase Brown out, because an RB can't play WR.
+- **Free agent: not yet.** Wallace is 3 spots from Concepcion and costs 2 drops. Use him only if Brown is inactive **and** Concepcion looks doubtful. Gordon ranks highest but has the same Q problem.
+- **IR cleanup before Fri 10:00am PT (precaution):** move Loveland IR → BN. It uses the open bench spot, no drop. He plays at 10:00am PT, and if Yahoo locks him in the IR slot he could block every add this week
+  (Error #845). How Yahoo treats this wasn't confirmed. After that, adding Wallace takes: drop Chiefs DEF, Judkins → BN, then drop Barner (or Mahomes) for Wallace.
+
+**What can wait for Fri 2:30pm PT:** Concepcion's final status. **What that check can't settle:** Brown, who needs a look Sat ~12:00-1:30pm PT (nothing is scheduled). Wallace can wait until after that.
+
 ## Pre-game check #3 (2026-12-24, Thu 3:03pm PT; `pre-game-check`, Thursday re-check before the 5:15pm PT lock)
 
 **Result: NO-GO: 1 change recommended, before Thu 12/24 5:15pm PT: Chase Brown → RB, Woody Marks → BN.** This reverses the RB swap approved Wed 12/23, because today's
