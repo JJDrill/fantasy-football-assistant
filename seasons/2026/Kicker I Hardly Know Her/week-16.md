@@ -1,5 +1,13 @@
 # Week 16 — vs. THE Lil Unk Rayrays (7-8), Consolation Bracket
 
+## Owner move verified + Saturday plan approved (2026-12-25, Fri 9:01am PT; `get-matchup 16`, `get-alerts 16 2`)
+
+- **Owner move: Loveland IR → BN. Verified**, before his Fri 10:00am PT lock. Reason: keep adds possible later this week (FLEX follow-up below). No one was dropped (same 16 players, no transactions),
+  and all 9 starters are unchanged: Allen, Corum, Marks (8.9, locked), Pickens, Burden, Likely, Concepcion (Q), McLaughlin, Bucs DEF.
+- **Roster now:** bench full (6 of 6), IR 1 of 2 (Judkins, Q). Judkins still blocks every add, and moving him to BN now needs 1 drop (Chiefs DEF first). Adding Wallace still takes 2 drops in all.
+- **Owner decision: approved.** Start **Chase Brown at FLEX over Concepcion on Sat 12/26 if he's active** (inactives ~12:00pm PT; he locks 1:30pm PT). If he's inactive, Concepcion stays, pending his final status.
+- **Next checks:** Fri 2:30pm PT (Concepcion's final report); **Sat 12:05pm PT one-off for Brown** (being set by the coordinator; not verified here); Sun 8:45am PT lock-day check.
+
 ## FLEX follow-up (2026-12-25, Fri 8:55am PT; owner's questions: Barner? a free agent? Pickens at FLEX?)
 
 **Recommendation: keep Concepcion at FLEX for now, and switch to Chase Brown Sat 12/26 if he's on the active list (~12:00pm PT), before his 1:30pm PT lock.** No add or drop needed.
