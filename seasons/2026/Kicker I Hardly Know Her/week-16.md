@@ -1,5 +1,28 @@
 # Week 16 — vs. THE Lil Unk Rayrays (7-8), Consolation Bracket
 
+## Saturday check (2026-12-26, Sat 12:06pm PT; `get-matchup 16`, `get-alerts 16 2`, `fantasypros-ecr`; no moves made)
+
+**Chase Brown is INACTIVE** ([Bengals inactives](https://www.bengals.com/news/bengals-colts-inactives-week-16-2026)). **Recommendation: keep Concepcion at FLEX. No moves.** The approved Brown swap is off.
+
+**Live lineup: no problems.** Concepcion is at W/R/T with no tag. Allen 26.14, Corum 14.0, Marks 8.9, Burden 3.7 are done (52.74). Still to play, all untagged: Concepcion, McLaughlin and Bucs DEF (Sun 10:00am PT),
+Pickens (Sun 5:20pm), Likely (Mon 5:15pm). Rayrays have 22.7 from three players (Caleb Williams 7.4, Monangai 7.3, Seahawks DEF 8). No claims or transactions.
+
+| FLEX option | ECR 12/26 (39 experts) | Status | Locks (PT) | Moves needed |
+|---|---|---|---|---|
+| **Concepcion** (starting) | FLEX62 (52-82), WR26 | Knee: full Fri, no designation | Sun 10:00am | None |
+| Harrison Wallace III (FA) | FLEX61 (54-68), WR25 | Not on Arizona's Wed/Thu report | Sun 10:00am | 2 drops |
+| St. Brown (BN) | FLEX75 (11-106), WR39 | Broken rib: DNP Thu, limited Fri, in Sat's walkthrough; Q | Mon 5:15pm | None |
+| Judkins (IR) | FLEX77 (56-85), RB35 | Full all week, no designation | Sun 10:00am | 1 drop |
+
+- **St. Brown vs. Concepcion: Concepcion.** Campbell says St. Brown is "better every day" but his status is open, and reports say his snaps may be limited if he plays
+  ([RotoWire](https://www.rotowire.com/football/headlines/amon-ra-st-brown-injury-participating-in-saturdays-walkthrough-655299),
+  [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-26/amon-ra-st-brown-ribs-getting-better-everyday)). We must choose by Sun 10:00am PT. If we wait on him and he sits Monday, FLEX scores 0: no other bench player is in that game.
+  Yahoo's 15.44 (owner's figure, not checked here) has to be discounted for that. Concepcion averaged 10.4 over Wks 12-15, so St. Brown would need about a 67% chance of playing a full role just to break even.
+- **Wallace:** one FLEX spot from Concepcion, a coin flip, so not worth 2 drops. **Judkins:** 15 spots behind and needs a drop.
+- **Only if Concepcion is a surprise scratch Sunday (~8:30am PT):** add Wallace. Drop Chiefs DEF; Judkins IR → BN; drop Barner for Wallace (Mahomes instead if Yahoo refuses, since Barner has played); Wallace → FLEX. All before Sun 10:00am PT.
+
+**Next:** Sun 12/27 8:45am PT lock-day check: Concepcion's status and St. Brown's final designation. Revisit St. Brown only if he's cleared for a full role before 10:00am PT.
+
 ## Friday check (2026-12-25, Fri 2:30pm PT; `get-matchup 16`, `fantasypros-ecr` FLEX; no moves made)
 
 **Recommendation: keep the plan.** Concepcion stays at FLEX now. On **Sat 12/26**, swap **Chase Brown in for Concepcion if Brown is on the active list (~12:00pm PT)**, before Brown's
@@ -308,10 +331,10 @@ our team page ("Week N vs <team>") before anything says "no game". Applied in `p
 
 | Player(s) | Yahoo tag | Finding | Checked | Source |
 |---|---|---|---|---|
-| Amon-Ra St. Brown (WR, BN) | Q | **Broken rib**; no practice Thu 12/24; playing MNF depends on pain tolerance. Tier: High | 2026-12-24 3:05pm PT | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/amon-ra-st-brown-has-broken-rib-dnp-on-thu) |
-| Chase Brown (RB, BN) | Q | Ankle: limited Tue/Wed, **full Thu**, Questionable. Taylor "feels good"; Rapoport earlier "very much in doubt". Tier: Medium (play risk Medium, limited risk Medium) | 2026-12-24 3:05pm PT | [Bengals](https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals); [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/chase-brown-ankle-upgrades-to-full-questionable) |
-| KC Concepcion Jr. (W/R/T, starter) | Q | Knee: limited Wed and Thu. Tier: Medium pending Friday | 2026-12-24 3:05pm PT | [Browns](https://www.clevelandbrowns.com/team/injury-report/week/REG-16) |
-| Quinshon Judkins (IR) | Q | Concussion: full Wed and Thu; formal clearance not reported. Tier: Medium | 2026-12-24 3:05pm PT | [Browns](https://www.clevelandbrowns.com/team/injury-report/week/REG-16) |
+| Amon-Ra St. Brown (WR, BN) | Q | Broken rib: DNP Thu, limited Fri, taking part in Sat walkthrough; MNF status open. Tier: High | 2026-12-26 12:06pm PT | [RotoWire](https://www.rotowire.com/football/headlines/amon-ra-st-brown-injury-participating-in-saturdays-walkthrough-655299); [Lions](https://www.detroitlions.com/team/injury-report/week/REG-16) |
+| Chase Brown (RB, BN) | Q | **INACTIVE for Wk16** (ankle) | 2026-12-26 12:06pm PT | [Bengals](https://www.bengals.com/news/bengals-colts-inactives-week-16-2026) |
+| KC Concepcion Jr. (W/R/T, starter) | none | Knee: limited Wed/Thu, full Fri, no designation. Tier: Medium | 2026-12-26 12:06pm PT | [Browns](https://www.clevelandbrowns.com/team/injury-report/week/REG-16) |
+| Quinshon Judkins (IR) | none | Concussion: full all week, no designation | 2026-12-26 12:06pm PT | [Browns](https://www.clevelandbrowns.com/team/injury-report/week/REG-16) |
 | Colston Loveland (IR) | none | Knee (MCL): cleared for Fri, pitch count expected; TE25 | 2026-12-24 3:05pm PT | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/colston-loveland-knee-cleared-to-play-in-week-16) |
 | Ollie Gordon II (FA) | Q | Ankle, 0 snaps Wk15; Achane on IR (ACL) | 2026-12-23 PT | Sleeper |
 | Allen, Corum, Pickens, Likely, Burden, McLaughlin | none | No tag | 2026-12-24 3:05pm PT | Yahoo (`get-matchup 16`) |
