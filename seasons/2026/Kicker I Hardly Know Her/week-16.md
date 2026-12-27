@@ -1,5 +1,79 @@
 # Week 16 — vs. THE Lil Unk Rayrays (7-8), Consolation Bracket
 
+## Pre-game check #4, lock day (2026-12-27, Sun 8:48-8:55am PT; `pre-game-check`, timed run)
+
+**Result: NO-GO: 1 upgrade recommended before Sun 10:00am PT: add Ollie Gordon II (FA, 1 drop) and start him at FLEX over Concepcion.** The lineup as set is legal and safe: **Concepcion is ACTIVE**, and
+no remaining starter is inactive or tagged. Owner's call; nothing changed in Yahoo. Sent to the coordinator during the check.
+
+Scripts (Yahoo ones one at a time, all worked): `get-matchup 16` (twice), `get-alerts 16 3`, `get-free-agents` (all, WR, RB), `run-challenge 16`, `get-all-rosters 16`; `fantasypros-ecr` (**12/27, 35-39 experts**); Sleeper usage Wks 11-15.
+
+### The FLEX call
+
+| Option | ECR 12/27 | Status | Usage, Wks 11-15 | Locks (PT) | Moves |
+|---|---|---|---|---|---|
+| **Ollie Gordon II** (FA) | **FLEX43** (31-62) | Ankle: missed 2 games, full Fri, no designation; not on Miami's inactive list. Tier: Medium (first game back) | Wk12, last full game: 84% snaps, 16 carries, 7 targets, 14.8 pts. Wk13: 34% snaps, 4.6; then out | Sun 10:00am | **1 drop** |
+| St. Brown (BN) | FLEX44 (13-106), WR18 | Broken rib: DNP Thu, limited (estimated) Fri/Sat, **Q**. Tier: High | 79/86/86/86/42% snaps | Mon 5:15pm | None (a Monday backup would need an add) |
+| Harrison Wallace III (FA) | FLEX60 (50-67), WR26 | Not on Arizona's inactive list | 10 targets in each of his last 2 games (16.4, 16.9) | Sun 10:00am | 1 drop |
+| **Concepcion** (starting) | FLEX66 (58-75), WR29 | Knee: **active** | Targets 8/3/10/3 (Wks 12-15) | Sun 10:00am | None |
+| Judkins (IR) | FLEX77 (54-90), RB35 | Active | 12 carries in each of Wks 12-13, then out | Sun 10:00am | IR → BN, no drop |
+
+- **Gordon over Concepcion:** 23 FLEX spots, well outside the ~10-spot coin-flip window, so ECR decides. Implied totals are about equal (MIA ~19 at LAC −4.5 / 41.5-42.5; CLE ~19.5 at BAL −3 / 41.5-42.5).
+  Achane is on IR and Jaylen Wright is expected in a reduced role ([CBS](https://www.cbssports.com/fantasy/football/news/dolphins-jaylen-wright-cleared-for-week-16-in-reduced-role/)). Risk: first game back from the ankle.
+  Friday's check passed on him because he was still Q and an add cost 2 drops. Both have changed. No prop line found for either player.
+- **St. Brown: changed the picture, but no.** He rose from FLEX75 to FLEX44 since Saturday. Schefter (Sunday): he believes he can play, but the Lions are unsure and will decide Monday
+  ([Yahoo](https://sports.yahoo.com/nfl/articles/adam-schefter-gives-amon-ra-162901628.html)). His yardage prop is ~69.5-74.5 ([Covers](https://www.covers.com/sport/football/nfl/matchup/380148/picks)), so he is the better play *if active*.
+  Gordon ranks level with him without the risk of a zero. The Monday free-agent backups are weak: Malachi Fields FLEX110, Tyrone Tracy FLEX120.
+- **If the owner skips Gordon:** by ECR alone St. Brown leads Concepcion by 22 spots, but keep Concepcion, because sitting out Monday would leave a zero or a FLEX110 backup.
+
+### Yahoo steps (all before Sun 10:00am PT)
+
+**This costs 1 drop, not the 2 planned Saturday.** Chase Brown is now in an IR slot, so there are 14 active players and one open bench spot (5 of 6 used).
+
+1. **Judkins IR → BN** (no drop). He has no tag, so he blocks every add (Error #845) while in IR.
+2. **Add Gordon, drop Chiefs DEF** (DST26; they play at 1:25pm PT, so they aren't locked).
+3. **Gordon → W/R/T, Concepcion → BN.**
+
+If step 1 or 2 fails, stop and leave Concepcion in. The same steps work for Wallace, but the surprise-scratch plan isn't needed.
+
+### Remaining starters
+
+| Slot | Player | ECR 12/27 | Kickoff (PT) | Status |
+|---|---|---|---|---|
+| WR | Pickens | WR11 | Sun 5:20pm vs. JAX | No tag; not named on the Cowboys' final report. Inactives post ~3:50pm PT |
+| TE | Likely | TE4 | Mon 5:15pm at DET | No tag; not on the Giants' final report |
+| W/R/T | Concepcion | FLEX66 | Sun 10:00am at BAL | Active; **Gordon recommended** |
+| K | McLaughlin | K13 | Sun 10:00am at ATL | Not on the Bucs' inactive list |
+| DEF | **Buccaneers** | DST5 | Sun 10:00am at ATL | **Confirmed in.** Bijan, London out for Atlanta; Winfield (S) out for the Bucs |
+
+Done: Allen 26.14, Corum 14, Marks 8.9, Burden 3.7 = **52.74**. Bench: Mahomes QB16, Barner 8.8 and Loveland 3.7 (both played).
+
+### Opponent (Rayrays): 26.3
+
+Up 3.6 (Okonkwo) since Saturday; four players done. Still to play: Javonte Williams RB14, Braelon Allen RB24, McMillan WR12, Ayomanor WR27, Gay K2. Bijan and London are inactive, both on the bench.
+
+### Alerts, trades, moves, weather, challenge
+
+- **Owner move logged:** Chase Brown BN → IR since Saturday's check (reason not given; it opened a bench spot). No transactions, pending claims or trades. Waiver priority 5, IR 2 of 2.
+- Trends: Bucs DEF adding, Chiefs DEF dropping (weekly streaming). On the Rayrays, Ayomanor's 9,030 adds are ordinary waiver interest. None changes a call.
+- **Weather:** Baltimore 44-45°F, 3-5 mph, 5% rain; Miami 78°F, 2-3 mph, 9% rain (NWS). TB at ATL has the roof closed. No flags.
+- **Challenge:** none in Wk16.
+- Legal: one Pickens search today, nothing new. Watch list unchanged.
+
+### Open to-dos
+
+| Item | Status |
+|---|---|
+| Concepcion inactives | **Done**: active |
+| St. Brown final designation | **Done**: Questionable; decision Monday; not recommended |
+| Wallace surprise-scratch backup | **Dropped**: Concepcion is active |
+| Weather refresh, ECR re-pull | **Done** |
+| Gordon add | **New**: owner's decision, before Sun 10:00am PT |
+| Pickens inactives | **New**: ~3:50pm PT Sunday. No timed check; the owner should glance at Yahoo before 5:20pm PT. If he's a surprise scratch, St. Brown is the only WR on the bench who won't have locked |
+| Season-end review items | **Carried over** to the season-end review |
+
+No process changes proposed. **Next:** Tue 12/29 7:00am PT post-game review (enabled); lock-day check: Sun 01/03 8:45am PT, timed run (enabled).
+Report: `seasons/2026/Kicker I Hardly Know Her/week-16-pregame-4.html`.
+
 ## Saturday check (2026-12-26, Sat 12:06pm PT; `get-matchup 16`, `get-alerts 16 2`, `fantasypros-ecr`; no moves made)
 
 **Chase Brown is INACTIVE** ([Bengals inactives](https://www.bengals.com/news/bengals-colts-inactives-week-16-2026)). **Recommendation: keep Concepcion at FLEX. No moves.** The approved Brown swap is off.
@@ -331,16 +405,17 @@ our team page ("Week N vs <team>") before anything says "no game". Applied in `p
 
 | Player(s) | Yahoo tag | Finding | Checked | Source |
 |---|---|---|---|---|
-| Amon-Ra St. Brown (WR, BN) | Q | Broken rib: DNP Thu, limited Fri, taking part in Sat walkthrough; MNF status open. Tier: High | 2026-12-26 12:06pm PT | [RotoWire](https://www.rotowire.com/football/headlines/amon-ra-st-brown-injury-participating-in-saturdays-walkthrough-655299); [Lions](https://www.detroitlions.com/team/injury-report/week/REG-16) |
+| Amon-Ra St. Brown (WR, BN) | Q | Broken rib: DNP Thu, limited (est.) Fri/Sat; Questionable; Lions decide Monday. Play risk High, limited risk High. Tier: High | 2026-12-27 8:50am PT | [Yahoo](https://sports.yahoo.com/nfl/articles/adam-schefter-gives-amon-ra-162901628.html) |
 | Chase Brown (RB, BN) | Q | **INACTIVE for Wk16** (ankle) | 2026-12-26 12:06pm PT | [Bengals](https://www.bengals.com/news/bengals-colts-inactives-week-16-2026) |
-| KC Concepcion Jr. (W/R/T, starter) | none | Knee: limited Wed/Thu, full Fri, no designation. Tier: Medium | 2026-12-26 12:06pm PT | [Browns](https://www.clevelandbrowns.com/team/injury-report/week/REG-16) |
-| Quinshon Judkins (IR) | none | Concussion: full all week, no designation | 2026-12-26 12:06pm PT | [Browns](https://www.clevelandbrowns.com/team/injury-report/week/REG-16) |
+| KC Concepcion Jr. (W/R/T, starter) | none | **ACTIVE.** Knee: full Fri, no designation. Tier: Medium | 2026-12-27 8:50am PT | [Browns inactives, NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/browns-announce-week-16-inactives-vs-ravens) |
+| Quinshon Judkins (IR) | none | **ACTIVE**; expected to lead the backfield | 2026-12-27 8:50am PT | [ESPN](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active) |
 | Colston Loveland (IR) | none | Knee (MCL): cleared for Fri, pitch count expected; TE25 | 2026-12-24 3:05pm PT | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/colston-loveland-knee-cleared-to-play-in-week-16) |
-| Ollie Gordon II (FA) | Q | Ankle, 0 snaps Wk15; Achane on IR (ACL) | 2026-12-23 PT | Sleeper |
-| Allen, Corum, Pickens, Likely, Burden, McLaughlin | none | No tag | 2026-12-24 3:05pm PT | Yahoo (`get-matchup 16`) |
+| Ollie Gordon II (FA) | none | **ACTIVE.** Ankle: missed 2 games, full Fri, no designation. Play risk Low, limited risk Medium. Tier: Medium | 2026-12-27 8:50am PT | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-25/ollie-gordon-ankle-good-to-go-vs-chargers) |
+| Harrison Wallace III (FA) | none | Not on Arizona's inactive list | 2026-12-27 8:50am PT | [NBC](https://www.nbcsports.com/fantasy/football/player-news) |
+| McLaughlin, Pickens, Likely (starters) | none | McLaughlin not on the inactive list; Pickens and Likely not named on final reports | 2026-12-27 8:50am PT | [NBC](https://www.nbcsports.com/fantasy/football/player-news), [Cowboys, SI](https://www.si.com/nfl/cowboys/onsi/dallas-cowboys-final-injury-report-rules-out-fan-favorite-wr-nfl-week-16-jaguars), [Giants](https://sports.yahoo.com/nfl/articles/giants-injury-report-4-ruled-214216834.html) |
+| Allen, Corum, Burden | none | No tag; played | 2026-12-24 3:05pm PT | Yahoo (`get-matchup 16`) |
 | Woody Marks (RB, starter) | none | Not on the Texans' final report | 2026-12-24 3:05pm PT | [Texans](https://www.houstontexans.com/team/injury-report/) |
-| Rayrays: Bijan Robinson (RB) | Q | Knee: missed practice Wed and Thu, day-to-day | 2026-12-24 3:05pm PT | [BVM Sports](https://bvmsports.com/2026/12/24/falcons-injury-report-bijan-robinson-misses-practice-again/) (Tier 2) |
-| Rayrays: Drake London (BN) | Q | Concussion: limited Thu | 2026-12-24 3:05pm PT | [Yahoo](https://sports.yahoo.com/nfl/articles/falcons-bijan-robinson-drake-london-191328493.html) |
+| Rayrays: Bijan Robinson, Drake London (BN) | O | Both inactive (knee; concussion) | 2026-12-27 8:50am PT | [Falcons](https://www.atlantafalcons.com/news/atlanta-falcons-week-16-inactives-vs-tampa-bay-buccaneers) |
 
 ## Pre-game check #1 (2026-12-23, Wed PT; `pre-game-check`, first check of the week) — ⚠️ SUPERSEDED by check #2
 

@@ -1,0 +1,323 @@
+{
+  "title": "Week 16 pre-game check #4 (lock day)",
+  "subtitle": "Kicker? I Hardly Know Her · Consolation Bracket · J's Pancakes (7) vs. THE Lil Unk Rayrays (6) · Sun 12/27 8:55am PT",
+  "banner": {
+    "tone": "bad",
+    "headline": "NO-GO: 1 upgrade needed in Yahoo",
+    "detail": "Add Ollie Gordon II, drop Chiefs DEF, start Gordon at FLEX over Concepcion. Before Sun 12/27 10:00am PT."
+  },
+  "notices": [
+    {
+      "tone": "warn",
+      "text": "Doing nothing is safe: Concepcion is active and no remaining starter is inactive."
+    },
+    {
+      "tone": "warn",
+      "text": "Move Judkins from IR to BN first (no drop needed), or Yahoo will block the add."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Lineup by slot",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Slot",
+            "Player",
+            "ECR",
+            "Game (PT)",
+            "Status",
+            "Action"
+          ],
+          "rows": [
+            {
+              "tone": "good",
+              "cells": [
+                "QB",
+                "Josh Allen",
+                "",
+                "Played",
+                "26.14 pts",
+                "Done"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "RB",
+                "Blake Corum",
+                "",
+                "Played",
+                "14 pts",
+                "Done"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "RB",
+                "Woody Marks",
+                "",
+                "Played",
+                "8.9 pts",
+                "Done"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "WR",
+                "George Pickens",
+                "WR11 / FLEX31",
+                "Sun 5:20pm vs. JAX",
+                "No tag",
+                "Keep"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "WR",
+                "Luther Burden III",
+                "",
+                "Played",
+                "3.7 pts",
+                "Done"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "TE",
+                "Isaiah Likely",
+                "TE4 / FLEX52",
+                "Mon 5:15pm at DET",
+                "No tag",
+                "Keep"
+              ]
+            },
+            {
+              "tone": "bad",
+              "cells": [
+                "W/R/T",
+                "KC Concepcion Jr.",
+                "WR29 / FLEX66",
+                "Sun 10:00am at BAL",
+                "Active",
+                "Bench; start Ollie Gordon II (FLEX43)"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "K",
+                "Chase McLaughlin",
+                "K13",
+                "Sun 10:00am at ATL",
+                "No tag",
+                "Keep"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "DEF",
+                "Buccaneers",
+                "DST5",
+                "Sun 10:00am at ATL",
+                "Confirmed in",
+                "Keep"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Yahoo steps, in order",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "**1.** Quinshon Judkins: IR to BN. No drop; one bench spot is open.",
+            "**2.** Add Ollie Gordon II, drop Chiefs DEF.",
+            "**3.** Gordon to W/R/T, Concepcion to BN.",
+            "If step 1 or 2 fails, stop and leave Concepcion in."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Close calls",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "FLEX option",
+            "FLEX ECR (range)",
+            "Health",
+            "Locks (PT)",
+            "Cost"
+          ],
+          "rows": [
+            {
+              "tone": "good",
+              "cells": [
+                "Ollie Gordon II (free agent)",
+                "43 (31-62)",
+                "Medium: ankle, full Fri, no designation",
+                "Sun 10:00am",
+                "1 drop"
+              ]
+            },
+            [
+              "Amon-Ra St. Brown",
+              "44 (13-106)",
+              "High: broken rib, Questionable",
+              "Mon 5:15pm",
+              "None"
+            ],
+            [
+              "Harrison Wallace III (free agent)",
+              "60 (50-67)",
+              "Not on the inactive list",
+              "Sun 10:00am",
+              "1 drop"
+            ],
+            [
+              "KC Concepcion Jr.",
+              "66 (58-75)",
+              "Medium: knee, active",
+              "Sun 10:00am",
+              "None"
+            ],
+            [
+              "Quinshon Judkins",
+              "77 (54-90)",
+              "Active",
+              "Sun 10:00am",
+              "IR to BN"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Gordon over Concepcion:** a 23-spot gap, well outside the 10-spot coin-flip window. Implied totals are about equal (MIA ~19, CLE ~19.5). In his last full game (Wk12) Gordon had 84% of snaps, 16 carries and 7 targets. Risk: first game back after missing two.",
+            "**St. Brown:** up from FLEX75 on Saturday, but the Lions won't decide until Monday. Gordon ranks level without the risk of a zero.",
+            "**If you skip Gordon,** keep Concepcion."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Opponent scouting",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Us",
+              "value": "52.74"
+            },
+            {
+              "label": "Rayrays",
+              "value": "26.3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Scouting unchanged since check #2. Still to play for them: Javonte Williams RB14, Braelon Allen RB24, McMillan WR12, Ayomanor WR27, Gay K2. Bijan Robinson and Drake London are inactive, both on their bench."
+        }
+      ]
+    },
+    {
+      "heading": "Waivers and claims",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "No pending claims or trades. Waiver priority 5.",
+            "Chase Brown was moved to IR since Saturday, which is why the add now costs one drop instead of two."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Injuries and weather",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Player",
+            "Finding (checked Sun 8:50am PT)",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Concepcion",
+              "Active",
+              "NBC Sports"
+            ],
+            [
+              "Gordon (FA)",
+              "Full practice Fri, no designation, active",
+              "NBC Sports, ESPN"
+            ],
+            [
+              "St. Brown (BN)",
+              "Questionable; decision Monday",
+              "Yahoo Sports (Schefter)"
+            ],
+            [
+              "Judkins (IR)",
+              "Active",
+              "ESPN"
+            ],
+            [
+              "Chase Brown (IR)",
+              "Inactive Saturday",
+              "Bengals"
+            ],
+            [
+              "Robinson, London (opp BN)",
+              "Inactive",
+              "Falcons"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Baltimore: 44-45°F, 3-5 mph, 5% rain. Miami: 78°F, 2-3 mph, 9% rain. Atlanta: roof closed."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Challenge",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "No $10 challenge in Week 16."
+        }
+      ]
+    },
+    {
+      "heading": "Next check",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Sun 12/27 ~3:50pm PT: Cowboys inactives (Pickens). Not scheduled; glance at Yahoo before 5:20pm PT.",
+            "Tue 12/29 7:00am PT: post-game review (scheduled).",
+            "Lock-day check: Sun 01/03 8:45am PT, timed run."
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": "Generated 2026-12-27 from week-16.md (source of record)."
+}
