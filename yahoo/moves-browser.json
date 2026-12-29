@@ -1,0 +1,12 @@
+{
+  "browser": {
+    "browserName": "chromium",
+    "launchOptions": {
+      "channel": "chrome",
+      "headless": false,
+      "args": [
+        "--host-rules=MAP * ~NOTFOUND, EXCLUDE *.yahoo.com, EXCLUDE *.yimg.com"
+      ]
+    }
+  }
+}

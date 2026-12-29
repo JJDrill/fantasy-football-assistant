@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "yahoo-moves": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@playwright/mcp@0.0.88",
+        "--browser=chrome",
+        "--config=yahoo/moves-browser.json",
+        "--user-data-dir=${LOCALAPPDATA}/FantasyFootball/yahoo-moves-chrome-profile"
+      ]
+    }
+  }
+}

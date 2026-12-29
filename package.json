@@ -8,6 +8,7 @@
     "yahoo:auth": "node yahoo/setup-auth.js",
     "yahoo:leagues": "node yahoo/smoke-test-leagues.js",
     "yahoo:roster": "node yahoo/smoke-test-roster.js",
+    "yahoo:moves-login": "node yahoo/moves-login.js",
     "lint": "eslint ."
   },
   "dependencies": {
