@@ -1,5 +1,14 @@
 # Week 17 — vs. Dusty Bottoms (7-8), Consolation Bracket, 5th-place game
 
+## Owner move verified: IR cleared (2026-12-29, Tue 9:33am PT; `get-matchup 17`, `get-alerts 17 3`, live team and claim pages)
+
+- **Owner moves:** Chase Brown and Judkins IR → BN; **Bucs DEF dropped 9:31am PT** (check #1's steps 2-3). Roster **15 of 15**, IR 0 of 2, no pending claims, priority 5.
+- **DEF is empty** (Yahoo shows a roster alert): the Chiefs are still on BN. St. Brown is still on BN, Burden at WR, Concepcion at W/R/T.
+- **Drops recounted: 1 left, Barner**, used in both claims. Gordon and Hill are both still on waivers (Waiver Date Dec 30). Claims by Tue 12/29 11:59pm PT.
+- **Remaining, in order:** Chiefs → DEF; St. Brown → WR (Burden to BN); Burden → W/R/T (Concepcion to BN); claim Gordon, drop Barner; claim Hill, drop Barner; confirm Gordon is first.
+- Yahoo projects Gordon 10.3, Marks 10.0, Chase Brown 9.3, Hill 8.3, a much smaller gap than ECR's. The claim still costs nothing we'd use; RB2 stays a Thursday call.
+- **Slip:** while reading the claim pages, the check accidentally added Gordon and Hill to our Yahoo **watch list**. No effect on the roster, lineup or claims. Left as is.
+
 ## Pre-game check #1 (2026-12-29, Tue 9:16am-9:23am PT; `pre-game-check`, early first-of-week check the owner asked for)
 
 **Result: NO-GO: 2 lineup fixes and 1 waiver claim needed in Yahoo.** The claim needs an IR cleanup first and is due **tonight, Tue 12/29 11:59pm PT**. Nothing was changed in Yahoo.
