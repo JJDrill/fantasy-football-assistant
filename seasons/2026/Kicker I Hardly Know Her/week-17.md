@@ -1,10 +1,13 @@
 # Week 17 — vs. Dusty Bottoms (7-8), Consolation Bracket, 5th-place game
 
-## Waiver claim test: PROPOSED, needs the owner's approval (2026-12-29, Tue 10:41am PT; nothing changed in Yahoo)
+## Waiver claim test: DECLINED by the owner, do not run (2026-12-29; nothing changed in Yahoo)
+
+**Closed, not pending.** The owner wants nothing drastic done before the last game. Claims through `make-moves` are switched off for the rest of the 2026 season;
+the owner makes any claim by hand. The plan below is kept only as a record for next season.
 
 The owner asked for waiver claims to be added to `make-moves`. The skill now covers them; this is the first live test. The pages were only read.
 
-**Run this by Tue 12/29 8:00pm PT** (claims process after 11:59pm PT, so that leaves time to fix a problem by hand):
+**The declined plan (not to be run)** was to do this by Tue 12/29 8:00pm PT, before claims process after 11:59pm PT:
 1. Create a waiver claim for Antonio Williams (WAS WR), dropping AJ Barner (SEA TE), in 3rd (last) place - tests creating a claim
 2. Cancel that same claim (add Antonio Williams, drop AJ Barner), wherever it landed in the order - tests canceling, and leaves things as they are now
 

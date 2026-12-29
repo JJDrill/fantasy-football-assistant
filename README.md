@@ -28,7 +28,7 @@ in `.claude/skills/<name>/SKILL.md`.
 | `trade-analyzer` | Evaluates a specific trade offer (your side vs. theirs). |
 | `weekly-recap` | Generates a flavorful, data-grounded recap/trash-talk writeup of your matchup. |
 | `team-scout` | Weekly scouting: a summary row for every team, plus full reports on this and next week's opponents and live trade partners (`node yahoo/scout-league.js <week>`). Separately, `node yahoo/grade-league-decisions.js <week>` grades every manager's start/sit calls to test our lineup rules (`reference/league-decisions.md`). |
-| `make-moves` | Makes lineup swaps (starting slots and bench) and waiver claims you approved, in a visible Chrome window. Free-agent adds, plain drops, trades and IR moves stay with you. Creating a claim is not tested live yet. |
+| `make-moves` | Makes lineup swaps you approved (starting slots and bench) in a visible Chrome window. Waiver claims (creating, ordering, canceling) are switched off for the rest of the 2026 season, so you make them by hand; first live use is next season, on a low-stakes claim you approve, with no other claim pending. Free-agent adds, plain drops, trades and IR moves stay with you. |
 
 **Example prompts:**
 - "Who's winning this week's challenge?"
