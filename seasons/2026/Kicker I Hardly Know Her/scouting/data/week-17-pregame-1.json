@@ -1,0 +1,791 @@
+{
+  "title": "Week 17 pre-game check #1",
+  "subtitle": "Kicker? I Hardly Know Her · 5th-place game · J's Pancakes vs. Dusty Bottoms · Tue 12/29 PT",
+  "banner": {
+    "tone": "bad",
+    "headline": "NO-GO: 2 lineup fixes and 1 waiver claim needed in Yahoo",
+    "detail": "Claim Ollie Gordon II by Tue 12/29 11:59pm PT. Chiefs DEF in by Sat 1/2 5:00pm PT. St. Brown in at WR, Burden to FLEX, by Sun 1/3 10:00am PT."
+  },
+  "notices": [
+    {
+      "tone": "warn",
+      "text": "Chase Brown and Judkins both have no tag but sit in IR, so Yahoo blocks every add and claim until both are on the bench."
+    },
+    {
+      "tone": "warn",
+      "text": "First lock: Thu 12/31 5:15pm PT (Chase Brown). Settle RB2 at the Thu 3:00pm PT check."
+    },
+    {
+      "tone": "warn",
+      "text": "Saturday's check runs at 5:00pm PT, the minute the Chiefs lock. Recommend 4:00pm PT."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Yahoo steps, in order",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "St. Brown to WR, Burden to W/R/T, Concepcion to BN. Chiefs to DEF, Bucs to BN.",
+            "Chase Brown IR to BN (open spot, no drop).",
+            "Drop the Buccaneers DEF, then Judkins IR to BN.",
+            "**Claim 1:** add Ollie Gordon II, drop AJ Barner.",
+            "**Claim 2 (backup):** add Justice Hill, drop AJ Barner. It fails on its own if claim 1 wins."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**2 drops in all:** 16 players must fit in 15 spots once IR is empty (1), plus 1 for Gordon."
+        }
+      ]
+    },
+    {
+      "heading": "Lineup by slot",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Slot",
+            "As set",
+            "ECR",
+            "Recommended",
+            "Why"
+          ],
+          "rows": [
+            {
+              "tone": "good",
+              "cells": [
+                "QB",
+                "Allen",
+                "QB1",
+                "keep",
+                "Coach Brady plans to play the starters even if the top seed is clinched (RotoBaller). An early exit in a blowout is possible"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "RB",
+                "Corum",
+                "RB8",
+                "keep",
+                "53% snaps in Wk16 (81% in Wk15), still the lead back"
+              ]
+            },
+            {
+              "tone": "warn",
+              "cells": [
+                "RB",
+                "Marks",
+                "RB38",
+                "**open: Gordon or Chase Brown**",
+                "Close call 1. Marks stays in for now"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "WR",
+                "Pickens",
+                "WR6",
+                "keep",
+                "15 targets in Wk16; Lamb may be out"
+              ]
+            },
+            {
+              "tone": "bad",
+              "cells": [
+                "WR",
+                "Burden",
+                "WR19 / FLEX44",
+                "**St. Brown** (WR3, FLEX8)",
+                "Not close: 104 yards on a broken rib Monday, 76% snaps, no tag"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "TE",
+                "Likely",
+                "TE3",
+                "keep",
+                "11 targets in Wk16. Loveland TE7 is the cover. Winston replaces McCarthy (thumb), which Yahoo calls a boost for Likely"
+              ]
+            },
+            {
+              "tone": "bad",
+              "cells": [
+                "W/R/T",
+                "Concepcion",
+                "FLEX60",
+                "**Burden** (FLEX44)",
+                "16 spots, outside the ~10-spot window, and a later kickoff"
+              ]
+            },
+            {
+              "tone": "good",
+              "cells": [
+                "K",
+                "McLaughlin",
+                "K14",
+                "keep",
+                "Kickers are interchangeable"
+              ]
+            },
+            {
+              "tone": "bad",
+              "cells": [
+                "DEF",
+                "Bucs",
+                "DST13",
+                "**Chiefs** (DST8)",
+                "ECR and Vegas agree: LAC ~18.5 vs. LAR ~22. Locks Sat 5:00pm PT"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Kickoff (PT)",
+            "Game",
+            "Spread / total",
+            "Implied",
+            "Ours",
+            "Dusty"
+          ],
+          "rows": [
+            [
+              "**Thu 12/31 5:15pm**",
+              "BAL at CIN",
+              "CIN −8.5, 51.5",
+              "CIN 30, BAL 21.5",
+              "Chase Brown (Hill if claimed)",
+              "—"
+            ],
+            [
+              "Sat 1/2 1:30pm",
+              "WAS at JAX",
+              "JAX −6.5, 45.5",
+              "JAX 26, WAS 19.5",
+              "—",
+              "Tuten, Diggs (BN)"
+            ],
+            [
+              "**Sat 1/2 5:00pm**",
+              "KC at LAC",
+              "KC −6.5, 43.5",
+              "KC 25, LAC 18.5",
+              "**Chiefs DEF**, Mahomes (BN)",
+              "—"
+            ],
+            [
+              "**Sun 1/3 10:00am**",
+              "BUF at MIA",
+              "BUF −16.5, 43.5",
+              "BUF 30, MIA 13.5",
+              "**Allen** (Gordon if claimed)",
+              "DJ Moore"
+            ],
+            [
+              "Sun 1/3 10:00am",
+              "LAR at TB",
+              "LAR −3.5, 40.5",
+              "LAR 22, TB 18.5",
+              "**Corum, McLaughlin**, Bucs DEF",
+              "Tucker (BN)"
+            ],
+            [
+              "Sun 1/3 10:00am",
+              "NYG at DAL",
+              "DAL −3.5, 53.5",
+              "DAL 28.5, NYG 25",
+              "**Pickens, Likely**",
+              "Lamb, Aubrey, Skattebo (BN)"
+            ],
+            [
+              "Sun 1/3 10:00am",
+              "IND at CLE",
+              "CLE −4.5, 40.5",
+              "CLE 22.5, IND 18",
+              "Concepcion, Judkins",
+              "—"
+            ],
+            [
+              "Sun 1/3 10:00am",
+              "MIN at NYJ",
+              "MIN −4.5, 37.5",
+              "MIN 21, NYJ 16.5",
+              "—",
+              "Cousins, Jefferson"
+            ],
+            [
+              "Sun 1/3 10:00am",
+              "SEA at CAR",
+              "SEA −3.5, 45.5",
+              "SEA 24.5, CAR 21",
+              "Barner (BN)",
+              "E. Wilson (BN)"
+            ],
+            [
+              "Sun 1/3 1:05pm",
+              "LV at ARI",
+              "LV −5.5, 46.5",
+              "LV 26, ARI 20.5",
+              "—",
+              "Bowers"
+            ],
+            [
+              "Sun 1/3 1:25pm",
+              "DET at CHI",
+              "CHI −4.5, 49.5",
+              "CHI 27, DET 22.5",
+              "**St. Brown, Burden**, Loveland (BN)",
+              "Bears DEF"
+            ],
+            [
+              "Sun 1/3 5:20pm",
+              "DEN at NE",
+              "DEN −3.5, 38.5",
+              "DEN 21, NE 17.5",
+              "—",
+              "Coleman, Bryant (BN)"
+            ],
+            [
+              "Mon 1/4 5:15pm",
+              "HOU at GB",
+              "GB −3.5, 42.5",
+              "GB 23, HOU 19.5",
+              "Marks",
+              "Jacobs"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Close calls",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**RB2: decide Thursday 3:00pm PT.** Gordon leads on today's ranks. Chase Brown's wide range (21-62) mixes experts who assume he sits; if he is cleared and lands within about 8 spots, usage and Vegas (30 vs. 13.5 implied points) point to him."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Option",
+            "ECR (range)",
+            "Implied",
+            "Status",
+            "Locks (PT)",
+            "Cost"
+          ],
+          "rows": [
+            [
+              "**Gordon** (waivers)",
+              "RB21 (19-32), FLEX45",
+              "MIA 13.5",
+              "No tag. Limped off briefly Wk16, returned. Tier Medium",
+              "Sun 10:00am",
+              "2 drops, claim tonight"
+            ],
+            [
+              "Justice Hill (waivers)",
+              "RB25 (21-32), FLEX53",
+              "BAL 21.5",
+              "No tag. Outplayed Henry in Wk16 (102 yards vs. 24)",
+              "Thu 5:15pm",
+              "2 drops, claim tonight"
+            ],
+            [
+              "Brian Robinson (waivers)",
+              "RB29 (19-43), FLEX57",
+              "ATL 21",
+              "Only useful if Bijan sits (update due Wed)",
+              "Sun 10:00am",
+              "2 drops"
+            ],
+            [
+              "Judkins (IR)",
+              "RB33 (28-38), FLEX71",
+              "CLE 22.5",
+              "No tag; 19% snaps, Sampson 69%",
+              "Sun 10:00am",
+              "IR → BN (step 3)"
+            ],
+            [
+              "Marks (starting)",
+              "RB38 (33-45), FLEX92",
+              "HOU 19.5",
+              "Ankle: left and returned Wk16; Q in Sleeper, no Yahoo tag",
+              "Mon 5:15pm",
+              "None"
+            ],
+            [
+              "**Chase Brown** (IR)",
+              "RB43 (21-62), FLEX91",
+              "**CIN 30**",
+              "Ankle: **estimated full practice Mon**, expected to play; Sleeper's Out is his Wk16 status. Tier Medium",
+              "**Thu 5:15pm**",
+              "IR → BN (step 2)"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**FLEX:** Burden FLEX44, Gordon 45, Antonio Williams 50, Hill 53: a coin flip, so the latest kickoff wins (Burden). Concepcion is FLEX60.",
+            "**DEF:** Chiefs DST8 vs. Browns DST5 (waivers): too close to spend another drop."
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Player",
+            "Wk12",
+            "Wk13",
+            "Wk14",
+            "Wk15",
+            "Wk16"
+          ],
+          "rows": [
+            [
+              "Corum",
+              "27.5, 74%, 32/3",
+              "12, 83%, 19/2",
+              "11.6, 32%, 11/1",
+              "22.4, 81%, 27/2",
+              "14, 53%, 13/4"
+            ],
+            [
+              "Marks",
+              "6.8, 44%, 7/7",
+              "6.9, 53%, 10/3",
+              "7, 50%, 13/5",
+              "3.1, 57%, 4/5",
+              "8.9, 51%, 17/2"
+            ],
+            [
+              "Chase Brown",
+              "3.5, 59%, 12/2",
+              "8.3, 64%, 4/5",
+              "19, 82%, 17/5",
+              "10.1, 71%, 13/3",
+              "inactive"
+            ],
+            [
+              "Judkins",
+              "7.6, 42%, 12/2",
+              "9.4, 63%, 12/3",
+              "out",
+              "out",
+              "4.5, 19%, 9/1"
+            ],
+            [
+              "Gordon (W)",
+              "14.8, 84%, 16/7",
+              "4.6, 34%, 7/2",
+              "out",
+              "out",
+              "14.3, 76%, 16/4"
+            ],
+            [
+              "Justice Hill (W)",
+              "13.5, 44%, 8/3",
+              "bye/none",
+              "11.4, 40%, 4/3",
+              "10, 47%, 7/7",
+              "16.8, 54%, 16/2"
+            ],
+            [
+              "Pickens (targets)",
+              "9.2, 9",
+              "3.8, 5",
+              "bye",
+              "11.5, 11",
+              "26.3, 15"
+            ],
+            [
+              "St. Brown (targets)",
+              "18.1, 10",
+              "9.1, 9",
+              "20.2, 13",
+              "4.9, 3",
+              "12.9, 9"
+            ],
+            [
+              "Burden (targets)",
+              "6, 7",
+              "6, 6",
+              "13.1, 5",
+              "18.2, 8",
+              "3.7, 4"
+            ],
+            [
+              "Concepcion (targets)",
+              "8.8, 8",
+              "15.9, 3",
+              "12.4, 10",
+              "4.6, 3",
+              "4, 7"
+            ],
+            [
+              "Likely (targets)",
+              "3.5, 2",
+              "15.2, 11",
+              "16.1, 12",
+              "3, 5",
+              "19.1, 11"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Opponent: Dusty Bottoms",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Us, as set",
+              "value": "108.7"
+            },
+            {
+              "label": "Us, after fixes",
+              "value": "~115"
+            },
+            {
+              "label": "Dusty, as set",
+              "value": "116.2"
+            },
+            {
+              "label": "Dusty, Bryant for Lamb",
+              "value": "~111"
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "legend": [
+            "Us (after fixes)",
+            "Dusty (as set)"
+          ],
+          "rows": [
+            {
+              "label": "QB",
+              "a": 24.51,
+              "b": 17.48,
+              "aNote": "Allen",
+              "bNote": "Cousins"
+            },
+            {
+              "label": "RB",
+              "a": 13.1,
+              "b": 13.6,
+              "aNote": "Corum",
+              "bNote": "Coleman"
+            },
+            {
+              "label": "RB",
+              "a": 7.36,
+              "b": 12.24,
+              "aNote": "Marks",
+              "bNote": "Jacobs"
+            },
+            {
+              "label": "WR",
+              "a": 15.22,
+              "b": 13.12,
+              "aNote": "St. Brown",
+              "bNote": "Jefferson"
+            },
+            {
+              "label": "WR",
+              "a": 13.85,
+              "b": 17.05,
+              "aNote": "Pickens",
+              "bNote": "Lamb (Q)"
+            },
+            {
+              "label": "TE",
+              "a": 12.66,
+              "b": 14.71,
+              "aNote": "Likely",
+              "bNote": "Bowers"
+            },
+            {
+              "label": "FLEX",
+              "a": 10.74,
+              "b": 11.52,
+              "aNote": "Burden",
+              "bNote": "Moore (Q)"
+            },
+            {
+              "label": "K",
+              "a": 9.33,
+              "b": 8.33,
+              "aNote": "McLaughlin",
+              "bNote": "Aubrey"
+            },
+            {
+              "label": "DEF",
+              "a": 8.07,
+              "b": 8.13,
+              "aNote": "Chiefs",
+              "bNote": "Bears"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Bars are season averages."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Strengths:** Bowers TE1; five RBs in the top 18; Pat Bryant (WR16) covers for Lamb.",
+            "**Weaknesses:** Cousins QB16 in a low-total game; Bears DST22; Lamb and Moore both Q."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Waivers and claims",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "No pending claims or trades. Waiver priority 5. Free agents are on waivers until Wed 12/30; **claims are due Tue 12/29 11:59pm PT**."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Yahoo: Gordon for Barner:** yes, claim 1.",
+            "**Yahoo: Wallace for Loveland:** no. Wallace (FLEX64) would not start and Loveland (TE7) covers Likely.",
+            "**Yahoo: Justin Tucker for McLaughlin:** no, K16 vs. K14.",
+            "Trade deadline passed 11/21. No byes."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Injuries and weather",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Player(s)",
+            "Yahoo tag",
+            "Finding",
+            "Checked",
+            "Source"
+          ],
+          "rows": [
+            {
+              "tone": "warn",
+              "cells": [
+                "Chase Brown (IR)",
+                "none",
+                "Ankle: missed Wk16; estimated full Mon; expected to play, \"day to day\". Play risk Low-Medium, limited risk Medium. Tier: Medium",
+                "2026-12-29 PT",
+                "Bengals, NBC"
+              ]
+            },
+            {
+              "tone": "warn",
+              "cells": [
+                "Woody Marks (RB, starter)",
+                "none",
+                "Ankle: left and returned Wk16; no Wk17 report yet. Tier: Medium",
+                "2026-12-29 PT",
+                "NBC"
+              ]
+            },
+            {
+              "tone": "warn",
+              "cells": [
+                "Amon-Ra St. Brown (BN)",
+                "none",
+                "Broken rib: played Mon, 104 yards; no Wk17 report yet. Tier: Medium (limited risk)",
+                "2026-12-29 PT",
+                "Yahoo"
+              ]
+            },
+            {
+              "tone": "warn",
+              "cells": [
+                "Quinshon Judkins (IR)",
+                "none",
+                "Back from concussion; about 20% snaps in Wk16. Recently-returned bump: Medium",
+                "2026-12-29 PT",
+                "RotoBaller"
+              ]
+            },
+            {
+              "tone": "warn",
+              "cells": [
+                "Ollie Gordon II (waivers)",
+                "none",
+                "Ankle: briefly left Wk16, finished with 19 touches. Second game back: Medium",
+                "2026-12-29 PT",
+                "NBC"
+              ]
+            },
+            [
+              "Josh Allen (QB)",
+              "none",
+              "Healthy; Bills plan to play starters",
+              "2026-12-29 PT",
+              "RotoBaller"
+            ],
+            [
+              "Isaiah Likely (TE)",
+              "none",
+              "Healthy; QB McCarthy out (thumb), Winston starts",
+              "2026-12-29 PT",
+              "Yahoo"
+            ],
+            [
+              "Corum, Pickens, Burden, Concepcion, McLaughlin, Mahomes, Loveland, Barner",
+              "none",
+              "No Yahoo tag; practice reports not out yet",
+              "2026-12-29 PT",
+              "Yahoo (get-matchup 17)"
+            ],
+            {
+              "tone": "info",
+              "cells": [
+                "Dusty: CeeDee Lamb (WR)",
+                "Q",
+                "Concussion protocol; could miss Wk17",
+                "2026-12-29 PT",
+                "SI"
+              ]
+            },
+            {
+              "tone": "info",
+              "cells": [
+                "Dusty: DJ Moore (W/R/T)",
+                "Q",
+                "Knee: tests came back well; depends on practice",
+                "2026-12-29 PT",
+                "Yahoo"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**Weather:** no useful forecasts yet for the outdoor games; checked again from Thursday."
+        }
+      ]
+    },
+    {
+      "heading": "Challenge",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "No $10 challenge in Week 17 (they ran Weeks 1-15)."
+        }
+      ]
+    },
+    {
+      "heading": "Open to-dos",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Wk16 hand-off: Judkins off IR",
+              "**Carried over** to the owner (step 3); Brown now needs it too"
+            ],
+            [
+              "Wk16 hand-off: Marks and Brown status",
+              "**Done** for today; re-check Wed/Thu"
+            ],
+            [
+              "Wk16 hand-off: snap drops for Corum and Burden",
+              "**Done**: no cause found; both still rank as starters"
+            ],
+            [
+              "Gordon add",
+              "**Carried over**: claim tonight"
+            ],
+            [
+              "Pickens Sunday inactives, St. Brown Monday decision (Wk16)",
+              "**Done**: both played"
+            ],
+            [
+              "Season-end review items",
+              "**Carried over** to the season-end review"
+            ],
+            [
+              "Lock-day check",
+              "**Sun 01/03 8:45am PT, timed run** (automation enabled, confirmed today). Wed 9:00am, Thu 3:00pm and Sat 5:00pm are enabled too"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Next check",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Call",
+            "Wait for",
+            "Check"
+          ],
+          "rows": [
+            [
+              "RB2: Gordon vs. Chase Brown",
+              "Bengals' final report, fresh ECR",
+              "Wed 9:00am, settled Thu 3:00pm PT"
+            ],
+            [
+              "Marks as a fallback",
+              "Texans' first report (Monday game, so later in the week)",
+              "Sat, Sun"
+            ],
+            [
+              "St. Brown's rib",
+              "Lions practice reports Wed-Fri",
+              "Sat, Sun"
+            ],
+            [
+              "Allen's workload",
+              "Any change from the Bills",
+              "Sat, Sun"
+            ],
+            [
+              "Chiefs DEF",
+              "LAC injuries, before the Sat 5:00pm PT lock",
+              "Thu, Sat"
+            ],
+            [
+              "Weather",
+              "Real forecasts; none useful found yet for Miami, Tampa, Cleveland or Chicago",
+              "Thu onward"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Wed 12/30 9:00am PT: claim results, practice reports, fresh ranks.",
+            "Thu 12/31 3:00pm PT: RB2 decision before the 5:15pm lock.",
+            "Sat 1/2 5:00pm PT (recommend moving to 4:00pm): Chiefs DEF lock.",
+            "**Sun 1/3 8:45am PT: timed lock-day check** (automation enabled)."
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": "Generated 2026-12-29 from week-17.md. Ranks: FantasyPros 12/29. Lines: bet365 12/29."
+}

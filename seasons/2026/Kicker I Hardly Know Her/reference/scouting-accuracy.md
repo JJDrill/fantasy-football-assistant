@@ -158,3 +158,8 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 16 | THE Lil Unk Rayrays | weakness | Okonkwo (TE27, 4.8 avg) scores under 6 | 3.6 (2 of 2 for 26) | hit |
 | 16 | THE Lil Unk Rayrays | score | Rayrays score under 115 (forecast 110.6 as set) | 84.6 (Bijan and London out) | hit |
 | 16 | J's Pancakes vs. Rayrays | winner | We win, if the 3 recommended swaps are made (Burden, Marks/RB2, Bucs DEF) | W 128.14-84.6 (all 3 made) | hit |
+| 17 | Dusty Bottoms | manager | Dusty starts Pat Bryant (WR16) by lock, over a concussed Lamb (WR49) or Moore |  |  |
+| 17 | Dusty Bottoms | strength | Bowers (TE1, 14.7 avg) scores 13+ |  |  |
+| 17 | Dusty Bottoms | weakness | Cousins (QB16, MIN ~21) scores under 17 |  |  |
+| 17 | Dusty Bottoms | score | Dusty scores 100-130 (forecast 116.2 as set) |  |  |
+| 17 | J's Pancakes vs. Dusty | winner | We win, if St. Brown and the Chiefs DEF start (forecast ~115 fixed vs. ~111-116) |  |  |
