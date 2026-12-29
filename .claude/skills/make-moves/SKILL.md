@@ -51,13 +51,21 @@ Never swap in a different player or slot because the approved one isn't possible
 
 For each step, in the approved order:
 
-1. Take a fresh `browser_snapshot`. Click the slot button on that player's own row (its label reads like "Click here to edit QB Josh Allen").
-2. Snapshot again. Check that the right player is selected and the target row is the one in the plan, then click that target.
-3. Snapshot again. Check that **both** players are where the plan says and nobody else moved. Only then start the next step.
+1. Take a fresh `browser_snapshot`. Click the slot button on the row of the player coming in (its label reads like "Click here to edit BN KC Concepcion Jr.").
+   This only selects him; nothing is saved yet.
+2. Take a snapshot **and a full-page screenshot**. Check that the right player is selected and the target row is green. Then click the **slot button on the
+   target row**, the one that still names the player being replaced. **This click saves at once. There is no confirm step, so it is the last chance to stop.**
+3. Snapshot again. Check that **both** players are where the plan says and nobody else moved. Reload the page and check again. Only then start the next step.
    A step marked "(Yahoo does this in the swap)" is checked here, not clicked.
 
-**First live run:** the edit controls after the first click have never been tested. If they don't clearly match the steps above, stop there and report what the
-page shows. After the first successful run, update this section with what the controls really look like.
+**What the controls look like** (seen live 2026-12-29, two bench/flex swaps):
+- After the first click, the selected row turns blue, every slot he can move to turns **green**, and all other rows are dimmed. Several rows can be green
+  (a WR lights up both WR slots and W/R/T), so match the target by the name in its button label, not by color alone.
+- The colors show only in the screenshot. In the snapshot the selected row is just marked `[active]`, and dimmed buttons still look clickable.
+- After the second click: "Moved **KC Concepcion Jr.** to W/R/T - Benched **Luther Burden III**" and "All changes saved". The page doesn't reload. No dialog appeared.
+- Element refs change after a swap or a reload, so always take the ref from the newest snapshot.
+- In button labels the flex slot reads `W_R_T`, and a defense has only its nickname ("DEF Chiefs").
+- **Not seen yet:** how to cancel a selection, moving into an empty slot, locked players, or an error. If one comes up, stop and report what the page shows.
 
 **Stop at once on:** an error, a dialog (dismiss it, never accept), an unexpected page, a move that didn't show, an extra player moved, or a sign-out.
 Then report the exact state: which steps are done, which aren't, and every slot as it is now. **Don't improvise an undo**; the owner decides.

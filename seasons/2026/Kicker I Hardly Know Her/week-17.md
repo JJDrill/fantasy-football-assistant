@@ -1,5 +1,22 @@
 # Week 17 — vs. Dusty Bottoms (7-8), Consolation Bracket, 5th-place game
 
+## Swap test: PASSED, lineup unchanged (2026-12-29, Tue 10:06am PT; `make-moves`, first live run)
+
+The owner approved this exact list to test whether Claude can make swaps in Yahoo. It is not a lineup change: the second swap undoes the first.
+
+| Step | Move | Result (PT) |
+|---|---|---|
+| 1 | KC Concepcion Jr. (CLE WR) BN → W/R/T | Saved 10:06am |
+| 2 | Luther Burden III (CHI WR) W/R/T → BN | Same swap as step 1; confirmed after a reload |
+| 3 | Luther Burden III (CHI WR) BN → W/R/T | Saved 10:06am |
+| 4 | KC Concepcion Jr. (CLE WR) W/R/T → BN | Same swap as step 3; confirmed after a reload |
+
+- **Lineup now, same as before the test:** QB Josh Allen; RB Blake Corum, Woody Marks; WR George Pickens, Amon-Ra St. Brown; TE Isaiah Likely; W/R/T Luther Burden III;
+  K Chase McLaughlin; Kansas City Chiefs DEF. **Bench:** KC Concepcion Jr., Patrick Mahomes, AJ Barner, Colston Loveland, Chase Brown, Quinshon Judkins. IR 0 of 2.
+  `get-matchup 17` agrees.
+- **Claims unchanged (Dec 30):** 1. Ollie Gordon II, drop AJ Barner. 2. Justice Hill, drop AJ Barner.
+- **Learned:** the second click saves at once, with no confirm step. The controls are described in the `make-moves` skill. Nothing was skipped.
+
 ## Owner rule changes (2026-12-29, all seasons; approved and applied)
 
 1. **Schedule:** the first pre-game check moves from Wed 9:00am to **Tue 8:00am PT**, with waivers leading. Thu 3:00pm now confirms claims. No Wednesday check.
