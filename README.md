@@ -28,7 +28,7 @@ in `.claude/skills/<name>/SKILL.md`.
 | `trade-analyzer` | Evaluates a specific trade offer (your side vs. theirs). |
 | `weekly-recap` | Generates a flavorful, data-grounded recap/trash-talk writeup of your matchup. |
 | `team-scout` | Weekly scouting: a summary row for every team, plus full reports on this and next week's opponents and live trade partners (`node yahoo/scout-league.js <week>`). Separately, `node yahoo/grade-league-decisions.js <week>` grades every manager's start/sit calls to test our lineup rules (`reference/league-decisions.md`). |
-| `make-moves` | Makes lineup swaps you approved (starting slots and bench only) in a visible Chrome window. Adds, claims, drops, trades and IR moves stay with you. |
+| `make-moves` | Makes lineup swaps (starting slots and bench) and waiver claims you approved, in a visible Chrome window. Free-agent adds, plain drops, trades and IR moves stay with you. Creating a claim is not tested live yet. |
 
 **Example prompts:**
 - "Who's winning this week's challenge?"
@@ -91,7 +91,7 @@ update the league constants in that file.
 
 If a script ever fails with `NOT_LOGGED_IN`, just run `node yahoo/login.js` again.
 
-## Setup (approved lineup moves)
+## Setup (approved lineup moves and claims)
 
 The `make-moves` skill uses its own Google Chrome profile through the Playwright MCP server in `.mcp.json`. To sign in (once, and again
 whenever Yahoo signs you out):

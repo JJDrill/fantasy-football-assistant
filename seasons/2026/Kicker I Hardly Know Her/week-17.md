@@ -1,5 +1,37 @@
 # Week 17 — vs. Dusty Bottoms (7-8), Consolation Bracket, 5th-place game
 
+## Waiver claim test: PROPOSED, needs the owner's approval (2026-12-29, Tue 10:41am PT; nothing changed in Yahoo)
+
+The owner asked for waiver claims to be added to `make-moves`. The skill now covers them; this is the first live test. The pages were only read.
+
+**Run this by Tue 12/29 8:00pm PT** (claims process after 11:59pm PT, so that leaves time to fix a problem by hand):
+1. Create a waiver claim for Antonio Williams (WAS WR), dropping AJ Barner (SEA TE), in 3rd (last) place - tests creating a claim
+2. Cancel that same claim (add Antonio Williams, drop AJ Barner), wherever it landed in the order - tests canceling, and leaves things as they are now
+
+**Result after the test, same as now:** 1. Ollie Gordon II, drop AJ Barner. 2. Justice Hill, drop AJ Barner. Same roster and lineup.
+
+**Why Antonio Williams:** on waivers until Dec 30, and the claim form opened normally for him. FLEX50 in the 12/29 ranks against FLEX122 for AJ Barner, so
+getting him by accident would be a small gain. All three claims drop AJ Barner, so only one can win.
+
+| Step | What could go wrong | What happens then |
+|---|---|---|
+| 1 | The wrong player is picked to drop (the buttons have no names) | The row is checked by name first. If a wrong claim is pending, stop: the owner cancels it by hand tonight |
+| 1 | The click on the drop button submits at once (not seen yet) | It is the approved claim anyway. Read the pending claims, never submit again |
+| 1 | The claim lands above Ollie Gordon II or Justice Hill | Step 2 removes it. If that fails, it could win ahead of them, so the owner cancels it by hand |
+| 1 | An error or an unclear page | Read the pending claims, stop and report |
+| 2 | The wrong claim is canceled | Both names are checked first. If it happens, stop: the owner creates the lost claim again and checks the order |
+| 2 | The cancel fails | In 3rd place it can win only if both real claims lose. We would get Antonio Williams instead of AJ Barner |
+
+**Cancel by hand (website):** team page > Pending Transactions > "View Details" on the line with Antonio Williams > check that both names are right > blue
+**"Cancel Waiver"** (the white "Cancel" only leaves the page). Then check that Ollie Gordon II is still 1st and Justice Hill 2nd.
+
+**Is it a good idea?** The risk is small but not zero, because it happens next to two real claims. Week 17 is our last game, so the benefit is mostly for next
+season. **The safer choice is to wait** and test on the first low-stakes claim next season, when no other claim is pending.
+
+**Not seen yet:** what follows the drop click, the submit button, any confirm step, where a new claim lands, the "Edit Waiver Priority" page, and what follows "Cancel Waiver".
+
+**Unchanged, read again after the look:** both claims and their order, all 15 players and slots, IR 0 of 2, priority 5.
+
 ## Swap test: PASSED, lineup unchanged (2026-12-29, Tue 10:06am PT; `make-moves`, first live run)
 
 The owner approved this exact list to test whether Claude can make swaps in Yahoo. It is not a lineup change: the second swap undoes the first.

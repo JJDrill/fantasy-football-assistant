@@ -16,7 +16,8 @@ rules into a skill. Owner-approved 2026-12-29, all seasons.
 There is no Wednesday check (the first check moved from Wed 9:00am on 2026-12-29). Orca automations run the schedule. If a time changes, change it here.
 
 **Making moves in Yahoo** (added 2026-12-29, owner approved): checks only read and recommend. Only the `make-moves` skill clicks, and only for a numbered
-list the owner approved. It has its own Chrome profile, so it can't break a check's login, but don't run it during a check: the check could read a half-made lineup.
+list the owner approved: lineup swaps, and (added 2026-12-29) waiver claims with a named add, drop and order. Approving swaps never approves claims. Free-agent
+adds, plain drops, IR moves and trades stay with the owner. It has its own Chrome profile, so it can't break a check's login, but don't run it during a check: the check could read a half-made lineup.
 
 **Tuesday 8:00am notes**
 - **Don't overlap the post-game review.** Both use the one Yahoo browser profile. If the review hasn't been committed yet, do the non-Yahoo work first and
