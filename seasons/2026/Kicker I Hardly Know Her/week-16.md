@@ -1,5 +1,97 @@
 # Week 16 — vs. THE Lil Unk Rayrays (7-8), Consolation Bracket
 
+## Post-game review (2026-12-29, Tue PT, `post-game-check`; final after MNF)
+
+**✅ FINAL.** MNF (NYG at DET, Mon 12/28) was over before this review, so nothing is provisional except the usual stat corrections. It held our Likely (starter) and St. Brown (BN), plus starters on
+Russini (Goff, Gibbs, Lions DEF) and the Knights (Nabers, LaPorta, Bates); all points are in.
+
+Scripts (Yahoo ones one at a time, all worked): `get-matchup 16`, `get-scoreboard 16`, `run-challenge 16`, `get-alerts 17 7`, `grade-league-decisions 16` + `--summary`, `scout-league 16`; Sleeper Wks 12-16.
+`playoff-odds.js` stops at Wk14, so the bracket results are recorded instead. Nothing asked of the owner.
+
+### Result: W 128.14-84.6 (consolation semifinal; regular-season record stays 6-9)
+
+We play **Dusty Bottoms in Wk17 for 5th place** (`get-alerts 17`; Dusty beat Maria 85.74-75.96). Pickens (26.3: 10 catches on 15 targets, 2 TDs), Allen (26.14: 291 yards, 3 TD passes) and
+Likely (19.1: 7 for 96 and a TD) did most of it. Championship semifinals: Queen beat the Knights 96.54-91.28, Brigid beat Russini 114.32-97.9.
+
+**Recap:** The Lil Unk Rayrays brought Caleb Williams to a windy Christmas in Chicago and unwrapped 120 passing yards and 7.4 points. Josh Allen answered with three touchdowns, George Pickens
+caught everything thrown near Dallas, and Isaiah Likely spent Monday night running up a score that was already safe. We even spotted them a combined 7.7 from Luther Burden and KC Concepcion, and
+Chase McLaughlin's 16 covered that twice over. Braelon Allen (19.5) and Tetairoa McMillan (16.7) deserved better company. The Pancakes outscored all four championship-bracket teams this week, which is exactly the
+kind of timing that gets you a 5th-place game. Dusty, you're next.
+
+### Did the owner add Gordon? No
+
+**Final lineup from Yahoo: Concepcion stayed at FLEX (4.0). Ollie Gordon II was never added** (`userTeamTransactions` is empty for the 7 days; Chiefs DEF is still rostered, Judkins is still in IR). Whether the owner
+saw the 8:55am PT recommendation isn't known. Gordon scored **14.3** (16 carries for 62 and a TD, 76% snaps), 8.3 without the TD.
+
+### Decision scorecard
+
+| Decision | What we knew then | Cell | Pts vs. alternative | Controllable? |
+|---|---|---|---|---|
+| **Gordon add not made; Concepcion (FLEX66) stayed over Gordon (FLEX43)** | 23 FLEX spots, well outside ~10; Gordon full Fri, no designation, active; cost 1 drop (Chiefs DEF, DST26) | **Wrong call, cost us points** (not the game) | **−10.3** (4.0 vs. 14.3; −4.3 ex-TD) | Controllable (surfaced late, see lesson 1) |
+| Concepcion at FLEX over St. Brown (lock day) | St. Brown FLEX44 vs. 66, but Q with a broken rib, the Lions deciding Monday, and only FLEX110+ backups | Right call, bad luck | −8.9 (4.0 vs. 12.9) | Chance (he was active, 76% snaps) |
+| Burden at WR over St. Brown | WR17-18 vs. WR40-44 when Burden locked Fri 10am PT | Right call, bad luck | −9.2 (3.7 vs. 12.9) | Chance (St. Brown's rank rose after Burden locked) |
+| Concepcion over Wallace (free agent) | FLEX57-62 vs. 55-61, a coin flip; 2 drops at the time | Right call, bad luck | −3.0 (4.0 vs. 7.0) | Chance |
+| Marks at RB, Chase Brown on BN | RB35 vs. RB39, inside ~8. Check #3 recommended Brown on usage and Vegas; the owner's reply came after Marks locked | Right call, paid off | +4.4 vs. Judkins (the fallback); Brown was inactive | Chance (coin flip; Brown's status) |
+| Brown at FLEX Sat only if active | FLEX50, Q; inactives come out before his lock | Right call | 0 (inactive, plan switched off) | Controllable |
+| Bucs DEF over Chiefs DEF | DST5 vs. DST26-27; ATL ~20 without Bijan and London | Right call, bad luck | −3 (10 vs. 13) | Chance |
+| Allen over Mahomes | QB1 vs. QB14-16 | Right call, paid off | +11.3 | Controllable |
+| Likely at TE over Barner | TE4 vs. TE20; 11-12 targets in Wks 13-14 vs. 2-3 | Right call, paid off | +10.3 | Controllable |
+| Pickens at WR | WR11-13 | Right call, paid off | +13.4 vs. St. Brown | Controllable |
+| Corum at RB | RB9-10 | Right call, paid off | +9.5 vs. Judkins | Controllable |
+| McLaughlin at K | K12-13; kickers interchangeable | Right call (noise) | 16 (K avg 10.7) | Chance |
+| Loveland IR → BN (Fri), Brown BN → IR (after Sat's inactives) | Kept adds possible; the second opened a bench spot | Right call | 0 (cut the Gordon add to 1 drop; not used) | Controllable |
+| Check #1 said "no Wk16 game" | A scraper bug; the team page showed the game | **Wrong call, got away with it** (process) | 0: caught by the owner the same day, fixed in check #2 | Controllable |
+
+### Controllable vs. chance
+
+- **Hindsight-best lineup from the roster: +17.0** → 145.14: St. Brown for Burden (+9.2), Barner for Concepcion at FLEX (+4.8), Chiefs for Bucs (+3).
+- **Knowable gap: 0 from the roster, +10.3 with the recommended Gordon add.** The grader lists St. Brown for Burden (+9.2, WR14 vs. WR21) as a swap against ECR, but it uses Sunday's ranks, and Burden locked
+  Friday when St. Brown was about WR40. Same rank-timing artifact as Corum in Wk12. It also has St. Brown 27 FLEX spots ahead of Concepcion; that one we saw (22 spots) and passed on for his status.
+- **Rayrays:** no swaps against ECR. Their hindsight-best (Ward, Allgeier, Waddle) is 97.5, still a 30.6-point loss. Bijan and London (both out) were the real difference in their lineup.
+- **What would have flipped it:** nothing realistic. **Ex-TD 104.14 vs. 78.6** (TDs 4-1): a production win. If both teams had followed ECR: W by 52.74.
+- **Snap drops with no cause found:** Corum 53% (vs. 82%), Burden 50% (vs. 70%).
+
+### Graded carry-overs
+
+- **Usage vs. Vegas in close RB calls:** Marks vs. Brown was the first real case since Wk13 (usage and Vegas ~30.5 vs. ~22 both said Brown, ECR said Marks), but Brown was inactive, so it's **unscored**. Record stays Vegas 2-0.
+- **Coin-flip tiebreaks against the ECR favorite:** none this week; still 0-6 since Wk5.
+
+### Lessons learned → proposed process updates
+
+1. **The best FLEX option dropped off our list for two days.** Friday 8:55am PT had Gordon as the top-ranked option (FLEX49, Q). He was cleared Friday, but the Friday 2:30pm and Saturday checks never mentioned him again, so the
+   recommendation first came 65 minutes before lock. Saturday also still counted 2 drops for an add, when moving the inactive Brown to the open IR slot made it 1. Proposed wording, `pre-game-check` (the "Close out open to-dos, every
+   check" bullet): *"Carry every option in the last close-call table (free agents included) into the next check with a fresh rank, tag and move cost, or write why he was dropped. When one of our players is ruled out, check
+   whether an IR move changes the number of drops."* Evidence: n=1, −10.3. Scope: **all seasons** (a skill step). **Recommendation: change now**; it's cheap and Wk17 is still to play.
+2. **The grader counts teams with no game.** Gospel and Brian had no Wk16 matchup, but their untouched lineups supply 23 of the 116 pairs and 5 of the 11 calls against ECR. Cumulative rates barely move (outside the windows
+   70% either way). Proposed: `grade-league-decisions.js` skips teams with no matchup in Wks 16-17. Scope: **all seasons** (tooling). **Recommendation: change now**, before the Wk17 grading.
+3. **The grader uses Sunday ranks for players who locked earlier** (Corum Wk12, Burden Wk16), which makes sound calls look like mistakes. Proposed: save the ranks at each lock, or mark those swaps "ranked after lock". Scope: all
+   seasons (tooling). **Recommendation: watch; decide at the season-end review.**
+4. **Health ladder:** Concepcion (Medium) played 81% of snaps, a full role, and finished below average. Medium is now 9 of 16 below average. **No change now**; already on the season-end list.
+
+### Challenge
+
+**None in Wk16** (the $10 challenges ran Wks 1-15), so there is no top-3 table or shareable block.
+
+### Scouting accuracy
+
+Wk16: **4 hits, 1 miss (80%).** Hits: Braelon Allen started (19.5), Okonkwo under 6 (3.6), Rayrays under 115 (84.6), we win. **Biggest miss:** Caleb Williams + McMillan 35+ (24.1: Caleb threw for 120 yards in the wind game our own
+Thursday check had flagged). Season: 49-41-4 (54%).
+
+### Logs updated
+
+Source accuracy (Marks vs. Brown, unscored), injury-tier tracker, cross-week audit, "Our games, re-scored", bracket results, waiver log (no adds; Since column), scouting accuracy and `scouting/week-16.md`, `league-decisions.md` (Wks 1-16,
+manager habits). No trades (deadline passed 11/21).
+
+### Hand-offs to pre-game
+
+- Wk17 opponent: **Dusty Bottoms**, 5th-place game.
+- Judkins has no tag and still sits in IR, so every add is blocked until he moves to BN.
+- Marks shows Questionable in Sleeper (no Yahoo tag yet); Chase Brown shows Out.
+- Corum's and Burden's snaps dropped; Judkins played only 19%.
+- St. Brown came back to 76% of snaps.
+
+Report: `seasons/2026/Kicker I Hardly Know Her/week-16-report.html`.
+
 ## Pre-game check #4, lock day (2026-12-27, Sun 8:48-8:55am PT; `pre-game-check`, timed run)
 
 **Result: NO-GO: 1 upgrade recommended before Sun 10:00am PT: add Ollie Gordon II (FA, 1 drop) and start him at FLEX over Concepcion.** The lineup as set is legal and safe: **Concepcion is ACTIVE**, and

@@ -1,0 +1,98 @@
+{
+  "title": "Week 16 post-game review",
+  "subtitle": "Kicker? I Hardly Know Her · J's Pancakes vs. THE Lil Unk Rayrays · Consolation Bracket · reviewed Tue 12/29, final after MNF",
+  "banner": { "tone": "good", "headline": "W 128.14-84.6", "detail": "Consolation semifinal vs. THE Lil Unk Rayrays. Regular-season record stays **6-9**. Next: **Dusty Bottoms in Wk17 for 5th place**." },
+  "notices": [
+    { "tone": "info", "text": "**Final after MNF.** Nothing is provisional. Points are pre-stat-correction." },
+    { "tone": "warn", "text": "**Ollie Gordon II was never added.** Yahoo shows Concepcion (4.0) at FLEX and no transactions. Gordon scored 14.3. It didn't affect the result." }
+  ],
+  "sections": [
+    { "heading": "Lineups: points by slot", "blocks": [
+      { "type": "bars", "legend": ["J's Pancakes (128.14)", "Rayrays (84.6)"], "rows": [
+        { "label": "QB", "a": 26.14, "b": 7.4, "aNote": "Allen", "bNote": "C. Williams" },
+        { "label": "RB", "a": 14, "b": 5.4, "aNote": "Corum", "bNote": "J. Williams" },
+        { "label": "RB", "a": 8.9, "b": 19.5, "aNote": "Marks", "bNote": "B. Allen" },
+        { "label": "WR", "a": 26.3, "b": 16.7, "aNote": "Pickens", "bNote": "McMillan" },
+        { "label": "WR", "a": 3.7, "b": 5.7, "aNote": "Burden", "bNote": "Ayomanor" },
+        { "label": "TE", "a": 19.1, "b": 3.6, "aNote": "Likely", "bNote": "Okonkwo" },
+        { "label": "FLEX", "a": 4, "b": 7.3, "aNote": "Concepcion", "bNote": "Monangai" },
+        { "label": "K", "a": 16, "b": 11, "aNote": "McLaughlin", "bNote": "Gay" },
+        { "label": "DEF", "a": 10, "b": 8, "aNote": "Buccaneers", "bNote": "Seahawks" }
+      ] },
+      { "type": "table", "columns": ["Slot", "J's Pancakes", "Pts", "Rayrays", "Pts"], "rows": [
+        ["QB", "Josh Allen", "26.14", "Caleb Williams", "7.4"],
+        ["RB", "Blake Corum", "14.0", "Javonte Williams", "5.4"],
+        ["RB", "Woody Marks", "8.9", "Braelon Allen", "19.5"],
+        ["WR", "George Pickens", "26.3", "Tetairoa McMillan", "16.7"],
+        ["WR", "Luther Burden III", "3.7", "Elic Ayomanor", "5.7"],
+        ["TE", "Isaiah Likely", "19.1", "Chig Okonkwo", "3.6"],
+        ["W/R/T", "KC Concepcion Jr.", "4.0", "Kyle Monangai", "7.3"],
+        ["K", "Chase McLaughlin", "16", "Matt Gay", "11"],
+        ["DEF", "Buccaneers", "10", "Seahawks", "8"],
+        ["Bench", "Mahomes 14.84, Chiefs 13, St. Brown 12.9, Barner 8.8, Loveland 3.7", "", "Allgeier 14.5, Ward 9.5, Waddle 7.4, Bills 3, Bijan 0, London 0", ""]
+      ] }
+    ] },
+    { "heading": "Decision scorecard", "blocks": [
+      { "type": "table", "columns": ["Decision", "Cell", "Pts vs. alternative", "Controllable?"], "rows": [
+        { "tone": "bad", "cells": ["Gordon add not made; Concepcion stayed at FLEX (FLEX66 vs. Gordon FLEX43)", "Wrong call, cost us points (not the game)", "−10.3 (−4.3 ex-TD)", "Controllable; recommended 65 min before lock"] },
+        { "tone": "warn", "cells": ["Concepcion at FLEX over St. Brown (Q, broken rib, status decided Monday)", "Right call, bad luck", "−8.9", "Chance"] },
+        { "tone": "warn", "cells": ["Burden at WR over St. Brown (WR17-18 vs. WR40-44 when Burden locked Friday)", "Right call, bad luck", "−9.2", "Chance"] },
+        { "tone": "warn", "cells": ["Concepcion over Wallace (free agent; FLEX coin flip, 2 drops)", "Right call, bad luck", "−3.0", "Chance"] },
+        { "tone": "good", "cells": ["Marks at RB, Chase Brown on BN (RB35 vs. RB39)", "Right call, paid off", "+4.4 vs. Judkins; Brown inactive", "Chance"] },
+        { "tone": "good", "cells": ["Brown at FLEX on Saturday only if active", "Right call", "0", "Controllable"] },
+        { "tone": "warn", "cells": ["Bucs DEF over Chiefs DEF (DST5 vs. DST26-27)", "Right call, bad luck", "−3", "Chance"] },
+        { "tone": "good", "cells": ["Allen over Mahomes (QB1 vs. QB14-16)", "Right call, paid off", "+11.3", "Controllable"] },
+        { "tone": "good", "cells": ["Likely at TE over Barner (TE4 vs. TE20)", "Right call, paid off", "+10.3", "Controllable"] },
+        { "tone": "good", "cells": ["Pickens at WR (WR11-13)", "Right call, paid off", "+13.4 vs. St. Brown", "Controllable"] },
+        { "tone": "good", "cells": ["Corum at RB (RB9-10)", "Right call, paid off", "+9.5 vs. Judkins", "Controllable"] },
+        { "tone": "good", "cells": ["McLaughlin at K (K12-13)", "Right call (noise)", "16 (K avg 10.7)", "Chance"] },
+        { "tone": "good", "cells": ["Loveland IR → BN, Brown BN → IR", "Right call", "0 (made the Gordon add cost 1 drop)", "Controllable"] },
+        { "tone": "bad", "cells": ["Check #1 said \"no Wk16 game\" (scraper bug)", "Wrong call, got away with it", "0 (fixed the same day)", "Controllable"] }
+      ] }
+    ] },
+    { "heading": "Best possible lineup", "blocks": [
+      { "type": "stats", "items": [
+        { "label": "Actual", "value": "128.14" },
+        { "label": "Hindsight-best (roster)", "value": "145.14" },
+        { "label": "Gap", "value": "+17.0" },
+        { "label": "Knowable gap (roster)", "value": "0" },
+        { "label": "Knowable with the Gordon add", "value": "+10.3" }
+      ] },
+      { "type": "list", "items": [
+        "St. Brown for Burden at WR: +9.2 (his rank rose only after Burden locked)",
+        "Barner for Concepcion at FLEX: +4.8 (61 FLEX spots behind)",
+        "Chiefs for Bucs at DEF: +3",
+        "Rayrays' hindsight-best was 97.5, still a 30.6-point loss",
+        "Without TDs it's 104.14 vs. 78.6: a production win"
+      ] }
+    ] },
+    { "heading": "Challenge", "blocks": [
+      { "type": "text", "text": "**None in Wk16.** The $10 challenges ran Wks 1-15." }
+    ] },
+    { "heading": "Scouting accuracy", "blocks": [
+      { "type": "stats", "items": [
+        { "label": "Wk16", "value": "4-1 (80%)" },
+        { "label": "Season", "value": "49-41-4 (54%)" }
+      ] },
+      { "type": "text", "text": "Hits: Braelon Allen started, Okonkwo under 6, Rayrays under 115, we win. **Biggest miss:** Caleb Williams + McMillan 35+ (24.1; Caleb threw for 120 yards in the wind)." }
+    ] },
+    { "heading": "Proposed process changes", "blocks": [
+      { "type": "list", "items": [
+        "**Carry every close-call option into the next check, free agents included?** Gordon was the top-ranked option Friday morning, was cleared that day, then went unmentioned until Sunday. Also recount the drops needed when an injured player can move to IR. All seasons, `pre-game-check`. **Recommendation: yes, change now.**",
+        "**Make the grader skip teams with no game in Wks 16-17?** Gospel and Brian supplied 23 of 116 pairs with lineups nobody was setting. All seasons, tooling. **Recommendation: yes, before the Wk17 grading.**",
+        "**Make the grader use each player's rank at his own lock?** Sunday ranks made two sound calls look like mistakes (Wk12, Wk16). **Recommendation: watch; decide at the season-end review.**",
+        "**Change the health ladder?** Medium starters are 9 of 16 below average. **Recommendation: no change now; already on the season-end list.**"
+      ] }
+    ] },
+    { "heading": "Hand-offs to next week", "blocks": [
+      { "type": "list", "items": [
+        "Wk17 opponent: Dusty Bottoms, 5th-place game",
+        "Judkins has no tag and still sits in IR, so every add is blocked until he moves to BN",
+        "Marks shows Questionable in Sleeper (no Yahoo tag yet); Chase Brown shows Out",
+        "Snaps dropped for Corum (53%) and Burden (50%); Judkins played only 19%",
+        "St. Brown came back to 76% of snaps"
+      ] }
+    ] }
+  ],
+  "footer": "Generated 2026-12-29 by post-game-check. Source of record: seasons/2026/Kicker I Hardly Know Her/week-16.md."
+}

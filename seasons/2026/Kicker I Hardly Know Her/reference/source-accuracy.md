@@ -52,7 +52,7 @@ Sources:
 | 13 | Flex | Burden | Chase Brown | — (not compared: Burden 80% snaps / 7 tgt Wk12; Brown 59%) | Burden (FLEX37 vs. 39, 12/06) | — | — | Burden (ECR favorite in a coin flip, same kickoff; Chicago rain/wind flagged, not acted on) | 6.0 | 8.3 | — | ✗ | — | — | ✗ | 6.0 | 8.3 | — | ✗ | ✗ |
 | 14 | Flex | Marks (FA add 12/12) | Concepcion | — (not comparable: Marks new lead role, 44-53% snaps / 7-10 carries Wks 12-13; Concepcion 84-88% snaps, 3-8 tgt) | Marks (FLEX48 vs. 56 Thu, inside ~10; FLEX41 vs. 62 Sat, FLEX40 vs. 64 lock day, outside). **Vegas: Marks** (HOU ~24.0 vs. CLE ~20.5) | — | — | Marks (ECR; health tiebreak too: Concepcion Medium, limited Wed/Thu) | 7.0 | 12.4 | — | ✗ | — | — | ✗ | 7.0 | 12.4 | — | ✗ | ✗ |
 | 15 | Flex | Concepcion | Burden | Even (Burden 77% / 5 tgt Wk14; Concepcion 67% / 10 tgt, hamstring) | Burden by 1 (FLEX52 vs. 53, inside ~10; 12/16). Vegas: Burden (CHI ~26.25 vs. CLE ~18.6) | — | — | Concepcion (later kickoff, Rule 1 Flex; check #1, held Sat: no hamstring entry, no tag; Burden FLEX47 vs. 53 at lock, still inside) | 4.6 | 18.2 | — | ✓ | — | — | ✗ | 4.6 | 12.2 | — | ✓ | ✗ |
-| 16 | RB2 | Chase Brown | Marks | Chase Brown (71% snaps / 13 carries Wk15 vs. Marks 57% / 4, splitting with Jordan) | Marks (RB35 vs. RB39, 12/24; inside ~8). **Vegas: Brown** (CIN ~30.5 vs. HOU ~22) | — (Marks ~36.5-40.5 rush yds; Brown not found) | — | Marks (stayed in at the lock; check #3 recommended Brown) | | 8.9 | | | — | — | | | | | | |
+| 16 | RB2 | Chase Brown | Marks | Chase Brown (71% snaps / 13 carries Wk15 vs. Marks 57% / 4, splitting with Jordan) | Marks (RB35 vs. RB39, 12/24; inside ~8). **Vegas: Brown** (CIN ~30.5 vs. HOU ~22) | — (Marks ~36.5-40.5 rush yds; Brown not found) | — | Marks (stayed in at the lock; check #3 recommended Brown) | inactive | 8.9 | — | — | — | — | — | inactive | 8.9 | — | — | — |
 
 ## Running record
 
@@ -64,7 +64,7 @@ Sources:
 | Matchup | 0 | 0 | — | — | — | — |
 | Final call | 11 | 16 | 41% | 14 | 13 | 52% |
 
-*Through Wk15 (27 calls), updated 2026-12-22 (final; MNF NE at KC done).*
+*Through Wk16 (27 scored calls; the Wk16 call is unscored), updated 2026-12-29 (final).*
 
 Through Wk6 (6 calls), **with TDs removed, usage and ECR are dead even at 3-3.** The whole difference from the raw record is one
 call: Kamara's receiving TD in Wk6, which flips it from usage to ECR. Too few calls to separate them yet; ECR-first stays the rule.
@@ -125,6 +125,10 @@ CLE ~18.6); usage was even. Burden caught 6 of 8 for 92 and a TD on 63% snaps (1
 TD decision. **Right call, bad luck** (−13.6; inside the window, written tiebreak). Note for the season-end review: this is the third coin flip this season where the
 implied totals pointed the other way from the tiebreak we used, and Vegas won all three (Wk12 Corum, gap ~4.5, and Wk13 Brown, ~14, at RB; Wk15 Burden at FLEX, ~7.7). The RB watch's
 candidate wording covers only RBs. **Usage vs. Vegas in RB coin flips: no Wk15 case** (Corum RB5 and Brown RB13 started; Marks RB33-35, Judkins out). RB record stays Vegas 2-0.
+
+Through Wk16 (still 27 scored calls; records unchanged). **Wk16 (2026-12-29, `post-game-check`, final):** the one logged call, **RB2 Marks vs. Chase Brown**, is **unscored**: Brown was inactive Saturday, so it tests his status, not the
+sources. Usage and Vegas (CIN ~30.5 vs. HOU ~22) said Brown, ECR said Marks by 4 spots; Marks scored 8.9 and the fallback, Judkins, 4.5. **RB usage-vs.-Vegas record stays Vegas 2-0** (here they agreed). Not a logged call, but on the
+record: Concepcion (4.0) stayed at FLEX over free agent Gordon (14.3), FLEX66 vs. 43 on lock day, outside the window; ECR was right (see `week-16.md` lesson 1).
 
 ## Notes
 

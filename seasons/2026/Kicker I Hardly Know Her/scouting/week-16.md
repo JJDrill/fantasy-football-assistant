@@ -58,6 +58,18 @@ score (under 115), winner (we win with the fixes).
 **Sources:** [Field Level Media (Bijan day-to-day, London in protocol)](https://fieldlevelmedia.com/news/falcons-bijan-robinson-day-to-day-drake-london-in-protocol/);
 [FOX Sports (Falcons injuries)](https://www.foxsports.com/articles/nfl/falcons-finally-end-their-6game-skid-but-await-injury-updates-on-bijan-robinson-and-drake-london).
 
+### How it played out
+
+**Final (2026-12-29, after MNF): W 128.14-84.6 (us).** Rayrays: Caleb Williams 7.4, Javonte Williams 5.4, Braelon Allen 19.5, McMillan 16.7, Ayomanor 5.7, Okonkwo 3.6, Monangai 7.3, Gay 11, Seahawks 8.
+Bench: Allgeier 14.5, Ward 9.5, Waddle 7.4, Bills 3, Bijan and London 0 (inactive).
+
+- **Hits (4):** Braelon Allen started; Okonkwo under 6; Rayrays under 115; we win.
+- **Miss (1):** Caleb + McMillan 35+ (24.1). Mostly luck: McMillan did his part (10 for 117), but Caleb had his worst game of the last five in the wind.
+- **What the "tell them" list was worth:** starting Braelon Allen over the injured Bijan was +19.5. Their hindsight-best lineup (Ward, Allgeier, Waddle) was 97.5, still a 30.6-point loss.
+
 ## Next week (Wk17)
+
+**Settled 2026-12-29: we play Dusty Bottoms for 5th place** (they beat Maria 85.74-75.96). Written before the games:
+
 
 Our opponent depends on results: the **Maria/Dusty winner** (5th-place game) if we win, the loser (7th-place game) if we lose. Dusty forecasts 119.3 to Maria's 104.2.

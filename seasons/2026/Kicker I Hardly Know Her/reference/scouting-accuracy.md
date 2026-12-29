@@ -24,15 +24,15 @@ Week 7 is partial: reports were written after TNF, so no prediction is logged wh
 | Type | Hits | Misses | Pushes | Rate |
 |---|---|---|---|---|
 | lineup | 5 | 2 | 1 | 71% |
-| score | 9 | 7 | 0 | 56% |
+| score | 10 | 7 | 0 | 59% |
 | luck | 2 | 1 | 0 | 67% |
 | injury | 4 | 3 | 0 | 57% |
-| weakness | 7 | 9 | 3 | 44% |
-| winner | 5 | 7 | 0 | 42% |
-| manager | 8 | 5 | 0 | 62% |
-| strength | 4 | 4 | 0 | 50% |
+| weakness | 8 | 9 | 3 | 47% |
+| winner | 6 | 7 | 0 | 46% |
+| manager | 9 | 5 | 0 | 64% |
+| strength | 4 | 5 | 0 | 44% |
 | trend | 1 | 2 | 0 | 33% |
-| **All (through Wk15)** | **45** | **40** | **4** | **53%** |
+| **All (through Wk16)** | **49** | **41** | **4** | **54%** |
 
 Wk8 alone: 5 hits, 3 misses, 1 push (63%). Biggest miss: "Chase under 15" (25.6). His low average was a slow start, not a trend: don't
 score a WR3 as a weakness off a season average.
@@ -56,6 +56,8 @@ Wk15 alone (final, 2026-12-22): 2 hits, 2 misses, 1 push (50%). Hits: Gospel und
 benched Meyers, who then caught 0 of 5: the manager read was wrong and it cost them nothing) and "Cook + Watson + McBride 45+" (36.2: no TD among the three). Push: the Eagles
 DEF read (they dropped it; Eagles scored 3). **Biggest miss: "Gospel starts Meyers"**: a "what we'd tell them" fix isn't a prediction of what they'll do; this manager answers a
 weak spot with a waiver add (Harvey, Samuel, Jets all added Wed), not a bench promotion. Season: 45-40-4 (53%). Final regular-season week of scouting.
+Wk16 alone (final, 2026-12-29): 4 hits, 1 miss (80%), one team scouted. Biggest miss: "Caleb Williams + McMillan 35+" (24.1): Caleb threw for 120 yards in a game with 25-29 mph gusts forecast; the read was
+written Wednesday, before the forecast. "Under 115" hit, but the 110.6 forecast was 26 too high because Bijan and London sat. Season: 49-41-4 (54%).
 Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is far too small to trust any type yet.
 
 ## Predictions
@@ -151,8 +153,8 @@ Rate = hits / (hits + misses). Wk7 is partial (written after TNF). One week is f
 | 15 | True & Living 12th Gospel | strength | Cook + Watson + McBride score 45+ combined | 11.5 + 14.6 + 10.1 = 36.2 (Cook 20 carries for 115, no TD; McBride 11 targets, no TD) | miss |
 | 15 | True & Living 12th Gospel | score | Gospel scores under 115 (forecast 108.1 as set) | 87.68 (Love 27.3 on BN behind Burrow 17.18) | hit |
 | 15 | J's Pancakes vs. Gospel | winner | We win (forecast ~115.9 fixed vs. ~108.1) | W 106.04-87.68 | hit |
-| 16 | THE Lil Unk Rayrays | manager | Rayrays start Braelon Allen (RB23) by lock, over Monangai (RB26) or an injured Bijan | | |
-| 16 | THE Lil Unk Rayrays | strength | Caleb Williams + McMillan score 35+ combined (QB5, WR10; CHI ~26, CAR ~22.5) | | |
-| 16 | THE Lil Unk Rayrays | weakness | Okonkwo (TE27, 4.8 avg) scores under 6 | | |
-| 16 | THE Lil Unk Rayrays | score | Rayrays score under 115 (forecast 110.6 as set) | | |
-| 16 | J's Pancakes vs. Rayrays | winner | We win, if the 3 recommended swaps are made (Burden, Marks/RB2, Bucs DEF) | | |
+| 16 | THE Lil Unk Rayrays | manager | Rayrays start Braelon Allen (RB23) by lock, over Monangai (RB26) or an injured Bijan | Started at RB (19.5); Bijan on BN (inactive), Monangai at FLEX (7.3) | hit |
+| 16 | THE Lil Unk Rayrays | strength | Caleb Williams + McMillan score 35+ combined (QB5, WR10; CHI ~26, CAR ~22.5) | 7.4 + 16.7 = 24.1 (Caleb 120 pass yds, 1 TD; McMillan 10 of 15 for 117) | miss |
+| 16 | THE Lil Unk Rayrays | weakness | Okonkwo (TE27, 4.8 avg) scores under 6 | 3.6 (2 of 2 for 26) | hit |
+| 16 | THE Lil Unk Rayrays | score | Rayrays score under 115 (forecast 110.6 as set) | 84.6 (Bijan and London out) | hit |
+| 16 | J's Pancakes vs. Rayrays | winner | We win, if the 3 recommended swaps are made (Burden, Marks/RB2, Bucs DEF) | W 128.14-84.6 (all 3 made) | hit |
