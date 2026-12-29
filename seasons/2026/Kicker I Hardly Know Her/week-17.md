@@ -1,5 +1,16 @@
 # Week 17 — vs. Dusty Bottoms (7-8), Consolation Bracket, 5th-place game
 
+## Owner moves verified: GO (2026-12-29, Tue 9:42am PT; `get-matchup 17`, `get-alerts 17 1`)
+
+**GO: the lineup and both claims are in Yahoo as recommended.**
+
+- **Starters:** Allen; Corum, Marks; Pickens, **St. Brown**; Likely; **Burden** (W/R/T); McLaughlin; **Chiefs DEF**. No empty slot, no injury tags.
+- **Bench:** **Concepcion**, Mahomes, Barner, Loveland, Chase Brown, Judkins. IR 0 of 2. Roster 15 of 15.
+- **Claims (process Dec 30):** 1. Gordon, drop Barner. 2. Hill, drop Barner. Priority 5. No other drops or transactions besides the Bucs.
+- **Owner decisions:** approved the St. Brown, Burden and Chiefs swaps and both claims (check #1, decisions 1-3). **Approved moving the Saturday check from 5:00pm to 4:00pm PT, every week** (decision 5).
+  `orca automations list` already shows Saturdays 4:00pm, next Sat 1/2.
+- **Still open:** RB2 (decision 4), at the Thu 12/31 3:00pm PT check. Marks holds the slot. Wed 9:00am PT: confirm which claim won and that a player joined the bench.
+
 ## Owner move verified: IR cleared (2026-12-29, Tue 9:33am PT; `get-matchup 17`, `get-alerts 17 3`, live team and claim pages)
 
 - **Owner moves:** Chase Brown and Judkins IR → BN; **Bucs DEF dropped 9:31am PT** (check #1's steps 2-3). Roster **15 of 15**, IR 0 of 2, no pending claims, priority 5.
@@ -124,9 +135,9 @@ No player prop lines were found today for the RBs; look again Thursday.
 
 **Not waiting: the Gordon claim (tonight).** The two lineup fixes have until Sat/Sun but are safe to make now.
 
-### ⚠️ Saturday check runs too late
+### Saturday check moved to 4:00pm PT (owner approved 12/29, every week)
 
-The Saturday automation fires at **5:00pm PT, the same minute KC at LAC kicks off**, so the Chiefs DEF and Mahomes would already be locked. **Recommend moving it to Sat 1/2 4:00pm PT.** Not changed here.
+The Saturday automation was set for the same minute KC at LAC kicks off, when the Chiefs DEF and Mahomes lock. It now runs at **4:00pm PT every Saturday**.
 
 ### Waivers, pending moves and alerts
 
@@ -158,7 +169,7 @@ Strengths: Bowers TE1; five RBs in the top 18. Weaknesses: Cousins QB16 (MIN ~21
 | Gordon add | **Carried over**: claim tonight |
 | Pickens Sunday inactives, St. Brown Monday decision (Wk16) | **Done**: both played |
 | Season-end review items | **Carried over** to the season-end review |
-| Lock-day check | **Sun 01/03 8:45am PT, timed run** (automation enabled, confirmed today). Wed 9:00am, Thu 3:00pm and Sat 5:00pm are enabled too |
+| Lock-day check | **Sun 01/03 8:45am PT, timed run** (automation enabled, confirmed today). Wed 9:00am, Thu 3:00pm and Sat 4:00pm are enabled too |
 
 ### Decisions for the owner
 
@@ -166,7 +177,7 @@ Strengths: Bowers TE1; five RBs in the top 18. Weaknesses: Cousins QB16 (MIN ~21
 2. **St. Brown → WR, Burden → W/R/T, Concepcion → BN.** By **Sun 1/3 10:00am PT** (Concepcion's lock). Recommended, do it now.
 3. **Chiefs DEF over Bucs.** By **Sat 1/2 5:00pm PT**; do it tonight, since the Bucs are one of the drops. Recommended.
 4. **RB2.** By **Thu 12/31 5:15pm PT** if it's Chase Brown. Wait for Thursday's 3:00pm check.
-5. **Move Saturday's check to 4:00pm PT.** Before **Sat 1/2 4:00pm PT**. Recommended.
+5. **Move Saturday's check to 4:00pm PT. Approved 12/29, every week; done.**
 
 No skill or rule changes proposed. Report: `seasons/2026/Kicker I Hardly Know Her/week-17-pregame-1.html`.
 

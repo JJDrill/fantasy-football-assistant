@@ -17,7 +17,7 @@
     },
     {
       "tone": "warn",
-      "text": "Saturday's check runs at 5:00pm PT, the minute the Chiefs lock. Recommend 4:00pm PT."
+      "text": "Saturday's check now runs at 4:00pm PT every week (owner approved 12/29), an hour before the Chiefs lock."
     }
   ],
   "sections": [
@@ -726,7 +726,7 @@
             ],
             [
               "Lock-day check",
-              "**Sun 01/03 8:45am PT, timed run** (automation enabled, confirmed today). Wed 9:00am, Thu 3:00pm and Sat 5:00pm are enabled too"
+              "**Sun 01/03 8:45am PT, timed run** (automation enabled, confirmed today). Wed 9:00am, Thu 3:00pm and Sat 4:00pm are enabled too"
             ]
           ]
         }
@@ -780,7 +780,7 @@
           "items": [
             "Wed 12/30 9:00am PT: claim results, practice reports, fresh ranks.",
             "Thu 12/31 3:00pm PT: RB2 decision before the 5:15pm lock.",
-            "Sat 1/2 5:00pm PT (recommend moving to 4:00pm): Chiefs DEF lock.",
+            "Sat 1/2 4:00pm PT: Chiefs DEF, before the 5:00pm lock.",
             "**Sun 1/3 8:45am PT: timed lock-day check** (automation enabled)."
           ]
         }
