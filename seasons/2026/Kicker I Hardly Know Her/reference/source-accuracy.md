@@ -128,7 +128,7 @@ candidate wording covers only RBs. **Usage vs. Vegas in RB coin flips: no Wk15 c
 
 Through Wk16 (still 27 scored calls; records unchanged). **Wk16 (2026-12-29, `post-game-check`, final):** the one logged call, **RB2 Marks vs. Chase Brown**, is **unscored**: Brown was inactive Saturday, so it tests his status, not the
 sources. Usage and Vegas (CIN ~30.5 vs. HOU ~22) said Brown, ECR said Marks by 4 spots; Marks scored 8.9 and the fallback, Judkins, 4.5. **RB usage-vs.-Vegas record stays Vegas 2-0** (here they agreed). Not a logged call, but on the
-record: Concepcion (4.0) stayed at FLEX over free agent Gordon (14.3), FLEX66 vs. 43 on lock day, outside the window; ECR was right (see `week-16.md` lesson 1).
+record: Concepcion (4.0) stayed at FLEX over free agent Gordon (14.3), FLEX66 vs. 43 on lock day, outside the window; ECR was right (the add was missed, not declined; see `week-16.md` lesson 1).
 
 ## Notes
 

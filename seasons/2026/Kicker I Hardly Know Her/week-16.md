@@ -20,14 +20,14 @@ kind of timing that gets you a 5th-place game. Dusty, you're next.
 
 ### Did the owner add Gordon? No
 
-**Final lineup from Yahoo: Concepcion stayed at FLEX (4.0). Ollie Gordon II was never added** (`userTeamTransactions` is empty for the 7 days; Chiefs DEF is still rostered, Judkins is still in IR). Whether the owner
-saw the 8:55am PT recommendation isn't known. Gordon scored **14.3** (16 carries for 62 and a TD, 76% snaps), 8.3 without the TD.
+**Final lineup from Yahoo: Concepcion stayed at FLEX (4.0). Ollie Gordon II was never added** (`userTeamTransactions` is empty for the 7 days; Chiefs DEF is still rostered, Judkins is still in IR). **Missed, not declined** (owner, 2026-12-29): the owner
+didn't see the 8:55am PT recommendation before the 10:00am PT lock. Gordon scored **14.3** (16 carries for 62 and a TD, 76% snaps), 8.3 without the TD.
 
 ### Decision scorecard
 
 | Decision | What we knew then | Cell | Pts vs. alternative | Controllable? |
 |---|---|---|---|---|
-| **Gordon add not made; Concepcion (FLEX66) stayed over Gordon (FLEX43)** | 23 FLEX spots, well outside ~10; Gordon full Fri, no designation, active; cost 1 drop (Chiefs DEF, DST26) | **Wrong call, cost us points** (not the game) | **−10.3** (4.0 vs. 14.3; −4.3 ex-TD) | Controllable (surfaced late, see lesson 1) |
+| **Gordon add not made; Concepcion (FLEX66) stayed over Gordon (FLEX43)** | 23 FLEX spots, well outside ~10; Gordon full Fri, no designation, active; cost 1 drop (Chiefs DEF, DST26) | **Wrong call, cost us points** (not the game) | **−10.3** (4.0 vs. 14.3; −4.3 ex-TD) | Controllable, but a process miss, not the owner's judgment: the recommendation came late and wasn't seen before lock (lesson 1) |
 | Concepcion at FLEX over St. Brown (lock day) | St. Brown FLEX44 vs. 66, but Q with a broken rib, the Lions deciding Monday, and only FLEX110+ backups | Right call, bad luck | −8.9 (4.0 vs. 12.9) | Chance (he was active, 76% snaps) |
 | Burden at WR over St. Brown | WR17-18 vs. WR40-44 when Burden locked Fri 10am PT | Right call, bad luck | −9.2 (3.7 vs. 12.9) | Chance (St. Brown's rank rose after Burden locked) |
 | Concepcion over Wallace (free agent) | FLEX57-62 vs. 55-61, a coin flip; 2 drops at the time | Right call, bad luck | −3.0 (4.0 vs. 7.0) | Chance |
@@ -46,7 +46,7 @@ saw the 8:55am PT recommendation isn't known. Gordon scored **14.3** (16 carries
 
 - **Hindsight-best lineup from the roster: +17.0** → 145.14: St. Brown for Burden (+9.2), Barner for Concepcion at FLEX (+4.8), Chiefs for Bucs (+3).
 - **Knowable gap: 0 from the roster, +10.3 with the recommended Gordon add.** The grader lists St. Brown for Burden (+9.2, WR14 vs. WR21) as a swap against ECR, but it uses Sunday's ranks, and Burden locked
-  Friday when St. Brown was about WR40. Same rank-timing artifact as Corum in Wk12. It also has St. Brown 27 FLEX spots ahead of Concepcion; that one we saw (22 spots) and passed on for his status.
+  Friday when St. Brown was about WR40. Same rank-timing artifact as Corum in Wk12. It also has St. Brown 26 FLEX spots ahead of Concepcion; that one we saw (22 spots) and passed on for his status.
 - **Rayrays:** no swaps against ECR. Their hindsight-best (Ward, Allgeier, Waddle) is 97.5, still a 30.6-point loss. Bijan and London (both out) were the real difference in their lineup.
 - **What would have flipped it:** nothing realistic. **Ex-TD 104.14 vs. 78.6** (TDs 4-1): a production win. If both teams had followed ECR: W by 52.74.
 - **Snap drops with no cause found:** Corum 53% (vs. 82%), Burden 50% (vs. 70%).
@@ -67,6 +67,15 @@ saw the 8:55am PT recommendation isn't known. Gordon scored **14.3** (16 carries
 3. **The grader uses Sunday ranks for players who locked earlier** (Corum Wk12, Burden Wk16), which makes sound calls look like mistakes. Proposed: save the ranks at each lock, or mark those swaps "ranked after lock". Scope: all
    seasons (tooling). **Recommendation: watch; decide at the season-end review.**
 4. **Health ladder:** Concepcion (Medium) played 81% of snaps, a full role, and finished below average. Medium is now 9 of 16 below average. **No change now**; already on the season-end list.
+
+### Owner decisions (2026-12-29)
+
+1. **Lesson 1 (carry close-call options forward): approved and applied**, all seasons: `pre-game-check` Step 4, "Carry every close-call option forward, every check".
+2. **Lesson 2 (skip teams with no game): approved and applied**, all seasons: `yahoo/grade-league-decisions.js`. Wk16 re-graded the same day: 116 pairs → 93, 30 QB/DEF/K starters → 24, Gospel and Brian gone. All 93 other comparisons
+   kept the same result; FantasyPros had moved some ranks by one spot between the two runs, which changed no result or window. Our own re-scored game is unchanged (W by 52.74).
+3. **Lesson 3 (rank at each player's own lock): not now**; on the season-end review list.
+4. **Lesson 4 (health ladder): no change now**; stays on the season-end review list.
+5. **Gordon: missed, not declined.** The owner didn't see the recommendation before Sun 10:00am PT. No alert timing was changed here; the coordinator is taking that up with the owner.
 
 ### Challenge
 

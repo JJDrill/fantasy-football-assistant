@@ -11,46 +11,48 @@ see who got the role, not the lucky score. "Coin-flip window": the ECR gap insid
 dated before then used RB 3 and QB 3, so their inside/outside rows aren't directly comparable. Earlier text: TE ~5, RB ~3,
 FLEX ~10 from `season-lessons.md`; QB/WR/K/DEF windows are placeholders, since no rule has set them yet).
 
+**Playoff weeks (from 2026-12-29, owner approved, all seasons):** in Wks 16-17 the grader skips teams with no game (seeds 9-10) and prints who it skipped.
+
 **Caveats:** pairs aren't independent (one starter is compared with several bench players), the windows hold small samples, and the
 Sunday rankings can differ from what a manager saw when he set his lineup.
 
-## Weeks 1-16 (graded 2026-12-29, final): 1523 pairs
+## Weeks 1-16 (graded 2026-12-29, final; re-graded the same day without the two teams that had no game): 1500 pairs
 
 | Group | ECR gap | Pairs | ECR favorite won | Excl. TDs | Calls against ECR | Points lost going against ECR |
 |---|---|---|---|---|---|---|
-| QB | ≤8 (coin-flip window) | 38 | 16 (42%) | 16 (42%) | 8 | 35.3 |
+| QB | ≤8 (coin-flip window) | 37 | 15 (41%) | 15 (41%) | 8 | 35.3 |
 | QB | >8 | 59 | 42 (71%) | 42 (71%) | 7 | 6.58 |
-| RB | ≤8 (coin-flip window) | 44 | 21 (48%) | 26 (59%) | 16 | 58.6 |
-| RB | >8 | 306 | 230 (75%) | 235 (77%) | 16 | 59.6 |
-| WR | ≤5 (coin-flip window) | 29 | 17 (59%) | 18 (62%) | 12 | 15.5 |
-| WR | >5 | 445 | 300 (67%) | 298 (67%) | 19 | 24.5 |
+| RB | ≤8 (coin-flip window) | 43 | 21 (49%) | 26 (60%) | 16 | 58.6 |
+| RB | >8 | 303 | 228 (75%) | 234 (77%) | 14 | 61.8 |
+| WR | ≤5 (coin-flip window) | 28 | 16 (57%) | 17 (61%) | 12 | 15.5 |
+| WR | >5 | 439 | 296 (67%) | 296 (67%) | 17 | 44.6 |
 | TE | ≤5 (coin-flip window) | 31 | 21 (68%) | 21 (68%) | 9 | 54.7 |
-| TE | >5 | 51 | 30 (59%) | 33 (65%) | 5 | -24.8 |
+| TE | >5 | 50 | 30 (60%) | 33 (66%) | 5 | -24.8 |
 | FLEX | ≤10 (coin-flip window) | 59 | 33 (56%) | 32 (54%) | 27 | 56.2 |
-| FLEX | >10 | 409 | 297 (73%) | 309 (76%) | 43 | 229.8 |
+| FLEX | >10 | 400 | 289 (72%) | 300 (75%) | 38 | 180.5 |
 | K | ≤3 (coin-flip window) | 5 | 3 (60%) | 3 (60%) | 1 | 4 |
-| K | >3 | 15 | 6 (40%) | 6 (40%) | 5 | 2 |
+| K | >3 | 14 | 6 (43%) | 6 (43%) | 4 | 3 |
 | DEF | ≤3 (coin-flip window) | 1 | 1 (100%) | 1 (100%) | 1 | 11 |
 | DEF | >3 | 17 | 7 (41%) | 7 (41%) | 2 | -11 |
 
-FLEX, RB vs. WR: RB-favored 90 of 127 (71%), **19 of 37 within 25 spots**; WR-favored 49 of 80 (61%), **15 of 27 within 25 spots**.
+FLEX, RB vs. WR: RB-favored 90 of 127 (71%), **19 of 37 within 25 spots**; WR-favored 47 of 78 (60%), **14 of 26 within 25 spots**.
 
-Watch-item splits (tied scores excluded): **RB gap 4-8:** 26 of 54 (48%; 2 of 4 this week). **RB gap 9-15:** 49 of 71 (69%; 6 of 8). **WR gap ≤20:** 138 of 234 (59%; 7 of 18). **TE, neither in the top 3:** 31 of 53 (58%; 3 of 5); one of them
-top 3: 19 of 28 (68%). **FLEX gap 11-25:** 65 of 100 (65%; 3 of 3). **QB, gap under 8:** 21 of 49 (43%; 1 of 3); gap ≤8: 29 of 61 (48%).
+Watch-item splits (tied scores excluded): **RB gap 4-8:** 26 of 53 (49%; 2 of 3 this week). **RB gap 9-15:** 48 of 70 (69%; 5 of 7). **WR gap ≤20:** 135 of 229 (59%; 4 of 13). **TE, neither in the top 3:** 31 of 53 (58%; 3 of 5); one of them
+top 3: 19 of 27 (70%). **FLEX gap 11-25:** 64 of 99 (65%; 2 of 2). **QB, gap under 8:** 20 of 48 (42%; 0 of 2); gap ≤8: 28 of 60 (47%).
 
-**Caveat: 23 of this week's 116 pairs come from Gospel and Brian, who had no Wk16 game** (seeds 9-10), so nobody was setting those lineups. Without them the cumulative rates are the same to within a point (inside 110 of 204, 54%; outside 898 of 1282,
-70%). Proposed fix in `week-16.md` lesson 2.
+**Gospel and Brian (seeds 9-10) had no Wk16 game**, so nobody was setting those lineups and the grader now skips them. The first run counted them: 116 pairs this week, 23 of them theirs (1523 cumulative). Removing them moved no cumulative
+rate above by more than a few points and changed no conclusion.
 
-**What moved in Wk16 (116 new pairs; ECR of 12/27):**
-1. **Inside the windows the favorite won 10 of 17 (59%); cumulative 112 of 207 (54%). Outside: 63 of 98 (64%); cumulative 912 of 1302 (70%).** No change to the picture.
-2. **RB:** 4-8 still a coin flip (48%), 9-15 still well above it (69%). The ~8 window stays.
+**What moved in Wk16 (93 new pairs; ECR of 12/27):**
+1. **Inside the windows the favorite won 8 of 14 (57%); cumulative 110 of 204 (54%). Outside: 49 of 78 (63%); cumulative 898 of 1282 (70%).** No change to the picture.
+2. **RB:** 4-8 still a coin flip (49%), 9-15 still well above it (69%). The ~8 window stays.
 3. **TE:** neither top 3, 58%. Rule holds. **FLEX:** inside ~10 56%, 11-25 65%: keep ~10.
-4. **WR within 20 slipped to 59%** after a 7-of-18 week, just under the 60% our "no WR window" note cites. One week; watch.
-5. **QB:** close QBs 43%, still a coin flip.
+4. **WR within 20 slipped to 59%** after a 4-of-13 week, just under the 60% our "no WR window" note cites. One week; watch.
+5. **QB:** close QBs 42%, still a coin flip.
 6. **Our calls against ECR: two pairs, both St. Brown, both outside a window on Sunday ranks**, the first since Wk4. Burden over him (+9.2) is a rank-timing artifact (Burden locked Friday). Concepcion over him at FLEX (+8.9) was a deliberate pass on a
    Q player whose status wouldn't be known until Monday.
 
-**QB/DEF/K across teams (Wks 1-16):** QB 443 of 719 (62%), DEF 378 of 651 (58%), K 336 of 667 (50%). By tier: QB 1-5 22.0, 6-12 17.6, 13+ 15.2; DEF 1-5 8.3, 6-12 5.8, 13+ 6.5; K 1-5 9.2, 6-12 9.0, 13+ 9.0. DEF rankings still help only a
+**QB/DEF/K across teams (Wks 1-16):** QB 430 of 702 (61%), DEF 371 of 636 (58%), K 326 of 651 (50%). By tier: QB 1-5 22.0, 6-12 17.6, 13+ 15.1; DEF 1-5 8.3, 6-12 5.6, 13+ 6.4; K 1-5 9.2, 6-12 9.0, 13+ 9.0. DEF rankings still help only a
 little, kickers are still random, and close QBs are still a coin flip.
 
 ## Weeks 1-15 (graded 2026-12-22, final; end of the regular season): 1407 pairs
@@ -502,19 +504,19 @@ ECR gained them points.
 
 | Team | Games | Calls against ECR | Paid off / cost | Net effect on their score |
 |---|---|---|---|---|
-| Smokin Base Brian | 16 | 25 | 9 / 16 | −52.7 |
+| Smokin Base Brian | 15 | 22 | 8 / 14 | −41.4 |
 | Russini's Source | 16 | 13 | 6 / 6 | −21.98 |
 | THE Lil Unk Rayrays | 16 | 13 | 6 / 7 | −34.02 |
 | J's Pancakes (us) | 16 | 13 | 2 / 11 | −75.4 |
 | 4th Qtr Maria | 16 | 12 | 5 / 7 | −43.64 |
 | Knights Who Say Ni | 16 | 10 | 1 / 7 | −40.8 |
-| True & Living 12th Gospel | 16 | 10 | 5 / 5 | −9.88 |
+| True & Living 12th Gospel | 15 | 8 | 3 / 5 | −19.28 |
 | Man Coverage Brigid | 16 | 9 | 4 / 5 | −37.44 |
 | Dusty Bottoms | 16 | 8 | 2 / 6 | −19.4 |
 | Queen of the Damned | 16 | 5 | 3 / 2 | +21.4 |
 
-**Wk16 changes:** Dusty 3 calls (−21.0: Tuten, Tucker and Wilson on BN behind Coleman, Jacobs and Moore), Brigid 2 (−17.3: Perine's 30.1 on BN, partly offset by Richardson over Lawrence), us 1 (−9.2: Burden over St. Brown, a rank-timing artifact),
-Brian 3 (−11.3) and Gospel 2 (+9.4), though neither had a game. Rayrays, Russini, Maria, Knights and Queen made none. Only Queen is still positive.
+**Wk16 changes:** Dusty 3 calls (−21.0: Tuten, Tucker and Wilson on BN behind Coleman, Jacobs and Moore), Brigid 2 (−17.3: Perine's 30.1 on BN, partly offset by Richardson over Lawrence), us 1 (−9.2: Burden over St. Brown, a rank-timing artifact).
+Brian and Gospel had no game and are skipped, so their rows are unchanged from Wk15. Rayrays, Russini, Maria, Knights and Queen made none. Only Queen is still positive.
 
 *Wks 1-15 version (2026-12-22):* Brian 22 / −41.4, Russini 13 / −22.0, Rayrays 13 / −34.0, Maria 12 / −43.6, us 12 / −66.2, Knights 10 / −40.8, Gospel 8 / −19.3, Brigid 7 / −20.1, Queen 5 / +21.4, Dusty 5 / +1.6.
 

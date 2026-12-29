@@ -32,6 +32,19 @@ const round2 = (n) => Math.round(n * 100) / 100;
 
 const decisionsPath = (week) => path.join(DATA_DIR, `week-${String(week).padStart(2, '0')}-decisions.json`);
 
+// Weeks 16-17 are the playoffs: seeds 9-10 have no game, so nobody is setting those lineups and
+// they aren't start/sit evidence (owner decision 2026-12-29, all seasons). Keeps only teams in one
+// of the week's pairings, both brackets included. No pairings at all means the scrape failed, so
+// throw rather than grade nothing. Weeks 1-15 are returned untouched (everyone plays).
+const PLAYOFF_WEEKS = [16, 17];
+
+function teamsWithGame(week, teams, pairings) {
+  if (!PLAYOFF_WEEKS.includes(week)) return teams;
+  if (!pairings.length) throw new Error(`NO_PAIRINGS: found no week ${week} matchups, so can't tell which teams have a game`);
+  const playing = new Set(pairings.flatMap((p) => [p.teamAId, p.teamBId]));
+  return teams.filter((t) => playing.has(t.teamId));
+}
+
 // Per team, each rostered player's positional ECR and FLEX ECR for the week. ecrIndex is
 // scout-league.js's buildEcrIndex() over that week's rankings.
 function snapshotFromRosters(teams, ecrIndex) {
@@ -336,8 +349,11 @@ async function gradeWeek(context, week, outFile) {
   const tdsByName = await loadTds(week);
 
   const page = await context.newPage();
-  const teams = await getStandings(page);
-  const pairing = (await getPairings(page, week)).find((p) => p.teamAId === USER_TEAM_ID || p.teamBId === USER_TEAM_ID);
+  const allTeams = await getStandings(page);
+  const pairings = await getPairings(page, week);
+  const teams = teamsWithGame(week, allTeams, pairings);
+  const skippedTeams = allTeams.filter((t) => !teams.includes(t)).map((t) => t.teamName);
+  const pairing = pairings.find((p) => p.teamAId === USER_TEAM_ID || p.teamBId === USER_TEAM_ID);
   // One tab per team, same as get-all-rosters.js, so navigations don't race.
   const rosters = await Promise.all(teams.map(async (t) => {
     const tp = await context.newPage();
@@ -359,8 +375,9 @@ async function gradeWeek(context, week, outFile) {
 
   const file = outFile ?? decisionsPath(week);
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, JSON.stringify({ week, ecrLastUpdated: ecrByPos.QB.lastUpdated, gradedAt: new Date().toISOString(), matchup, pairs, starters }, null, 1));
+  fs.writeFileSync(file, JSON.stringify({ week, ecrLastUpdated: ecrByPos.QB.lastUpdated, gradedAt: new Date().toISOString(), skippedTeams, matchup, pairs, starters }, null, 1));
   console.log(`Week ${week} (ECR updated ${ecrByPos.QB.lastUpdated}): ${pairs.length} pairs, ${starters.length} QB/DEF/K starters → ${file}`);
+  if (skippedTeams.length) console.log(`Skipped, no week ${week} game: ${skippedTeams.join(', ')}`);
   return { pairs, starters, matchup };
 }
 
@@ -417,4 +434,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { snapshotFromRosters, decisionPairs, summarize, crossTeamStarters, crossTeamSummary, flexRbVsWr, ecrSwaps, matchupReplay, managerHabits, WINDOWS, decisionsPath };
+module.exports = { teamsWithGame, snapshotFromRosters, decisionPairs, summarize, crossTeamStarters, crossTeamSummary, flexRbVsWr, ecrSwaps, matchupReplay, managerHabits, WINDOWS, decisionsPath };

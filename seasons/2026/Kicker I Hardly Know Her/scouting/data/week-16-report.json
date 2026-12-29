@@ -4,7 +4,7 @@
   "banner": { "tone": "good", "headline": "W 128.14-84.6", "detail": "Consolation semifinal vs. THE Lil Unk Rayrays. Regular-season record stays **6-9**. Next: **Dusty Bottoms in Wk17 for 5th place**." },
   "notices": [
     { "tone": "info", "text": "**Final after MNF.** Nothing is provisional. Points are pre-stat-correction." },
-    { "tone": "warn", "text": "**Ollie Gordon II was never added.** Yahoo shows Concepcion (4.0) at FLEX and no transactions. Gordon scored 14.3. It didn't affect the result." }
+    { "tone": "warn", "text": "**Ollie Gordon II was never added.** Yahoo shows Concepcion (4.0) at FLEX and no transactions. Gordon scored 14.3. **Missed, not declined:** the owner didn't see the recommendation before the 10:00am PT lock. It didn't affect the result." }
   ],
   "sections": [
     { "heading": "Lineups: points by slot", "blocks": [
@@ -34,7 +34,7 @@
     ] },
     { "heading": "Decision scorecard", "blocks": [
       { "type": "table", "columns": ["Decision", "Cell", "Pts vs. alternative", "Controllable?"], "rows": [
-        { "tone": "bad", "cells": ["Gordon add not made; Concepcion stayed at FLEX (FLEX66 vs. Gordon FLEX43)", "Wrong call, cost us points (not the game)", "−10.3 (−4.3 ex-TD)", "Controllable; recommended 65 min before lock"] },
+        { "tone": "bad", "cells": ["Gordon add not made; Concepcion stayed at FLEX (FLEX66 vs. Gordon FLEX43)", "Wrong call, cost us points (not the game)", "−10.3 (−4.3 ex-TD)", "Controllable; a process miss (recommended 65 min before lock, not seen in time)"] },
         { "tone": "warn", "cells": ["Concepcion at FLEX over St. Brown (Q, broken rib, status decided Monday)", "Right call, bad luck", "−8.9", "Chance"] },
         { "tone": "warn", "cells": ["Burden at WR over St. Brown (WR17-18 vs. WR40-44 when Burden locked Friday)", "Right call, bad luck", "−9.2", "Chance"] },
         { "tone": "warn", "cells": ["Concepcion over Wallace (free agent; FLEX coin flip, 2 drops)", "Right call, bad luck", "−3.0", "Chance"] },
@@ -60,7 +60,7 @@
       ] },
       { "type": "list", "items": [
         "St. Brown for Burden at WR: +9.2 (his rank rose only after Burden locked)",
-        "Barner for Concepcion at FLEX: +4.8 (61 FLEX spots behind)",
+        "Barner for Concepcion at FLEX: +4.8 (62 FLEX spots behind)",
         "Chiefs for Bucs at DEF: +3",
         "Rayrays' hindsight-best was 97.5, still a 30.6-point loss",
         "Without TDs it's 104.14 vs. 78.6: a production win"
@@ -76,12 +76,12 @@
       ] },
       { "type": "text", "text": "Hits: Braelon Allen started, Okonkwo under 6, Rayrays under 115, we win. **Biggest miss:** Caleb Williams + McMillan 35+ (24.1; Caleb threw for 120 yards in the wind)." }
     ] },
-    { "heading": "Proposed process changes", "blocks": [
+    { "heading": "Process changes (owner decisions, 12/29)", "blocks": [
       { "type": "list", "items": [
-        "**Carry every close-call option into the next check, free agents included?** Gordon was the top-ranked option Friday morning, was cleared that day, then went unmentioned until Sunday. Also recount the drops needed when an injured player can move to IR. All seasons, `pre-game-check`. **Recommendation: yes, change now.**",
-        "**Make the grader skip teams with no game in Wks 16-17?** Gospel and Brian supplied 23 of 116 pairs with lineups nobody was setting. All seasons, tooling. **Recommendation: yes, before the Wk17 grading.**",
-        "**Make the grader use each player's rank at his own lock?** Sunday ranks made two sound calls look like mistakes (Wk12, Wk16). **Recommendation: watch; decide at the season-end review.**",
-        "**Change the health ladder?** Medium starters are 9 of 16 below average. **Recommendation: no change now; already on the season-end list.**"
+        "**Carry every close-call option into the next check, free agents included?** Gordon was the top-ranked option Friday morning, was cleared that day, then went unmentioned until Sunday. Also recount the drops needed when an injured player can move to IR. **Owner: approved and applied, all seasons** (`pre-game-check`).",
+        "**Make the grader skip teams with no game in Wks 16-17?** **Owner: approved and applied, all seasons.** Wk16 re-graded: 116 comparisons became 93, with Gospel and Brian gone and every other result unchanged.",
+        "**Make the grader use each player's rank at his own lock?** Sunday ranks made two sound calls look like mistakes (Wk12, Wk16). **Owner: not now; on the season-end review list.**",
+        "**Change the health ladder?** Medium starters are 9 of 16 below average. **Owner: no change now; stays on the season-end review list.**"
       ] }
     ] },
     { "heading": "Hand-offs to next week", "blocks": [

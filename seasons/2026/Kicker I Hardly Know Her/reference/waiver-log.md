@@ -30,7 +30,7 @@ available = the top scorer at that position who was a free agent when we added, 
 
 ## What it says so far
 
-**Wk16 (2026-12-29): no adds.** The one recommended (Ollie Gordon II, RB, FLEX43, for the Chiefs DEF; Sun 12/27 8:55am PT) wasn't made. He scored 14.3 (8.3 ex-TD) against Concepcion's 4.0 at FLEX. The Chiefs, the drop,
+**Wk16 (2026-12-29): no adds.** The one recommended (Ollie Gordon II, RB, FLEX43, for the Chiefs DEF; Sun 12/27 8:55am PT) was missed, not declined: the owner didn't see it before the 10:00am PT lock. He scored 14.3 (8.3 ex-TD) against Concepcion's 4.0 at FLEX. The Chiefs, the drop,
 scored 13 on our bench. Graded as a decision in `week-16.md`.
 
 **Adds logged so far: 16** (Wks 7-15; Wk15: Chiefs DEF (+1 over the Bucs, +3 over the dropped Browns), right call, paid off, small; Wk14: Browns DEF claim (−5 vs. the Bucs we kept, a Vegas-broken near-tie) and Marks (+7 over Gordon, −5.4 vs. Concepcion at FLEX), both right call, bad luck. Earlier: Wk13: Bucs DEF claim (+8 over the Jaguars) and Barner (free TE insurance into the IR-opened spot, bench), both right calls; the season cap is 60, and earlier adds weren't counted). Wk10: one claim (Judkins), right call, paid off. Wk11: two claims (Tyson, Loveland), both right calls; Loveland was the better TE this week but sat. Wk12: one K swap (McLaughlin for Shrader, −12: kicker noise, and the first time a dropped player came straight back to hurt us; the reason was Yahoo drop churn, a process slip). First read at 8 rows:

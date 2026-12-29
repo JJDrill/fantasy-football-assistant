@@ -143,6 +143,12 @@ either individually, use those skills directly instead.
      `get-alerts.js` or `get-matchup.js`), **dropped** (with a one-line reason), or
      **carried over** (with a new date). Nothing stays open without a status. Mirror
      any trade status in `trades.md`.
+   - **Carry every close-call option forward, every check** (added 2026-12-29, Wk16 post-game lesson 1, owner approved; all
+     seasons). Every option in this week's close-call tables, **free agents included**, goes into each later check that week with a
+     fresh ECR, injury tag and move cost, until the call is settled or the option locks. If one is ruled out, write why. **Recount the
+     drops an add needs whenever one of our players can move to or from an IR slot** (ruled O, or his tag cleared). (Wk16: free agent
+     Ollie Gordon II was the top-ranked FLEX option Friday morning and was cleared that day, but the next two checks left him out, and
+     Saturday's still counted 2 drops when moving Chase Brown to IR made it 1. He came up again 65 minutes before lock: −10.3.)
    - Run the Yahoo scripts **one at a time**. They share a Playwright profile, and parallel
      runs give a false `NOT_LOGGED_IN`.
 

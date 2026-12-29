@@ -667,9 +667,11 @@ Open items the season-end review decides (keep / drop / change, with scope). Not
 2. **RB usage vs. Vegas in close calls** (owner decisions 2026-12-08 and 2026-12-14): Vegas 2-0, no Wk14-15 test case (Wk16 Marks vs. Brown unscored: Brown inactive). Rule 1 (RB line);
    item 1 would absorb it.
 3. **RB rising role vs. steady share** (owner decision 2026-12-01): n=1 for the trend case. Rule 1 (RB line).
-4. **Health ladder:** Medium starters 9 of 16 below average, 4 of 16 Limited by snaps (through Wk16); no better than Low (Wk15 post-game lesson 3).
+4. **Health ladder:** Medium starters 9 of 16 below average, 4 of 16 Limited by snaps (through Wk16); no better than Low (Wk15 post-game lesson 3). Owner decision 2026-12-29: no change now.
    Injury-risk tier tracker below.
 5. **Scouting prediction types:** which types to keep (`scouting-accuracy.md`, season 49-41-4 through Wk16).
+6. **Grade each player by his rank at his own lock time** (owner decision 2026-12-29, Wk16 post-game lesson 3: not now). `grade-league-decisions.js` uses FantasyPros' final Sunday ranks, so a player who locked Wed-Sat is judged on ranks
+   published later. Two sound calls of ours read as against ECR that way: Wk12 Gordon over Corum (12.7) and Wk16 Burden over St. Brown (9.2). Options: save the ranks at each lock, or mark those swaps "ranked after lock". Scope: all seasons (tooling).
 
 ## Injury-risk tier tracker
 
@@ -855,9 +857,9 @@ snap test) and scored 12.9, above the WR average. **Chase Brown (Medium: ankle, 
 started 3 (unchanged), benched 3 (Kamara and St. Brown both beat the average, Judkins out).** Both unexplained snap drops (Corum, Burden) were Low players.
 
 **Cross-week audit, Wk16 (W 128.14-84.6, consolation semifinal; final after MNF):** hindsight-best lineup from the roster: **+17.0** (St. Brown for Burden +9.2, Barner for Concepcion +4.8, Chiefs for Bucs +3) → 145.14. **Knowable gap: 0 from the
-roster, +10.3 with the Gordon add** we recommended 65 minutes before lock (FLEX43 vs. Concepcion's 66; never made). The grader's St. Brown-for-Burden swap uses Sunday ranks; Burden locked Friday. Rayrays made no swaps against ECR, and their
+roster, +10.3 with the Gordon add** we recommended 65 minutes before lock (FLEX43 vs. Concepcion's 66; missed, not declined: the owner didn't see it before lock). The grader's St. Brown-for-Burden swap uses Sunday ranks; Burden locked Friday. Rayrays made no swaps against ECR, and their
 hindsight-best was 97.5. Ex-TD 104.14 vs. 78.6 (TDs 4-1): **a production win.** **One "Wrong call, cost us points" cell** (Gordon; not the game), and one process slip that cost 0 (check #1's "no game", a scraper bug fixed the same day).
-Cause of the late call: Gordon was the top-ranked option Fri 12/25, was cleared that day, and then fell out of the next two checks. Proposed fix in `week-16.md` lesson 1.
+Cause of the late call: Gordon was the top-ranked option Fri 12/25, was cleared that day, and then fell out of the next two checks. Fixed 2026-12-29 (owner approved, all seasons): `pre-game-check` carries every close-call option forward.
 
 **Recently returned** (column added 2026-10-08): "Yes (game N of 2/3)" when the `lineup-advice`
 bump applied, meaning within 2 games of the last Q/D/O or missed game, or 3 for soft tissue. Log

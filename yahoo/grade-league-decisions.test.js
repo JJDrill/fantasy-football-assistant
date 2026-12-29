@@ -1,7 +1,7 @@
 // yahoo/grade-league-decisions.test.js
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const { snapshotFromRosters, decisionPairs, summarize, crossTeamStarters, crossTeamSummary, flexRbVsWr, ecrSwaps, matchupReplay, managerHabits, WINDOWS } = require('./grade-league-decisions');
+const { teamsWithGame, snapshotFromRosters, decisionPairs, summarize, crossTeamStarters, crossTeamSummary, flexRbVsWr, ecrSwaps, matchupReplay, managerHabits, WINDOWS } = require('./grade-league-decisions');
 
 // Stand-in for scout-league.js's buildEcrIndex(): positional and FLEX ranks by name.
 function fakeIndex(pos, flex) {
@@ -10,6 +10,15 @@ function fakeIndex(pos, flex) {
     flex: (p) => (p.playerName in flex ? { ecr: flex[p.playerName] } : null),
   };
 }
+
+test('teamsWithGame drops teams with no game in Weeks 16-17 only, and refuses an empty matchup list', () => {
+  const teams = ['1', '2', '4', '10'].map((teamId) => ({ teamId }));
+  const pairings = [{ teamAId: '2', teamBId: '4' }];
+  assert.deepEqual(teamsWithGame(16, teams, pairings).map((t) => t.teamId), ['2', '4']);
+  assert.deepEqual(teamsWithGame(17, teams, pairings).map((t) => t.teamId), ['2', '4']);
+  assert.deepEqual(teamsWithGame(15, teams, pairings), teams);
+  assert.throws(() => teamsWithGame(16, teams, []), /NO_PAIRINGS/);
+});
 
 test('snapshotFromRosters records each rostered player\'s ECR and FLEX ECR, FLEX only for RB/WR/TE', () => {
   const snap = snapshotFromRosters(
