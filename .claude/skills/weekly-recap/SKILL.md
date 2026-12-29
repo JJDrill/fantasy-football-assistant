@@ -8,6 +8,9 @@ description: Use when the user wants a flavorful recap or trash-talk writeup of 
 Generates a dynamic, flavorful recap of the user's matchup for a given week — no fixed
 opponent "personas," just banter grounded in the real data for that week.
 
+**Owner reports:** follow `methodology/owner-reports.md` for everything the owner reads (full player names always; moves as one numbered
+list with reasons and a PT deadline; the weekly schedule).
+
 ## Steps
 
 1. Determine the week (default: most recently completed week).

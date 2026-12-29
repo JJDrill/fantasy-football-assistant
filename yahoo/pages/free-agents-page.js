@@ -25,7 +25,7 @@ const NAME_CELL_MARKERS = [
 // "SmithIR" -> "Smith". Longest tags are checked first so "IR" isn't mistaken for a
 // single trailing letter. Only strips when the character right before the tag is
 // lowercase (i.e. genuinely glued, not a real capitalized word boundary like "III").
-const INJURY_TAGS = ['SUSP', 'PUP', 'NFI', 'IR', 'Q', 'O', 'D', 'C', 'P'];
+const INJURY_TAGS = ['SUSP', 'PUP', 'NFI', 'IR', 'NA', 'Q', 'O', 'D', 'C', 'P'];
 
 // A generational suffix (Jr./Sr./II/III/IV) directly preceding the tag is ALSO a valid
 // glued boundary, not just a lowercase letter -- live-verified (2026-08-21, mock draft):

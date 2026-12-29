@@ -7,6 +7,9 @@ description: Use when the user wants start/sit help or lineup optimization advic
 
 Gives start/sit recommendations for the user's team for a given week.
 
+**Owner reports:** follow `methodology/owner-reports.md` for everything the owner reads (full player names always; moves as one numbered
+list with reasons and a PT deadline; the weekly schedule).
+
 ## Steps
 
 1. Determine which week the user means (default: current NFL week).
@@ -177,7 +180,8 @@ Gives start/sit recommendations for the user's team for a given week.
    list in `reference/season-lessons.md`).
 9. Flag anything roster-rule-relevant from `seasons/2026/Kicker I Hardly Know Her/reference/2026_League_Rules.pdf` if applicable
    (e.g. IR eligibility rules, no median matchup so only your own score matters).
-10. Present recommendations as a short list per player: position, current starter,
+10. **Lead with the moves** as the numbered step list (`methodology/owner-reports.md` section 3), or "No moves needed." Then present the
+   reasoning as a short list per player: position, current starter,
    suggested replacement (if any), **recent usage (e.g. "targets 8/10/12", "carries 6/11/10")**,
    FantasyPros ECR (e.g. "TE7, range 5-10"), the main prop line when gathered, the Vegas implied total, health tag and tier, any weather flag, any off-field legal/status flag, and one-line
    start/sit reasoning that names which signal decided it. For each position group, list the

@@ -7,6 +7,9 @@ description: Use when the user wants waiver-wire or free-agent pickup suggestion
 
 Suggests free agents worth adding, given the user's roster needs.
 
+**Owner reports:** follow `methodology/owner-reports.md` for everything the owner reads (full player names always; moves as one numbered
+list with reasons and a PT deadline; the weekly schedule).
+
 ## Steps
 
 1. Determine the position(s) of interest, if any (e.g. "I need a WR"), or consider all
@@ -25,6 +28,10 @@ Suggests free agents worth adding, given the user's roster needs.
 4. Cross-reference `seasons/2026/Kicker I Hardly Know Her/reference/2026_League_Rules.pdf` for the season acquisition cap (60
    total) — remind the user this cap exists, and ask/note how many they've used if that's
    known.
-5. Recommend 2-3 specific pickups with one-line reasoning each (role, opportunity, matchup),
+5. **Check the roster can take an add** (added 2026-12-29, owner approved): list every IR-slotted player with no O/IR tag (each blocks all
+   claims, Error #845), count active players against 15, and work out the drops needed. Give the claim deadline in PT.
+6. Recommend 2-3 specific pickups with one-line reasoning each (role, opportunity, matchup),
    using your general knowledge since neither the live data nor manual pastes include
    forward-looking projections.
+   Write them as numbered claim steps in claim order, each with its drop, then the backups, and say what happens if each claim
+   wins or fails (`methodology/owner-reports.md` sections 1 and 3).

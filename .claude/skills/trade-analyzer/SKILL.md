@@ -7,6 +7,9 @@ description: Use when the user wants help evaluating a specific trade offer in t
 
 Evaluates a specific trade: players the user gives up vs. players they receive.
 
+**Owner reports:** follow `methodology/owner-reports.md` for everything the owner reads (full player names always; moves as one numbered
+list with reasons and a PT deadline; the weekly schedule).
+
 ## Steps
 
 1. Ask the user (if not already stated) exactly which players are on each side of the
@@ -36,6 +39,8 @@ Evaluates a specific trade: players the user gives up vs. players they receive.
 6. Give a clear verdict: favors user / favors other team / fair, with the main reasoning
    (positional value, depth impact, rest-of-season outlook, bye weeks) using your general
    knowledge of the players involved.
+   If the owner should act, end with numbered steps (`methodology/owner-reports.md` section 3): send, accept or reject the trade, then any
+   drop or lineup move it needs. If not, say "No moves needed."
 7. **Always record the result in `seasons/2026/Kicker I Hardly Know Her/trades.md`**, with no need to ask first. If the
    trade already has an entry, update it (add a dated `**Update (YYYY-MM-DD):**` line and
    correct the `**Status:**`). Otherwise append a new numbered section following the

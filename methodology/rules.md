@@ -12,6 +12,8 @@ This season's specific suggestions live in each season's `reference/season-lesso
 (Step 9). A this-season rule is promoted here when it would make sense with a different roster and league, and the evidence isn't
 one team's quirk. A rule here that next season's data contradicts goes back to "provisional" or is removed, with a dated note.
 
+How to write anything the owner reads (full names, numbered moves, the weekly check schedule) is in `methodology/owner-reports.md`.
+
 ## Lineup
 
 1. **Check every starter for bye, Out/Doubtful and IR before each lineup lock.** *Structural.* A bye or inactive starter is a

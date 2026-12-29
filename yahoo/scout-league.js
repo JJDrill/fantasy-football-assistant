@@ -18,6 +18,7 @@ const { getRoster } = require('./pages/roster-page');
 const { getPairings } = require('./pages/matchup-page');
 const { parseEcrHtml, normalizeName, PAGES } = require('./fantasypros-ecr');
 const { getWeekStats, normalizeTeam } = require('./sleeper-stats');
+const { withFullNames } = require('./player-names');
 
 const USER_TEAM_ID = '2'; // J's Pancakes
 const CLOSE_GAME = 5; // points; a game decided by less than this counts as close
@@ -287,7 +288,7 @@ async function main() {
     }),
   };
 
-  const json = JSON.stringify(result, null, 2);
+  const json = JSON.stringify(withFullNames(result), null, 2);
   if (outFile) fs.writeFileSync(outFile, json);
   else console.log(json);
 }

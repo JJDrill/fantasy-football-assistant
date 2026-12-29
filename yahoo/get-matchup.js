@@ -2,6 +2,7 @@
 const { launchContext } = require('./browser');
 const { getPairings, findUserMatchup } = require('./pages/matchup-page');
 const { getRoster } = require('./pages/roster-page');
+const { withFullNames } = require('./player-names');
 
 const USER_TEAM_ID = '2'; // J's Pancakes
 
@@ -41,7 +42,7 @@ async function main() {
         opponent: opponentRoster,
       };
 
-      console.log(JSON.stringify(result, null, 2));
+      console.log(JSON.stringify(withFullNames(result), null, 2));
     } finally {
       await opponentPage.close();
     }

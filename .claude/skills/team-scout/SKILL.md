@@ -12,7 +12,10 @@ whoever we play. The user is new to fantasy, so explain the why and define jargo
 **What it's not for:** testing our lineup rules. That's `yahoo/grade-league-decisions.js` (`reference/league-decisions.md`), which
 grades every manager's start/sit calls automatically after the week, and that's where the rule evidence comes from.
 
-Runs on the **first pre-game check of each week**. Can also be run on its own for one team (then write just that team's report).
+Runs on the **first pre-game check of each week** (Tue 8:00am PT). Can also be run on its own for one team (then write just that team's report).
+
+**Owner reports:** follow `methodology/owner-reports.md` for everything the owner reads (full player names always; moves as one numbered
+list with reasons and a PT deadline; the weekly schedule).
 
 ## Steps
 

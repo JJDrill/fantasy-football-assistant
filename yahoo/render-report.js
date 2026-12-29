@@ -17,9 +17,10 @@
 //     { "heading": "Scorecard", "blocks": [
 //       { "type": "text", "text": "Plain text with **bold**" },
 //       { "type": "list", "items": ["one", "two"] },
+//       { "type": "steps", "deadline": "Tue 12/29 11:59pm PT", "items": [{ "move": "Move Player A out of IR to WR", "reason": "..." }] },
 //       { "type": "stats", "items": [{ "label": "Margin", "value": "+20.78" }] },
 //       { "type": "table", "columns": ["A", "B"], "rows": [["1", "2"], { "tone": "good", "cells": ["3", "4"] }] },
-//       { "type": "bars", "legend": ["Us", "Them"], "rows": [{ "label": "QB", "a": 36.1, "b": 29.4, "aNote": "Allen", "bNote": "Darnold" }] },
+//       { "type": "bars", "legend": ["Us", "Them"], "rows": [{ "label": "QB", "a": 36.1, "b": 29.4, "aNote": "Josh Allen", "bNote": "Sam Darnold" }] },
 //       { "type": "code", "text": "copyable block" }
 //     ] }
 //   ],
@@ -72,8 +73,8 @@ function renderBars(block) {
   const twoSeries = rows.some((r) => typeof r.b === 'number');
   const max = Math.max(1, ...rows.flatMap((r) => [r.a, r.b].filter((v) => typeof v === 'number').map((v) => Math.max(0, v))));
   const labelW = 52;
-  const valueW = 130;
-  const chartW = 420;
+  const valueW = 200; // room for a value plus a full name ("7 San Francisco 49ers DEF")
+  const chartW = 490;
   const barH = 14;
   const gap = 3;
   const rowH = twoSeries ? barH * 2 + gap + 12 : barH + 12;
@@ -99,10 +100,24 @@ function renderBars(block) {
     + `<svg viewBox="0 0 ${chartW} ${height}" width="100%" role="img" aria-label="${escapeHtml(block.title || 'Points by slot')}">${parts}</svg></figure>`;
 }
 
+// Lineup and roster moves (methodology/owner-reports.md section 3): one numbered list, one move per
+// step, the deadline above it. An empty list says so instead of disappearing.
+function renderSteps(block) {
+  const items = block.items || [];
+  if (!items.length) return '<p><strong>No moves needed.</strong></p>';
+  for (const it of items) {
+    if (!it.move || !it.reason) throw new Error('render-report: every step needs a move and a reason');
+  }
+  if (!block.deadline) throw new Error('render-report: steps need a deadline');
+  return `<p class="deadline"><strong>Deadline: ${inline(block.deadline)}</strong></p>`
+    + `<ol class="steps">${items.map((it) => `<li><strong>${inline(it.move)}</strong> - ${inline(it.reason)}</li>`).join('')}</ol>`;
+}
+
 function renderBlock(block) {
   switch (block.type) {
     case 'text': return `<p>${inline(block.text)}</p>`;
     case 'list': return `<ul>${(block.items || []).map((it) => `<li>${inline(it)}</li>`).join('')}</ul>`;
+    case 'steps': return renderSteps(block);
     case 'stats': return `<div class="stats">${(block.items || []).map((it) => `<div class="stat${it.tone ? ` stat-${tone(it.tone)}` : ''}"><div class="stat-value">${inline(it.value)}</div><div class="stat-label">${inline(it.label)}</div></div>`).join('')}</div>`;
     case 'table': return renderTable(block);
     case 'bars': return renderBars(block);
@@ -129,7 +144,7 @@ header .sub{color:var(--muted);margin:0 0 12px}
 .notice{border-radius:10px;padding:10px 12px;margin:8px 0}
 section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0}
 section h2{font-size:1.1rem;margin:2px 0 8px}
-p{margin:6px 0}ul{margin:6px 0;padding-left:20px}li{margin:3px 0}
+p{margin:6px 0}ul{margin:6px 0;padding-left:20px}li{margin:3px 0}ol.steps{margin:6px 0;padding-left:26px}ol.steps li{margin:7px 0}
 .table-wrap{overflow-x:auto;margin:6px 0}
 table{border-collapse:collapse;width:100%;font-size:.92rem}
 th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
@@ -193,4 +208,4 @@ function main(argv) {
 
 if (require.main === module) main(process.argv.slice(2));
 
-module.exports = { escapeHtml, inline, renderBars, renderTable, renderBlock, renderReport };
+module.exports = { escapeHtml, inline, renderBars, renderTable, renderSteps, renderBlock, renderReport };

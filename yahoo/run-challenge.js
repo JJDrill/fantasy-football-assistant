@@ -12,6 +12,7 @@ const {
 } = require('./sleeper-stats');
 const { CHALLENGES } = require('./challenge-config');
 const { rankChallenge, TIE_NOTE } = require('./evaluate-challenge');
+const { fullName } = require('./player-names');
 
 // This league's current NFL season. Hardcoded, matching this codebase's existing
 // convention of hardcoding league-specific constants (see LEAGUE_ID in
@@ -54,7 +55,7 @@ function enrichWithSleeperStats(player, { matchPlayer, weekStats }) {
 
 function toChallengePlayer(rosterEntry) {
   const { playerName, selected_position, teamAbbreviation, opponent, yahooPlayerId, ...rest } = rosterEntry;
-  return { name: playerName, selected_position, ...rest };
+  return { name: fullName(playerName), selected_position, ...rest };
 }
 
 const MEDALS = { 1: '🥇', 2: '🥈', 3: '🥉' };

@@ -1,6 +1,7 @@
 // yahoo/get-free-agents.js
 const { launchContext } = require('./browser');
 const { getFreeAgents } = require('./pages/free-agents-page');
+const { withFullNames } = require('./player-names');
 
 async function main() {
   const position = process.argv[2]; // optional
@@ -8,7 +9,7 @@ async function main() {
   try {
     const page = await context.newPage();
     const agents = await getFreeAgents(page, { position });
-    console.log(JSON.stringify(agents, null, 2));
+    console.log(JSON.stringify(withFullNames(agents), null, 2));
   } finally {
     await context.close();
   }

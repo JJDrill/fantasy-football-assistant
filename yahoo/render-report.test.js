@@ -1,7 +1,7 @@
 // yahoo/render-report.test.js
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const { escapeHtml, inline, renderBars, renderTable, renderBlock, renderReport } = require('./render-report');
+const { escapeHtml, inline, renderBars, renderTable, renderSteps, renderBlock, renderReport } = require('./render-report');
 
 test('escapeHtml escapes markup and quotes', () => {
   assert.equal(escapeHtml(`<a href="x">J's</a> & co`), '&lt;a href=&quot;x&quot;&gt;J&#39;s&lt;/a&gt; &amp; co');
@@ -29,6 +29,23 @@ test('renderBars draws one rect per value and scales the longest to the plot wid
 test('renderBars clamps negative values to zero width', () => {
   const html = renderBars({ rows: [{ label: 'DEF', a: -2 }, { label: 'K', a: 5 }] });
   assert.match(html, /class="bar-a" x="52" y="4" width="0.0"/);
+});
+
+test('renderSteps numbers the moves under the deadline, each with its reason', () => {
+  const html = renderBlock({
+    type: 'steps',
+    deadline: 'Tue 12/29 11:59pm PT',
+    items: [{ move: 'Move Chase Brown out of IR to BN', reason: 'clears the IR block' }, { move: 'Drop AJ Barner', reason: 'third tight end' }],
+  });
+  assert.match(html, /Deadline: Tue 12\/29 11:59pm PT.*<ol class="steps">/);
+  assert.equal((html.match(/<li>/g) || []).length, 2);
+  assert.match(html, /<strong>Move Chase Brown out of IR to BN<\/strong> - clears the IR block/);
+});
+
+test('renderSteps says when there are no moves, and rejects a missing reason or deadline', () => {
+  assert.match(renderSteps({ items: [] }), /No moves needed/);
+  assert.throws(() => renderSteps({ deadline: 'Sun', items: [{ move: 'Drop AJ Barner' }] }), /move and a reason/);
+  assert.throws(() => renderSteps({ items: [{ move: 'Drop AJ Barner', reason: 'x' }] }), /need a deadline/);
 });
 
 test('renderBlock rejects unknown block types', () => {

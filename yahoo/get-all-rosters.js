@@ -11,6 +11,7 @@
 const { launchContext } = require('./browser');
 const { getStandings } = require('./pages/standings-page');
 const { getRoster } = require('./pages/roster-page');
+const { withFullNames } = require('./player-names');
 
 async function main() {
   const week = process.argv[2]; // optional; omit for current roster snapshot
@@ -42,7 +43,7 @@ async function main() {
       roster: rosters[i].roster,
     }));
 
-    console.log(JSON.stringify(result, null, 2));
+    console.log(JSON.stringify(withFullNames(result), null, 2));
   } finally {
     await context.close();
   }

@@ -8,6 +8,9 @@ description: Use when the user asks who's winning (or won) this week's or a spec
 Reports the leader (or final winner) for one of the 15 weekly $10 side-challenges defined
 in `seasons/2026/Kicker I Hardly Know Her/reference/challenges.md`.
 
+**Owner reports:** follow `methodology/owner-reports.md` for everything the owner reads (full player names always; moves as one numbered
+list with reasons and a PT deadline; the weekly schedule).
+
 ## Steps
 
 1. Determine which week the user means (default: current NFL week if unspecified).

@@ -14,6 +14,7 @@
 // Treat it as one signal in lineup-advice, scored weekly in reference/source-accuracy.md.
 
 const axios = require('axios');
+const { withFullNames } = require('./player-names');
 
 const PAGES = {
   QB: 'qb.php',
@@ -66,7 +67,7 @@ function pickPlayers(players, names) {
   const found = [];
   const missing = [];
   for (const n of names) {
-    const p = byName.get(normalizeName(n));
+    const p = byName.get(normalizeName(n.replace(/ DEF$/, ''))); // our output says 'Kansas City Chiefs DEF'
     if (p) found.push(p);
     else missing.push(n);
   }
@@ -102,7 +103,7 @@ async function main() {
     // A name is only truly missing if no position page had it.
     out.notFound = names.filter((n) => Object.values(missingByPos).every((m) => m.includes(n)));
   }
-  console.log(JSON.stringify(out, null, 2));
+  console.log(JSON.stringify(withFullNames(out), null, 2));
 }
 
 if (require.main === module) {

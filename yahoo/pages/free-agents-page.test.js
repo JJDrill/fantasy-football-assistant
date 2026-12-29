@@ -12,6 +12,10 @@ test('parsePlayerNameCell extracts name, team, and position from the compound ce
   });
 });
 
+test('parsePlayerNameCell strips a glued NA tag, so the full name is right', () => {
+  assert.strictEqual(parsePlayerNameCell('Jawhar JordanNANew Player Note Hou - RB Mon 5:15 pm @ GB').name, 'Jawhar Jordan');
+});
+
 test('parsePlayerNameCell handles defenses, which have no separate team/position split', () => {
   const raw = 'San Francisco 49ers San Francisco 49ers SF Sun 1:25 pm @ Sea';
   const result = parsePlayerNameCell(raw);

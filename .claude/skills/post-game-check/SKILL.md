@@ -15,6 +15,9 @@ and stop there.
 
 Chains `weekly-recap` and `challenge-tracker`.
 
+**Owner reports:** follow `methodology/owner-reports.md` for everything the owner reads (full player names always; moves as one numbered
+list with reasons and a PT deadline; the weekly schedule).
+
 ## Steps
 
 1. Determine the week (default: most recently completed).
@@ -198,13 +201,15 @@ Chains `weekly-recap` and `challenge-tracker`.
    - **Decision scorecard:** every decision in its cell (Right call, paid off / Right call, bad
      luck / Wrong call, got away with it / Wrong call, cost us), with points gained or lost vs. the alternative
    - **Controllable vs. chance:** the margin, what we could have known, and what was luck
+   - **Moves:** this review normally recommends none. If one can't wait for the 8:00am check, use the numbered step format
    - **Lessons learned and proposed process updates** (from Step 9): each with evidence and
      a change now / watch / no change recommendation. "None this week" is a fine answer
    - **Challenge:** winner, the top-3 table with our row (stat and gap to 1st), where we finished, and the shareable
      top-3 block (code block, ready to paste)
    - **Scouting accuracy:** this week's hit rate, by type, and the biggest miss
-   - **Hand-offs to pre-game:** one line each, no analysis (e.g. "Burden's snaps dropped,
-     check before Wk7")
+   - **Hand-offs to pre-game:** one line each, no analysis (e.g. "Luther Burden III's snaps
+     dropped, check before Wk7"). The first pre-game check runs an hour later (Tue 8:00am PT) and sets up claims, so **always hand off**
+     anything that affects them: IR players whose tag cleared, injuries to starters, and recommended adds that weren't made
    - **Report:** the absolute path of the HTML report (Step 11)
 
 11. **HTML report** (added 2026-12-14, owner approved). After the week file's `## Post-game review` is written, turn the same facts
@@ -217,7 +222,7 @@ Chains `weekly-recap` and `challenge-tracker`.
      opponent); a `warn` notice if anything was provisional (MNF live, pre-stat-correction), naming **every** team in the league with a
    starter still playing (from the Step 2 sweep), their live players, and which challenge entries and scouting rows hang on them (owner
    decision 2026-12-15); **Lineups**: a `bars` block of points by
-     slot, us (`a`) vs. the opponent (`b`), player names in `aNote`/`bNote`, then a table of both starting lineups with points;
+     slot, us (`a`) vs. the opponent (`b`), **full** player names in `aNote`/`bNote`, then a table of both starting lineups with points;
      **Decision scorecard**: table (decision, cell, pts vs. alternative, controllable/chance), row tone `good` = Right call, paid off,
      `warn` = Right call, bad luck, `bad` = either Wrong call; **Best possible lineup**: stats (actual, hindsight-best, gap, knowable
      gap) and the swaps as a list; **Challenge**: the top-3 table with our row, and the shareable block as `code`; **Scouting
@@ -226,6 +231,6 @@ Chains `weekly-recap` and `challenge-tracker`.
    - **Open it** for the owner: on Windows, PowerShell `Start-Process "<absolute path to week-NN-report.html>"` (macOS `open`,
      Linux `xdg-open`). Skip silently if no desktop session is available (e.g. a headless worker), and give the path in the summary.
 
-12. **Commit the review** (added 2026-11-03), and again after applying any approved process updates. Commit on the current
+12. **Commit the review promptly** (added 2026-11-03; the Tue 8:00am PT check waits for it, since both use the Yahoo browser profile), and again after applying any approved process updates. Commit on the current
    branch with a message naming the week (e.g. `Wk9 post-game: ...`), including the HTML report and its spec. Then push the current
    branch (`git push`) (changed 2026-12-01: owner wants every check pushed). Don't open a PR unless asked.

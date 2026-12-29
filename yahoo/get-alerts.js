@@ -7,6 +7,7 @@ const { getPairings, findUserMatchup } = require('./pages/matchup-page');
 const { getRoster } = require('./pages/roster-page');
 const { TRENDS_SORTS, getTransactionTrends, getLeagueTransactions, buildAlerts } = require('./pages/alerts-page');
 const { getTeamNotes } = require('./pages/team-notes-page');
+const { withFullNames } = require('./player-names');
 
 const USER_TEAM_ID = '2'; // J's Pancakes
 
@@ -45,7 +46,7 @@ async function main() {
       userTeamId: USER_TEAM_ID,
     });
 
-    console.log(JSON.stringify({ week: Number(week), opponent: opponent.teamName, userTeamNotes, ...alerts }, null, 2));
+    console.log(JSON.stringify(withFullNames({ week: Number(week), opponent: opponent.teamName, userTeamNotes, ...alerts }), null, 2));
   } finally {
     await context.close();
   }

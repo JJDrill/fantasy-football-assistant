@@ -10,6 +10,9 @@ inactive/out/bye starters, accounts for any recent trades, and surfaces the week
 challenge rule. Chains `lineup-advice` and `challenge-tracker` — for a deeper dive on
 either individually, use those skills directly instead.
 
+**Owner reports:** follow `methodology/owner-reports.md` for everything the owner reads (full player names always; moves as one numbered
+list with reasons and a PT deadline; the weekly schedule).
+
 ## Steps
 
 1. Determine the week (default: current).
@@ -102,12 +105,14 @@ either individually, use those skills directly instead.
    - Invoke the `challenge-tracker` skill for this week's $10 challenge rule — surfaced
      here because some challenge rules constrain lineup choices (e.g. a challenge scored
      on starting kicker points), worth knowing before locking the lineup.
-   - **First pre-game check of the week only** (usually Tue/Wed; moved here from
+   - **First pre-game check of the week only** (**Tue 8:00am PT**, moved from Wed 9:00am on 2026-12-29, owner approved, so claims go in
+     before they process Tuesday night; see `methodology/owner-reports.md` section 1; moved here from
      `post-game-check` 2026-10-20). Later checks that week skip these unless something
      changed, like an injury or a trade response:
+     - **Waivers lead this check.** Do these first and report them first: claim deadline (PT), IR players that block adds, targets, drops,
+       and backup claims in order. Invoke `waiver-targets` (uses `yahoo/get-free-agents.js`).
      - **Bye planning:** list byes for this week and next week that hit our roster, and
        plan cover adds (when to add, who to drop).
-     - Invoke `waiver-targets` (uses `yahoo/get-free-agents.js`).
      - **Yahoo's own suggestions** (added 2026-10-21): run `yahoo/get-yahoo-suggestions.js`
        (team page "Add/drop suggestions" tab, plus the sit/start tab text). Check each suggested
        add/drop against FantasyPros ECR, byes and planned cover adds, and give a one-line verdict
@@ -136,6 +141,9 @@ either individually, use those skills directly instead.
        before any Thursday/Saturday lock that involves a close call. **If any check starts after a lock, say so in its
        first line** and log it as a slip. A check that starts under 30 minutes before the lock confirms injuries only,
        and logs the skipped re-pull as a slip.
+   - **Thursday 3:00pm check: confirm the claims first** (added 2026-12-29, owner approved). From `get-alerts.js` (`userTeamTransactions`,
+     `pending`) and the live roster: which claim won, who was dropped, and where the new player landed. A claimed player lands on the
+     bench, so give the step to start him if he should. If every claim failed, re-check who is a free agent now.
    - **Close out open to-dos, every check** (added 2026-10-20, after trade #17 was planned
      for "Sunday night" and quietly never sent). Re-read this week's file (and last week's,
      on the first check) for every "Still to do", "send after…", "Sunday:", checklist item
@@ -153,13 +161,17 @@ either individually, use those skills directly instead.
      runs give a false `NOT_LOGGED_IN`.
 
 5. **Present one consolidated go/no-go checklist:**
-   - Lineup: confirmed / N changes suggested (list them)
+   - **Moves, first:** every recommended change as one numbered step list, checked against the live roster, deadline in PT above it, or
+     "No moves needed." (`methodology/owner-reports.md` section 3)
+   - (First check of the week) **Waivers next:** claim deadline, IR blocks, targets, drops, backup claims in order
+   - (Thursday) **Claim results:** won or failed, who was dropped, where the new player is
+   - Lineup: confirmed / N changes suggested (in the step list)
    - Inactive starters: none found / list
    - Trades: none pending / pending trade X (with `trade-analyzer` verdict) / roster
      doesn't yet reflect completed trade X
    - This week's challenge rule: one-line summary
    - Open to-dos: each one's status (done / dropped / carried over)
-   - (First check of the week) Byes and cover plan, top 2-3 waiver pickups, Yahoo's add/drop
+   - (First check of the week) Byes and cover plan, Yahoo's add/drop
      suggestions with a verdict on each, top trade
      candidate (with its verdict) or "nothing worth pursuing", legal watch-list changes, and the `team-scout`
      summary (opponent's top strengths and weaknesses, league-wide findings)
@@ -174,8 +186,11 @@ either individually, use those skills directly instead.
      Short verification passes (e.g. "owner moves verified") don't get a report unless the owner asks.
    - **Sections, in order:**
      1. **Banner, go/no-go:** `good` "GO: lineup set, nothing to change" or `bad` "NO-GO: N changes needed in Yahoo"; the detail
-        lists each change the owner must make and the deadline in PT (e.g. "before Sun 12/13 10:00am PT"). `warn` notices for
+        gives the count and the first deadline in PT (e.g. "before Sun 12/13 10:00am PT"). `warn` notices for
         anything time-sensitive (waiver deadline, Thursday lock, a starter's game-time decision).
+        **Moves** come right under the banner as their own section: one `steps` block (deadline, then a move and reason per step; an empty list
+        prints "No moves needed."). On the first check, **section 5 (Waivers and claims) moves up to sit right after it**; on Thursday, the
+        claim results do.
      2. **Lineup by slot:** table with slot, player, ECR (positional and FLEX), opponent and kickoff (PT), Yahoo tag/status,
         recommended action; row tone `bad` for a change needed, `warn` for a close call or a tagged starter, `good` otherwise.
      3. **Close calls:** for each, the options, ECR gap vs. the window, implied totals for both teams, usage, health tier, and
@@ -193,6 +208,6 @@ either individually, use those skills directly instead.
      `xdg-open`). Skip silently if no desktop session is available (e.g. a headless worker), and give the path in the checklist.
 
 7. **Commit every check** (added 2026-11-03). After the week file and any reference files are updated, commit them on the
-   current branch with a message naming the week and check (e.g. `Wk9 check #3 (Sat): ...`), even when the check found no
+   current branch with a message naming the week and check (e.g. `Wk9 check #3 (Sat): ...`; full player names here too), even when the check found no
    changes ("no changes" is the record that the check happened), including that check's HTML report and spec. Then push the
    current branch (`git push`) (changed 2026-12-01: owner wants every check pushed). Don't open a PR unless asked.

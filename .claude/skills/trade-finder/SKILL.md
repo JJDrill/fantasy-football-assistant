@@ -9,6 +9,9 @@ Scans every other team in the league for realistic trade opportunities against t
 user's roster, and ranks the best candidates. For evaluating one specific trade the user
 already has in mind, use `trade-analyzer` instead.
 
+**Owner reports:** follow `methodology/owner-reports.md` for everything the owner reads (full player names always; moves as one numbered
+list with reasons and a PT deadline; the weekly schedule).
+
 ## Steps
 
 1. **Get the user's roster.**
@@ -71,6 +74,9 @@ already has in mind, use `trade-analyzer` instead.
    invoke `trade-analyzer` on each top candidate to get a vetted
    favors-user/favors-other-team/fair verdict, and present the verdicts with the list.
    Don't offer it as an optional next step.
+
+   If a trade is worth sending, write what the owner does as numbered steps (`methodology/owner-reports.md` section 3): propose the trade,
+   then any drop or lineup move it needs once accepted.
 
 8. **Always update `seasons/2026/Kicker I Hardly Know Her/trades.md`.** Every candidate gets an entry (via
    `trade-analyzer`'s step 6), including ones you drop after analysis. Also re-check

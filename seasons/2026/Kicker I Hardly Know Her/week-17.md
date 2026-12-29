@@ -1,5 +1,13 @@
 # Week 17 — vs. Dusty Bottoms (7-8), Consolation Bracket, 5th-place game
 
+## Owner rule changes (2026-12-29, all seasons; approved and applied)
+
+1. **Schedule:** the first pre-game check moves from Wed 9:00am to **Tue 8:00am PT**, with waivers leading. Thu 3:00pm now confirms claims. No Wednesday check.
+2. **Full player names** everywhere the owner reads, defenses included.
+3. **Moves as one numbered list:** one move per step, in an order Yahoo accepts, each with a reason, deadline above.
+
+All three live in `methodology/owner-reports.md`; every skill points there. Sections below were written before the change.
+
 ## Owner moves verified: GO (2026-12-29, Tue 9:42am PT; `get-matchup 17`, `get-alerts 17 1`)
 
 **GO: the lineup and both claims are in Yahoo as recommended.**
@@ -9,7 +17,7 @@
 - **Claims (process Dec 30):** 1. Gordon, drop Barner. 2. Hill, drop Barner. Priority 5. No other drops or transactions besides the Bucs.
 - **Owner decisions:** approved the St. Brown, Burden and Chiefs swaps and both claims (check #1, decisions 1-3). **Approved moving the Saturday check from 5:00pm to 4:00pm PT, every week** (decision 5).
   `orca automations list` already shows Saturdays 4:00pm, next Sat 1/2.
-- **Still open:** RB2 (decision 4), at the Thu 12/31 3:00pm PT check. Marks holds the slot. Wed 9:00am PT: confirm which claim won and that a player joined the bench.
+- **Still open:** RB2 (decision 4), at the Thu 12/31 3:00pm PT check. Marks holds the slot. The same check confirms which claim won and that the player joined the bench (there is no Wednesday check any more).
 
 ## Owner move verified: IR cleared (2026-12-29, Tue 9:33am PT; `get-matchup 17`, `get-alerts 17 3`, live team and claim pages)
 
@@ -126,7 +134,7 @@ No player prop lines were found today for the RBs; look again Thursday.
 
 | Call | Wait for | Check |
 |---|---|---|
-| RB2: Gordon vs. Chase Brown | Bengals' final report, fresh ECR | Wed 9:00am, settled Thu 3:00pm PT |
+| RB2: Gordon vs. Chase Brown | Bengals' final report, fresh ECR | Thu 3:00pm PT |
 | Marks as a fallback | Texans' first report (Monday game, so later in the week) | Sat, Sun |
 | St. Brown's rib | Lions practice reports Wed-Fri | Sat, Sun |
 | Allen's workload | Any change from the Bills | Sat, Sun |
@@ -164,12 +172,12 @@ Strengths: Bowers TE1; five RBs in the top 18. Weaknesses: Cousins QB16 (MIN ~21
 | Item | Status |
 |---|---|
 | Wk16 hand-off: Judkins off IR | **Carried over** to the owner (step 3); Brown now needs it too |
-| Wk16 hand-off: Marks and Brown status | **Done** for today; re-check Wed/Thu |
+| Wk16 hand-off: Marks and Brown status | **Done** for today; re-check Thu |
 | Wk16 hand-off: snap drops for Corum and Burden | **Done**: no cause found; both still rank as starters |
 | Gordon add | **Carried over**: claim tonight |
 | Pickens Sunday inactives, St. Brown Monday decision (Wk16) | **Done**: both played |
 | Season-end review items | **Carried over** to the season-end review |
-| Lock-day check | **Sun 01/03 8:45am PT, timed run** (automation enabled, confirmed today). Wed 9:00am, Thu 3:00pm and Sat 4:00pm are enabled too |
+| Lock-day check | **Sun 01/03 8:45am PT, timed run** (automation enabled, confirmed today). Thu 3:00pm and Sat 4:00pm are enabled too |
 
 ### Decisions for the owner
 
