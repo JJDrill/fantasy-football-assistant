@@ -1,5 +1,19 @@
 # Week 17 — vs. Dusty Bottoms (7-8), Consolation Bracket, 5th-place game
 
+## Claim result: Ollie Gordon II WON, AJ Barner dropped (2026-12-30; Yahoo read Wed 9:01-9:04am PT, read-only)
+
+**No moves needed now.** The second RB spot is still decided Thu 12/31 at 3:00pm PT; Chase Brown locks at 5:15pm PT that day.
+
+- **Claim 1 won:** Ollie Gordon II (MIA RB) added from waivers, AJ Barner (SEA TE) dropped to waivers, Wed 12:46am PT.
+- **Claim 2 (Justice Hill, BAL RB) did not go through:** it needed the same AJ Barner drop. No team got him; Yahoo lists him as a **free agent**.
+- **Pending claims:** none. Waiver priority went from 5 to 9 because the claim won. IR 0 of 2.
+- **Starters, unchanged and as approved:** QB Josh Allen; RB Blake Corum, Woody Marks; WR George Pickens, Amon-Ra St. Brown; TE Isaiah Likely; W/R/T Luther Burden III;
+  K Chase McLaughlin; Kansas City Chiefs DEF.
+- **Bench:** KC Concepcion Jr. (WR), Patrick Mahomes (QB), Colston Loveland (TE), Chase Brown (RB), Quinshon Judkins (RB), Ollie Gordon II (RB). 15 of 15.
+- **Injury tags:** none on our 15 players. Dusty Bottoms: Stefon Diggs is newly Q (bench); CeeDee Lamb and DJ Moore are still Q and still starting.
+- **Practice news:** Chase Brown (ankle) was estimated full Monday and Tuesday and is on track to play; the final Bengals report is due today and was not found yet.
+  No Week 17 practice report found yet for Woody Marks (ankle), Amon-Ra St. Brown (rib) or Ollie Gordon II (ankle).
+
 ## Waiver claim test: DECLINED by the owner, do not run (2026-12-29; nothing changed in Yahoo)
 
 **Closed, not pending.** The owner wants nothing drastic done before the last game. Claims through `make-moves` are switched off for the rest of the 2026 season;
@@ -245,11 +259,11 @@ No skill or rule changes proposed. Report: `seasons/2026/Kicker I Hardly Know He
 
 | Player(s) | Yahoo tag | Finding | Checked | Source |
 |---|---|---|---|---|
-| Chase Brown (IR) | none | Ankle: missed Wk16; estimated full Mon; expected to play, "day to day". Play risk Low-Medium, limited risk Medium. Tier: Medium | 2026-12-29 PT | [Bengals](https://www.bengals.com/news/week-17-2026-injury-report-ravens-bengals), [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/bengals-will-take-it-day-to-day-with-chase-brown) |
-| Woody Marks (RB, starter) | none | Ankle: left and returned Wk16; no Wk17 report yet. Tier: Medium | 2026-12-29 PT | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/woody-marks-ankle-returns-to-action-in-week-16) |
-| Amon-Ra St. Brown (BN) | none | Broken rib: played Mon, 104 yards; no Wk17 report yet. Tier: Medium (limited risk) | 2026-12-29 PT | [Yahoo](https://sports.yahoo.com/nfl/breaking-news/article/amon-ra-st-brown-shines-with-104-yards-playing-with-a-broken-rib-as-lions-beat-giants-on-mnf-044509855.html) |
+| Chase Brown (BN) | none | Ankle: missed Wk16; estimated full Mon and Tue; on track to play. Final report due Wed, not found yet. Play risk Low-Medium, limited risk Medium. Tier: Medium | 2026-12-30 PT | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-29/chase-brown-ankle-practicing-in-full-again), [Yahoo](https://sports.yahoo.com/nfl/articles/bengals-vs-ravens-injury-report-231816760.html) |
+| Woody Marks (RB, starter) | none | Ankle: left and returned Wk16; no Wk17 report found yet. Tier: Medium | 2026-12-30 PT | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/woody-marks-ankle-returns-to-action-in-week-16) |
+| Amon-Ra St. Brown (WR, starter) | none | Broken rib: played Mon, 104 yards; no Wk17 practice reported yet; FantasyPros model 93% to play. Tier: Medium (limited risk) | 2026-12-30 PT | [FantasyPros](https://www.fantasypros.com/nfl/myplaybook/are-they-playing/amonra-stbrown) |
 | Quinshon Judkins (IR) | none | Back from concussion; about 20% snaps in Wk16. Recently-returned bump: Medium | 2026-12-29 PT | [RotoBaller](https://www.rotoballer.com/player-news/quinshon-judkins-is-quiet-during-week-16-loss/2032536) |
-| Ollie Gordon II (waivers) | none | Ankle: briefly left Wk16, finished with 19 touches. Second game back: Medium | 2026-12-29 PT | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/gordon-returns-to-19-touches-for-68-yards-td) |
+| Ollie Gordon II (BN) | none | Ankle: briefly left Wk16, finished with 19 touches; no Wk17 report found yet. Second game back: Medium | 2026-12-30 PT | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/gordon-returns-to-19-touches-for-68-yards-td) |
 | Josh Allen (QB) | none | Healthy; Bills plan to play starters | 2026-12-29 PT | [RotoBaller](https://www.rotoballer.com/player-news/bills-plan-to-play-starters-in-week-17/2033131) |
 | Isaiah Likely (TE) | none | Healthy; QB McCarthy out (thumb), Winston starts | 2026-12-29 PT | [Yahoo](https://sports.yahoo.com/nfl/breaking-news/article/giants-qb-jj-mccarthy-reportedly-fractured-his-thumb-jameis-winston-to-start-week-17-game-that-could-clinch-the-nfc-east-164207070.html) |
 | Corum, Pickens, Burden, Concepcion, McLaughlin, Mahomes, Loveland, Barner | none | No Yahoo tag; practice reports not out yet | 2026-12-29 PT | Yahoo (`get-matchup 17`) |
