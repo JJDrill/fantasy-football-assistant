@@ -1,5 +1,132 @@
 # Week 17 — vs. Dusty Bottoms (7-8), Consolation Bracket, 5th-place game
 
+## Pre-game check #2 (2026-12-31, Thu 3:04pm-3:10pm PT; `pre-game-check`; Yahoo read 3:04pm PT, read-only)
+
+**GO: lineup set. No moves needed.** Chase Brown is already in the second RB slot and is our pick. He locks **today, Thu 12/31 5:15pm PT**.
+
+**Only if Chase Brown is on the inactive list (due about 3:45pm PT), do this by Thu 12/31 5:15pm PT:**
+1. Move Ollie Gordon II out of BN to RB - best remaining option (RB20)
+2. Move Chase Brown out of RB to BN - Ollie Gordon II takes his spot (Yahoo does this in the swap)
+
+Scripts, all worked: `get-alerts 17 7`, `get-matchup 17`, `run-challenge 17`, `get-free-agents` (RB, WR), `fantasypros-ecr` (12/31, 24-32 experts), Sleeper stats and projections.
+
+### Claim results and owner moves
+
+- **Ollie Gordon II won** (Dec 30, 12:46am PT) and is on our bench. **AJ Barner was dropped** to waivers.
+- **The Justice Hill backup claim did not go through.** He is still a free agent.
+- **Nothing is pending:** no claims, no trades. Waiver priority 9. IR 0 of 2. Roster 15 of 15.
+- **Changed since Wednesday 9am:** Chase Brown moved from the bench to RB and Woody Marks from RB to the bench. Reason not given. No other lineup change or transaction.
+
+### Lineup by slot
+
+| Slot | Starter | ECR 12/31 | Game and lock (PT) | Status | Action |
+|---|---|---|---|---|---|
+| QB | Josh Allen | QB1 | at MIA, Sun 1/3 10:00am | No tag | Keep. Patrick Mahomes is QB7 |
+| RB | Blake Corum | RB8 / FLEX10 | at TB, Sun 1/3 10:00am | No tag | Keep |
+| RB | Chase Brown | RB23 / FLEX42 | vs. BAL, **Thu 12/31 5:15pm** | No tag, no designation. Tier Medium | Keep. Close call 1 |
+| WR | George Pickens | WR4 / FLEX13 | vs. NYG, Sun 1/3 10:00am | No tag | Keep. CeeDee Lamb looks likely to miss |
+| WR | Amon-Ra St. Brown | WR3 / FLEX11 | at CHI, Sun 1/3 1:25pm | No tag; rib, full practice Wed and Thu. Tier Medium | Keep |
+| TE | Isaiah Likely | TE2 / FLEX32 | at DAL, Sun 1/3 10:00am | No tag | Keep. Colston Loveland is TE8 |
+| W/R/T | Luther Burden III | WR20 / FLEX49 | vs. DET, Sun 1/3 1:25pm | No tag | Keep. Close call 2 |
+| K | Chase McLaughlin | K17 | vs. LAR, Sun 1/3 10:00am | No tag | Keep. Kickers are interchangeable |
+| DEF | Kansas City Chiefs DEF | DST5 | at LAC, Sat 1/2 5:00pm | - | Keep. Cleveland Browns DEF (DST6) is on another team now |
+
+**Bench:** Woody Marks (Q), KC Concepcion Jr., Patrick Mahomes, Colston Loveland, Quinshon Judkins, Ollie Gordon II.
+
+### Close calls
+
+**1. RB2**
+
+| Option | ECR (range) | Implied | Sleeper proj. | Status and usage | Locks (PT) | Cost |
+|---|---|---|---|---|---|---|
+| **Chase Brown** (starting) | RB23 (15-36), FLEX42 | CIN 31 | 12.1 | Off the final report. 82% and 71% of snaps in his last two games | Thu 12/31 5:15pm | None |
+| Ollie Gordon II (bench) | RB20 (19-27), FLEX40 | MIA 13.5 | 9.5 | Ankle: limited Wed, full Thu. 76% of snaps, 16 carries, 4 targets in Wk16 | Sun 1/3 10:00am | Bench swap |
+| Justice Hill (free agent) | RB27 (22-33), FLEX58 | BAL 20.5 | 10.4 | No tag. 54% of snaps, 16 carries in Wk16 | Thu 12/31 5:15pm | 1 drop |
+| Woody Marks (bench) | RB34 (23-41), FLEX73 | HOU 19 | 9.1 | **Q**, ankle: not seen at Thursday's practice. Tier High | Mon 1/4 5:15pm | Bench swap |
+| Quinshon Judkins (bench) | RB35 (29-39), FLEX72 | CLE 22.5 | 9.7 | No tag. 19% of snaps in Wk16 | Sun 1/3 10:00am | Bench swap |
+| Brian Robinson Jr. (free agent) | RB43 (23-53), FLEX104 | ATL not re-checked | - | **Ruled out as an option:** Bijan Robinson practiced in full Wed | Sun 1/3 10:00am | 1 drop |
+
+- **Pick: Chase Brown, who is already in the slot. It is close, a lean rather than a clear win.**
+- **For Chase Brown:** Cincinnati's implied total is 31 points, Miami's 13.5. Sleeper projects him for 12.1 and Ollie Gordon II for 9.5; FanDuel has Chase Brown at 10.3 standard and 12.6 full PPR (about 11.4 for us). He practiced in full all week and has no designation.
+- **For Ollie Gordon II:** he ranks 3 spots higher (RB20 vs. RB23), experts agree on him more, and his role is clearer now that De'Von Achane is out for the year. Three spots is inside our 8-spot coin-flip window, so the other signals decide.
+- **Usage does not settle it.** Carries plus targets in the last three games each played: Chase Brown 9, 22, 16; Ollie Gordon II 23, 9, 20.
+- **Main risk:** Samaje Perine had 137 rushing yards in Wk16 and may split the work; FantasyPros expects about 50/50. Chase Brown's rushing line is only 43.5 yards (70.5 rushing plus receiving), with a −118 price to score a touchdown.
+- **Woody Marks is out of the running:** RB34, newly Q, and not seen at Thursday's practice.
+
+**Fallback after the lock**
+
+- **Before 5:15pm PT today:** the inactive list is due about 3:45pm PT, after this check. If Chase Brown is on it, Ollie Gordon II goes in before kickoff. That is unlikely, but he was a late inactive in Wk16.
+- **After 5:15pm PT today:** Chase Brown is locked in. An early exit or a small role can't be fixed.
+- **If the owner picks Ollie Gordon II instead** and he is later ruled out: Quinshon Judkins (RB35, locks Sun 1/3 10:00am PT), then Woody Marks (RB34 but Q, locks Mon 1/4 5:15pm PT). Both are clear steps down.
+- **Ollie Gordon II on the bench also covers Blake Corum** until Sun 1/3 10:00am PT.
+
+Sources: [DraftKings props](https://dknetwork.draftkings.com/2026/12/31/ravens-bengals-player-prop-anytime-td-betting-splits/), [BetMGM](https://sports.betmgm.com/en/blog/nfl/ravens-bengals-prediction-odds-player-prop-bets-picks-week-17-jaa/), [FanDuel projection](https://www.fanduel.com/research/chase-brown-nfl-fantasy-week-17-vs-ravens-2026), [FantasyPros on Ollie Gordon II](https://www.fantasypros.com/nfl/notes/531121/ollie-gordon-2026-week-17-outlook.php), [FantasyPros on the Bengals split](https://www.fantasypros.com/2026/12/beyond-the-waiver-wire-fantasy-football-moves-to-make-week-17-advice/?lid=chvywhl431ga). No props found for Ollie Gordon II.
+
+**2. FLEX: Luther Burden III stays.** FLEX49, against Ollie Gordon II FLEX40, Antonio Williams (free agent) FLEX54 and Justice Hill (free agent) FLEX58, all within 10 spots. That is a coin flip, so the latest kickoff wins: Luther Burden III, Sun 1/3 1:25pm PT. KC Concepcion Jr. FLEX66, Quinshon Judkins FLEX72, Woody Marks FLEX73 and Colston Loveland FLEX77 are outside the window.
+
+**3. DEF: settled.** Kansas City Chiefs DEF rose to DST5. Cleveland Browns DEF (DST6) was added by Knights Who Say Ni on Dec 30.
+
+### Usage (half-PPR points, snap share, carries/targets)
+
+| Player | Wk13 | Wk14 | Wk15 | Wk16 |
+|---|---|---|---|---|
+| Chase Brown | 8.3, 64%, 4/5 | 19, 82%, 17/5 | 10.1, 71%, 13/3 | inactive |
+| Ollie Gordon II | 4.6, 34%, 7/2 | out | out | 14.3, 76%, 16/4 |
+| Samaje Perine (Bengals) | not pulled | not pulled | 2.6, 30%, 3/2 | 30.1, 72%, 20/4 |
+| Woody Marks | 6.9, 53%, 10/3 | 7, 50%, 13/5 | 3.1, 57%, 4/5 | 8.9, 51%, 17/2 |
+| Quinshon Judkins | 9.4, 63%, 12/3 | out | out | 4.5, 19%, 9/1 |
+
+### Kickoffs and Vegas
+
+Kickoffs confirmed on [NFL.com](https://www.nfl.com/news/nfl-week-17-injury-report-2026-season) (ET, converted). Lines: [FOX Sports/bet365, 12/30](https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-17-lines-spreads-results-all-16-games). Other books have Cincinnati −7 to −8.5, which is still 29 points or more.
+
+| Kickoff (PT) | Game | Spread / total | Implied | Ours | Dusty Bottoms |
+|---|---|---|---|---|---|
+| **Thu 12/31 5:15pm** | BAL at CIN | CIN −10.5, 51.5 | CIN 31, BAL 20.5 | **Chase Brown** | - |
+| Sat 1/2 5:00pm | KC at LAC | KC −7.5, 43.5 | KC 25.5, LAC 18 | **Kansas City Chiefs DEF**, Patrick Mahomes | - |
+| Sun 1/3 10:00am | BUF at MIA | BUF −16.5, 43.5 | BUF 30, MIA 13.5 | **Josh Allen**, Ollie Gordon II | DJ Moore (bench) |
+| Sun 1/3 10:00am | LAR at TB | LAR −3.5, 40.5 | LAR 22, TB 18.5 | **Blake Corum, Chase McLaughlin** | Sean Tucker (bench) |
+| Sun 1/3 10:00am | NYG at DAL | DAL −3.5, 53.5 | DAL 28.5, NYG 25 | **George Pickens, Isaiah Likely** | CeeDee Lamb, Brandon Aubrey, Cam Skattebo (bench) |
+| Sun 1/3 10:00am | IND at CLE | CLE −4.5, 40.5 | CLE 22.5, IND 18 | KC Concepcion Jr., Quinshon Judkins | - |
+| Sun 1/3 10:00am | MIN at NYJ | MIN −4.5, 37.5 | MIN 21, NYJ 16.5 | - | Kirk Cousins, Justin Jefferson |
+| Sun 1/3 1:05pm | LV at ARI | LV −5.5, 46.5 | LV 26, ARI 20.5 | - | Brock Bowers |
+| Sun 1/3 1:25pm | DET at CHI | CHI −5.5, 49.5 | CHI 27.5, DET 22 | **Amon-Ra St. Brown, Luther Burden III**, Colston Loveland | Chicago Bears DEF |
+| Sun 1/3 5:20pm | DEN at NE | DEN −2.5, 38.5 | DEN 20.5, NE 18 | - | Jonah Coleman, Pat Bryant |
+| Mon 1/4 5:15pm | HOU at GB | GB −3.5, 41.5 | GB 22.5, HOU 19 | Woody Marks | Josh Jacobs |
+
+### Opponent
+
+**Forecast (Sleeper projections, added up as set): us about 121.6, Dusty Bottoms about 114.8.** If CeeDee Lamb sits and Cam Skattebo replaces him, Dusty Bottoms is about 110.7. Strengths and weaknesses are unchanged since check #1. New: Josh Jacobs and Emanuel Wilson are Q; Jonah Coleman and Pat Bryant now start, DJ Moore and Bhayshul Tuten sit.
+
+### Alerts, trades, challenge, weather
+
+- **Trend flags:** adds for the Kansas City Chiefs DEF, Colston Loveland and Quinshon Judkins fit their ranks and recent returns. Dusty Bottoms' drops (Emanuel Wilson, Chicago Bears DEF, Kirk Cousins, Stefon Diggs) fit injuries and normal streaming. None changes a call.
+- **Trades:** none pending; the deadline has passed.
+- **Challenge:** none in Wk17 (`run-challenge 17` returned none).
+- Forecasts pulled Thu 3:07pm PT from [Open-Meteo](https://open-meteo.com/). Sustained wind, gust, rain chance at kickoff.
+- Miami 10 mph, gust 10, 0%. Tampa 8 mph, gust 10, 0%. Cleveland 5 mph, gust 9, 0%. **Chicago 12 mph, gusts 30-32, 1%.** Green Bay 19 mph, gust 38, 36%. Cincinnati tonight 2 mph, 33F, dry.
+- Chicago's gusts are worth another look Saturday (Amon-Ra St. Brown, Luther Burden III). Sustained wind is under our 15 mph flag, so nothing changes now.
+
+### Open to-dos
+
+| Item | Status |
+|---|---|
+| RB2 decision | **Done, subject to the owner:** Chase Brown, already in |
+| Which claim won | **Done:** Ollie Gordon II won, AJ Barner dropped |
+| Woody Marks as a fallback | **Dropped to last resort:** Q and missed practice. Re-check Sat 1/2 |
+| Amon-Ra St. Brown's rib | **Carried over** to Sat 1/2; full practice so far |
+| Josh Allen's workload | **Carried over** to Sat 1/2; no change found |
+| Kansas City Chiefs DEF | **Done for today:** DST5; final look Sat 4:00pm PT |
+| Weather | **Done for today;** Chicago gusts carried over to Sat and Sun |
+| Season-end review items | **Carried over** to the season-end review |
+| Lock-day check | **Sun 1/3 8:45am PT, timed run** (enabled, confirmed today). Sat 4:00pm PT is enabled too |
+
+### Decisions for the owner
+
+1. **RB2: keep Chase Brown.** Recommended. Deadline to change it: Thu 12/31 5:15pm PT.
+
+No waiver claims, trades, or rule or process changes proposed. Report: `seasons/2026/Kicker I Hardly Know Her/week-17-pregame-2.html`.
+
 ## Claim result: Ollie Gordon II WON, AJ Barner dropped (2026-12-30; Yahoo read Wed 9:01-9:04am PT, read-only)
 
 **No moves needed now.** The second RB spot is still decided Thu 12/31 at 3:00pm PT; Chase Brown locks at 5:15pm PT that day.
@@ -259,13 +386,17 @@ No skill or rule changes proposed. Report: `seasons/2026/Kicker I Hardly Know He
 
 | Player(s) | Yahoo tag | Finding | Checked | Source |
 |---|---|---|---|---|
-| Chase Brown (BN) | none | Ankle: missed Wk16; estimated full Mon and Tue; on track to play. Final report due Wed, not found yet. Play risk Low-Medium, limited risk Medium. Tier: Medium | 2026-12-30 PT | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-29/chase-brown-ankle-practicing-in-full-again), [Yahoo](https://sports.yahoo.com/nfl/articles/bengals-vs-ravens-injury-report-231816760.html) |
-| Woody Marks (RB, starter) | none | Ankle: left and returned Wk16; no Wk17 report found yet. Tier: Medium | 2026-12-30 PT | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/woody-marks-ankle-returns-to-action-in-week-16) |
-| Amon-Ra St. Brown (WR, starter) | none | Broken rib: played Mon, 104 yards; no Wk17 practice reported yet; FantasyPros model 93% to play. Tier: Medium (limited risk) | 2026-12-30 PT | [FantasyPros](https://www.fantasypros.com/nfl/myplaybook/are-they-playing/amonra-stbrown) |
-| Quinshon Judkins (IR) | none | Back from concussion; about 20% snaps in Wk16. Recently-returned bump: Medium | 2026-12-29 PT | [RotoBaller](https://www.rotoballer.com/player-news/quinshon-judkins-is-quiet-during-week-16-loss/2032536) |
-| Ollie Gordon II (BN) | none | Ankle: briefly left Wk16, finished with 19 touches; no Wk17 report found yet. Second game back: Medium | 2026-12-30 PT | [NBC](https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/gordon-returns-to-19-touches-for-68-yards-td) |
+| Chase Brown (RB, starter) | none | Ankle: missed Wk16, full practice all week, off the final report Wed. Play risk Low, limited risk Medium (first game back, Samaje Perine). Tier: Medium | 2026-12-31 3:04-3:10pm PT | [ESPN](https://www.espn.com/nfl/story/_/id/50922126/bengals-rb-chase-brown-set-return-vs-ravens), [SI](https://www.si.com/betting/chase-brown-injury-update-betting-impact-for-ravens-vs-bengals-in-nfl-week-17-2026) |
+| Ollie Gordon II (bench) | none | Ankle: limited Wed, full Thu. Second game back. Tier: Medium | 2026-12-31 3:04-3:10pm PT | [Yahoo](https://sports.yahoo.com/nfl/articles/dolphins-great-news-second-week-221734816.html) |
+| Woody Marks (bench) | **Q** (new) | Ankle: not seen at the open part of Thursday's practice; two more practices before Monday. Tier: High | 2026-12-31 3:04-3:10pm PT | [RotoWire](https://www.rotowire.com/football/headlines/woody-marks-injury-no-practice-thursday-656161) |
+| Amon-Ra St. Brown (WR, starter) | none | Broken rib: full Wed (estimated) and Thu. Tier: Medium (limited risk) | 2026-12-31 3:04-3:10pm PT | [Lions](https://www.detroitlions.com/news/lions-at-bears-practice-report-dec-31-branch-miller-gibbs) |
+| Colston Loveland (bench) | none | Knee: off Wednesday's report; pitch count expected to lift. Second game back. Tier: Medium | 2026-12-31 3:04-3:10pm PT | [Yahoo](https://sports.yahoo.com/nfl/articles/ben-johnson-shares-injury-updates-151905752.html) |
+| Quinshon Judkins, KC Concepcion Jr. (bench) | none | No Browns skill player on Wednesday's report | 2026-12-31 3:04-3:10pm PT | [Yahoo](https://sports.yahoo.com/nfl/articles/wednesday-injury-report-browns-week-135253873.html) |
+| Josh Allen, Blake Corum, George Pickens, Isaiah Likely, Luther Burden III, Chase McLaughlin, Patrick Mahomes | none | No Yahoo tag. No injury news found today; Thursday team reports not all seen | 2026-12-31 3:04-3:10pm PT | Yahoo (`get-matchup 17`) |
+| Dusty Bottoms: CeeDee Lamb (WR, starter) | Q | Concussion protocol: no practice Wed or Thu, trending toward missing | 2026-12-31 3:04-3:10pm PT | [Yahoo](https://sports.yahoo.com/nfl/articles/cowboys-injuries-ceedee-lamb-concussion-214329870.html) |
+| Dusty Bottoms: Josh Jacobs (RB, starter) | **Q** (new) | Quadriceps per Sleeper; no practice report found | 2026-12-31 3:04-3:10pm PT | Yahoo, Sleeper |
+| Dusty Bottoms: DJ Moore (bench) | Q | Knee: no practice Wed | 2026-12-31 3:04-3:10pm PT | [NBC](https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs) |
+| Dusty Bottoms: Stefon Diggs (bench) | Q | Illness: questionable for Saturday | 2026-12-31 3:04-3:10pm PT | [NFL.com](https://www.nfl.com/news/nfl-week-17-injury-report-2026-season) |
+| Dusty Bottoms: Emanuel Wilson (bench) | **Q** (new) | No detail looked up; bench player | 2026-12-31 3:04-3:10pm PT | Yahoo |
 | Josh Allen (QB) | none | Healthy; Bills plan to play starters | 2026-12-29 PT | [RotoBaller](https://www.rotoballer.com/player-news/bills-plan-to-play-starters-in-week-17/2033131) |
-| Isaiah Likely (TE) | none | Healthy; QB McCarthy out (thumb), Winston starts | 2026-12-29 PT | [Yahoo](https://sports.yahoo.com/nfl/breaking-news/article/giants-qb-jj-mccarthy-reportedly-fractured-his-thumb-jameis-winston-to-start-week-17-game-that-could-clinch-the-nfc-east-164207070.html) |
-| Corum, Pickens, Burden, Concepcion, McLaughlin, Mahomes, Loveland, Barner | none | No Yahoo tag; practice reports not out yet | 2026-12-29 PT | Yahoo (`get-matchup 17`) |
-| Dusty: CeeDee Lamb (WR) | Q | Concussion protocol; could miss Wk17 | 2026-12-29 PT | [SI](https://www.si.com/nfl/cowboys/onsi/ceedee-lamb-injury-update-concussion-protocol-nfl-week-17) |
-| Dusty: DJ Moore (W/R/T) | Q | Knee: tests came back well; depends on practice | 2026-12-29 PT | [Yahoo](https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-geno-smith-and-more-players-for-fantasy-football-championship-week-190543389.html) |
+| Isaiah Likely (TE) | none | Healthy; J.J. McCarthy out (thumb), Jameis Winston starts | 2026-12-29 PT | [Yahoo](https://sports.yahoo.com/nfl/breaking-news/article/giants-qb-jj-mccarthy-reportedly-fractured-his-thumb-jameis-winston-to-start-week-17-game-that-could-clinch-the-nfc-east-164207070.html) |

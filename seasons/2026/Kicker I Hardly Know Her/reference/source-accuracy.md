@@ -132,6 +132,9 @@ record: Concepcion (4.0) stayed at FLEX over free agent Gordon (14.3), FLEX66 vs
 
 ## Notes
 
+- **Wk17 RB2 test case (check #2, 2026-12-31), not scored yet:** ECR narrowly has Ollie Gordon II (RB20) over Chase Brown (RB23); Vegas (CIN 31 vs. MIA 13.5)
+  and projections (Sleeper 12.1 vs. 9.5) have Chase Brown. Usage is even. Pick: Chase Brown. Compare their points in the post-game.
+
 - **Wk15 usage-vs.-Vegas RB watch (check #1, 2026-12-15):** no RB coin flip. Corum RB7 (LAR ~28) and Brown RB16 (CIN ~28.75) start; Marks RB35 (HOU ~21.25) and Judkins RB43 (Q, CLE ~18.6) are outside ~8. Running record stays Vegas 2-0 for the season-end review unless the Saturday/Sunday re-pull creates a close call.
 
 - Week 5 pre-check (2026-10-05, Monday night ECR): the first usage-vs-consensus disagreement is
